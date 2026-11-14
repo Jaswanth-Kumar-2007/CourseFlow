@@ -1,23 +1,23 @@
 # Course Selection and Timetable Generator
 
 ## Project Overview
-This repository contains a React + TypeScript (Vite) course selection and timetable generator for IIT Bhilai course data. The application lets users filter courses by program, discipline, and curriculum semester, select courses in a sidebar, and view an automatically generated weekly timetable in the main area. Timetable generation uses actual course offerings and the institution timetable-slot mapping, detects time clashes (including unresolved slot mappings), and shows credits/hours and combination navigation. Course data is stored in `src/data/courses.json` (and mirrored to `Scheduler/src/data/courses.json`) and is derived from the provided source PDFs.
+This repository contains a React + TypeScript (Vite) course selection and timetable generator for IIT Bhilai course data. The application lets users filter courses by program, discipline, and curriculum semester, select courses in a sidebar, and view an automatically generated weekly timetable in the main area. Timetable generation uses actual course offerings and the institution timetable-slot mapping, detects time clashes (including unresolved slot mappings), and shows credits/hours and combination navigation. Course data is stored in `src/data/courses.json` (and mirrored to `CourseFlow/src/data/courses.json`) and is derived from the provided source PDFs.
 
 ## Project Structure
-- `Scheduler/` — Vite React + TypeScript application.
-  - `Scheduler/src/` — application source code.
-    - `Scheduler/src/components/` — UI components (sidebar selector, course cards/info, timetable grid/cells/controls, conflict warnings).
-    - `Scheduler/src/data/` — runtime JSON data (`courses.json`, `timetableSlots.json`) and source PDFs in `raw/`.
-    - `Scheduler/src/types/` — TypeScript types for course and timetable models.
-    - `Scheduler/src/utils/` — discipline normalization, slot parsing/mapping, conflict detection, timetable generation, selection helpers.
-    - `Scheduler/src/App.tsx`, `Scheduler/src/main.tsx`, `Scheduler/src/index.css` — app shell, entry, and styles.
-  - `Scheduler/public/` — static assets.
-  - `Scheduler/package.json`, `Scheduler/vite.config.ts`, `tsconfig*.json` — build and tooling configuration.
+- `CourseFlow/` — Vite React + TypeScript application.
+  - `CourseFlow/src/` — application source code.
+    - `CourseFlow/src/components/` — UI components (sidebar selector, course cards/info, timetable grid/cells/controls, conflict warnings).
+    - `CourseFlow/src/data/` — runtime JSON data (`courses.json`, `timetableSlots.json`) and source PDFs in `raw/`.
+    - `CourseFlow/src/types/` — TypeScript types for course and timetable models.
+    - `CourseFlow/src/utils/` — discipline normalization, slot parsing/mapping, conflict detection, timetable generation, selection helpers.
+    - `CourseFlow/src/App.tsx`, `CourseFlow/src/main.tsx`, `CourseFlow/src/index.css` — app shell, entry, and styles.
+  - `CourseFlow/public/` — static assets.
+  - `CourseFlow/package.json`, `CourseFlow/vite.config.ts`, `tsconfig*.json` — build and tooling configuration.
 - `src/` — root-level data/type artifacts for the corrected course database.
   - `src/data/courses.json` — canonical updated course dataset.
   - `src/types/course.ts` — course schema TypeScript definitions matching `courses.json`.
 - `scripts/` — validation utilities (e.g. `validateCourses.js`).
-- `Scheduler/src/raw/` — source PDFs used for extraction/verification:
+- `CourseFlow/src/raw/` — source PDFs used for extraction/verification:
   - `Course_of_Study.pdf`
   - `List_of_courses_V4.pdf`
   - `Common Time Table.pdf`
@@ -28,6 +28,147 @@ This repository contains a React + TypeScript (Vite) course selection and timeta
 
 ## Course JSON Schema
 `courses.json` is a JSON array of course objects. Every record follows the same schema. Missing or unconfirmed information uses the project convention `"NA"` (string literal) unless the field is defined as an array/object in that case.
+
+```json
+[
+  {
+    "id": 1,
+    "course_code": "COURSE_CODE",
+    "cross_listed_codes": [
+      {
+        "code": "CROSS_LISTED_CODE",
+        "credits": {
+          "min": 2,
+          "max": 2
+        },
+        "for_program": "BTech"
+      }
+    ],
+    "course_name": "Course Name",
+    "level": 2,
+    "nature": "Theory",
+    "delivery_mode": "Offline",
+    "ltp": {
+      "raw": "2-1-2",
+      "lecture": 2,
+      "tutorial": 1,
+      "practical": 2
+    },
+    "credits": {
+      "min": 4,
+      "max": 4
+    },
+    "eligibility": {
+      "programs": [
+        "BTech",
+        "MTech"
+      ],
+      "disciplines": [
+        "CS",
+        "DS"
+      ]
+    },
+    "curriculum_placements": [
+      {
+        "program": "BTech",
+        "discipline": "CS",
+        "category": "Core",
+        "recommended_semester": 3,
+        "mandatory": true
+      }
+    ],
+    "offerings": [
+      {
+        "term": {
+          "academic_year": "2026-27",
+          "semester_type": "Winter"
+        },
+        "status": "Offered",
+        "lecture_slot": {
+          "raw": "A",
+          "slots": [
+            {
+              "id": "A",
+              "occurrences": [
+                1,
+                2
+              ]
+            }
+          ],
+          "venues": [
+            "L-101"
+          ]
+        },
+        "tutorial_slot": {
+          "raw": "B3",
+          "slots": [
+            {
+              "id": "B3",
+              "occurrences": [
+                1
+              ]
+            }
+          ],
+          "venues": [
+            "L-102"
+          ]
+        },
+        "lab_slot": {
+          "raw": "O23",
+          "slots": [
+            {
+              "id": "O23",
+              "occurrences": [
+                1,
+                2
+              ]
+            }
+          ],
+          "venues": [
+            "Computer Lab"
+          ]
+        },
+        "instructors": [
+          "Instructor Name"
+        ]
+      }
+    ],
+    "prerequisites": {
+      "raw": "COURSE100",
+      "expression": {
+        "course_code": "COURSE100"
+      }
+    },
+    "overlaps": [
+      {
+        "course_code": "OTHER101",
+        "percentage": 25,
+        "percentage_raw": "25%",
+        "raw": "25% overlap with OTHER101"
+      }
+    ],
+    "syllabus": {
+      "raw": "Complete syllabus text",
+      "modules": [
+        {
+          "title": "Module 1: Introduction",
+          "topics": [
+            "Topic 1",
+            "Topic 2",
+            "Topic 3"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sources": [
+        "List_of_courses_V4.pdf",
+        "Course_of_Study.pdf"
+      ]
+    }
+  }
+]
+```
 
 ### Root course fields
 - `id` (number, required): Unique integer identifier for the course record.
@@ -104,12 +245,12 @@ Difference:
 
 ## Eligibility and Discipline Normalization
 - `eligibility.programs` and `eligibility.disciplines` capture eligible programs/disciplines recorded in source course lists and may contain multiple values.
-- Discipline normalization is centralized in `Scheduler/src/utils/discipline.ts`. Equivalent/alias disciplines are grouped for filtering/display without creating duplicate course records (e.g. CS and CSE grouped and displayed as CS; DS aliases grouped per mapping and actual data). Distinct disciplines are preserved unless evidenced as aliases.
+- Discipline normalization is centralized in `CourseFlow/src/utils/discipline.ts`. Equivalent/alias disciplines are grouped for filtering/display without creating duplicate course records (e.g. CS and CSE grouped and displayed as CS; DS aliases grouped per mapping and actual data). Distinct disciplines are preserved unless evidenced as aliases.
 - Multi-discipline eligible courses appear for each matching normalized branch and are shown once with a shared-discipline badge in the UI.
 
 ## Timetable Slot Structure
-- Slot parsing: `Scheduler/src/utils/slotParser.ts` reads lecture/tutorial/lab slot fields from offerings, preserves original `raw` strings, and extracts slot IDs, occurrences, and venues from parsed data or raw text.
-- Timetable mapping: `Scheduler/src/data/timetableSlots.json` encodes the official Common Time Table mapping (Mon–Fri, 08:30–17:25 columns, A–M short slots with occurrence-by-day order, N–W/X long slots with spans/timings). `Scheduler/src/utils/timetableMapper.ts` resolves parsed slot entries to actual day/time placements.
+- Slot parsing: `CourseFlow/src/utils/slotParser.ts` reads lecture/tutorial/lab slot fields from offerings, preserves original `raw` strings, and extracts slot IDs, occurrences, and venues from parsed data or raw text.
+- Timetable mapping: `CourseFlow/src/data/timetableSlots.json` encodes the official Common Time Table mapping (Mon–Fri, 08:30–17:25 columns, A–M short slots with occurrence-by-day order, N–W/X long slots with spans/timings). `CourseFlow/src/utils/timetableMapper.ts` resolves parsed slot entries to actual day/time placements.
 - Unresolvable, missing, or ambiguous slots are flagged as unresolved and never assigned invented times.
 
 ## Prerequisites and Overlaps
@@ -124,34 +265,34 @@ Difference:
 - `provenance.sources` on each course records the PDFs contributing to that record.
 
 ## File Responsibilities
-- `Scheduler/src/App.tsx`: Application state and orchestration; filter state (program/discipline/semester/search), derived available/unassigned courses, selected-course reconciliation, automatic timetable regeneration, conflict/totals/combinations, sidebar layout wiring.
-- `Scheduler/src/components/CourseSelector.tsx`: Sidebar UI for program/discipline/semester/search filters, available courses, unassigned-semester section, selected courses, credits, and clear-selection controls.
-- `Scheduler/src/components/CourseCard.tsx`: Renders a course summary (code, name, credits, L-T-P, instructor, slots) and add/remove/info actions; shows shared-discipline badge.
-- `Scheduler/src/components/CourseInfo.tsx`: Modal/details view for a selected course (code, credits, L-T-P, prerequisites, syllabus).
-- `Scheduler/src/components/Timetable.tsx`: Weekly timetable panel; renders grid or missing/unresolved slot messages based on selected courses and resolved results.
-- `Scheduler/src/components/TimetableGrid.tsx`: Builds the Mon–Fri/time-column grid from timetable results and slot configuration.
-- `Scheduler/src/components/TimetableCell.tsx`: Renders a timetable cell/block with course, class type, instructor, venue, and conflict styling.
-- `Scheduler/src/components/TimetableControls.tsx`: Controls and stats (clear selection, print/download, selected/credits/hours, combination navigation, mobile sidebar toggle).
-- `Scheduler/src/components/ConflictWarning.tsx`: Displays conflict and unresolved-slot warnings and validity status.
-- `Scheduler/src/types/course.ts`: TypeScript interfaces/types for the course JSON schema (`Course`, placements, offerings, slots, prerequisites, overlaps, syllabus, etc.).
-- `Scheduler/src/types/timetable.ts`: TypeScript types for timetable placements, resolved meetings, grid cells, conflicts, and combinations.
-- `Scheduler/src/data/courses.json`: Runtime course dataset consumed by the app (kept in sync with root dataset).
-- `Scheduler/src/data/timetableSlots.json`: Official timetable slot/day/time/span mapping derived from Common Time Table source.
-- `Scheduler/src/utils/discipline.ts`: Discipline normalization/group mapping, eligibility matching, shared-discipline badges, and curriculum-placement matching helpers (program/discipline/semester).
-- `Scheduler/src/utils/slotParser.ts`: Parses course offering slot fields into structured slot entries and helpers for instructors/class types.
-- `Scheduler/src/utils/timetableMapper.ts`: Maps parsed slot entries to actual timetable placements; resolves meetings and reports slot issues.
-- `Scheduler/src/utils/conflictDetector.ts`: Builds the timetable grid and detects/annotates time conflicts and validity.
-- `Scheduler/src/utils/timetableGenerator.ts`: Generates timetable results/combinations for selected courses and computes credit/hour totals.
-- `Scheduler/src/utils/scheduler.ts`: Add/remove selected-course helpers.
-- `Scheduler/src/main.tsx`: React entry point.
-- `Scheduler/src/index.css`: Application layout and styling (sidebar, timetable, responsive/print).
+- `CourseFlow/src/App.tsx`: Application state and orchestration; filter state (program/discipline/semester/search), derived available/unassigned courses, selected-course reconciliation, automatic timetable regeneration, conflict/totals/combinations, sidebar layout wiring.
+- `CourseFlow/src/components/CourseSelector.tsx`: Sidebar UI for program/discipline/semester/search filters, available courses, unassigned-semester section, selected courses, credits, and clear-selection controls.
+- `CourseFlow/src/components/CourseCard.tsx`: Renders a course summary (code, name, credits, L-T-P, instructor, slots) and add/remove/info actions; shows shared-discipline badge.
+- `CourseFlow/src/components/CourseInfo.tsx`: Modal/details view for a selected course (code, credits, L-T-P, prerequisites, syllabus).
+- `CourseFlow/src/components/Timetable.tsx`: Weekly timetable panel; renders grid or missing/unresolved slot messages based on selected courses and resolved results.
+- `CourseFlow/src/components/TimetableGrid.tsx`: Builds the Mon–Fri/time-column grid from timetable results and slot configuration.
+- `CourseFlow/src/components/TimetableCell.tsx`: Renders a timetable cell/block with course, class type, instructor, venue, and conflict styling.
+- `CourseFlow/src/components/TimetableControls.tsx`: Controls and stats (clear selection, print/download, selected/credits/hours, combination navigation, mobile sidebar toggle).
+- `CourseFlow/src/components/ConflictWarning.tsx`: Displays conflict and unresolved-slot warnings and validity status.
+- `CourseFlow/src/types/course.ts`: TypeScript interfaces/types for the course JSON schema (`Course`, placements, offerings, slots, prerequisites, overlaps, syllabus, etc.).
+- `CourseFlow/src/types/timetable.ts`: TypeScript types for timetable placements, resolved meetings, grid cells, conflicts, and combinations.
+- `CourseFlow/src/data/courses.json`: Runtime course dataset consumed by the app (kept in sync with root dataset).
+- `CourseFlow/src/data/timetableSlots.json`: Official timetable slot/day/time/span mapping derived from Common Time Table source.
+- `CourseFlow/src/utils/discipline.ts`: Discipline normalization/group mapping, eligibility matching, shared-discipline badges, and curriculum-placement matching helpers (program/discipline/semester).
+- `CourseFlow/src/utils/slotParser.ts`: Parses course offering slot fields into structured slot entries and helpers for instructors/class types.
+- `CourseFlow/src/utils/timetableMapper.ts`: Maps parsed slot entries to actual timetable placements; resolves meetings and reports slot issues.
+- `CourseFlow/src/utils/conflictDetector.ts`: Builds the timetable grid and detects/annotates time conflicts and validity.
+- `CourseFlow/src/utils/timetableGenerator.ts`: Generates timetable results/combinations for selected courses and computes credit/hour totals.
+- `CourseFlow/src/utils/scheduler.ts`: Add/remove selected-course helpers.
+- `CourseFlow/src/main.tsx`: React entry point.
+- `CourseFlow/src/index.css`: Application layout and styling (sidebar, timetable, responsive/print).
 - `src/data/courses.json`: Canonical corrected/merged course dataset (root deliverable).
 - `src/types/course.ts`: Root TypeScript course schema definitions matching the dataset.
 - `scripts/validateCourses.js`: JSON/schema/uniqueness validation script for course data files.
 - `COURSE_DATA_UPDATE_REPORT.md`: Report of PDF analysis, merges, corrections, counts, and changes.
 
 ## Installation and Running
-From `Scheduler/`:
+From `CourseFlow/`:
 1. Install dependencies: `npm install`
 2. Start development server: `npm run dev`
 3. Create production build: `npm run build`
@@ -160,12 +301,12 @@ Type checking/build uses the project TypeScript and Vite configuration (`tsconfi
 
 ## Data Updating Procedure
 When a new semester course list is available:
-1. Place the source PDF in `Scheduler/src/raw/` and inspect it directly (do not assume contents from filename).
+1. Place the source PDF in `CourseFlow/src/raw/` and inspect it directly (do not assume contents from filename).
 2. Extract rows using appropriate PDF tools (PyMuPDF/pdfplumber/Camelot/Tabula/OCR as needed), verifying columns/page layout for every relevant page.
 3. Compare extracted records against existing `courses.json` by course code (including cross-listed codes). Classify as new, updated offering, changed instructor/slot/credits/eligibility, unchanged, or ambiguous.
 4. Merge into the existing database: add or update offerings for the confirmed term (e.g. Winter/Monsoon) without duplicating the same term offering; preserve existing offerings from other terms. Do not delete courses absent from the new list.
 5. Preserve and enrich curriculum placements only from authoritative curriculum tables (`Course_of_Study.pdf` or confirmed curriculum sources); do not infer semester from codes, levels, or slots. Keep `"NA"` when unconfirmed.
 6. Correct extraction errors (misplaced prerequisites/overlaps/syllabus, lost cross-lists, wrong LTP/credits/eligibility) using source PDFs; flag ambiguities instead of guessing.
-7. Maintain consistent schema and missing-value conventions across all records; update `src/types/course.ts` and `Scheduler/src/types/course.ts` if schema changes.
+7. Maintain consistent schema and missing-value conventions across all records; update `src/types/course.ts` and `CourseFlow/src/types/course.ts` if schema changes.
 8. Validate (`JSON.parse`, schema/keys, unique IDs/codes, preserved cross-lists, placement values, no duplicate term offerings) and update `COURSE_DATA_UPDATE_REPORT.md` and provenance sources.
 
