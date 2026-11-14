@@ -1,0 +1,284 @@
+# COURSE_DATA_UPDATE_REPORT
+
+## Sources analysed
+- `Scheduler/src/raw/Course_of_Study.pdf` (208 pages): curriculum/program tables and course descriptions (prerequisites, overlaps, syllabus).
+- `Scheduler/src/raw/List_of_courses_V4.pdf` (5 pages): course list, eligibility, slots, instructors, LTP/credits.
+- `Scheduler/src/raw/Common Time Table.pdf` (1 page): slot/day/time mapping context.
+- `Scheduler/src/raw/List of courses V.1.pdf` (6 pages, Winter semester offering list): course offerings/slots/instructors/eligibility/semester-category rows.
+
+All four PDFs were inspected/extracted (pdfplumber/PyMuPDF; table/text extraction with page-level review). Every relevant page was processed.
+
+## Summary counts
+- Total existing courses (before update): **143**
+- Total courses in Winter PDF (`List of courses V.1.pdf`, data rows): **228**
+- Total courses in updated database: **350**
+- New courses added: **207**
+- Existing courses updated (merged/changed): **21**
+- Unchanged Winter rows (no merge change required): **0**
+- Courses with confirmed curriculum placement array (`curriculum_placements` not `"NA"`): **204**
+- Courses still missing curriculum placement information (`"NA"`): **146**
+- Courses with syllabus information (`syllabus.raw` != `"NA"`): **244**
+- Courses with prerequisite information (`prerequisites.raw` != `"NA"`): **242**
+- Courses with structured overlap records (`overlaps` array): **112**
+- Curriculum placements applied from Course_of_Study tables (courses enriched): **112**
+- Winter offerings present in database (term.semester_type = Winter): **227** (no duplicate Winter offering per course)
+- Course records with Winter offering: **227**
+
+## Curriculum placements (Course_of_Study.pdf)
+- Extracted from authoritative curriculum tables in `Course_of_Study.pdf` (BTech semester grids/lists, MSc and MTech program tables) and matched by course code.
+- `curriculum_placements` populated as arrays where confirmed, supporting multiple program/discipline/category/recommended_semester/mandatory entries. Preserved different placements for different programs/disciplines (including cross-listed contexts where present in curriculum tables).
+- Recommended semester values taken from curriculum tables only; no inference from course-code prefixes, levels, or timetable slots.
+- Where semester/category/mandatory could not be confirmed from curriculum tables, values remain `"NA"` (or placement remains `"NA"` for courses with no confirmed placement). Winter list semester/category hints were added only as conservative placement hints for matching program/discipline/semester contexts when not already present.
+
+## Winter list merge (`List of courses V.1.pdf`)
+- Course-code-based comparison against existing `courses.json`; cross-listed codes considered.
+- Merged Winter information into existing database; did not replace database with Winter-only records and did not delete courses absent from Winter list.
+- For existing matched courses: added/updated Winter offering (term.semester_type = `Winter`, term.academic_year `"NA"` as not confirmed in source), merged eligibility/cross-listed codes where applicable, and updated L-T-P/credits when Winter provided confirmed/specific values.
+- For new courses: added records with Winter offering and available fields; `curriculum_placements`/`prerequisites`/`overlaps`/`syllabus` filled from Course_of_Study where matched, else `"NA"`.
+- Preserved existing offerings from other terms (e.g. prior `NA`-term offerings retained; e.g. NCN100 retains prior offering and adds Winter offering).
+
+## Extraction error corrections
+- Prerequisites, overlaps, and syllabus re-extracted/aligned from `Course_of_Study.pdf` course descriptions to correct merge/misplacement issues:
+  - Corrected prerequisite `raw`/`expression` from Course_of_Study entries (242 courses with prerequisite info).
+  - Corrected overlap records to structured items with course codes/percentages where provided; removed corrupted overlap `raw` values that contained syllabus/description text (112 courses with structured overlap records).
+  - Corrected syllabus `raw` text from Course_of_Study descriptions and removed misplaced prerequisite/overlap prefixes (244 courses with syllabus info).
+- Schema normalized across all records: consistent field set/structure; `curriculum_placements` is array or `"NA"`; `offerings` array or `"NA"`; `overlaps` array or `"NA"`; `cross_listed_codes` arrays; unique IDs and course codes preserved; cross-listed codes retained.
+- Winter merge also corrected/updated some L-T-P, credits, eligibility, and cross-listed details for matched records where source provided values.
+
+## Conflicts, ambiguities, and notes
+- **Curriculum semester availability:** 146 courses still lack confirmed curriculum placement (`"NA"`). Course_of_Study curriculum tables do not provide confirmed placements for all courses in the merged dataset (including many elective/special-topic/new Winter-only entries). These remain unassigned for semester filtering (not invented).
+- **Academic year:** Winter offerings use `academic_year: "NA"` because the Winter PDF does not explicitly confirm academic year in extracted rows.
+- **Curriculum vs offering semester:** Winter list includes a semester/category column for offering context; curriculum placement semester was only added as hints where consistent and not conflicting with existing confirmed placements. Curriculum semester (`recommended_semester`) and offering term (`Winter`) are preserved separately.
+- **Discipline/category notation:** Some records use source-specific discipline/category tokens (e.g. BMD, BSBM, TF, NCN/TC categories). Normalization and filtering treat them per actual data; no unrelated branches merged without evidence.
+- **Slot parsing:** Slots preserved in `raw` and parsed where possible; TBA/NA/unresolved mappings remain flagged in-app. Some venue/batch strings are complex and retained as provided.
+- **Ambiguous/uncertain rows:** PDF table extraction and multi-line cells can be ambiguous; where not confidently confirmable, values were preserved conservatively or left `"NA"` rather than guessed.
+- **No Monsoon-term deletions:** Existing non-Winter offerings were preserved; Winter offerings added/updated without duplication.
+
+## Course codes with changed information (and brief changes)
+- **NCN100** (updated): curriculum placement hint added; L-T-P updated; Winter offering added (prior offering preserved).
+- **NCN101** (updated): L-T-P updated; Winter offering added.
+- **NCN102** (updated): L-T-P updated; Winter offering added.
+- **UGQ301** (new): added from Winter list with Winter offering and available metadata/placements where matched.
+- **BML101** (new): added from Winter list.
+- **BML516** (new): added from Winter list.
+- **BML602** (new): added from Winter list.
+- **BML603** (new): added from Winter list.
+- **BML604** (new): added from Winter list.
+- **BMP582** (new): added from Winter list.
+- **BMT895** (new): added from Winter list.
+- **BMT899** (new): added from Winter list.
+- **BML551** (new): added from Winter list.
+- **BML651** (new): added from Winter list.
+- **BMP601** (new): added from Winter list.
+- **BMT799** (updated): L-T-P updated; Winter offering added.
+- **CS799** (new): added from Winter list.
+- **CSL253** (new): added from Winter list.
+- **CSL351** (new): added from Winter list.
+- **CSL505** (new): added from Winter list.
+- **CSL516** (new): added from Winter list.
+- **CSL601** (new): added from Winter list.
+- **CSL604** (new): added from Winter list.
+- **CSL609** (new): added from Winter list.
+- **CSL616** (new): added from Winter list.
+- **CST799** (updated): credits and L-T-P updated; Winter offering added.
+- **CST895** (new): added from Winter list.
+- **CST899** (new): added from Winter list.
+- **CSL251** (new): added from Winter list.
+- **CSL252** (new): added from Winter list.
+- **CSL522** (new): added from Winter list.
+- **CSP352** (updated): Winter offering added.
+- **CY799** (new): added from Winter list.
+- **CYL020** (new): added from Winter list.
+- **CYL504** (new): added from Winter list.
+- **CYL505** (new): added from Winter list.
+- **CYL506** (new): added from Winter list.
+- **CYL507** (new): added from Winter list.
+- **CYL508** (new): added from Winter list.
+- **CYL510** (new): added from Winter list.
+- **CYL602** (new): added from Winter list.
+- **CYL603** (new): added from Winter list.
+- **CYL606** (new): added from Winter list.
+- **CYL612** (new): added from Winter list.
+- **CYP021** (new): added from Winter list.
+- **CYP102** (updated): curriculum placement hint added; Winter offering added.
+- **CYT699** (new): added from Winter list.
+- **CYT895** (new): added from Winter list.
+- **CYT899** (new): added from Winter list.
+- **DS799** (new): added from Winter list.
+- **DSL251** (new): added from Winter list.
+- **DSL253** (new): added from Winter list.
+- **DSL351** (new): added from Winter list.
+- **DSL353** (new): added from Winter list.
+- **DSL507** (new): added from Winter list.
+- **DSL601** (new): added from Winter list.
+- **DSL605** (new): added from Winter list.
+- **DSL608** (new): added from Winter list.
+- **DSL610** (new): added from Winter list.
+- **DSP612** (new): added from Winter list.
+- **DST799** (updated): credits and L-T-P updated; Winter offering added.
+- **DST895** (new): added from Winter list.
+- **DST899** (new): added from Winter list.
+- **EC799** (new): added from Winter list.
+- **ECL211** (new): added from Winter list.
+- **ECL213** (new): added from Winter list.
+- **ECL301** (new): added from Winter list.
+- **ECL304** (new): added from Winter list.
+- **ECL312** (new): added from Winter list.
+- **ECL532** (new): added from Winter list.
+- **ECL534** (new): added from Winter list.
+- **ECL537** (new): added from Winter list.
+- **ECL540** (new): added from Winter list.
+- **ECL5XX** (updated): Winter offering updated.
+- **ECL604** (new): added from Winter list.
+- **ECL607** (new): added from Winter list.
+- **ECL609** (new): added from Winter list.
+- **ECP212** (new): added from Winter list.
+- **ECP306** (new): added from Winter list.
+- **ECT499** (new): added from Winter list.
+- **ECT799** (updated): credits, curriculum placement hint, and L-T-P updated; Winter offering added.
+- **ECT895** (new): added from Winter list.
+- **ECT899** (new): added from Winter list.
+- **ECL574** (new): added from Winter list.
+- **ECL531** (new): added from Winter list.
+- **EE371** (new): added from Winter list.
+- **EE799** (new): added from Winter list.
+- **EEL101** (new): added from Winter list.
+- **EEL206** (new): added from Winter list.
+- **EEL207** (new): added from Winter list.
+- **EEL510** (new): added from Winter list.
+- **EEL602** (new): added from Winter list.
+- **EEL603** (new): added from Winter list.
+- **EEL622** (new): added from Winter list.
+- **EEL624** (new): added from Winter list.
+- **EEP307** (new): added from Winter list.
+- **EEP308** (new): added from Winter list.
+- **EEP523** (new): added from Winter list.
+- **EEQ401** (updated): curriculum placement hint added; Winter offering added.
+- **EET799** (updated): credits and L-T-P updated; Winter offering added.
+- **EET895** (new): added from Winter list.
+- **EET899** (new): added from Winter list.
+- **EVL523** (new): added from Winter list.
+- **EVL602** (new): added from Winter list.
+- **EVL603** (new): added from Winter list.
+- **EVP506** (new): added from Winter list.
+- **EVP522** (new): added from Winter list.
+- **EVT699** (new): added from Winter list.
+- **EVT895** (new): added from Winter list.
+- **EVT899** (new): added from Winter list.
+- **LA2XX** (new): added from Winter list.
+- **LA319** (new): added from Winter list.
+- **LA321** (new): added from Winter list.
+- **LA326** (new): added from Winter list.
+- **LA329** (new): added from Winter list.
+- **LA342** (new): added from Winter list.
+- **LA352** (new): added from Winter list.
+- **LA355** (new): added from Winter list.
+- **LA356** (new): added from Winter list.
+- **LA357** (new): added from Winter list.
+- **LA363** (new): added from Winter list.
+- **LA372** (new): added from Winter list.
+- **LA403** (new): added from Winter list.
+- **LA431** (new): added from Winter list.
+- **LA506** (new): added from Winter list.
+- **LA515** (new): added from Winter list.
+- **LA607** (new): added from Winter list.
+- **LA715** (new): added from Winter list.
+- **LA728** (new): added from Winter list.
+- **LA779** (new): added from Winter list.
+- **LA798** (new): added from Winter list.
+- **LA799** (new): added from Winter list.
+- **LA899** (new): added from Winter list.
+- **LA9xx** (new): added from Winter list.
+- **LAL102** (new): added from Winter list.
+- **LAL300** (new): added from Winter list.
+- **LAL413** (new): added from Winter list.
+- **LAL702** (new): added from Winter list.
+- **LAL721** (new): added from Winter list.
+- **LAT899** (new): added from Winter list.
+- **LA** (new): added from Winter list.
+- **MA799** (updated): Winter offering added.
+- **MAL407** (new): added from Winter list.
+- **MAL409** (new): added from Winter list.
+- **MAL411** (new): added from Winter list.
+- **MAL412** (new): added from Winter list.
+- **MAL413** (new): added from Winter list.
+- **MAL600** (updated): Winter offering added.
+- **MAL602** (new): added from Winter list.
+- **MAL604** (new): added from Winter list.
+- **MAL701** (new): added from Winter list.
+- **MAL705** (new): added from Winter list.
+- **MAL707** (new): added from Winter list.
+- **MAT895** (updated): Winter offering added.
+- **MAT899** (updated): Winter offering added.
+- **CSL102** (new): added from Winter list.
+- **ECL102** (new): added from Winter list.
+- **ECP102** (new): added from Winter list.
+- **MAL201** (new): added from Winter list.
+- **MAL703** (new): added from Winter list.
+- **MEP203** (new): added from Winter list.
+- **ME371** (new): added from Winter list.
+- **ME799** (new): added from Winter list.
+- **MEL212** (new): added from Winter list.
+- **MEL222** (new): added from Winter list.
+- **MEL316** (new): added from Winter list.
+- **MEL318** (new): added from Winter list.
+- **MEL403** (new): added from Winter list.
+- **MEL429** (new): added from Winter list.
+- **MEL432** (new): added from Winter list.
+- **MEL610** (new): added from Winter list.
+- **MEL614** (new): added from Winter list.
+- **MEL622** (new): added from Winter list.
+- **MEL625** (new): added from Winter list.
+- **MEL624** (new): added from Winter list.
+- **MEL726** (new): added from Winter list.
+- **MEL755** (new): added from Winter list.
+- **MEP312** (new): added from Winter list.
+- **MEP352** (new): added from Winter list.
+- **MEQ401** (new): added from Winter list.
+- **MET799** (updated): credits and L-T-P updated; Winter offering added.
+- **MET899** (new): added from Winter list.
+- **MM799** (new): added from Winter list.
+- **MML504** (new): added from Winter list.
+- **MML508** (new): added from Winter list.
+- **MML513** (new): added from Winter list.
+- **MML521** (new): added from Winter list.
+- **MML523** (new): added from Winter list.
+- **MML560** (new): added from Winter list.
+- **MMP510** (new): added from Winter list.
+- **MMP513** (new): added from Winter list.
+- **MMP514** (new): added from Winter list.
+- **MMQ401** (new): added from Winter list.
+- **MMT799** (updated): credits and L-T-P updated; Winter offering added.
+- **MMT895** (new): added from Winter list.
+- **MMT899** (new): added from Winter list.
+- **MT371** (new): added from Winter list.
+- **MTL104** (new): added from Winter list.
+- **MTL204** (new): added from Winter list.
+- **MTL304** (new): added from Winter list.
+- **MTL308** (new): added from Winter list.
+- **MTL551** (new): added from Winter list.
+- **MTL553** (new): added from Winter list.
+- **MTL751** (new): added from Winter list.
+- **MTP204** (new): added from Winter list.
+- **MTP301** (new): added from Winter list.
+- **MTP302** (new): added from Winter list.
+- **MTQ401** (updated): curriculum placement hint added; Winter offering added.
+- **MTT799** (updated): credits updated; Winter offering added.
+- **MTT899** (new): added from Winter list.
+- **PH799** (new): added from Winter list.
+- **PHL020** (new): added from Winter list.
+- **PHL401** (new): added from Winter list.
+- **PHL507** (new): added from Winter list.
+- **PHL508** (new): added from Winter list.
+- **PHL509** (new): added from Winter list.
+- **PHL510** (new): added from Winter list.
+- **PHL601** (new): added from Winter list.
+- **PHL607** (new): added from Winter list.
+- **PHP021** (new): added from Winter list.
+- **PHP102** (updated): curriculum placement hint added; Winter offering added.
+- **PHP511** (new): added from Winter list.
+- **PHT699** (new): added from Winter list.
+- **PHT895** (new): added from Winter list.
+- **PHT899** (new): added from Winter list.
+
+**Note:** In addition to the above Winter merge changes, prerequisite/overlap/syllabus fields were corrected across existing records using `Course_of_Study.pdf` course descriptions (see correction counts above).

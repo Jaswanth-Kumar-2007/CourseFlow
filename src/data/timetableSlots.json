@@ -1,0 +1,42 @@
+{
+  "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+  "columns": [
+    { "key": "08:30-09:25", "label": "08:30–09:25", "kind": "short" },
+    { "key": "09:30-10:25", "label": "09:30–10:25", "kind": "short" },
+    { "key": "10:30-11:25", "label": "10:30–11:25", "kind": "short" },
+    { "key": "11:30-12:25", "label": "11:30–12:25", "kind": "short" },
+    { "key": "12:30-13:25", "label": "12:30–13:25", "kind": "short" },
+    { "key": "14:30-15:25", "label": "14:30–15:25", "kind": "short" },
+    { "key": "15:30-16:25", "label": "15:30–16:25", "kind": "short" },
+    { "key": "16:30-17:25", "label": "16:30–17:25", "kind": "short" }
+  ],
+  "shortSlots": {
+    "A": { "1": { "day": "Monday", "time": "08:30-09:25" }, "2": { "day": "Wednesday", "time": "09:30-10:25" }, "3": { "day": "Friday", "time": "09:30-10:25" } },
+    "B": { "1": { "day": "Monday", "time": "09:30-10:25" }, "2": { "day": "Tuesday", "time": "08:30-09:25" }, "3": { "day": "Thursday", "time": "09:30-10:25" } },
+    "C": { "1": { "day": "Monday", "time": "10:30-11:25" }, "2": { "day": "Tuesday", "time": "10:30-11:25" }, "3": { "day": "Thursday", "time": "10:30-11:25" } },
+    "D": { "1": { "day": "Tuesday", "time": "09:30-10:25" }, "2": { "day": "Wednesday", "time": "10:30-11:25" }, "3": { "day": "Friday", "time": "10:30-11:25" } },
+    "E": { "1": { "day": "Monday", "time": "11:30-12:25" }, "2": { "day": "Wednesday", "time": "08:30-09:25" }, "3": { "day": "Thursday", "time": "11:30-12:25" } },
+    "F": { "1": { "day": "Wednesday", "time": "11:30-12:25" }, "2": { "day": "Thursday", "time": "08:30-09:25" }, "3": { "day": "Friday", "time": "11:30-12:25" } },
+    "G": { "1": { "day": "Monday", "time": "12:30-13:25" }, "2": { "day": "Wednesday", "time": "12:30-13:25" }, "3": { "day": "Friday", "time": "08:30-09:25" } },
+    "H": { "1": { "day": "Tuesday", "time": "12:30-13:25" }, "2": { "day": "Thursday", "time": "12:30-13:25" }, "3": { "day": "Friday", "time": "12:30-13:25" } },
+    "I": { "1": { "day": "Monday", "time": "16:30-17:25" }, "2": { "day": "Wednesday", "time": "16:30-17:25" }, "3": { "day": "Friday", "time": "16:30-17:25" } },
+    "J": { "1": { "day": "Tuesday", "time": "15:30-16:25" }, "2": { "day": "Thursday", "time": "16:30-17:25" }, "3": { "day": "Friday", "time": "15:30-16:25" } },
+    "K": { "1": { "day": "Monday", "time": "14:30-15:25" }, "2": { "day": "Wednesday", "time": "14:30-15:25" }, "3": { "day": "Friday", "time": "14:30-15:25" } },
+    "L": { "1": { "day": "Monday", "time": "15:30-16:25" }, "2": { "day": "Tuesday", "time": "14:30-15:25" }, "3": { "day": "Thursday", "time": "15:30-16:25" } },
+    "M": { "1": { "day": "Tuesday", "time": "16:30-17:25" }, "2": { "day": "Wednesday", "time": "15:30-16:25" }, "3": { "day": "Thursday", "time": "15:30-16:25" } },
+    "X": { "1": { "day": "Tuesday", "time": "11:30-12:25" } }
+  },
+  "longSlots": {
+    "N": { "day": "Monday", "start": "09:30-10:25", "span": 3, "label": "09:30–12:25" },
+    "O": { "day": "Monday", "start": "14:30-15:25", "span": 3, "label": "14:30–17:25" },
+    "V": { "day": "Tuesday", "start": "09:30-10:25", "span": 3, "label": "09:30–12:25" },
+    "W": { "day": "Tuesday", "start": "14:30-15:25", "span": 3, "label": "14:30–17:25" },
+    "P": { "day": "Wednesday", "start": "09:30-10:25", "span": 3, "label": "09:30–12:25" },
+    "Q": { "day": "Wednesday", "start": "14:30-15:25", "span": 3, "label": "14:30–17:25" },
+    "R": { "day": "Thursday", "start": "09:30-10:25", "span": 3, "label": "09:30–12:25" },
+    "S": { "day": "Thursday", "start": "14:30-15:25", "span": 3, "label": "14:30–17:25" },
+    "T": { "day": "Friday", "start": "09:30-10:25", "span": 3, "label": "09:30–12:25" },
+    "U": { "day": "Friday", "start": "14:30-15:25", "span": 3, "label": "14:30–17:25" }
+  },
+  "notes": "Derived from Common Time Table.pdf schedule grid. A–M 50–55 min slots appear 3 times/week (occurrence = first/second/third day of week where slot falls, Mon–Fri order). N–W 180-min slots appear once/week: morning 09:30–12:25, afternoon 14:30–17:25. X observed as Tuesday 11:30–12:25 in source grid/data."
+}
