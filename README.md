@@ -310,3 +310,6 @@ When a new semester course list is available:
 7. Maintain consistent schema and missing-value conventions across all records; update `src/types/course.ts` and `CourseFlow/src/types/course.ts` if schema changes.
 8. Validate (`JSON.parse`, schema/keys, unique IDs/codes, preserved cross-lists, placement values, no duplicate term offerings) and update `COURSE_DATA_UPDATE_REPORT.md` and provenance sources.
 
+
+## NPTEL Course Mapping
+`src/data/nptel_mapping.json` maps each course in `courses.json` to the most similar NPTEL courses (ids from the NPTELPrep-API `courses.json`), for building reference material. Each entry has a `confidence` (`strong`, `partial`, `manual`, `none`, `not_applicable`); `partial` matches should be reviewed. Regenerate with `python scripts/mapNptel.py <path to NPTELPrep-API/public/courses.json>` (needs scikit-learn).

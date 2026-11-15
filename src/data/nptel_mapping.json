@@ -1,0 +1,8839 @@
+{
+ "generated_by": "scripts/mapNptel.py",
+ "confidence_legend": {
+  "strong": "title/syllabus very similar",
+  "partial": "related, verify before use",
+  "manual": "hand-picked closest NPTEL courses",
+  "none": "no similar NPTEL course found",
+  "not_applicable": "thesis/project/candidacy etc."
+ },
+ "stats": {
+  "strong": 137,
+  "partial": 100,
+  "none": 91,
+  "skipped": 22
+ },
+ "courses": [
+  {
+   "course_code": "NCN100",
+   "course_name": "Practices for Comprehensive Wellbeing",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "NCN101",
+   "course_name": "NATIONAL SERVICE SCHEME",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "NCN102",
+   "course_name": "National Sports Organization",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "BML511",
+   "course_name": "Physiology",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Human Physiology",
+     "score": 0.467,
+     "nptel_ids": [
+      "102106340"
+     ],
+     "professors": [
+      "Prof. Nishikant Subedar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Animal Physiology",
+     "score": 0.43,
+     "nptel_ids": [
+      "102104042",
+      "102104058"
+     ],
+     "professors": [
+      "Prof. Mainak Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "BML512",
+   "course_name": "Molecular Biology",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Molecular Biology",
+     "score": 0.604,
+     "nptel_ids": [
+      "102103341"
+     ],
+     "professors": [
+      "Prof. Vishal Trivedi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Molecular Cell Biology",
+     "score": 0.524,
+     "nptel_ids": [
+      "102106025"
+     ],
+     "professors": [
+      "Prof. Devarajan Karunagaran"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "BML513",
+   "course_name": "Biochemistry",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "BioChemistry I",
+     "score": 0.584,
+     "nptel_ids": [
+      "102105034"
+     ],
+     "professors": [
+      "Prof. S. Dasgupta"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Biochemistry",
+     "score": 0.556,
+     "nptel_ids": [
+      "104105076"
+     ],
+     "professors": [
+      "Prof. S. Dasgupta"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Biochemistry _ IITM",
+     "score": 0.44,
+     "nptel_ids": [
+      "102106087"
+     ],
+     "professors": [
+      "Prof. Subramaniam K"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "BMP581",
+   "course_name": "Bioengineering Lab 1",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "BMT799",
+   "course_name": "MTech Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MAL403",
+   "course_name": "Probability and Statistics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Probability and Statistics",
+     "score": 0.644,
+     "nptel_ids": [
+      "111105041",
+      "111105090"
+     ],
+     "professors": [
+      "Prof. Somesh Kumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to probability and Statistics",
+     "score": 0.555,
+     "nptel_ids": [
+      "111106112"
+     ],
+     "professors": [
+      "Prof. G. Srinivasan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CS499",
+   "course_name": "Thesis (BTech)",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CSL301",
+   "course_name": "Operating Systems",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Operating Systems",
+     "score": 0.625,
+     "nptel_ids": [
+      "106102132",
+      "106108101"
+     ],
+     "professors": [
+      "Prof. P.C.P. Bhatt",
+      "Prof. Sorav Bansal"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Introduction to Operating Systems",
+     "score": 0.537,
+     "nptel_ids": [
+      "106106144"
+     ],
+     "professors": [
+      "Prof. Chester Rebeiro"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL302",
+   "course_name": "Compiler Design",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Compiler Design",
+     "score": 0.69,
+     "nptel_ids": [
+      "106104072",
+      "106104123",
+      "106105190",
+      "106106237",
+      "106108052"
+     ],
+     "professors": [
+      "Prof. Sanjeev K Aggarwal",
+      "Prof. Santanu Chattopadhyay",
+      "Prof. Y.N. Srikanth"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSP352",
+   "course_name": "AI-AUGMENTED SOFTWARE DEVELOPMENT",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CSL502",
+   "course_name": "Foundation of Computer Science",
+   "is_lab": false,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Discrete Mathematics",
+     "score": null,
+     "nptel_ids": [
+      "106103205",
+      "106106183",
+      "111104026",
+      "111106086",
+      "111107058"
+     ],
+     "professors": [
+      "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+      "Dr. Sugata Gangopadhyay, Dr. Aditi Gangopadhyay",
+      "Prof. A.K. Lal",
+      "Prof. Benny George K, Prof. Sajith Gopalan",
+      "Prof. Sourav Chakraborty"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL503",
+   "course_name": "Computer Systems Engineering",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Design and Engineering of Computer Systems",
+     "score": 0.553,
+     "nptel_ids": [
+      "106101234"
+     ],
+     "professors": [
+      "Prof. Mythili Vutukuru"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL605",
+   "course_name": "Computer Networks and Cyber Security",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Computer Networks",
+     "score": 0.464,
+     "nptel_ids": [
+      "106105080",
+      "106105081",
+      "106106091"
+     ],
+     "professors": [
+      "Prof. Ajit Pal",
+      "Prof. Hema A Murthy",
+      "Prof. Sujoy Ghosh"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Practical Cyber Security for Cyber Security Practitioners",
+     "score": 0.39,
+     "nptel_ids": [
+      "106104467"
+     ],
+     "professors": [
+      "Prof. Sandeep K. Shukla"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Advanced Computer Networks",
+     "score": 0.384,
+     "nptel_ids": [
+      "106106243"
+     ],
+     "professors": [
+      "Prof. Neminath Hubballi, Prof. Sameer Kulkarni"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSP203",
+   "course_name": "Software Tool & Technologies Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CSQ401",
+   "course_name": "BTech Project - I",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DSL501",
+   "course_name": "Machine Learning",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Machine Learning,ML",
+     "score": 0.548,
+     "nptel_ids": [
+      "106106202"
+     ],
+     "professors": [
+      "Prof. Carl Gustaf Jansson"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Machine Learning",
+     "score": 0.527,
+     "nptel_ids": [
+      "106105152",
+      "106106139"
+     ],
+     "professors": [
+      "Dr. Balaraman Ravindran",
+      "Prof. S. Sarkar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Mathematics for Machine Learning",
+     "score": 0.469,
+     "nptel_ids": [
+      "111105489"
+     ],
+     "professors": [
+      "Prof. Debjani Chakraborty,  Prof. Debashree Guha Adhya"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DS499",
+   "course_name": "Thesis (BTech)",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DSL201",
+   "course_name": "Mathematical Foundations for Data Science",
+   "is_lab": false,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Linear Algebra",
+     "score": null,
+     "nptel_ids": [
+      "111102011",
+      "111104137",
+      "111106051",
+      "111106135",
+      "111108098"
+     ],
+     "professors": [
+      "Dr. K.C. Sivakumar",
+      "Dr. R. K. Sharma, Dr. Wagish Shukla",
+      "Prof. A.K. Lal",
+      "Prof. Dilip P. Patil",
+      "Prof. Pranav Haridas"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Probability and Statistics",
+     "score": null,
+     "nptel_ids": [
+      "111105041",
+      "111105090"
+     ],
+     "professors": [
+      "Prof. Somesh Kumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DSL502",
+   "course_name": "Basic Mathematics for Data Science and Artificial Intelligence",
+   "is_lab": false,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Linear Algebra",
+     "score": null,
+     "nptel_ids": [
+      "111102011",
+      "111104137",
+      "111106051",
+      "111106135",
+      "111108098"
+     ],
+     "professors": [
+      "Dr. K.C. Sivakumar",
+      "Dr. R. K. Sharma, Dr. Wagish Shukla",
+      "Prof. A.K. Lal",
+      "Prof. Dilip P. Patil",
+      "Prof. Pranav Haridas"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Probability and Statistics",
+     "score": null,
+     "nptel_ids": [
+      "111105041",
+      "111105090"
+     ],
+     "professors": [
+      "Prof. Somesh Kumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DSP505",
+   "course_name": "Programming Lab for Data Science and Artificial Intelligence",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DSP301",
+   "course_name": "AI and ML Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CSL606",
+   "course_name": "Advance Data Structure and Algorithms",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Data Structure and algorithms using Java",
+     "score": 0.499,
+     "nptel_ids": [
+      "106105225"
+     ],
+     "professors": [
+      "Prof. Debasis Samanta"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Data Structures And Algorithms",
+     "score": 0.487,
+     "nptel_ids": [
+      "106102064"
+     ],
+     "professors": [
+      "Prof. Naveen Garg"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Programming, Data Structures and Algorithms",
+     "score": 0.41,
+     "nptel_ids": [
+      "106106127"
+     ],
+     "professors": [
+      "Prof. Hema A Murthy, Dr. N S. Narayanaswamy, Prof. Shankar Balachandran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DSQ402",
+   "course_name": "BTech Project - II",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CST799",
+   "course_name": "Thesis (MTech)",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DST799",
+   "course_name": "Thesis (MTech)",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CSL304",
+   "course_name": "Artificial Intelligence",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Artificial Intelligence",
+     "score": 0.624,
+     "nptel_ids": [
+      "106105077",
+      "106105078"
+     ],
+     "professors": [
+      "Prof. Anupam Basu, Prof. S. Sarkar",
+      "Prof. S. Sarkar, Prof. P. Mitra"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "An Introduction to Artificial Intelligence",
+     "score": 0.547,
+     "nptel_ids": [
+      "106102220"
+     ],
+     "professors": [
+      "Prof. Mausam"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Artificial Intelligence for Economics",
+     "score": 0.514,
+     "nptel_ids": [
+      "106105470"
+     ],
+     "professors": [
+      "Prof. Dripto Bakshi, Prof. Adway Mitra,  Prof. Palash Dey"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL201",
+   "course_name": "Discrete Mathematics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Discrete Mathematics",
+     "score": 0.624,
+     "nptel_ids": [
+      "106103205",
+      "106106183",
+      "111104026",
+      "111106086",
+      "111107058"
+     ],
+     "professors": [
+      "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+      "Dr. Sugata Gangopadhyay, Dr. Aditi Gangopadhyay",
+      "Prof. A.K. Lal",
+      "Prof. Benny George K, Prof. Sajith Gopalan",
+      "Prof. Sourav Chakraborty"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Discrete Mathematics _ IIITB",
+     "score": 0.48,
+     "nptel_ids": [
+      "106108227"
+     ],
+     "professors": [
+      "Prof. Ashish Choudhury"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL202",
+   "course_name": "Data Structures",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Data Structures And Algorithms",
+     "score": 0.47,
+     "nptel_ids": [
+      "106102064"
+     ],
+     "professors": [
+      "Prof. Naveen Garg"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Programming and Data structures (PDS)",
+     "score": 0.399,
+     "nptel_ids": [
+      "106106130"
+     ],
+     "professors": [
+      "Dr. N S. Narayanaswamy"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Data Structures and Program Methodology",
+     "score": 0.385,
+     "nptel_ids": [
+      "106103069"
+     ],
+     "professors": [
+      "Dr. S.V. Rao, Dr. Pradip K Das"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL303",
+   "course_name": "Database Management Systems",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Database Systems",
+     "score": 0.42,
+     "nptel_ids": [
+      "106106220"
+     ],
+     "professors": [
+      "Prof. P.Sreenivasa Kumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Database Systems and Design",
+     "score": 0.393,
+     "nptel_ids": [
+      "106106095"
+     ],
+     "professors": [
+      "Prof. P.Sreenivasa Kumar"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Database Design",
+     "score": 0.391,
+     "nptel_ids": [
+      "106106093"
+     ],
+     "professors": [
+      "Dr. S. Srinath, Prof. D. Janaki Ram"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL100",
+   "course_name": "Introduction to programming",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Introduction to programming in C",
+     "score": 0.621,
+     "nptel_ids": [
+      "106104128"
+     ],
+     "professors": [
+      "Prof.Satyadev Nandakumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "An Introduction To Programming Through C++",
+     "score": 0.519,
+     "nptel_ids": [
+      "106101208"
+     ],
+     "professors": [
+      "Prof. Abhiram G Ranade"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL010",
+   "course_name": "Chemistry-1",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Chemistry - I",
+     "score": 0.626,
+     "nptel_ids": [
+      "104106072"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Chemistry - II",
+     "score": 0.556,
+     "nptel_ids": [
+      "104106074"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Co-ordination chemistry (chemistry of transition elements)",
+     "score": 0.552,
+     "nptel_ids": [
+      "104105033",
+      "104105085"
+     ],
+     "professors": [
+      "Prof. D. Ray"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYP011",
+   "course_name": "Chemistry Lab-I",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Chemistry - I",
+     "score": 0.534,
+     "nptel_ids": [
+      "104106072"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Organic Chemistry Lab Certification",
+     "score": 0.506,
+     "nptel_ids": [
+      "104106108"
+     ],
+     "professors": [
+      "Prof. Harinath Chakrapani"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Chemistry - II",
+     "score": 0.464,
+     "nptel_ids": [
+      "104106074"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL100",
+   "course_name": "Applied Chemistry",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Chemistry - I",
+     "score": 0.386,
+     "nptel_ids": [
+      "104106072"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Chemistry - II",
+     "score": 0.36,
+     "nptel_ids": [
+      "104106074"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL101",
+   "course_name": "Environmental Science",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Environmental Science",
+     "score": 0.604,
+     "nptel_ids": [
+      "109105203"
+     ],
+     "professors": [
+      "Dr. Samik Chowdhury ,  Dr. Sudha Goel"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYP102",
+   "course_name": "Chemistry Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Chemistry - I",
+     "score": 0.447,
+     "nptel_ids": [
+      "104106072"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Chemistry - II",
+     "score": 0.419,
+     "nptel_ids": [
+      "104106074"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Organic Chemistry Lab Certification",
+     "score": 0.353,
+     "nptel_ids": [
+      "104106108"
+     ],
+     "professors": [
+      "Prof. Harinath Chakrapani"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "IC103",
+   "course_name": "Material chemistry I",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Chemistry of Materials",
+     "score": 0.523,
+     "nptel_ids": [
+      "104103019",
+      "104104011"
+     ],
+     "professors": [
+      "Dr. M. Quereshi",
+      "Prof. S. Sundar Manoharan"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Chemistry - I",
+     "score": 0.473,
+     "nptel_ids": [
+      "104106072"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Chemistry - II",
+     "score": 0.41,
+     "nptel_ids": [
+      "104106074"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL202",
+   "course_name": "Signals and Systems",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Signals and Systems",
+     "score": 0.655,
+     "nptel_ids": [
+      "108106163",
+      "117101055",
+      "117104074"
+     ],
+     "professors": [
+      "Prof. K.S. Venkatesh",
+      "Prof. Kushal K. Shah",
+      "Prof. V.M. Gadre"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL201",
+   "course_name": "Digital Design",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Digital System Design",
+     "score": 0.527,
+     "nptel_ids": [
+      "108106177"
+     ],
+     "professors": [
+      "Prof. Neeraj Goel"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Digital IC Design",
+     "score": 0.487,
+     "nptel_ids": [
+      "108106158"
+     ],
+     "professors": [
+      "Prof. Janakiraman"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Digital Systems Design",
+     "score": 0.457,
+     "nptel_ids": [
+      "117105080"
+     ],
+     "professors": [
+      "Prof. D. Roychoudhury"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECP304",
+   "course_name": "Analog Electronics Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Basic Electronics and Lab",
+     "score": 0.448,
+     "nptel_ids": [
+      "122106025",
+      "122106026"
+     ],
+     "professors": [
+      "Prof. T.S. Natarajan"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Electronics",
+     "score": 0.432,
+     "nptel_ids": [
+      "115102014"
+     ],
+     "professors": [
+      "Prof. D.C. Dube"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Electronics for Analog Signal Processing - I",
+     "score": 0.382,
+     "nptel_ids": [
+      "117106087"
+     ],
+     "professors": [
+      "Prof. K. Radhakrishna Rao"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECP301",
+   "course_name": "Communication Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Data Communication",
+     "score": 0.405,
+     "nptel_ids": [
+      "106105082"
+     ],
+     "professors": [
+      "Prof. Ajit Pal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "DIGITAL COMMUNICATION",
+     "score": 0.384,
+     "nptel_ids": [
+      "108102096"
+     ],
+     "professors": [
+      "Prof. Surendra Prasad"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Digital Communication",
+     "score": 0.384,
+     "nptel_ids": [
+      "117101051",
+      "117105077"
+     ],
+     "professors": [
+      "Prof. Bikash Kumar Dey",
+      "Prof. R.V. Rajakumar, Prof. Saswat Chakrabarti"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECT799",
+   "course_name": "Thesis (MTech)",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "ECL302",
+   "course_name": "Electromagnetic Theory",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Electromagnetic theory",
+     "score": 0.631,
+     "nptel_ids": [
+      "108104087",
+      "115101005"
+     ],
+     "professors": [
+      "Dr. Pradeep Kumar K",
+      "Prof. D.K. Ghosh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Electromagnetic Theory",
+     "score": 0.538,
+     "nptel_ids": [
+      "115104088"
+     ],
+     "professors": [
+      "Prof. Manoj K Harbola"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL303",
+   "course_name": "Control System Engineering",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Control Engineering",
+     "score": 0.531,
+     "nptel_ids": [
+      "108101037",
+      "108102043",
+      "108102044",
+      "108106098"
+     ],
+     "professors": [
+      "Prof. M. Gopal",
+      "Prof. Ramkrishna.P",
+      "Prof. S.D. Agashe"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL204",
+   "course_name": "Network Theory",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Network Analysis",
+     "score": 0.418,
+     "nptel_ids": [
+      "108105159"
+     ],
+     "professors": [
+      "Prof. T.K. Bhattacharya"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Complex Network : Theory and Application",
+     "score": 0.414,
+     "nptel_ids": [
+      "106105154"
+     ],
+     "professors": [
+      "Prof. Animesh Mukherjee"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL301",
+   "course_name": "Digital Communication",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Digital Communication",
+     "score": 0.616,
+     "nptel_ids": [
+      "117101051",
+      "117105077"
+     ],
+     "professors": [
+      "Prof. Bikash Kumar Dey",
+      "Prof. R.V. Rajakumar, Prof. Saswat Chakrabarti"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "DIGITAL COMMUNICATION",
+     "score": 0.616,
+     "nptel_ids": [
+      "108102096"
+     ],
+     "professors": [
+      "Prof. Surendra Prasad"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECP305",
+   "course_name": "Digital Electronics Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Basic Electronics and Lab",
+     "score": 0.474,
+     "nptel_ids": [
+      "122106025",
+      "122106026"
+     ],
+     "professors": [
+      "Prof. T.S. Natarajan"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Electronics",
+     "score": 0.45,
+     "nptel_ids": [
+      "115102014"
+     ],
+     "professors": [
+      "Prof. D.C. Dube"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Digital Electronic Circuits",
+     "score": 0.388,
+     "nptel_ids": [
+      "108105132"
+     ],
+     "professors": [
+      "Prof. Goutam Saha"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL304",
+   "course_name": "Analog Electronics Circuits",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "ANALOG ELECTRONIC CIRCUITS",
+     "score": 0.577,
+     "nptel_ids": [
+      "108102095"
+     ],
+     "professors": [
+      "Prof. S.C. Dutta Roy"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Analog Electronic Circuits",
+     "score": 0.564,
+     "nptel_ids": [
+      "108102112",
+      "108105158"
+     ],
+     "professors": [
+      "Dr. Shouribrata Chatterjee",
+      "Prof. Pradip Mandal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Analog Electronic Circuits - IITM",
+     "score": 0.483,
+     "nptel_ids": [
+      "108106188"
+     ],
+     "professors": [
+      "Prof. Shanthi Pavan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL203",
+   "course_name": "Introduction to Electronics",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Electronics",
+     "score": 0.444,
+     "nptel_ids": [
+      "115102014"
+     ],
+     "professors": [
+      "Prof. D.C. Dube"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction To Electronic Circuits",
+     "score": 0.39,
+     "nptel_ids": [
+      "108102097"
+     ],
+     "professors": [
+      "Prof. S.C. Dutta Roy"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "An Introduction to Electronics Systems Packaging",
+     "score": 0.382,
+     "nptel_ids": [
+      "108108031"
+     ],
+     "professors": [
+      "Prof. G.V. Mahesh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL573",
+   "course_name": "Advanced Communication Systems",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Advanced Optical Communication",
+     "score": 0.412,
+     "nptel_ids": [
+      "117101002"
+     ],
+     "professors": [
+      "Prof. R.K. Shevgaonkar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Principles of Communication Systems - I",
+     "score": 0.394,
+     "nptel_ids": [
+      "108104091"
+     ],
+     "professors": [
+      "Prof. Aditya K. Jagannatham"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Principles of Communication Systems: Part - II",
+     "score": 0.356,
+     "nptel_ids": [
+      "108104098"
+     ],
+     "professors": [
+      "Prof. Aditya K. Jagannatham"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL570",
+   "course_name": "Matrix Theory",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Matrix Theory",
+     "score": 0.647,
+     "nptel_ids": [
+      "111108157"
+     ],
+     "professors": [
+      "Prof. Chandra Murthy"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL572",
+   "course_name": "Advanced Topics in Signal Processing",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Digital Signal Processing",
+     "score": 0.406,
+     "nptel_ids": [
+      "108105055",
+      "108106151",
+      "117102060",
+      "117104070"
+     ],
+     "professors": [
+      "C. S. Ramalingam",
+      "Prof. Govind Sharma",
+      "Prof. S.C. Dutta Roy",
+      "Prof. T.K. Basu"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "VLSI Signal Processing",
+     "score": 0.362,
+     "nptel_ids": [
+      "108105157"
+     ],
+     "professors": [
+      "Prof. Mrityunjay Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL571",
+   "course_name": "Random Variables and Stochastic Processes",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Stochastic Processes",
+     "score": 0.469,
+     "nptel_ids": [
+      "111102014",
+      "111102098",
+      "111103022"
+     ],
+     "professors": [
+      "Dr. S. Dharmaraja",
+      "Dr. S. Dharmaraja, Dr. N. Selvaraju"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Stochastic Processes - 1",
+     "score": 0.436,
+     "nptel_ids": [
+      "111102096"
+     ],
+     "professors": [
+      "Dr. S. Dharmaraja"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Probability and Random Variables/ Processes for Wireless Communications",
+     "score": 0.412,
+     "nptel_ids": [
+      "117104117"
+     ],
+     "professors": [
+      "Prof. Aditya K. Jagannatham"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECP541",
+   "course_name": "VLSI Design Lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "VLSI Design",
+     "score": 0.749,
+     "nptel_ids": [
+      "117101058"
+     ],
+     "professors": [
+      "Prof. A.N. Chandorkar"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL530",
+   "course_name": "Semiconductor Device Modeling",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Semiconductor Device Modeling",
+     "score": 0.957,
+     "nptel_ids": [
+      "117106033"
+     ],
+     "professors": [
+      "Prof. S. Karmalkar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL551",
+   "course_name": "CMOS Analog IC Design",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Analog IC Design",
+     "score": 0.553,
+     "nptel_ids": [
+      "117106030",
+      "108106105"
+     ],
+     "professors": [
+      "Dr. Nagendra Krishnapura",
+      "Prof. S. Aniruddhan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "CMOS Analog VLSI Design",
+     "score": 0.532,
+     "nptel_ids": [
+      "117101105"
+     ],
+     "professors": [
+      "Prof. A.N. Chandorkar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL503",
+   "course_name": "Digital Integrated Circuit Design",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Digital Integrated Circuits",
+     "score": 0.531,
+     "nptel_ids": [
+      "108106069"
+     ],
+     "professors": [
+      "Prof. Amitava Dasgupta"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Architectural Design of Digital Integrated Circuits",
+     "score": 0.475,
+     "nptel_ids": [
+      "108105118"
+     ],
+     "professors": [
+      "Prof. Indranil Hatai"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Photonic integrated circuit",
+     "score": 0.407,
+     "nptel_ids": [
+      "108108174"
+     ],
+     "professors": [
+      "Prof. Shankar Kumar Selvaraja"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECP540",
+   "course_name": "Microfabrication Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "ECL504",
+   "course_name": "Semiconductor Devices",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Semiconductor Devices",
+     "score": 0.657,
+     "nptel_ids": [
+      "117102061"
+     ],
+     "professors": [
+      "Dr. G.S. Visweswaran"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Introduction to Semiconductor Devices",
+     "score": 0.57,
+     "nptel_ids": [
+      "108106181"
+     ],
+     "professors": [
+      "Prof. Naresh Kumar Emani"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Fundamentals of semiconductor devices",
+     "score": 0.538,
+     "nptel_ids": [
+      "108108122"
+     ],
+     "professors": [
+      "Prof. Digbijoy N. Nath"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EE499",
+   "course_name": "Thesis (BTech)",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEL202",
+   "course_name": "Analog Circuits",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Analog Circuits",
+     "score": 0.669,
+     "nptel_ids": [
+      "108101094",
+      "108106084",
+      "117101106",
+      "117107094"
+     ],
+     "professors": [
+      "Dr. Nagendra Krishnapura",
+      "Dr. Pramod Agarwal",
+      "Prof. A.N. Chandorkar",
+      "Prof. Jayanta Mukherjee"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Analog Circuits and Systems 1",
+     "score": 0.559,
+     "nptel_ids": [
+      "117108107"
+     ],
+     "professors": [
+      "Prof. K. Radhakrishna Rao"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Analog Circuits and Systems",
+     "score": 0.548,
+     "nptel_ids": [
+      "117108486"
+     ],
+     "professors": [
+      "Prof. K Radhakrishna Rao"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL203",
+   "course_name": "Digital Circuits",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Digital Circuits",
+     "score": 0.654,
+     "nptel_ids": [
+      "108105113",
+      "117103064"
+     ],
+     "professors": [
+      "Prof. Anil Mahanta, Prof. Roy Paily Palanthinkal",
+      "Prof. Santanu Chattopadhyay"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Digital Circuits and Systems",
+     "score": 0.562,
+     "nptel_ids": [
+      "117106086",
+      "117106114"
+     ],
+     "professors": [
+      "Prof. S. Srinivasan",
+      "Prof. Shankar Balachandran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL204",
+   "course_name": "Engineering Electromagnetics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Engineering Electromagnetics",
+     "score": 0.637,
+     "nptel_ids": [
+      "108102119"
+     ],
+     "professors": [
+      "Prof. Sheel Aditya"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL301",
+   "course_name": "Electrical Machines-II",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Electrical Machines - II",
+     "score": 0.664,
+     "nptel_ids": [
+      "108105131",
+      "108106072"
+     ],
+     "professors": [
+      "Prof. G. Sridhara Rao, Prof. P. Sasidhara Rao, Dr. Krishna Vasudevan",
+      "Prof. Tapas Kumar Bhattacharya"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Electrical Machines -I",
+     "score": 0.607,
+     "nptel_ids": [
+      "108105017",
+      "108105155",
+      "108106071"
+     ],
+     "professors": [
+      "Dr. D.Kastha",
+      "Prof. G. Sridhara Rao, Prof. P. Sasidhara Rao, Dr. Krishna Vasudevan",
+      "Prof. Tapas Kumar Bhattacharya"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Electrical Machines",
+     "score": 0.586,
+     "nptel_ids": [
+      "108102146"
+     ],
+     "professors": [
+      "Prof. G.Bhuvaneshwari"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL303",
+   "course_name": "Power Electronics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Power Electronics",
+     "score": 0.644,
+     "nptel_ids": [
+      "108101038",
+      "108102145",
+      "108105066"
+     ],
+     "professors": [
+      "Prof. B.G. Fernandes, Prof. Kishore Chatterjee",
+      "Prof. D.Prasad, Prof. N.K. De, Dr. D.Kastha, Prof. Sabyasachi Sengupta",
+      "Prof. G.Bhuvaneshwari"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL505",
+   "course_name": "MACHINE LEARNING FUNDAMENTALS FOR SENSING APPLICATIONS",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Machine Learning And Deep Learning -- Fundamentals And Applications",
+     "score": 0.504,
+     "nptel_ids": [
+      "108103192"
+     ],
+     "professors": [
+      "Prof. M.K. Bhuyan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Machine Learning for Engineering and Science Applications",
+     "score": 0.377,
+     "nptel_ids": [
+      "106106198"
+     ],
+     "professors": [
+      "Prof. Balaji Srinivasan, Prof. Ganapathy"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEP304",
+   "course_name": "Sensor Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEP305",
+   "course_name": "Power System Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Power System Analysis",
+     "score": 0.385,
+     "nptel_ids": [
+      "108105067",
+      "117105140"
+     ],
+     "professors": [
+      "Prof. A.K. Sinha",
+      "Prof. Debapriya Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Power System Dynamics",
+     "score": 0.378,
+     "nptel_ids": [
+      "108102080"
+     ],
+     "professors": [
+      "Dr. M.L. Kothari"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Power System Engineering",
+     "score": 0.373,
+     "nptel_ids": [
+      "108105104"
+     ],
+     "professors": [
+      "Prof. Debapriya Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEQ401",
+   "course_name": "Minor Project",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EET799",
+   "course_name": "Thesis (MTech)",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEP501",
+   "course_name": "Control Systems Lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Control systems",
+     "score": 0.53,
+     "nptel_ids": [
+      "107106081"
+     ],
+     "professors": [
+      "Prof. C.S.Shankar Ram"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Advanced Control Systems",
+     "score": 0.434,
+     "nptel_ids": [
+      "108103007"
+     ],
+     "professors": [
+      "Prof. S. Majhi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEP502",
+   "course_name": "Sensors and Instrumentation Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEL601",
+   "course_name": "Advanced Control Theory",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Advanced Control Systems",
+     "score": 0.457,
+     "nptel_ids": [
+      "108103007"
+     ],
+     "professors": [
+      "Prof. S. Majhi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Advanced Process Control",
+     "score": 0.397,
+     "nptel_ids": [
+      "103101003"
+     ],
+     "professors": [
+      "Prof. Sachin C. Patwardhan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EVL501",
+   "course_name": "Introduction to EV and HEV",
+   "is_lab": false,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Hybrid and Electric Vehicles",
+     "score": null,
+     "nptel_ids": [
+      "108103009"
+     ],
+     "professors": [
+      "Prof. S. Majhi, Dr. Praveen Kumar"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EVL503",
+   "course_name": "Motor Drives",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEL521",
+   "course_name": "Renewable and Distributed Energy Systems",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Physics of Renewable Energy Systems",
+     "score": 0.476,
+     "nptel_ids": [
+      "115105127"
+     ],
+     "professors": [
+      "Prof. Amreesh Chandra"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Renewable Energy Engineering: Solar, Wind and Biomass Energy Systems",
+     "score": 0.421,
+     "nptel_ids": [
+      "103103206"
+     ],
+     "professors": [
+      "Prof. Vaibhav Vasant Goud, Prof. R. Anandalakshmi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Distributed Systems",
+     "score": 0.397,
+     "nptel_ids": [
+      "106106168"
+     ],
+     "professors": [
+      "Dr. Rajiv Misra"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL621",
+   "course_name": "Advanced Power Electronics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Power Electronics",
+     "score": 0.52,
+     "nptel_ids": [
+      "108101038",
+      "108102145",
+      "108105066"
+     ],
+     "professors": [
+      "Prof. B.G. Fernandes, Prof. Kishore Chatterjee",
+      "Prof. D.Prasad, Prof. N.K. De, Dr. D.Kastha, Prof. Sabyasachi Sengupta",
+      "Prof. G.Bhuvaneshwari"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Advance power electronics and Control",
+     "score": 0.469,
+     "nptel_ids": [
+      "108107128"
+     ],
+     "professors": [
+      "Prof.  Avik Bhattacharya"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Electronics",
+     "score": 0.391,
+     "nptel_ids": [
+      "115102014"
+     ],
+     "professors": [
+      "Prof. D.C. Dube"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL201",
+   "course_name": "Circuit and System",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Circuit Theory",
+     "score": 0.384,
+     "nptel_ids": [
+      "108102042"
+     ],
+     "professors": [
+      "Prof. S.C. Dutta Roy"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL302",
+   "course_name": "Digital Control",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Digital Control System",
+     "score": 0.55,
+     "nptel_ids": [
+      "108103008"
+     ],
+     "professors": [
+      "Dr. Indrani Kar, Prof. S. Majhi"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL225",
+   "course_name": "Self and Society in Modern India",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL010",
+   "course_name": "English-I",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Technical English",
+     "score": 0.543,
+     "nptel_ids": [
+      "109106066"
+     ],
+     "professors": [
+      "Dr. G.P. Ragini"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Indian Fiction in English",
+     "score": 0.431,
+     "nptel_ids": [
+      "109106135"
+     ],
+     "professors": [
+      "Prof. Merin Simi Raj"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Learning English in Hindi",
+     "score": 0.428,
+     "nptel_ids": [
+      "109106201"
+     ],
+     "professors": [
+      "Prof. Rajesh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL100",
+   "course_name": "Introduction to Communication Skills",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Communication Skills",
+     "score": 0.582,
+     "nptel_ids": [
+      "109104030",
+      "109104031"
+     ],
+     "professors": [
+      "Dr. T. Ravichandran"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL201",
+   "course_name": "Microeconomics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "An Introduction to Microeconomics",
+     "score": 0.525,
+     "nptel_ids": [
+      "109104125"
+     ],
+     "professors": [
+      "Dr. Vimal Kumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Microeconomics: Theory & Applications",
+     "score": 0.437,
+     "nptel_ids": [
+      "110104093"
+     ],
+     "professors": [
+      "Prof.  Deep Mukerjee"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL221",
+   "course_name": "Indian Writing in English",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Indian Fiction in English",
+     "score": 0.43,
+     "nptel_ids": [
+      "109106135"
+     ],
+     "professors": [
+      "Prof. Merin Simi Raj"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Indian Poetry in English",
+     "score": 0.359,
+     "nptel_ids": [
+      "109107189"
+     ],
+     "professors": [
+      "Prof. Binod Mishra"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL252",
+   "course_name": "Introduction to Stress and Coping",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL301",
+   "course_name": "Econometrics I",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Econometrics",
+     "score": 0.475,
+     "nptel_ids": [
+      "130106001"
+     ],
+     "professors": [
+      "Prof. Sabuj Kumar Mandal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Engineering Econometrics",
+     "score": 0.474,
+     "nptel_ids": [
+      "110105093"
+     ],
+     "professors": [
+      "Dr. Rudra P. Pradhan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Applied Econometrics",
+     "score": 0.463,
+     "nptel_ids": [
+      "110105153",
+      "110106165"
+     ],
+     "professors": [
+      "Prof. Sabuj Kumar Mandal",
+      "Prof. Tutan Ahmed"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL320",
+   "course_name": "INTRODUCTION TO PSYCHOLOGY - I",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Psychology",
+     "score": 0.879,
+     "nptel_ids": [
+      "109104105"
+     ],
+     "professors": [
+      "Braj Bhushan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAN102",
+   "course_name": "Speaking and Writing Skills",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MA799",
+   "course_name": "Thesis (PhD) Old",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MAL010",
+   "course_name": "Mathematics-I",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Mathematics I",
+     "score": 0.823,
+     "nptel_ids": [
+      "122101003",
+      "122104017"
+     ],
+     "professors": [
+      "Prof. Inder K Rana",
+      "Prof. Swagato K. Ray, Prof. Shobha Madan, Dr. P. Shunmugaraj"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL100",
+   "course_name": "Mathematics-I",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Mathematics I",
+     "score": 0.563,
+     "nptel_ids": [
+      "122101003",
+      "122104017"
+     ],
+     "professors": [
+      "Prof. Inder K Rana",
+      "Prof. Swagato K. Ray, Prof. Shobha Madan, Dr. P. Shunmugaraj"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Mathematics II",
+     "score": 0.499,
+     "nptel_ids": [
+      "122104018",
+      "122107036"
+     ],
+     "professors": [
+      "Dr. Tanuja Srivastava, Prof. H.G. Sharma, Dr. Sunita Gakkhar",
+      "Prof. P. Chandra, Prof. A.K. Lal, Prof. V. Raghavendra, Prof. G. Santhanam"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Mathematics III",
+     "score": 0.442,
+     "nptel_ids": [
+      "122103012",
+      "122107037"
+     ],
+     "professors": [
+      "Dr. M. Guru Prem Prasad, Prof. Durga C Dalal",
+      "Dr. Tanuja Srivastava, Prof. P.N. Agrawal"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL401",
+   "course_name": "Linear Algebra",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Linear Algebra",
+     "score": 0.624,
+     "nptel_ids": [
+      "111102011",
+      "111104137",
+      "111106051",
+      "111106135",
+      "111108098"
+     ],
+     "professors": [
+      "Dr. K.C. Sivakumar",
+      "Dr. R. K. Sharma, Dr. Wagish Shukla",
+      "Prof. A.K. Lal",
+      "Prof. Dilip P. Patil",
+      "Prof. Pranav Haridas"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Basic Linear Algebra",
+     "score": 0.514,
+     "nptel_ids": [
+      "111101115"
+     ],
+     "professors": [
+      "Prof.Inder Kumar Rana"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Advanced Linear Algebra",
+     "score": 0.503,
+     "nptel_ids": [
+      "111107164"
+     ],
+     "professors": [
+      "Prof. Premananda Bera"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL402",
+   "course_name": "Real Analysis",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Real Analysis",
+     "score": 0.615,
+     "nptel_ids": [
+      "111106053"
+     ],
+     "professors": [
+      "Prof. S.H. Kulkarni"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Real Analysis I",
+     "score": 0.578,
+     "nptel_ids": [
+      "111106142"
+     ],
+     "professors": [
+      "Prof. Jaikrishnan J"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Real Analysis II",
+     "score": 0.545,
+     "nptel_ids": [
+      "111106153"
+     ],
+     "professors": [
+      "Prof. Jaikrishnan J"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL404",
+   "course_name": "Modern Algebra",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Modern Algebra",
+     "score": 0.599,
+     "nptel_ids": [
+      "106104149"
+     ],
+     "professors": [
+      "Prof. Manindra Agrawal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL511",
+   "course_name": "Additive Nunber Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MAL512",
+   "course_name": "Partial Differential Equations",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Partial Differential Equations",
+     "score": 0.667,
+     "nptel_ids": [
+      "111101153",
+      "111103021"
+     ],
+     "professors": [
+      "Dr. Rajen Kumar Sinha",
+      "Prof. Sivaji Ganesh"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Advanced Partial Differential Equations",
+     "score": 0.592,
+     "nptel_ids": [
+      "111104145"
+     ],
+     "professors": [
+      "Prof. Kaushik Bal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "First Course on Partial Differential Equations _ I",
+     "score": 0.521,
+     "nptel_ids": [
+      "111108144"
+     ],
+     "professors": [
+      "Prof. A. K. Nandakumaran, Prof. P. S. Datti"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL521",
+   "course_name": "Measure Theory",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Measure theory",
+     "score": 0.621,
+     "nptel_ids": [
+      "111101100",
+      "111106140",
+      "111108135"
+     ],
+     "professors": [
+      "Prof. E. K. Narayanan",
+      "Prof. Inder K Rana",
+      "Prof. Indrava Roy"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL600",
+   "course_name": "Introduction to Spectral Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MAL601",
+   "course_name": "Operator Theory I",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Operator Theory",
+     "score": 0.611,
+     "nptel_ids": [
+      "111106160"
+     ],
+     "professors": [
+      "Prof. G. Ramesh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL603",
+   "course_name": "Martingale Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MAT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MAT899",
+   "course_name": "Thesis (PhD) New",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "ME499",
+   "course_name": "Thesis (BTech)",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MEL211",
+   "course_name": "Thermodynamics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Thermodynamics",
+     "score": 0.589,
+     "nptel_ids": [
+      "102106026",
+      "112102255",
+      "127106135"
+     ],
+     "professors": [
+      "Prof. Anand T. N. C",
+      "Prof. G.K. Suraishkumar",
+      "Prof. S.R kale"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Basic Thermodynamics",
+     "score": 0.476,
+     "nptel_ids": [
+      "112104113",
+      "112105123",
+      "112108148"
+     ],
+     "professors": [
+      "Prof. K. Srinivasan, Prof. Pradip Dutta",
+      "Prof. Suman Chakraborty",
+      "Prof. Y.V.C. Rao, Prof. Gautam Biswas"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Engineering Thermodynamics",
+     "score": 0.471,
+     "nptel_ids": [
+      "101104063",
+      "101104067",
+      "112106310",
+      "112106320"
+     ],
+     "professors": [
+      "Dr. D.P. Mishra",
+      "Dr. Jayant K. Singh",
+      "Prof. Babu Viswanathan",
+      "Prof. V. Raghavan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL313",
+   "course_name": "Heat and Mass Transfer",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Heat and Mass Transfer",
+     "score": 0.673,
+     "nptel_ids": [
+      "112101097",
+      "112108149"
+     ],
+     "professors": [
+      "Prof. Pradip Dutta",
+      "Prof. S.P. Sukhatme, Prof. U.N. Gaitonde"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Advanced Heat and Mass Transfer",
+     "score": 0.575,
+     "nptel_ids": [
+      "103105052"
+     ],
+     "professors": [
+      "Dr. Saikat Chakraborty"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Heat transfer",
+     "score": 0.546,
+     "nptel_ids": [
+      "103101137",
+      "103103031",
+      "103103032",
+      "103105140",
+      "112106315"
+     ],
+     "professors": [
+      "Dr. Anil Verma",
+      "Prof .Dr.C. Balaji",
+      "Prof. A.K. Ghoshal",
+      "Prof. Ganesh A. Viswanathan",
+      "Prof. Sunando Dasgupta"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL351",
+   "course_name": "Machining and Machine Tools",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Metal Cutting and Machine tools",
+     "score": 0.417,
+     "nptel_ids": [
+      "112105233"
+     ],
+     "professors": [
+      "Prof. Asimava Roy Choudhury"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Elements of metal cutting, Machine tools, gear cutting and CNC machining",
+     "score": 0.395,
+     "nptel_ids": [
+      "112105306"
+     ],
+     "professors": [
+      "Prof. Asimava Roy Choudhury"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Machining and Machining Fluids",
+     "score": 0.378,
+     "nptel_ids": [
+      "112103245"
+     ],
+     "professors": [
+      "Prof. Mamilla Ravi Sankar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEP371",
+   "course_name": "Thermal and Fluid Engineering Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Fluid Mechanics and Fluid Engineering",
+     "score": 0.374,
+     "nptel_ids": [
+      "112105183"
+     ],
+     "professors": [
+      "Prof. S. Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Thermal Engineering: Basic and Applied",
+     "score": 0.362,
+     "nptel_ids": [
+      "112103316"
+     ],
+     "professors": [
+      "Prof. Pranab K. Mondal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEP381",
+   "course_name": "Manufacturing and Metrology Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Metrology",
+     "score": 0.422,
+     "nptel_ids": [
+      "112106179"
+     ],
+     "professors": [
+      "Dr. K. Sadashivappa"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MET799",
+   "course_name": "Thesis (MTech)",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MEL631",
+   "course_name": "Continuum Mechanics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Continuum Mechanics",
+     "score": 0.644,
+     "nptel_ids": [
+      "112103167"
+     ],
+     "professors": [
+      "A. Narayana Reddy"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Computational Continuum Mechanics",
+     "score": 0.514,
+     "nptel_ids": [
+      "112103296"
+     ],
+     "professors": [
+      "Prof. Sachin Singh Gautam"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL501",
+   "course_name": "Advanced Engineering Mathematics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Advanced Engineering Mathematics",
+     "score": 0.65,
+     "nptel_ids": [
+      "111105035",
+      "111105167",
+      "111107119"
+     ],
+     "professors": [
+      "Prof. H S Mahato",
+      "Prof. P.D. Srivastava, Dr. P. Panigrahi, Prof. Somesh Kumar, Prof. J. Kumar",
+      "Prof. P.N. Agarwal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Engineering Mathematics - I",
+     "score": 0.509,
+     "nptel_ids": [
+      "111105121"
+     ],
+     "professors": [
+      "Prof. Jitendra Kumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL611",
+   "course_name": "Advanced Fluid Mechanics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Advanced Fluid Mechanics",
+     "score": 0.639,
+     "nptel_ids": [
+      "112105218"
+     ],
+     "professors": [
+      "Prof. Suman Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Fluid Mechanics",
+     "score": 0.516,
+     "nptel_ids": [
+      "103104043",
+      "103104044",
+      "105101082",
+      "105103095",
+      "105103192",
+      "112104118",
+      "112105171"
+     ],
+     "professors": [
+      "Dr. N. Sahoo, Dr. Subhashisa Dutta",
+      "Dr. T.I. Eldho",
+      "Dr. V. Shankar",
+      "Prof. Gautam Biswas, Prof. Suman Chakraborty",
+      "Prof. Nishith Verma",
+      "Prof. Subashisa Dutta",
+      "Prof. Suman Chakraborty"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL612",
+   "course_name": "Conduction and Radiation Heat Transfer",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Radiation Heat Transfer",
+     "score": 0.624,
+     "nptel_ids": [
+      "119108004"
+     ],
+     "professors": [
+      "Prof. J. Srinivasan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Conduction And Radiation",
+     "score": 0.569,
+     "nptel_ids": [
+      "112106155"
+     ],
+     "professors": [
+      "Prof. C. Balaji"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL231",
+   "course_name": "Engineering Mechanics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Engineering Mechanics",
+     "score": 0.611,
+     "nptel_ids": [
+      "112103108",
+      "112103109",
+      "112106286",
+      "115104094",
+      "122104014",
+      "122104015"
+     ],
+     "professors": [
+      "Prof. K. Ramesh",
+      "Prof. Manoj K Harbola",
+      "Prof. U.S. Dixit",
+      "Prof. U.S. Dixit, Dr. G. Saravana Kumar"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL333",
+   "course_name": "Design of Machine Elements",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Design of Machine Elements I",
+     "score": 0.692,
+     "nptel_ids": [
+      "112105124",
+      "112105125"
+     ],
+     "professors": [
+      "Prof. G. Chakraborty, Prof. S.K. Roychowdhury, Prof. B. Maiti"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL251",
+   "course_name": "Casting, Forming and Welding",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Materials Processing (Casting, Forming and Welding)",
+     "score": 0.572,
+     "nptel_ids": [
+      "112103528"
+     ],
+     "professors": [
+      "Prof. Swarup Bag"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML201",
+   "course_name": "Thermodynamics of Materials",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Thermodynamics of Materials",
+     "score": 0.639,
+     "nptel_ids": [
+      "128106015"
+     ],
+     "professors": [
+      "Prof. Sir H. K. D. H. Bhadeshia"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Thermodynamics",
+     "score": 0.491,
+     "nptel_ids": [
+      "102106026",
+      "112102255",
+      "127106135"
+     ],
+     "professors": [
+      "Prof. Anand T. N. C",
+      "Prof. G.K. Suraishkumar",
+      "Prof. S.R kale"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML202",
+   "course_name": "Structure of Materials",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Structure of Materials",
+     "score": 0.625,
+     "nptel_ids": [
+      "113104014"
+     ],
+     "professors": [
+      "Dr. Anandh Subramaniam"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML204",
+   "course_name": "Properties and Phase transformation of Materials",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Phase Transformation in Materials",
+     "score": 0.558,
+     "nptel_ids": [
+      "112104220"
+     ],
+     "professors": [
+      "Dr. Krishanu Biswas"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML205",
+   "course_name": "Principle of Extractive Metallurgy",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Principles of Extractive Metallurgy",
+     "score": 0.588,
+     "nptel_ids": [
+      "113105441"
+     ],
+     "professors": [
+      "Prof. Tarun Kumar Kundu"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML301",
+   "course_name": "Materials Characterization-Spectroscopy and other analytical tool",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Characterization of Materials",
+     "score": 0.361,
+     "nptel_ids": [
+      "115103030"
+     ],
+     "professors": [
+      "Dr. A. Perumal"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML302",
+   "course_name": "Iron and Steel Making",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Steel Making",
+     "score": 0.547,
+     "nptel_ids": [
+      "113104013",
+      "113104059"
+     ],
+     "professors": [
+      "Prof. Dipak Mazumdar, Prof. Satish Ch. Koria",
+      "Prof. Satish Ch. Koria"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML303",
+   "course_name": "Polymeric Materials and Engineering",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Polymer Process Engineering",
+     "score": 0.354,
+     "nptel_ids": [
+      "103107221"
+     ],
+     "professors": [
+      "Prof. Shishir Sinha"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Basics of Materials Engineering",
+     "score": 0.353,
+     "nptel_ids": [
+      "112106293"
+     ],
+     "professors": [
+      "Prof. Ratna Kumar Annabattula"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MMP301",
+   "course_name": "Computational Materials Science and Engineering Lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Computational Approach to Materials Science and Engineering",
+     "score": 0.512,
+     "nptel_ids": [
+      "113101002"
+     ],
+     "professors": [
+      "Dr. Prita Pant, Dr. M.P. Gururajan"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Computational Science in Engineering",
+     "score": 0.502,
+     "nptel_ids": [
+      "101104086"
+     ],
+     "professors": [
+      "Prof. Ashoke De"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Materials Science and Engineering",
+     "score": 0.469,
+     "nptel_ids": [
+      "113102080",
+      "113106032"
+     ],
+     "professors": [
+      "Dr. Ranjit Bauri",
+      "Prof. Rajesh Prasad\r\n"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MMP302",
+   "course_name": "Industrial Exposure to Metals Processing",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MMP303",
+   "course_name": "Metallurgical/Metallography Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MML501",
+   "course_name": "Characterization and Testing of Materials",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Characterization of Materials",
+     "score": 0.502,
+     "nptel_ids": [
+      "115103030"
+     ],
+     "professors": [
+      "Dr. A. Perumal"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Material Characterization",
+     "score": 0.441,
+     "nptel_ids": [
+      "113106034"
+     ],
+     "professors": [
+      "Dr. S. Sankaran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Characterization of Construction Materials",
+     "score": 0.417,
+     "nptel_ids": [
+      "105106200"
+     ],
+     "professors": [
+      "Prof. Piyush Chaunsali, Prof. Manu Santhanam"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML502",
+   "course_name": "Thermodynamics and Phase Equilibria",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Thermodynamics Of Fluid Phase Equilibria",
+     "score": 0.583,
+     "nptel_ids": [
+      "103104129"
+     ],
+     "professors": [
+      "Dr. Jayant K. Singh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML504",
+   "course_name": "Materials Synthesis and Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MMP510",
+   "course_name": "Materials Synthesis and Characterization Laboratory",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Characterization of Materials",
+     "score": 0.408,
+     "nptel_ids": [
+      "115103030"
+     ],
+     "professors": [
+      "Dr. A. Perumal"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Material Characterization",
+     "score": 0.361,
+     "nptel_ids": [
+      "113106034"
+     ],
+     "professors": [
+      "Dr. S. Sankaran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MMT799",
+   "course_name": "Thesis (MTech) New",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MTL201",
+   "course_name": "Fluid Power System",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Fluid Power Control",
+     "score": 0.468,
+     "nptel_ids": [
+      "112106175"
+     ],
+     "professors": [
+      "Prof. Jagadeesha T"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Power Systems Analysis",
+     "score": 0.37,
+     "nptel_ids": [
+      "108104051"
+     ],
+     "professors": [
+      "Prof. Arindam Ghosh"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Power System Analysis",
+     "score": 0.365,
+     "nptel_ids": [
+      "108105067",
+      "117105140"
+     ],
+     "professors": [
+      "Prof. A.K. Sinha",
+      "Prof. Debapriya Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTL203",
+   "course_name": "Circuit and System",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Circuit Theory",
+     "score": 0.517,
+     "nptel_ids": [
+      "108102042"
+     ],
+     "professors": [
+      "Prof. S.C. Dutta Roy"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTL301",
+   "course_name": "Fundamental of Robotics",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Robotics",
+     "score": 0.442,
+     "nptel_ids": [
+      "112101098",
+      "112101099",
+      "112105249"
+     ],
+     "professors": [
+      "Prof. B. Seth, Prof. C. Amarnath, Prof. K. Kurien Issac, Prof. P.S. Gandhi, Prof. P. Seshu",
+      "Prof. Dilip Kumar Pratihar"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTL501",
+   "course_name": "Fundamental of Mechatronics",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Mechatronics",
+     "score": 0.445,
+     "nptel_ids": [
+      "112107298"
+     ],
+     "professors": [
+      "Prof. Pushparaj Mani Pathak"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTQ401",
+   "course_name": "Minor Project",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MTT799",
+   "course_name": "MTech Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "PHL010",
+   "course_name": "Physics-1",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Engineering Physics I",
+     "score": 0.48,
+     "nptel_ids": [
+      "122107035"
+     ],
+     "professors": [
+      "Prof. G.D. Verma, Prof.  M. K. Srivastava                                       , Prof. B. K. Patra, Prof. Rajdeep Chatterjee"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Physics of Materials",
+     "score": 0.457,
+     "nptel_ids": [
+      "113106039",
+      "113106040"
+     ],
+     "professors": [
+      "Dr. Prathap Haridoss"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Mathematical Physics - 1",
+     "score": 0.433,
+     "nptel_ids": [
+      "115103036"
+     ],
+     "professors": [
+      "Dr. Saurabh Basu"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHP011",
+   "course_name": "Physics Lab-I",
+   "is_lab": true,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Experimental Physics I",
+     "score": null,
+     "nptel_ids": [
+      "115105110"
+     ],
+     "professors": [
+      "Prof. Amal Kumar Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHL101",
+   "course_name": "Physics for Engineers",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Engineering Physics I",
+     "score": 0.408,
+     "nptel_ids": [
+      "122107035"
+     ],
+     "professors": [
+      "Prof. G.D. Verma, Prof.  M. K. Srivastava                                       , Prof. B. K. Patra, Prof. Rajdeep Chatterjee"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Engineering Physics II",
+     "score": 0.386,
+     "nptel_ids": [
+      "122101002",
+      "122104016"
+     ],
+     "professors": [
+      "Prof. D.K. Ghosh",
+      "Prof. V. Ravishankar, Prof. S. Raychaudhuri"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Engineering Physics I (Theory)",
+     "score": 0.354,
+     "nptel_ids": [
+      "122103011"
+     ],
+     "professors": [
+      "Prof. Alika Khare , Prof. Pratima Agarwal, Prof. S. Ravi"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHP102",
+   "course_name": "Physics Lab",
+   "is_lab": true,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Experimental Physics I",
+     "score": null,
+     "nptel_ids": [
+      "115105110"
+     ],
+     "professors": [
+      "Prof. Amal Kumar Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "UGQ301",
+   "course_name": "Interdisciplinary UG Project",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "The English Novel: Interdisciplinary Approaches",
+     "score": 0.374,
+     "nptel_ids": [
+      "109107498"
+     ],
+     "professors": [
+      "Prof. Aruni Mahapatra , Prof. Smita Jha"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "BML101",
+   "course_name": "Biology for Engineers",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Biology for engineers and other non-biologists",
+     "score": 0.423,
+     "nptel_ids": [
+      "121106008"
+     ],
+     "professors": [
+      "Dr.  Madhulika Dixit, Prof. G.K. Suraishkumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "BML516",
+   "course_name": "Proteins, Prteostasis and Proteomics *",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Proteins and Gel-Based Proteomics",
+     "score": 0.433,
+     "nptel_ids": [
+      "102101049"
+     ],
+     "professors": [
+      "Prof. Sanjeeva Srivastava"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "BML602",
+   "course_name": "Immunological Principles and Diagnostic Technologies",
+   "is_lab": false,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Immunology",
+     "score": null,
+     "nptel_ids": [
+      "102105083"
+     ],
+     "professors": [
+      "Prof. Agneyo Ganguly, Prof. S. K Ghosh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "BML603",
+   "course_name": "Fundamentals of Genetics and Molecular Biology",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Human Molecular Genetics",
+     "score": 0.438,
+     "nptel_ids": [
+      "102104052"
+     ],
+     "professors": [
+      "S. Ganesh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Molecular Biology",
+     "score": 0.436,
+     "nptel_ids": [
+      "102103341"
+     ],
+     "professors": [
+      "Prof. Vishal Trivedi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "BML604",
+   "course_name": "Research Methodology and Biostatistics *",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Research Methodology",
+     "score": 0.653,
+     "nptel_ids": [
+      "127106227"
+     ],
+     "professors": [
+      "Prof. Soumitro Banerjee"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Research (Research Methodology)",
+     "score": 0.574,
+     "nptel_ids": [
+      "121106007"
+     ],
+     "professors": [
+      "Dr. Prathap Haridoss, Prof. Edamana Prasad"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "BMP582",
+   "course_name": "Bioengineering Lab 2",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "BMT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "BMT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "BML551",
+   "course_name": "Instrumentation in Biomedical Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "BML651",
+   "course_name": "Magnetic Resonance Imaging and Contrast Agents",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "BMP601",
+   "course_name": "Biomedical Devices Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CS799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CSL253",
+   "course_name": "Theory of Computation",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Theory of Computation",
+     "score": 0.677,
+     "nptel_ids": [
+      "106104028",
+      "106104148",
+      "106106242"
+     ],
+     "professors": [
+      "Prof. Raghunath Tewari",
+      "Prof. Somenath Biswas",
+      "Prof. Subrahmanyam Kalyanasundaram"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL351",
+   "course_name": "Computer Networks",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Computer Networks",
+     "score": 0.602,
+     "nptel_ids": [
+      "106105080",
+      "106105081",
+      "106106091"
+     ],
+     "professors": [
+      "Prof. Ajit Pal",
+      "Prof. Hema A Murthy",
+      "Prof. Sujoy Ghosh"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Advanced Computer Networks",
+     "score": 0.5,
+     "nptel_ids": [
+      "106106243"
+     ],
+     "professors": [
+      "Prof. Neminath Hubballi, Prof. Sameer Kulkarni"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL505",
+   "course_name": "Cryptography",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Foundations of Cryptography",
+     "score": 0.455,
+     "nptel_ids": [
+      "106106221"
+     ],
+     "professors": [
+      "Prof. Ashish Choudhury"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Cryptography and Network Security",
+     "score": 0.41,
+     "nptel_ids": [
+      "106105031",
+      "106105162"
+     ],
+     "professors": [
+      "Dr. Debdeep Mukhopadhyay",
+      "Prof. Sourav Mukhopadhyay"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Quantum Algorithms and Cryptography",
+     "score": 0.397,
+     "nptel_ids": [
+      "106106241"
+     ],
+     "professors": [
+      "Prof. Shweta Agrawal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL516",
+   "course_name": "Parallelization of Programs",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CSL601",
+   "course_name": "Network Science",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Network Analysis",
+     "score": 0.411,
+     "nptel_ids": [
+      "108105159"
+     ],
+     "professors": [
+      "Prof. T.K. Bhattacharya"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL604",
+   "course_name": "Mobile and Wireless Networks",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Wireless Ad Hoc and Sensor Networks",
+     "score": 0.355,
+     "nptel_ids": [
+      "106105160"
+     ],
+     "professors": [
+      "Prof. Sudip Misra"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL609",
+   "course_name": "CAD for VLSI",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "CAD for VLSI Design I",
+     "score": 0.558,
+     "nptel_ids": [
+      "106106088"
+     ],
+     "professors": [
+      "Prof. V. Kamakoti, Prof. Shankar Balachandran"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "CAD for VLSI Design II",
+     "score": 0.529,
+     "nptel_ids": [
+      "106106089"
+     ],
+     "professors": [
+      "Prof. V. Kamakoti, Prof. Shankar Balachandran"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL616",
+   "course_name": "Parameterized Algorithms",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Parameterized Algorithms",
+     "score": 0.633,
+     "nptel_ids": [
+      "106106230"
+     ],
+     "professors": [
+      "Prof. Neeldhara Misra, Prof. Saket Saurabh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CST895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CST899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CSL251",
+   "course_name": "Computer Organization & Architecture",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Computer Organization and Architecture",
+     "score": 0.668,
+     "nptel_ids": [
+      "106103068",
+      "106106166"
+     ],
+     "professors": [
+      "Prof. Jatindra Kumar Deka",
+      "Prof. V. Kamakoti"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Computer architecture and organization",
+     "score": 0.571,
+     "nptel_ids": [
+      "106105163"
+     ],
+     "professors": [
+      "Prof. Indranil Sengupta, Prof. Kamalika Datta"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL252",
+   "course_name": "Design and Analysis of Algorithms",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Design and Analysis of Algorithms",
+     "score": 0.706,
+     "nptel_ids": [
+      "106101059",
+      "106101060",
+      "106106131"
+     ],
+     "professors": [
+      "Prof. Abhiram G Ranade, Prof. Ajit A Diwan, Prof. Sundar Viswanathan",
+      "Prof. Madhavan Mukund"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Fundamental Algorithms:Design and Analysis",
+     "score": 0.568,
+     "nptel_ids": [
+      "106105157"
+     ],
+     "professors": [
+      "Prof.Sourav Mukhopadhyay"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CSL522",
+   "course_name": "Applied Algorithms for Sustainable Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CY799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CYL020",
+   "course_name": "Chemistry-II",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Chemistry - II",
+     "score": 0.836,
+     "nptel_ids": [
+      "104106074"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL504",
+   "course_name": "Thermodynamics and Statistical Mechanics",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Statistical Mechanics",
+     "score": 0.48,
+     "nptel_ids": [
+      "115106111",
+      "115106126"
+     ],
+     "professors": [
+      "Prof. Ashwin Joy",
+      "Prof. Dipanjan Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Applied Statistical Thermodynamics",
+     "score": 0.442,
+     "nptel_ids": [
+      "103103355"
+     ],
+     "professors": [
+      "Prof. Tamal Banerjee"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Statistical Thermodynamics for Engineers",
+     "score": 0.435,
+     "nptel_ids": [
+      "112108317"
+     ],
+     "professors": [
+      "Prof. Saptarshi Basu"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL505",
+   "course_name": "Organic Reactions and Reagents",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Reagents and Organic reactions",
+     "score": 0.692,
+     "nptel_ids": [
+      "104103023"
+     ],
+     "professors": [
+      "Prof. T. Punniyamurthy"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL506",
+   "course_name": "Bioinorganic Chemistry",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Bioinorganic Chemistry",
+     "score": 0.614,
+     "nptel_ids": [
+      "104104109"
+     ],
+     "professors": [
+      "Prof. S. P. Rath"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL507",
+   "course_name": "Chemistry of Main Group Elements",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Chemistry of Main Group Elements",
+     "score": 0.724,
+     "nptel_ids": [
+      "104101090"
+     ],
+     "professors": [
+      "Prof. M. S. Balakrishna"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL508",
+   "course_name": "Organic Photochemistry and Pericyclic Reactions",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Organic photochemistry and pericyclic reactions",
+     "score": 0.744,
+     "nptel_ids": [
+      "104105038"
+     ],
+     "professors": [
+      "Dr. N.D. Pradeep Singh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Pericyclic Reactions and Organic Photochemistry",
+     "score": 0.714,
+     "nptel_ids": [
+      "104106077"
+     ],
+     "professors": [
+      "Prof. S. Sankararaman"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL510",
+   "course_name": "Physical Organic Chemistry",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Basic Organic Chemistry",
+     "score": 0.443,
+     "nptel_ids": [
+      "104103071"
+     ],
+     "professors": [
+      "Prof. T. Punniyamurthy"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Bio-organic chemistry",
+     "score": 0.439,
+     "nptel_ids": [
+      "104103018"
+     ],
+     "professors": [
+      "Dr. S.S. Bag"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Introductory Organic Chemistry I",
+     "score": 0.383,
+     "nptel_ids": [
+      "104106119"
+     ],
+     "professors": [
+      "Prof. Harinath Chakrapani, Prof. Neeraja Dashaputre"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL602",
+   "course_name": "INTERPRETATIVE MOLECULAR SPECTROSCOPY",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Interpretative molecular spectroscopy",
+     "score": 0.665,
+     "nptel_ids": [
+      "104101362"
+     ],
+     "professors": [
+      "Prof. M. S. Balakrishna"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL603",
+   "course_name": "Chemistry of Heterocyclic Compounds and Natural Products",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Heterocyclic Chemistry",
+     "score": 0.467,
+     "nptel_ids": [
+      "104105034"
+     ],
+     "professors": [
+      "Prof. D.R. Mal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL606",
+   "course_name": "Time-Dependent Quantum Chemistry",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Time dependent Quantum chemistry",
+     "score": 0.719,
+     "nptel_ids": [
+      "104108132"
+     ],
+     "professors": [
+      "Prof. Atanu Bhattacharya"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYL612",
+   "course_name": "Molecular Modeling and Drug Designing",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CYP021",
+   "course_name": "Chemistry Lab-II",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Chemistry - II",
+     "score": 0.547,
+     "nptel_ids": [
+      "104106074"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Chemistry - I",
+     "score": 0.478,
+     "nptel_ids": [
+      "104106072"
+     ],
+     "professors": [
+      "Prof. K. Mangala Sunder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Organic Chemistry Lab Certification",
+     "score": 0.448,
+     "nptel_ids": [
+      "104106108"
+     ],
+     "professors": [
+      "Prof. Harinath Chakrapani"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "CYT699",
+   "course_name": "MSc Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CYT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "CYT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DS799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DSL251",
+   "course_name": "Data Analytics and Visualization",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Data analytics",
+     "score": 0.384,
+     "nptel_ids": [
+      "110106072"
+     ],
+     "professors": [
+      "Prof. Nandan Sudarsanam, Dr. Balaraman Ravindran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DSL253",
+   "course_name": "Statistical Programming",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Programming in C++",
+     "score": 0.411,
+     "nptel_ids": [
+      "106105151"
+     ],
+     "professors": [
+      "Prof. Partha Pratim Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DSL351",
+   "course_name": "Big Data Analytics",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Data analytics",
+     "score": 0.436,
+     "nptel_ids": [
+      "110106072"
+     ],
+     "professors": [
+      "Prof. Nandan Sudarsanam, Dr. Balaraman Ravindran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Big Data Computing",
+     "score": 0.35,
+     "nptel_ids": [
+      "106104189"
+     ],
+     "professors": [
+      "Dr. Rajiv Misra"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DSL353",
+   "course_name": "Information Security",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Information Security-3",
+     "score": 0.615,
+     "nptel_ids": [
+      "106106157"
+     ],
+     "professors": [
+      "Prof. V. Kamakoti"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Information security - IV",
+     "score": 0.56,
+     "nptel_ids": [
+      "106106178"
+     ],
+     "professors": [
+      "Prof. V. Kamakoti, Prof.M J Shankar Raman, Prof.Vasan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Information Security I",
+     "score": 0.556,
+     "nptel_ids": [
+      "106106129"
+     ],
+     "professors": [
+      "Prof. V. Kamakoti"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DSL507",
+   "course_name": "Data Science for Brain Connectivity",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DSL601",
+   "course_name": "Information Retrieval",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DSL605",
+   "course_name": "Deep Learning for Low Resource NLP",
+   "is_lab": false,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Natural Language Processing",
+     "score": null,
+     "nptel_ids": [
+      "106101007",
+      "106105158"
+     ],
+     "professors": [
+      "Prof. Pawan Goyal",
+      "Prof. Pushpak Bhattacharyya"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Deep Learning",
+     "score": null,
+     "nptel_ids": [
+      "106105215",
+      "106106184"
+     ],
+     "professors": [
+      "Prof. P.K. Biswas",
+      "Prof. Sudarshan Iyengar,Dr. Padmavati"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DSL608",
+   "course_name": "Reinforcement Learning",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Reinforcement Learning",
+     "score": 0.605,
+     "nptel_ids": [
+      "106106143"
+     ],
+     "professors": [
+      "Dr. B. Ravindran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DSP252",
+   "course_name": "Data Analytics and Visualization Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DSP352",
+   "course_name": "Big Data Analytics Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Data analytics",
+     "score": 0.403,
+     "nptel_ids": [
+      "110106072"
+     ],
+     "professors": [
+      "Prof. Nandan Sudarsanam, Dr. Balaraman Ravindran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "DSQ401",
+   "course_name": "BTech Project-I",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DST895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DST899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "DSV501",
+   "course_name": "AI for Forensics and Biometrics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Biometrics",
+     "score": 0.535,
+     "nptel_ids": [
+      "106104119"
+     ],
+     "professors": [
+      "Prof. Phalguni Gupta"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL101",
+   "course_name": "Basic Electronics Engineering",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Basic Electronics",
+     "score": 0.533,
+     "nptel_ids": [
+      "108101091",
+      "117103063",
+      "117107095",
+      "122104013"
+     ],
+     "professors": [
+      "Dr. Pramod Agarwal",
+      "Prof. Chitralekha Mahanta",
+      "Prof. Mahesh B. Patil",
+      "Prof. Yatindra N Singh, Prof. Joseph John"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Basic Electronics and Lab",
+     "score": 0.464,
+     "nptel_ids": [
+      "122106025",
+      "122106026"
+     ],
+     "professors": [
+      "Prof. T.S. Natarajan"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Electronics",
+     "score": 0.401,
+     "nptel_ids": [
+      "115102014"
+     ],
+     "professors": [
+      "Prof. D.C. Dube"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL211",
+   "course_name": "Microcontroller and Embedded Systems",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Embedded Systems",
+     "score": 0.513,
+     "nptel_ids": [
+      "108102045",
+      "108105057"
+     ],
+     "professors": [
+      "Prof. Rajib Mall, Prof. Amit Patra, Prof. A. Routray",
+      "Prof. Santanu Chaudhary"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Embedded Systems Design",
+     "score": 0.453,
+     "nptel_ids": [
+      "106105159"
+     ],
+     "professors": [
+      "Prof. Anupam Basu"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL212",
+   "course_name": "Digital Signal Processing",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Digital Signal Processing",
+     "score": 0.648,
+     "nptel_ids": [
+      "108105055",
+      "108106151",
+      "117102060",
+      "117104070"
+     ],
+     "professors": [
+      "C. S. Ramalingam",
+      "Prof. Govind Sharma",
+      "Prof. S.C. Dutta Roy",
+      "Prof. T.K. Basu"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Digital Signal Processing and its Applications",
+     "score": 0.504,
+     "nptel_ids": [
+      "108101174"
+     ],
+     "professors": [
+      "Prof. V. M. Gadre"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL213",
+   "course_name": "Communication Systems",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Principles of Communication Systems - I",
+     "score": 0.445,
+     "nptel_ids": [
+      "108104091"
+     ],
+     "professors": [
+      "Prof. Aditya K. Jagannatham"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Principles of Communication Systems: Part - II",
+     "score": 0.404,
+     "nptel_ids": [
+      "108104098"
+     ],
+     "professors": [
+      "Prof. Aditya K. Jagannatham"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Satellite Communication Systems",
+     "score": 0.398,
+     "nptel_ids": [
+      "117105131"
+     ],
+     "professors": [
+      "Prof. Kalyankumar Bandyopadhyay"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL214",
+   "course_name": "Solid State Devices",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Solid State Devices",
+     "score": 0.665,
+     "nptel_ids": [
+      "117106091"
+     ],
+     "professors": [
+      "Prof. S. Karmalkar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL311",
+   "course_name": "VLSI Technology",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "VLSI Technology",
+     "score": 0.618,
+     "nptel_ids": [
+      "117106093"
+     ],
+     "professors": [
+      "Dr. Nandita Dasgupta"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL312",
+   "course_name": "FPGA for Digital Design",
+   "is_lab": false,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Digital System design with PLDs and FPGAs",
+     "score": null,
+     "nptel_ids": [
+      "117108040"
+     ],
+     "professors": [
+      "Prof. Kuruvilla Varghese"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL529",
+   "course_name": "Fundamentals of wireless and cellular communications",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Wireless and Cellular Communications",
+     "score": 0.563,
+     "nptel_ids": [
+      "106106167"
+     ],
+     "professors": [
+      "Prof. David KoilPillai"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Fundamentals Of Wireless Communication (Hindi)",
+     "score": 0.447,
+     "nptel_ids": [
+      "108106192"
+     ],
+     "professors": [
+      "Dr.Vivek Bohara"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Fundamentals of MIMO Wireless Communication",
+     "score": 0.418,
+     "nptel_ids": [
+      "117105132"
+     ],
+     "professors": [
+      "Prof. Suvra Sekhar Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL532",
+   "course_name": "MOS Device Physics",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "ECL550",
+   "course_name": "Organic Electronic Devices",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Fundamentals of electronic materials and devices",
+     "score": 0.395,
+     "nptel_ids": [
+      "113106065"
+     ],
+     "professors": [
+      "Prof. Parasuraman Swaminathan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL5XX",
+   "course_name": "Modern Multi Antenna Communication Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "ECL611",
+   "course_name": "Advance Antenna Engineering",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Advanced Antenna Theory",
+     "score": 0.48,
+     "nptel_ids": [
+      "117107035"
+     ],
+     "professors": [
+      "Dr. Amalendu Patnaik"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL614",
+   "course_name": "VLSI signal processing",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "VLSI Signal Processing",
+     "score": 0.629,
+     "nptel_ids": [
+      "108105157"
+     ],
+     "professors": [
+      "Prof. Mrityunjay Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECP211",
+   "course_name": "Microcontroller and Embedded Systems Lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Embedded Systems",
+     "score": 0.512,
+     "nptel_ids": [
+      "108102045",
+      "108105057"
+     ],
+     "professors": [
+      "Prof. Rajib Mall, Prof. Amit Patra, Prof. A. Routray",
+      "Prof. Santanu Chaudhary"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Embedded Systems Design",
+     "score": 0.423,
+     "nptel_ids": [
+      "106105159"
+     ],
+     "professors": [
+      "Prof. Anupam Basu"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECP212",
+   "course_name": "Digital Signal Processing lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Digital Signal Processing",
+     "score": 0.645,
+     "nptel_ids": [
+      "108105055",
+      "108106151",
+      "117102060",
+      "117104070"
+     ],
+     "professors": [
+      "C. S. Ramalingam",
+      "Prof. Govind Sharma",
+      "Prof. S.C. Dutta Roy",
+      "Prof. T.K. Basu"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Digital Signal Processing and its Applications",
+     "score": 0.5,
+     "nptel_ids": [
+      "108101174"
+     ],
+     "professors": [
+      "Prof. V. M. Gadre"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECP306",
+   "course_name": "Device Fabrication and VLSI Lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Fundamentals of electronic device fabrication",
+     "score": 0.506,
+     "nptel_ids": [
+      "113106062"
+     ],
+     "professors": [
+      "Prof. Parasuraman S"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECT499",
+   "course_name": "Btech Thesis (Honours)",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "ECT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "ECT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "ECL574",
+   "course_name": "Machine Learning for CSP",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Machine Learning,ML",
+     "score": 0.457,
+     "nptel_ids": [
+      "106106202"
+     ],
+     "professors": [
+      "Prof. Carl Gustaf Jansson"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Machine Learning",
+     "score": 0.427,
+     "nptel_ids": [
+      "106105152",
+      "106106139"
+     ],
+     "professors": [
+      "Dr. Balaraman Ravindran",
+      "Prof. S. Sarkar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Mathematics for Machine Learning",
+     "score": 0.407,
+     "nptel_ids": [
+      "111105489"
+     ],
+     "professors": [
+      "Prof. Debjani Chakraborty,  Prof. Debashree Guha Adhya"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "ECL531",
+   "course_name": "Integrated Circuit Technology",
+   "is_lab": false,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "IC Technology",
+     "score": null,
+     "nptel_ids": [
+      "117103066"
+     ],
+     "professors": [
+      "Prof. Indrajit Chakraborty, Prof. Roy Paily Palanthinkal"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EE371",
+   "course_name": "Independent Project",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EE799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEL101",
+   "course_name": "Basic Electrical Engineering",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Electrical Engineering",
+     "score": 0.438,
+     "nptel_ids": [
+      "108102185"
+     ],
+     "professors": [
+      "Prof. Bhim Singh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Basic Electrical Technology",
+     "score": 0.425,
+     "nptel_ids": [
+      "108105053",
+      "108108076"
+     ],
+     "professors": [
+      "Prof. L. Umanand",
+      "Prof. N.K. De, Prof. G.D. Roy, Prof. T.K. Bhattacharya"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Basic Electrical Circuits",
+     "score": 0.415,
+     "nptel_ids": [
+      "108106172",
+      "117106108"
+     ],
+     "professors": [
+      "Dr. Nagendra Krishnapura",
+      "Prof. Gajendranath Chowdary"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL206",
+   "course_name": "Electrical Machines-I",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Electrical Machines -I",
+     "score": 0.635,
+     "nptel_ids": [
+      "108105017",
+      "108105155",
+      "108106071"
+     ],
+     "professors": [
+      "Dr. D.Kastha",
+      "Prof. G. Sridhara Rao, Prof. P. Sasidhara Rao, Dr. Krishna Vasudevan",
+      "Prof. Tapas Kumar Bhattacharya"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Electrical Machines",
+     "score": 0.602,
+     "nptel_ids": [
+      "108102146"
+     ],
+     "professors": [
+      "Prof. G.Bhuvaneshwari"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Electrical Machines - II",
+     "score": 0.581,
+     "nptel_ids": [
+      "108105131",
+      "108106072"
+     ],
+     "professors": [
+      "Prof. G. Sridhara Rao, Prof. P. Sasidhara Rao, Dr. Krishna Vasudevan",
+      "Prof. Tapas Kumar Bhattacharya"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL207",
+   "course_name": "Power System Analysis",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Power System Analysis",
+     "score": 0.624,
+     "nptel_ids": [
+      "108105067",
+      "117105140"
+     ],
+     "professors": [
+      "Prof. A.K. Sinha",
+      "Prof. Debapriya Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Power Systems Analysis",
+     "score": 0.552,
+     "nptel_ids": [
+      "108104051"
+     ],
+     "professors": [
+      "Prof. Arindam Ghosh"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL510",
+   "course_name": "Advanced Analog & Mixed Signal",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEL602",
+   "course_name": "Advanced Sensing Techniques",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Advanced Computational Techniques",
+     "score": 0.353,
+     "nptel_ids": [
+      "111105164"
+     ],
+     "professors": [
+      "Prof. Somnath Bhattacharyya"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL603",
+   "course_name": "Optimal Control",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Optimal Control",
+     "score": 0.647,
+     "nptel_ids": [
+      "108105019",
+      "108107098"
+     ],
+     "professors": [
+      "Prof. Barjeev Tyagi",
+      "Prof. G.D. Ray"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL622",
+   "course_name": "Power Quality",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Power Quality",
+     "score": 0.664,
+     "nptel_ids": [
+      "108102179"
+     ],
+     "professors": [
+      "Prof. Bhim Singh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL625",
+   "course_name": "Digital Image Processing",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Digital Image Processing",
+     "score": 0.95,
+     "nptel_ids": [
+      "106105032",
+      "117104069",
+      "117105079",
+      "117105135"
+     ],
+     "professors": [
+      "Dr. G. Harit",
+      "Prof. P.K. Biswas",
+      "Prof. Sumana Gupta"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEL701",
+   "course_name": "Power Supply Systems",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Power Systems Analysis",
+     "score": 0.362,
+     "nptel_ids": [
+      "108104051"
+     ],
+     "professors": [
+      "Prof. Arindam Ghosh"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEP209",
+   "course_name": "Device and Circuit Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEP210",
+   "course_name": "Digital Electronics Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Basic Electronics and Lab",
+     "score": 0.412,
+     "nptel_ids": [
+      "122106025",
+      "122106026"
+     ],
+     "professors": [
+      "Prof. T.S. Natarajan"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Electronics",
+     "score": 0.407,
+     "nptel_ids": [
+      "115102014"
+     ],
+     "professors": [
+      "Prof. D.C. Dube"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEP306",
+   "course_name": "Machines Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Fluid Machines",
+     "score": 0.371,
+     "nptel_ids": [
+      "112105206"
+     ],
+     "professors": [
+      "Prof. Suman Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Dynamics of Machines",
+     "score": 0.365,
+     "nptel_ids": [
+      "112101096",
+      "112104114"
+     ],
+     "professors": [
+      "Prof. Amitabha Ghosh",
+      "Prof. C. Amarnath, Prof. K. Kurien Issac, Prof. P. Seshu"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEP307",
+   "course_name": "Instrumentation Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Industrial Instrumentation",
+     "score": 0.401,
+     "nptel_ids": [
+      "108105064",
+      "108106074"
+     ],
+     "professors": [
+      "Prof. Alok Barua",
+      "Prof. V. Jayashankar"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Process Control and Instrumentation",
+     "score": 0.395,
+     "nptel_ids": [
+      "103103037",
+      "103105064"
+     ],
+     "professors": [
+      "Dr. A.K. Jana, Dr. D. Sarkar",
+      "Dr. P.K. Saha"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Chemical Process Instrumentation",
+     "score": 0.389,
+     "nptel_ids": [
+      "103105130"
+     ],
+     "professors": [
+      "Prof. Debasis Sarkar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEP308",
+   "course_name": "Control Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEP309",
+   "course_name": "Power Electronics Lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Power Electronics",
+     "score": 0.593,
+     "nptel_ids": [
+      "108101038",
+      "108102145",
+      "108105066"
+     ],
+     "professors": [
+      "Prof. B.G. Fernandes, Prof. Kishore Chatterjee",
+      "Prof. D.Prasad, Prof. N.K. De, Dr. D.Kastha, Prof. Sabyasachi Sengupta",
+      "Prof. G.Bhuvaneshwari"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Basic Electronics and Lab",
+     "score": 0.457,
+     "nptel_ids": [
+      "122106025",
+      "122106026"
+     ],
+     "professors": [
+      "Prof. T.S. Natarajan"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Electronics",
+     "score": 0.445,
+     "nptel_ids": [
+      "115102014"
+     ],
+     "professors": [
+      "Prof. D.C. Dube"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEP522",
+   "course_name": "Power Electronics Lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Power Electronics",
+     "score": 0.613,
+     "nptel_ids": [
+      "108101038",
+      "108102145",
+      "108105066"
+     ],
+     "professors": [
+      "Prof. B.G. Fernandes, Prof. Kishore Chatterjee",
+      "Prof. D.Prasad, Prof. N.K. De, Dr. D.Kastha, Prof. Sabyasachi Sengupta",
+      "Prof. G.Bhuvaneshwari"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Basic Electronics and Lab",
+     "score": 0.47,
+     "nptel_ids": [
+      "122106025",
+      "122106026"
+     ],
+     "professors": [
+      "Prof. T.S. Natarajan"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EEP523",
+   "course_name": "Power Systems Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Power Systems Analysis",
+     "score": 0.432,
+     "nptel_ids": [
+      "108104051"
+     ],
+     "professors": [
+      "Prof. Arindam Ghosh"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Power Electronics Applications in Power Systems",
+     "score": 0.39,
+     "nptel_ids": [
+      "117103488"
+     ],
+     "professors": [
+      "Prof. Sanjib Ganguly"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EET895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EET899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEL208",
+   "course_name": "Sensors and Instrumentation",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EEL205",
+   "course_name": "Control Systems",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Control systems",
+     "score": 0.572,
+     "nptel_ids": [
+      "107106081"
+     ],
+     "professors": [
+      "Prof. C.S.Shankar Ram"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Advanced Control Systems",
+     "score": 0.465,
+     "nptel_ids": [
+      "108103007"
+     ],
+     "professors": [
+      "Prof. S. Majhi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EV799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EVP506",
+   "course_name": "Power Electronics for EV Lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Power Electronics",
+     "score": 0.516,
+     "nptel_ids": [
+      "108101038",
+      "108102145",
+      "108105066"
+     ],
+     "professors": [
+      "Prof. B.G. Fernandes, Prof. Kishore Chatterjee",
+      "Prof. D.Prasad, Prof. N.K. De, Dr. D.Kastha, Prof. Sabyasachi Sengupta",
+      "Prof. G.Bhuvaneshwari"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Electronics",
+     "score": 0.387,
+     "nptel_ids": [
+      "115102014"
+     ],
+     "professors": [
+      "Prof. D.C. Dube"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Power Electronics Applications in Power Systems",
+     "score": 0.375,
+     "nptel_ids": [
+      "117103488"
+     ],
+     "professors": [
+      "Prof. Sanjib Ganguly"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EVP602",
+   "course_name": "Drives Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Industrial Drives",
+     "score": 0.359,
+     "nptel_ids": [
+      "108102046"
+     ],
+     "professors": [
+      "Dr.K .R. Rajagopal"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "EVT799",
+   "course_name": "MTech Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EVT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "EVL 506",
+   "course_name": "Energy Storage Technologies",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Electrochemical Energy Storage",
+     "score": 0.515,
+     "nptel_ids": [
+      "113105102"
+     ],
+     "professors": [
+      "Prof. Subhasish Basu Majumder"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Storage Systems",
+     "score": 0.382,
+     "nptel_ids": [
+      "106108058"
+     ],
+     "professors": [
+      "Dr. K. Gopinath"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LA799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL020",
+   "course_name": "English-II",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Technical English",
+     "score": 0.479,
+     "nptel_ids": [
+      "109106066"
+     ],
+     "professors": [
+      "Dr. G.P. Ragini"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Indian Fiction in English",
+     "score": 0.384,
+     "nptel_ids": [
+      "109106135"
+     ],
+     "professors": [
+      "Prof. Merin Simi Raj"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Learning English in Hindi",
+     "score": 0.381,
+     "nptel_ids": [
+      "109106201"
+     ],
+     "professors": [
+      "Prof. Rajesh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL101",
+   "course_name": "Introduction to Finance",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL200",
+   "course_name": "Macroeconomics",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Microfoundations of Macroeconomics",
+     "score": 0.388,
+     "nptel_ids": [
+      "130104114"
+     ],
+     "professors": [
+      "Prof. Wasim Ahmad"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL227",
+   "course_name": "Women's Literature",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL228",
+   "course_name": "Travel in the pre-modern world",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL229",
+   "course_name": "Indian Literature in Translation",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Short Fiction in Indian Literature",
+     "score": 0.459,
+     "nptel_ids": [
+      "109106138"
+     ],
+     "professors": [
+      "Prof. Divya.A"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Modern Indian Writing in Translation",
+     "score": 0.418,
+     "nptel_ids": [
+      "109106173"
+     ],
+     "professors": [
+      "Prof. Divya.A"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL244",
+   "course_name": "Leadership: An Organizational Behaviour Perspective",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Organizational Behaviour",
+     "score": 0.472,
+     "nptel_ids": [
+      "110105033",
+      "110105034",
+      "110106145"
+     ],
+     "professors": [
+      "Dr. Susmita Mukhopadhyay",
+      "Prof. M. P. Ganesh"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Organizational Behaviour - II",
+     "score": 0.423,
+     "nptel_ids": [
+      "110105154"
+     ],
+     "professors": [
+      "Prof. Susmita Mukhopadyay, Prof. Sangeeta Sahney, Prof. S. Srinivasan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Leadership",
+     "score": 0.397,
+     "nptel_ids": [
+      "122105021"
+     ],
+     "professors": [
+      "Prof. Kalyan Chakravarti, Prof. Tuheena Mukherjee"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL3XX",
+   "course_name": "Psychological Disorders",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL621",
+   "course_name": "Applied Econometrics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Applied Econometrics",
+     "score": 0.613,
+     "nptel_ids": [
+      "110105153",
+      "110106165"
+     ],
+     "professors": [
+      "Prof. Sabuj Kumar Mandal",
+      "Prof. Tutan Ahmed"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Applied Statistics and Econometrics",
+     "score": 0.464,
+     "nptel_ids": [
+      "109104182"
+     ],
+     "professors": [
+      "Prof. Deep Mukherjee"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL622",
+   "course_name": "Advanced Macroeconomics",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL711",
+   "course_name": "Modern Indian Literature: Currents and Countercurrents",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL712",
+   "course_name": "Cultural Studies: Theories and Practice",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Cultural Studies",
+     "score": 0.507,
+     "nptel_ids": [
+      "109103018",
+      "109103019"
+     ],
+     "professors": [
+      "Dr. Liza Das"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Introduction to cultural studies",
+     "score": 0.429,
+     "nptel_ids": [
+      "109106136"
+     ],
+     "professors": [
+      "Prof. Avishek Parui"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL713",
+   "course_name": "Urban Writing in South Asia",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL715",
+   "course_name": "Foundational Theories in Memory Studies",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAL721",
+   "course_name": "Development Economics-Theory and Policies",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Economic Growth and Development",
+     "score": 0.403,
+     "nptel_ids": [
+      "110103093"
+     ],
+     "professors": [
+      "Prof. Rajshree Bedamatta"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAL722",
+   "course_name": "Current Economic Issues",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LALxxx",
+   "course_name": "Urbanisms in Colonial South Asia",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LALXXX",
+   "course_name": "Financial Econometrics",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Econometrics",
+     "score": 0.443,
+     "nptel_ids": [
+      "130106001"
+     ],
+     "professors": [
+      "Prof. Sabuj Kumar Mandal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Engineering Econometrics",
+     "score": 0.44,
+     "nptel_ids": [
+      "110105093"
+     ],
+     "professors": [
+      "Dr. Rudra P. Pradhan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Applied Econometrics",
+     "score": 0.43,
+     "nptel_ids": [
+      "110105153",
+      "110106165"
+     ],
+     "professors": [
+      "Prof. Sabuj Kumar Mandal",
+      "Prof. Tutan Ahmed"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAN103",
+   "course_name": "Professional Ethics",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Ethics",
+     "score": 0.426,
+     "nptel_ids": [
+      "109104032",
+      "109106117"
+     ],
+     "professors": [
+      "Dr. Sreekumar Nellickappilly",
+      "Dr. Vineet Sahu"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "LAT795",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "LAT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MAL 513",
+   "course_name": "Topics in Fixed Point Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MAL 516",
+   "course_name": "Multivariable Statistical Analysis",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Multivariable Calculus",
+     "score": 0.431,
+     "nptel_ids": [
+      "111107108"
+     ],
+     "professors": [
+      "Dr. Sanjeev Kumar, Prof. S. K. Gupta"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Applied Multivariate Statistical Modeling",
+     "score": 0.351,
+     "nptel_ids": [
+      "110105060",
+      "111105091"
+     ],
+     "professors": [
+      "Dr J Maiti"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL 604",
+   "course_name": "Stochastic Processes",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Stochastic Processes",
+     "score": 0.921,
+     "nptel_ids": [
+      "111102014",
+      "111102098",
+      "111103022"
+     ],
+     "professors": [
+      "Dr. S. Dharmaraja",
+      "Dr. S. Dharmaraja, Dr. N. Selvaraju"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Stochastic Processes - 1",
+     "score": 0.825,
+     "nptel_ids": [
+      "111102096"
+     ],
+     "professors": [
+      "Dr. S. Dharmaraja"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL020",
+   "course_name": "Mathematics-II",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Mathematics II",
+     "score": 0.923,
+     "nptel_ids": [
+      "122104018",
+      "122107036"
+     ],
+     "professors": [
+      "Dr. Tanuja Srivastava, Prof. H.G. Sharma, Dr. Sunita Gakkhar",
+      "Prof. P. Chandra, Prof. A.K. Lal, Prof. V. Raghavendra, Prof. G. Santhanam"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL101",
+   "course_name": "Mathematics-II",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Mathematics II",
+     "score": 0.62,
+     "nptel_ids": [
+      "122104018",
+      "122107036"
+     ],
+     "professors": [
+      "Dr. Tanuja Srivastava, Prof. H.G. Sharma, Dr. Sunita Gakkhar",
+      "Prof. P. Chandra, Prof. A.K. Lal, Prof. V. Raghavendra, Prof. G. Santhanam"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Mathematics I",
+     "score": 0.529,
+     "nptel_ids": [
+      "122101003",
+      "122104017"
+     ],
+     "professors": [
+      "Prof. Inder K Rana",
+      "Prof. Swagato K. Ray, Prof. Shobha Madan, Dr. P. Shunmugaraj"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Engineering Mathematics II",
+     "score": 0.489,
+     "nptel_ids": [
+      "111105134"
+     ],
+     "professors": [
+      "Prof. Jitendra Kumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL405",
+   "course_name": "Differential Equations",
+   "is_lab": false,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Ordinary Differential Equations",
+     "score": null,
+     "nptel_ids": [
+      "111104031",
+      "111104521"
+     ],
+     "professors": [
+      "Prof. Kaushik Bal",
+      "Prof. V. Raghavendra"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL406",
+   "course_name": "Numerical Analysis",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Numerical Analysis",
+     "score": 0.626,
+     "nptel_ids": [
+      "108108079",
+      "111101165",
+      "111106101",
+      "111107062"
+     ],
+     "professors": [
+      "Prof. R. Usha",
+      "Prof. Roshan Lal, Dr. Sandip Banerjee",
+      "Prof. S. Baskar",
+      "Prof. Vittal Rao"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Advanced Numerical Analysis",
+     "score": 0.514,
+     "nptel_ids": [
+      "103101111"
+     ],
+     "professors": [
+      "Prof. Sachin C. Patwardhan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Advanced Numerical Analysis",
+     "score": 0.514,
+     "nptel_ids": [
+      "103101009"
+     ],
+     "professors": [
+      "Prof. Sachin C. Patwardhan"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL500",
+   "course_name": "Topology",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Topology",
+     "score": 0.603,
+     "nptel_ids": [
+      "111106054"
+     ],
+     "professors": [
+      "Prof. P. Veeramani"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL501",
+   "course_name": "Complex Analysis",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Complex Analysis",
+     "score": 0.646,
+     "nptel_ids": [
+      "111103070",
+      "111106141",
+      "111107056"
+     ],
+     "professors": [
+      "Dr. A. Swaminathan, Dr. V. K. Katiyar",
+      "Prof. P. A. S. Sree Krishna",
+      "Prof. Pranav Haridas"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL502",
+   "course_name": "Functional Analysis",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Functional Analysis",
+     "score": 0.612,
+     "nptel_ids": [
+      "111105037",
+      "111106047",
+      "111106147"
+     ],
+     "professors": [
+      "Prof. Kesavan",
+      "Prof. M.T. Nair",
+      "Prof. P.D. Srivastava"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL510",
+   "course_name": "Elementary Number Theory",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Number Theory",
+     "score": 0.51,
+     "nptel_ids": [
+      "111103020"
+     ],
+     "professors": [
+      "Dr. Anupam Saikia"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL605",
+   "course_name": "Topics in nonlinear analysis",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Topics in Nonlinear Dynamics",
+     "score": 0.496,
+     "nptel_ids": [
+      "115106059"
+     ],
+     "professors": [
+      "Prof. V. Balakrishnan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Nonlinear System Analysis",
+     "score": 0.473,
+     "nptel_ids": [
+      "108106162"
+     ],
+     "professors": [
+      "Prof. Ramkrishna Pasumarthy, Dr. Arun D. Mahindrakar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAL6XX",
+   "course_name": "Introduction to Differentiable Manifolds",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "An introduction to smooth manifolds",
+     "score": 0.406,
+     "nptel_ids": [
+      "111108134"
+     ],
+     "professors": [
+      "Prof. Harish Seshadri"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MAQ699",
+   "course_name": "MSc Project",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "ME799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MEL212",
+   "course_name": "Fluid Mechanics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Fluid Mechanics",
+     "score": 0.617,
+     "nptel_ids": [
+      "103104043",
+      "103104044",
+      "105101082",
+      "105103095",
+      "105103192",
+      "112104118",
+      "112105171"
+     ],
+     "professors": [
+      "Dr. N. Sahoo, Dr. Subhashisa Dutta",
+      "Dr. T.I. Eldho",
+      "Dr. V. Shankar",
+      "Prof. Gautam Biswas, Prof. Suman Chakraborty",
+      "Prof. Nishith Verma",
+      "Prof. Subashisa Dutta",
+      "Prof. Suman Chakraborty"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Introduction to Fluid Mechanics and Fluid Engineering",
+     "score": 0.489,
+     "nptel_ids": [
+      "112105183"
+     ],
+     "professors": [
+      "Prof. S. Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Fluid Mechanics",
+     "score": 0.484,
+     "nptel_ids": [
+      "112105269"
+     ],
+     "professors": [
+      "Prof. Suman Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL214",
+   "course_name": "Applied Thermal Engineering",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Thermal Engineering: Basic and Applied",
+     "score": 0.52,
+     "nptel_ids": [
+      "112103316"
+     ],
+     "professors": [
+      "Prof. Pranab K. Mondal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL252",
+   "course_name": "Fundamentals of Industrial Engineering",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Industrial Engineering",
+     "score": 0.506,
+     "nptel_ids": [
+      "112107142",
+      "112107143"
+     ],
+     "professors": [
+      "Dr. D. K. Dwivedi, Dr. Inderdeep Singh , Dr. Pradeep Kumar, Prof. P.K. Jain",
+      "Prof. H.S. Shan, Dr. Pradeep Kumar, Prof. P.K. Jain"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Principles of Industrial Engineering",
+     "score": 0.397,
+     "nptel_ids": [
+      "112107292"
+     ],
+     "professors": [
+      "Prof. D K Dwivedi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL304",
+   "course_name": "Applied Numerical Methods",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Applied Numerical Methods",
+     "score": 0.645,
+     "nptel_ids": [
+      "112104318"
+     ],
+     "professors": [
+      "Prof. Malay K. Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Numerical methods",
+     "score": 0.514,
+     "nptel_ids": [
+      "111107105"
+     ],
+     "professors": [
+      "Prof. Ameeya Kumar Nayak, Prof. Sanjeev Kumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL558",
+   "course_name": "Surface Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MEL613",
+   "course_name": "Convective Heat Transfer",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Convective Heat Transfer",
+     "score": 0.676,
+     "nptel_ids": [
+      "112106170",
+      "112107211",
+      "112108246"
+     ],
+     "professors": [
+      "Dr. Arup Kumar Das",
+      "Dr. Arvind Pattamatta, Prof. Ajit K. Kolar",
+      "Prof. Saptarshi Basu"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Convective Heat and Mass Transfer",
+     "score": 0.568,
+     "nptel_ids": [
+      "112101002",
+      "112104159"
+     ],
+     "professors": [
+      "Dr. Amaresh Dalal, Prof. Gautam Biswas",
+      "Prof. A.W. Date"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Fundamentals of Convective Heat Transfer",
+     "score": 0.556,
+     "nptel_ids": [
+      "112103297"
+     ],
+     "professors": [
+      "Prof. Amaresh Dalal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL614",
+   "course_name": "Computational Fluid Dynamics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Computational Fluid Dynamics",
+     "score": 0.665,
+     "nptel_ids": [
+      "103106073",
+      "112105045",
+      "112107079",
+      "112107080"
+     ],
+     "professors": [
+      "Dr. K. M. Singh",
+      "Prof. S. Chakraborty",
+      "Prof. Sreenivas Jayanti"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Computational Fluid Dynamics",
+     "score": 0.645,
+     "nptel_ids": [
+      "103106119"
+     ],
+     "professors": [
+      "Prof. Sreenivas Jayanti"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Computational Fluid Dynamics",
+     "score": 0.645,
+     "nptel_ids": [
+      "112105254"
+     ],
+     "professors": [
+      "Prof. S. Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL622",
+   "course_name": "Experimental Methods in Fluids and Thermal Sciences",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Experimental Methods in Fluid Mechanics",
+     "score": 0.398,
+     "nptel_ids": [
+      "112103290"
+     ],
+     "professors": [
+      "Prof.  Pranab K. Mondal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL625",
+   "course_name": "Vascular Fluid Mechanics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Fluid Mechanics",
+     "score": 0.596,
+     "nptel_ids": [
+      "103104043",
+      "103104044",
+      "105101082",
+      "105103095",
+      "105103192",
+      "112104118",
+      "112105171"
+     ],
+     "professors": [
+      "Dr. N. Sahoo, Dr. Subhashisa Dutta",
+      "Dr. T.I. Eldho",
+      "Dr. V. Shankar",
+      "Prof. Gautam Biswas, Prof. Suman Chakraborty",
+      "Prof. Nishith Verma",
+      "Prof. Subashisa Dutta",
+      "Prof. Suman Chakraborty"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "An Introduction to Cardiovascular Fluid Mechanics",
+     "score": 0.466,
+     "nptel_ids": [
+      "103103133"
+     ],
+     "professors": [
+      "Dr. Raghvendra Gupta"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Fluid Mechanics",
+     "score": 0.447,
+     "nptel_ids": [
+      "112105269"
+     ],
+     "professors": [
+      "Prof. Suman Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL632",
+   "course_name": "Fracture Mechanics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Engineering Fracture Mechanics",
+     "score": 0.58,
+     "nptel_ids": [
+      "112106065"
+     ],
+     "professors": [
+      "Prof. K. Ramesh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL633",
+   "course_name": "Finite Element Method",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Finite Element Method",
+     "score": 0.705,
+     "nptel_ids": [
+      "112104115",
+      "112104116",
+      "112105308"
+     ],
+     "professors": [
+      "Prof. Biswanath Banerjee\r\nProf. Amit Shaw",
+      "Prof. C.S. Upadhyay",
+      "Prof. P.M. Dixit"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Introduction to Finite Element Method",
+     "score": 0.615,
+     "nptel_ids": [
+      "112106135"
+     ],
+     "professors": [
+      "Dr. R. Krishnakumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL637",
+   "course_name": "Wave Propagation in Structures",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Wave Propagation in Continuous Media",
+     "score": 0.437,
+     "nptel_ids": [
+      "112105165"
+     ],
+     "professors": [
+      "Prof. A. Dasgupta, Prof. S.P. Kastagir"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL651",
+   "course_name": "Additive Manufacturing",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Metal Additive Manufacturing",
+     "score": 0.618,
+     "nptel_ids": [
+      "112104312"
+     ],
+     "professors": [
+      "Prof. Janakranjan Ramkumar, Prof. Amandeep Singh Oberoi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Fundamentals of Additive Manufacturing Technologies",
+     "score": 0.513,
+     "nptel_ids": [
+      "112103306"
+     ],
+     "professors": [
+      "Prof. Sajan Kapil"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL656",
+   "course_name": "LASER Materials Processing",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Introduction to LASER",
+     "score": 0.369,
+     "nptel_ids": [
+      "115102124"
+     ],
+     "professors": [],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEP102",
+   "course_name": "Digital fabrication",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MEP302",
+   "course_name": "Engineering and Machine Drawing",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Engineering Drawing",
+     "score": 0.515,
+     "nptel_ids": [
+      "112103019",
+      "112104172"
+     ],
+     "professors": [
+      "Dr. Anupam Saxena",
+      "Prof. P.S. Robi"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEP376",
+   "course_name": "Solid Mechanics and Dynamics Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Solid Mechanics",
+     "score": 0.477,
+     "nptel_ids": [
+      "112102284"
+     ],
+     "professors": [
+      "Prof. Ajeet Kumar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Advanced Solid Mechanics",
+     "score": 0.402,
+     "nptel_ids": [
+      "105106049"
+     ],
+     "professors": [
+      "Dr. U. Saravanan"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MET895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MET899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MEL232",
+   "course_name": "Mechanics of Solids",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Mechanics of Solids",
+     "score": 0.626,
+     "nptel_ids": [
+      "105102090",
+      "105104160",
+      "105106116"
+     ],
+     "professors": [
+      "Dr. Priyanka Ghosh",
+      "Prof. M.S. Sivakumar",
+      "Prof. Y. Nath"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MEL334",
+   "course_name": "Theory of Mechanisms and Machine",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Theory Of Mechanisms",
+     "score": 0.561,
+     "nptel_ids": [
+      "112106270"
+     ],
+     "professors": [
+      "Prof. Sujatha Srinivasan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML 561",
+   "course_name": "Industrial Metallurgical Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MML203",
+   "course_name": "Chemical synthesis of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MML251",
+   "course_name": "Physical Properties of Materials",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Properties of Materials (Nature and Properties of Materials : III)",
+     "score": 0.474,
+     "nptel_ids": [
+      "113104096"
+     ],
+     "professors": [
+      "Dr. Ashish Garg"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Nature and Properties of Materials",
+     "score": 0.441,
+     "nptel_ids": [
+      "112104203"
+     ],
+     "professors": [
+      "Prof. Bishakh Bhattacharya"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML252",
+   "course_name": "Materials Characterization-Scattering and Imaging",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Characterization of Materials",
+     "score": 0.408,
+     "nptel_ids": [
+      "115103030"
+     ],
+     "professors": [
+      "Dr. A. Perumal"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Material Characterization",
+     "score": 0.367,
+     "nptel_ids": [
+      "113106034"
+     ],
+     "professors": [
+      "Dr. S. Sankaran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML253",
+   "course_name": "Computational Materials Science and Engineering",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Computational Approach to Materials Science and Engineering",
+     "score": 0.536,
+     "nptel_ids": [
+      "113101002"
+     ],
+     "professors": [
+      "Dr. Prita Pant, Dr. M.P. Gururajan"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Computational Science in Engineering",
+     "score": 0.527,
+     "nptel_ids": [
+      "101104086"
+     ],
+     "professors": [
+      "Prof. Ashoke De"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Material Science and Engineering",
+     "score": 0.505,
+     "nptel_ids": [
+      "113107078"
+     ],
+     "professors": [
+      "Dr. Vivek Pancholi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML254",
+   "course_name": "Mechanical behavior of Materials",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Mechanical Behavior of Materials",
+     "score": 0.659,
+     "nptel_ids": [
+      "113106101"
+     ],
+     "professors": [
+      "Prof. S. Sankaran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML351",
+   "course_name": "Technologies of Thin-film Fabrication",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Thin Film Technology",
+     "score": 0.389,
+     "nptel_ids": [
+      "127105531"
+     ],
+     "professors": [
+      "Prof. Samit K Ray"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML401",
+   "course_name": "Enviornmental Degradation of Materials",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Environmental Degradation of Materials",
+     "score": 0.52,
+     "nptel_ids": [
+      "113104061"
+     ],
+     "professors": [
+      "Dr. Kallol Mondal"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML554",
+   "course_name": "Computational methods in Materials science",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Materials Science",
+     "score": 0.43,
+     "nptel_ids": [
+      "112108150",
+      "122102008"
+     ],
+     "professors": [
+      "Prof. S.K. Gupta",
+      "Prof. Satish V Kailas"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    },
+    {
+     "title": "Computational Approach to Materials Science and Engineering",
+     "score": 0.39,
+     "nptel_ids": [
+      "113101002"
+     ],
+     "professors": [
+      "Dr. Prita Pant, Dr. M.P. Gururajan"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Computational Science in Engineering",
+     "score": 0.36,
+     "nptel_ids": [
+      "101104086"
+     ],
+     "professors": [
+      "Prof. Ashoke De"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML555",
+   "course_name": "Microstructural Engineering of Structural Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MML556",
+   "course_name": "Physics of Materials",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Physics of Materials",
+     "score": 0.632,
+     "nptel_ids": [
+      "113106039",
+      "113106040"
+     ],
+     "professors": [
+      "Dr. Prathap Haridoss"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MML557",
+   "course_name": "Deformation Behavior of Materials",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Mechanical Behavior of Materials",
+     "score": 0.426,
+     "nptel_ids": [
+      "113106101"
+     ],
+     "professors": [
+      "Prof. S. Sankaran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Creep deformation of materials",
+     "score": 0.364,
+     "nptel_ids": [
+      "113106088"
+     ],
+     "professors": [
+      "Prof. Srikant Gollapudi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MMP251",
+   "course_name": "Chemical synthesis and characterization Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Characterization of Materials",
+     "score": 0.388,
+     "nptel_ids": [
+      "115103030"
+     ],
+     "professors": [
+      "Dr. A. Perumal"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Material Characterization",
+     "score": 0.355,
+     "nptel_ids": [
+      "113106034"
+     ],
+     "professors": [
+      "Dr. S. Sankaran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MMP401",
+   "course_name": "Thin Film Fabrication and Characterization Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MMP511",
+   "course_name": "Material Processing, Testing and characterization laboratory",
+   "is_lab": true,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Material Characterization",
+     "score": 0.384,
+     "nptel_ids": [
+      "113106034"
+     ],
+     "professors": [
+      "Dr. S. Sankaran"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Characterization of Materials",
+     "score": 0.355,
+     "nptel_ids": [
+      "115103030"
+     ],
+     "professors": [
+      "Dr. A. Perumal"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MMT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MMT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MT799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MTL202",
+   "course_name": "Industry 4.0",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+     "score": 0.447,
+     "nptel_ids": [
+      "106105195"
+     ],
+     "professors": [
+      "Prof. Sudip Misra"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTL563",
+   "course_name": "Multibody Dynamics with Applications in Robotics",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "MTL564",
+   "course_name": "Optimization Techniques for Engineering Systems",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Optimization Techniques for Digital VLSI Design",
+     "score": 0.492,
+     "nptel_ids": [
+      "108103108"
+     ],
+     "professors": [
+      "Dr. Santosh Biswas, Prof. Chandan Karfa"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Optimization",
+     "score": 0.465,
+     "nptel_ids": [
+      "111105039"
+     ],
+     "professors": [
+      "Prof. A. Goswami, Dr. Debjani Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Optimization in Chemical Engineering",
+     "score": 0.394,
+     "nptel_ids": [
+      "103105139"
+     ],
+     "professors": [
+      "Prof. Debasis Sarkar"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTL565",
+   "course_name": "Advanced UAV Systems",
+   "is_lab": false,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "UAV Design - Part II",
+     "score": null,
+     "nptel_ids": [
+      "101104083"
+     ],
+     "professors": [
+      "Prof. Saderla Subrahmanyam"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTL602",
+   "course_name": "Design and Analysis of Robotic System",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "System Analysis and Design",
+     "score": 0.411,
+     "nptel_ids": [
+      "106108102",
+      "106108103"
+     ],
+     "professors": [
+      "Prof. V. Rajaraman"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTL655",
+   "course_name": "Automation in Production Systems",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Automation in Production Systems and Management",
+     "score": 0.586,
+     "nptel_ids": [
+      "110105155"
+     ],
+     "professors": [
+      "Prof. Pradip Kumar Ray"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTP301",
+   "course_name": "Mechanism Lab",
+   "is_lab": true,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Theory Of Mechanisms",
+     "score": null,
+     "nptel_ids": [
+      "112106270"
+     ],
+     "professors": [
+      "Prof. Sujatha Srinivasan"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTP302",
+   "course_name": "Mechatronics Lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Mechatronics",
+     "score": 0.542,
+     "nptel_ids": [
+      "112107298"
+     ],
+     "professors": [
+      "Prof. Pushparaj Mani Pathak"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "MTT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "PH799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "PHL020",
+   "course_name": "(Prep course) Physics-II",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Engineering Physics II",
+     "score": 0.406,
+     "nptel_ids": [
+      "122101002",
+      "122104016"
+     ],
+     "professors": [
+      "Prof. D.K. Ghosh",
+      "Prof. V. Ravishankar, Prof. S. Raychaudhuri"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHL401",
+   "course_name": "Classical to Relativistic World",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Relativistic Quantum Mechanics",
+     "score": 0.371,
+     "nptel_ids": [
+      "115108074"
+     ],
+     "professors": [
+      "Prof. Apoorva D Patel"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHL507",
+   "course_name": "Statistical Mechanics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Statistical Mechanics",
+     "score": 0.62,
+     "nptel_ids": [
+      "115106111",
+      "115106126"
+     ],
+     "professors": [
+      "Prof. Ashwin Joy",
+      "Prof. Dipanjan Chakraborty"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Basic Statistical Mechanics",
+     "score": 0.538,
+     "nptel_ids": [
+      "104101125"
+     ],
+     "professors": [
+      "Prof. Biman Bagchi"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Advanced Statistical Mechanics",
+     "score": 0.536,
+     "nptel_ids": [
+      "115103028"
+     ],
+     "professors": [
+      "Dr. S.B. Santra"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHL508",
+   "course_name": "Solid State Physics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Solid state physics",
+     "score": 0.623,
+     "nptel_ids": [
+      "115105099",
+      "115106127"
+     ],
+     "professors": [
+      "Prof. Amal Kumar Das",
+      "Prof. Nirmal Ganguli"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    },
+    {
+     "title": "Introduction to Solid State Physics",
+     "score": 0.54,
+     "nptel_ids": [
+      "115104109"
+     ],
+     "professors": [
+      "Prof. Manoj K Harbola, Prof. Satyajit Banerjee"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHL509",
+   "course_name": "Nuclear and Particle Physics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Nuclear and Particle Physics",
+     "score": 0.672,
+     "nptel_ids": [
+      "115103101"
+     ],
+     "professors": [
+      "Dr. P. Poulose"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHL510",
+   "course_name": "Atomic and Molecular Physics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Atomic and Molecular Physics",
+     "score": 0.666,
+     "nptel_ids": [
+      "115101003",
+      "115105100"
+     ],
+     "professors": [
+      "Prof. Amal Kumar Das",
+      "Prof. T. Kundu"
+     ],
+     "content_types": [
+      "Video",
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHL601",
+   "course_name": "Computational Physics",
+   "is_lab": false,
+   "confidence": "strong",
+   "nptel_matches": [
+    {
+     "title": "Computational Physics",
+     "score": 0.605,
+     "nptel_ids": [
+      "115106118"
+     ],
+     "professors": [
+      "Prof. Apratim Chatterji, Prof. Prasenjit Ghosh"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHL607",
+   "course_name": "Experimental and Measurement Techniques",
+   "is_lab": false,
+   "confidence": "partial",
+   "nptel_matches": [
+    {
+     "title": "Optical Measurement Techniques in Thermal Sciences",
+     "score": 0.351,
+     "nptel_ids": [
+      "112104039"
+     ],
+     "professors": [
+      "Prof. K. Muralidhar, Prof. P.K. Panigrahi"
+     ],
+     "content_types": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHP021",
+   "course_name": "Physics lab-II",
+   "is_lab": true,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Experimental Physics - II",
+     "score": null,
+     "nptel_ids": [
+      "115105120"
+     ],
+     "professors": [
+      "Prof. Amal Kumar Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHP511",
+   "course_name": "General Physics Laboratory",
+   "is_lab": true,
+   "confidence": "manual",
+   "nptel_matches": [
+    {
+     "title": "Experimental Physics I",
+     "score": null,
+     "nptel_ids": [
+      "115105110"
+     ],
+     "professors": [
+      "Prof. Amal Kumar Das"
+     ],
+     "content_types": [
+      "Video"
+     ]
+    }
+   ]
+  },
+  {
+   "course_code": "PHT699",
+   "course_name": "Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "PHT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "nptel_matches": []
+  },
+  {
+   "course_code": "PHT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "none",
+   "nptel_matches": []
+  }
+ ]
+}
