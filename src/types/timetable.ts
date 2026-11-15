@@ -2,14 +2,16 @@ import type { Course } from "./course";
 
 export type DayName = "Monday" | "Tuesday" | "Wednesday" | "Thursday" | "Friday";
 export type ClassType = "Lecture" | "Tutorial" | "Lab";
+export type SlotKind = "short" | "long";
 
 export type Placement = {
   day: DayName;
-  time: string; // column key like 08:30-09:25 or start of long slot
+  time: string;
   span: number;
-  label: string; // display time range
+  label: string;
   slotId: string;
   occurrence?: number;
+  kind: SlotKind;
 };
 
 export type ResolvedMeeting = {
@@ -32,7 +34,7 @@ export type GridCell = {
   key: string;
   day: DayName;
   time: string;
-  covered?: boolean; // covered by a rowspan from above
+  covered?: boolean;
   span: number;
   blocks: CellBlock[];
 };

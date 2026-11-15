@@ -9,6 +9,7 @@ import ConflictWarning from "./components/ConflictWarning";
 import TimetableControls from "./components/TimetableControls";
 import { addCourse, removeCourse } from "./utils/scheduler";
 import { generateCombinations, totalsForCourses } from "./utils/timetableGenerator";
+import { getTimetableEligibility } from "./utils/offering";
 import {
   buildDisciplineOptions,
   courseHasAnySemesterPlacement,
@@ -24,25 +25,17 @@ function getPrograms(c: Course): string[] {
   return c.eligibility.programs === "NA" ? [] : c.eligibility.programs;
 }
 
-function courseEligibleForContext(course: Course, program: string, discipline: string, semester: string): boolean {
-  if (!getPrograms(course).includes(program)) return false;
-  if (discipline && !courseMatchesCanonicalDiscipline(course, discipline)) return false;
-  if (!semester) return true;
+function courseMatchesProgram(c: Course, program: string): boolean {
+  const programs = getPrograms(c);
+  if (programs.length === 0) return true; // unknown eligibility must remain visible in catalogue
+  return programs.includes(program);
+}
 
-  const hasPlacements = courseHasAnySemesterPlacement(course);
-  if (!hasPlacements) {
-    // No curriculum placement data in source; cannot confirm semester-specific eligibility.
-    return semester === "UNASSIGNED";
-  }
-
-  if (semester === "UNASSIGNED") {
-    // Show as unassigned when matching prog/discipline placement exists but semester is NA,
-    // or when no placement matches selected prog/discipline context at all.
-    return courseHasUnassignedSemesterForContext(course, program, discipline) || !courseHasMatchingContextPlacement(course, program, discipline);
-  }
-
-  // Specific semester: require a confirmed matching curriculum placement.
-  return placementMatches(course, program, discipline, semester);
+function courseMatchesDiscipline(c: Course, discipline: string): boolean {
+  if (!discipline) return true;
+  const raw = c.eligibility.disciplines === "NA" ? [] : c.eligibility.disciplines;
+  if (raw.length === 0) return true; // unknown discipline eligibility must remain visible
+  return courseMatchesCanonicalDiscipline(c, discipline);
 }
 
 export default function App() {
@@ -76,11 +69,7 @@ export default function App() {
   }, [discipline, disciplineOptions]);
 
   const { availableCourses, unassignedCourses } = useMemo(() => {
-    const base = courses.filter((c) => {
-      if (!getPrograms(c).includes(program)) return false;
-      if (discipline && !courseMatchesCanonicalDiscipline(c, discipline)) return false;
-      return true;
-    });
+    const base = courses.filter((c) => courseMatchesProgram(c, program) && courseMatchesDiscipline(c, discipline));
     const avail: Course[] = [];
     const unassigned: Course[] = [];
     for (const c of base) {
@@ -112,10 +101,24 @@ export default function App() {
 
   useEffect(() => {
     setSelectedCourses((prev) => {
-      const next = prev.filter((c) => courseEligibleForContext(c, program, discipline, semester));
+      const next = prev.filter((c) => {
+        const e = getTimetableEligibility(c);
+        if (!e.eligible) return false;
+        // keep selected course only if still in catalogue context
+        const inContext = courseMatchesProgram(c, program) && courseMatchesDiscipline(c, discipline);
+        if (!inContext) return false;
+        // semester filter applies to timetable context
+        if (!semester) return true;
+        if (semester === "UNASSIGNED") {
+          if (!courseHasAnySemesterPlacement(c)) return true;
+          return courseHasUnassignedSemesterForContext(c, program, discipline) || !courseHasMatchingContextPlacement(c, program, discipline);
+        }
+        if (!courseHasAnySemesterPlacement(c)) return false;
+        return placementMatches(c, program, discipline, semester);
+      });
       if (next.length === prev.length) return prev;
-      const removed = prev.filter((c) => !courseEligibleForContext(c, program, discipline, semester)).map((c) => c.course_code);
-      if (removed.length) setMessage(`Removed ${removed.join(", ")} (not applicable to current filters).`);
+      const removed = prev.filter((c) => !next.includes(c)).map((c) => c.course_code);
+      if (removed.length) setMessage(`Removed ${removed.join(", ")} (not eligible for current timetable context/filters).`);
       return next;
     });
   }, [program, discipline, semester]);
@@ -222,7 +225,7 @@ export default function App() {
 
         {semester && semester !== "UNASSIGNED" && unassignedCourses.length > 0 && (
           <div className="panel">
-            <p className="muted small-note">Some matching courses have no confirmed recommended semester for the selected context (recommended_semester is "NA" or unavailable) and are listed under "Unassigned semester" in the sidebar.</p>
+            <p className="muted small-note">Some matching catalogue courses have no confirmed recommended semester for the selected context (recommended_semester is "NA" or unavailable) and are listed under "Unassigned semester" in the sidebar. Catalogue visibility is separate from timetable eligibility.</p>
           </div>
         )}
       </section>

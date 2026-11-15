@@ -1,5 +1,5 @@
 import slotConfig from "../data/timetableSlots.json";
-import type { DayName, Placement, ResolvedMeeting } from "../types/timetable";
+import type { DayName, Placement, ResolvedMeeting, SlotKind } from "../types/timetable";
 import type { Course } from "../types/course";
 import { getCourseInstructors, parseSlotField, slotFieldToClassType, type SlotField } from "./slotParser";
 
@@ -27,6 +27,7 @@ export function mapSlotToPlacement(slotId: string, occurrence?: number): { place
         label: l.label,
         slotId: sid,
         occurrence,
+        kind: "long" as SlotKind,
       },
     };
   }
@@ -42,10 +43,10 @@ export function mapSlotToPlacement(slotId: string, occurrence?: number): { place
           label: slotConfig.columns.find((c) => c.key === entry.time)?.label?.replace("–", "-") ?? entry.time,
           slotId: sid,
           occurrence,
+          kind: "short" as SlotKind,
         },
       };
     }
-    // if occurrence missing or unknown, try to be safe: unresolved (do not guess order)
     if (!occurrence) return { reason: `Missing occurrence for short slot ${sid}` };
     return { reason: `No mapping for ${sid}${occurrence} in official timetable` };
   }
@@ -63,9 +64,6 @@ export function resolveCourseMeetings(course: Course): ResolvedMeeting[] {
     for (const e of entries) {
       const mapped = mapSlotToPlacement(e.slotId, e.occurrence);
       if (mapped.placement) {
-        // A long slot occurs once per week regardless of how many occurrence
-        // numbers are listed (e.g. "O23"). Deduplicate by the actual placed
-        // day/time so the same lab slot is not processed multiple times.
         const dedupeKey = `${course.course_code}|${classType}|${mapped.placement.day}|${mapped.placement.time}|${mapped.placement.span}`;
         if (seen.has(dedupeKey)) continue;
         seen.add(dedupeKey);

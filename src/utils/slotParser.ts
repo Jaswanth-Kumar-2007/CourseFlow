@@ -1,11 +1,12 @@
 import type { Course } from "../types/course";
+import slotConfig from "../data/timetableSlots.json";
 
 export type SlotField = "lecture_slot" | "tutorial_slot" | "lab_slot";
 
 export type ParsedSlotEntry = {
   raw: string;
   slotId: string;
-  occurrence?: number; // 1..3 for short, 1 for long
+  occurrence?: number;
   venue: string;
 };
 
@@ -20,16 +21,27 @@ function normalizeText(v: string | undefined | null) {
 }
 
 function splitVenueText(raw: string): string[] {
-  // Try to extract venue tokens after "/" segments; fallback to whole string
   const venues: string[] = [];
-  const segRe = /([A-Z](?:\d+)?(?:\s*,\s*[A-Z](?:\d+)?)*)\s*\/\s*([^\n]+?)(?=(?:\s+[A-Z](?:\d+)?(?:\s*,\s*[A-Z](?:\d+)?)*)\/|$)/g;
+  const segRe = /([A-Z](?:\d+)?(?:\s*[,&]\s*[A-Z](?:\d+)?)*?)\s*\/\s*([^\n]+?)(?=(?:\s+[A-Z](?:\d+)?(?:\s*[,&]\s*[A-Z](?:\d+)?)*?)\/|$)/g;
   let m: RegExpExecArray | null;
   while ((m = segRe.exec(raw)) !== null) {
     const v = normalizeText(m[2]).replace(/,$/, "");
     if (v) venues.push(v);
   }
-  return venues.length ? venues : (normalizeText(raw) ? [normalizeText(raw)] : []);
+  if (venues.length) return venues;
+  const simpleRe = /([A-Z](?:\d+)?(?:\s*[,&]\s*[A-Z](?:\d+)?)*?)\s*\/\s*([^\n]+)$/;
+  const sm = simpleRe.exec(raw);
+  if (sm) {
+    const v = normalizeText(sm[2]).replace(/,$/, "");
+    if (v) return [v];
+  }
+  return normalizeText(raw) ? [normalizeText(raw)] : [];
 }
+
+const KNOWN_SLOT_IDS = new Set([
+  ...Object.keys(slotConfig.shortSlots),
+  ...Object.keys(slotConfig.longSlots),
+]);
 
 export function getCourseSlotField(course: Course, field: SlotField) {
   const offerings = course.offerings;
@@ -61,6 +73,9 @@ export function parseSlotField(course: Course, field: SlotField): ParsedSlotEntr
   if (slotsArr && slotsArr.length) {
     for (const s of slotsArr) {
       const sid = s.id;
+      if (!KNOWN_SLOT_IDS.has(sid)) {
+        console.warn(`[slotParser] Unknown slot ID "${sid}" in course ${course.course_code} field ${field} (raw: ${raw})`);
+      }
       const occs = s.occurrences;
       if (Array.isArray(occs) && occs.length) {
         for (const o of occs) out.push({ raw, slotId: sid, occurrence: o, venue });
@@ -70,12 +85,14 @@ export function parseSlotField(course: Course, field: SlotField): ParsedSlotEntr
     }
     return out;
   }
-  // fallback parse from raw
   const tokenRe = /\b([A-Z])(\d{1,3})?\b/g;
   let m: RegExpExecArray | null;
   const seen = new Set<string>();
   while ((m = tokenRe.exec(raw)) !== null) {
     const sid = m[1];
+    if (!KNOWN_SLOT_IDS.has(sid)) {
+      console.warn(`[slotParser] Unknown slot ID "${sid}" in course ${course.course_code} field ${field} (raw: ${raw})`);
+    }
     const occStr = m[2];
     if (occStr) {
       for (const ch of occStr) {
@@ -92,4 +109,34 @@ export function parseSlotField(course: Course, field: SlotField): ParsedSlotEntr
     }
   }
   return out;
+}
+
+export function validateSlotIds(course: Course): string[] {
+  const issues: string[] = [];
+  const offerings = course.offerings;
+  if (offerings === "NA" || !Array.isArray(offerings)) return issues;
+  for (const offering of offerings) {
+    if (!offering) continue;
+    for (const field of ["lecture_slot", "tutorial_slot", "lab_slot"] as SlotField[]) {
+      const slot = offering[field];
+      if (!slot || slot === "NA") continue;
+      const slotsArr = Array.isArray(slot.slots) ? slot.slots : null;
+      if (slotsArr) {
+        for (const s of slotsArr) {
+          if (!KNOWN_SLOT_IDS.has(s.id)) {
+            issues.push(`Unknown slot ID "${s.id}" in ${field} (raw: ${slot.raw})`);
+          }
+        }
+      } else if (slot.raw && slot.raw !== "NA" && slot.raw !== "TBA") {
+        const tokenRe = /\b([A-Z])(\d{1,3})?\b/g;
+        let m: RegExpExecArray | null;
+        while ((m = tokenRe.exec(slot.raw)) !== null) {
+          if (!KNOWN_SLOT_IDS.has(m[1])) {
+            issues.push(`Unknown slot ID "${m[1]}" in ${field} (raw: ${slot.raw})`);
+          }
+        }
+      }
+    }
+  }
+  return issues;
 }

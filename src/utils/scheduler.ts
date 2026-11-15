@@ -1,4 +1,5 @@
 import type { Course } from "../types/course";
+import { getTimetableEligibility } from "./offering";
 
 export function addCourse(
   selectedCourses: Course[],
@@ -15,6 +16,14 @@ export function addCourse(
     return {
       courses: selectedCourses,
       message: `${newCourse.course_code} is already selected.`,
+    };
+  }
+
+  const eligibility = getTimetableEligibility(newCourse);
+  if (!eligibility.eligible) {
+    return {
+      courses: selectedCourses,
+      message: `${newCourse.course_code} cannot be scheduled: ${eligibility.reason ?? "Not eligible for timetable generation."}`,
     };
   }
 

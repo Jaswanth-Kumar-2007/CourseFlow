@@ -1,4 +1,5 @@
 import type { Course } from "../types/course";
+import { getOfferingStatusInfo, getTimetableEligibility } from "../utils/offering";
 
 interface Props {
   course: Course;
@@ -9,6 +10,8 @@ export default function CourseInfo({
   course,
   onClose
 }: Props) {
+  const status = getOfferingStatusInfo(course);
+  const elig = getTimetableEligibility(course);
   return (
     <div className="course-info">
       <button onClick={onClose}>Close ✕</button>
@@ -29,6 +32,13 @@ export default function CourseInfo({
 
       <p>
         <strong>L-T-P:</strong> {course.ltp.raw}
+      </p>
+
+      <p>
+        <strong>Offering status:</strong> {status.label}
+      </p>
+      <p>
+        <strong>Timetable eligibility:</strong> {elig.eligible ? "Can be scheduled (if confirmed for selected term)" : `Cannot be scheduled — ${elig.reason}`}
       </p>
 
       <p>

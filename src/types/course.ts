@@ -36,9 +36,12 @@ export interface CurriculumPlacement {
   mandatory: Maybe<boolean>;
 }
 
+export type SlotKind = "short" | "long";
+
 export interface SlotToken {
   id: string;
   occurrences: Maybe<number[]>;
+  kind?: SlotKind;
 }
 
 export interface SlotInfo {
@@ -112,4 +115,12 @@ export interface Course {
   overlaps: Maybe<OverlapItem[]>;
   syllabus: Syllabus;
   provenance: Provenance;
+}
+
+export interface TimetableSlotConfig {
+  days: string[];
+  columns: { key: string; label: string; kind: string }[];
+  shortSlots: Record<string, Record<string, { day: string; time: string }>>;
+  longSlots: Record<string, { day: string; start: string; span: number; label: string }>;
+  notes?: string;
 }
