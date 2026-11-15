@@ -58,6 +58,11 @@ for i, c in enumerate(cf):
             seen.add(k); ms.append(group(k, round(sc, 3)))
             if len(ms) == 3: break
         rec['nptel_matches'] = ms
+        cand, seen2 = [], set()
+        for j in np.argsort(-S[i])[:25]:
+            k = norm(nptel[j]['title'])
+            if k not in seen2 and S[i, j] >= 0.2: seen2.add(k); cand += [n['id'] for n in by_title[k]]
+        rec['candidate_nptel_ids'] = cand[:20]  # wider pool used by mapModules.py
         rec['confidence'] = 'none' if not ms else 'strong' if ms[0]['score'] >= 0.5 else 'partial'
         stats[rec['confidence']] += 1
     out.append(rec)

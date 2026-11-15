@@ -313,3 +313,8 @@ When a new semester course list is available:
 
 ## NPTEL Course Mapping
 `src/data/nptel_mapping.json` maps each course in `courses.json` to the most similar NPTEL courses (ids from the NPTELPrep-API `courses.json`), for building reference material. Each entry has a `confidence` (`strong`, `partial`, `manual`, `none`, `not_applicable`); `partial` matches should be reviewed. Regenerate with `python scripts/mapNptel.py <path to NPTELPrep-API/public/courses.json>` (needs scikit-learn).
+
+### Modules and module-level NPTEL mapping
+- `syllabus.modules` in `courses.json` is filled by `python scripts/splitSyllabusModules.py src/data/courses.json data/src/data/courses.json`, which splits the Course of Study text (`syllabus.raw`) into `{index, title, topics}` modules.
+- `src/data/nptel_outlines.json` holds the week-wise plans of NPTEL courses, extracted from NPTEL's syllabus PDFs by `scripts/extractNptelOutlines.py` (needs `pdftotext`; not every NPTEL course publishes a week-wise plan).
+- `src/data/nptel_module_mapping.json` maps each module to the best NPTEL weeks, possibly from several NPTEL courses, via `python scripts/mapModules.py <path to NPTELPrep-API/public/courses.json>`. It also lists `module_coverage` and the `best_nptel_courses` per course. Matches are similarity-based, so spot-check them.
