@@ -22,7 +22,7 @@ for kw, qq in ((dict(analyzer='word', ngram_range=(1, 2), stop_words='english', 
     S = S + cosine_similarity(v.transform(qq), v.transform(t))
 S /= 2
 
-SKIP = re.compile(r'bthesis|candidacy|^(btech |minor |msc )?project|independent project|^national|^NCN|practices for comprehensive', re.I)
+SKIP = re.compile(r'\bthesis|candidacy|^(btech |minor |msc )?project|independent project|^national|^NCN|practices for comprehensive', re.I)
 # manual corrections where text similarity picks the wrong course: code -> exact NPTEL titles
 OVERRIDE = {
  'DSL201': ['Linear Algebra', 'Probability and Statistics'], 'DSL502': ['Linear Algebra', 'Probability and Statistics'],

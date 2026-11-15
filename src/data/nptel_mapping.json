@@ -10,8 +10,8 @@
  "stats": {
   "strong": 137,
   "partial": 100,
-  "none": 91,
-  "skipped": 22
+  "none": 52,
+  "skipped": 61
  },
  "courses": [
   {
@@ -162,7 +162,7 @@
    "course_code": "BMT799",
    "course_name": "MTech Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -204,7 +204,7 @@
    "course_code": "CS499",
    "course_name": "Thesis (BTech)",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -449,7 +449,7 @@
    "course_code": "DS499",
    "course_name": "Thesis (BTech)",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -612,14 +612,14 @@
    "course_code": "CST799",
    "course_name": "Thesis (MTech)",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
    "course_code": "DST799",
    "course_name": "Thesis (MTech)",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -1266,7 +1266,7 @@
    "course_code": "ECT799",
    "course_name": "Thesis (MTech)",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -1891,7 +1891,7 @@
    "course_code": "EE499",
    "course_name": "Thesis (BTech)",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -2190,7 +2190,7 @@
    "course_code": "EET799",
    "course_name": "Thesis (MTech)",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -2670,7 +2670,7 @@
    "course_code": "MA799",
    "course_name": "Thesis (PhD) Old",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -3005,14 +3005,14 @@
    "course_code": "MAT899",
    "course_name": "Thesis (PhD) New",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
    "course_code": "ME499",
    "course_name": "Thesis (BTech)",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -3242,7 +3242,7 @@
    "course_code": "MET799",
    "course_name": "Thesis (MTech)",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -3829,7 +3829,7 @@
    "course_code": "MMT799",
    "course_name": "Thesis (MTech) New",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -3959,7 +3959,7 @@
    "course_code": "MTT799",
    "course_name": "MTech Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -4273,7 +4273,7 @@
    "course_code": "BMT899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -4301,7 +4301,7 @@
    "course_code": "CS799",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -4532,7 +4532,7 @@
    "course_code": "CST899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -4621,7 +4621,7 @@
    "course_code": "CY799",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -4959,7 +4959,7 @@
    "course_code": "CYT699",
    "course_name": "MSc Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -4973,14 +4973,14 @@
    "course_code": "CYT899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
    "course_code": "DS799",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -5225,7 +5225,7 @@
    "course_code": "DST899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -5720,7 +5720,7 @@
    "course_code": "ECT499",
    "course_name": "Btech Thesis (Honours)",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -5734,7 +5734,7 @@
    "course_code": "ECT899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -5818,7 +5818,7 @@
    "course_code": "EE799",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -6364,7 +6364,7 @@
    "course_code": "EET899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -6412,7 +6412,7 @@
    "course_code": "EV799",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -6492,14 +6492,14 @@
    "course_code": "EVT799",
    "course_name": "MTech Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
    "course_code": "EVT899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -6540,7 +6540,7 @@
    "course_code": "LA799",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -6942,7 +6942,7 @@
    "course_code": "LAT899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -7340,7 +7340,7 @@
    "course_code": "ME799",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -7900,7 +7900,7 @@
    "course_code": "MET899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -8342,14 +8342,14 @@
    "course_code": "MMT899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
    "course_code": "MT799",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -8545,14 +8545,14 @@
    "course_code": "MTT899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
    "course_code": "PH799",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -8818,7 +8818,7 @@
    "course_code": "PHT699",
    "course_name": "Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   },
   {
@@ -8832,7 +8832,7 @@
    "course_code": "PHT899",
    "course_name": "PhD Thesis",
    "is_lab": false,
-   "confidence": "none",
+   "confidence": "not_applicable",
    "nptel_matches": []
   }
  ]
