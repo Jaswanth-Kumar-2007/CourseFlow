@@ -310,3 +310,43 @@ When a new semester course list is available:
 7. Maintain consistent schema and missing-value conventions across all records; update `src/types/course.ts` and `CourseFlow/src/types/course.ts` if schema changes.
 8. Validate (`JSON.parse`, schema/keys, unique IDs/codes, preserved cross-lists, placement values, no duplicate term offerings) and update `COURSE_DATA_UPDATE_REPORT.md` and provenance sources.
 
+
+## NPTEL Course Mapping
+
+This branch adds a mapping from IIT Bhilai courses to similar NPTEL courses, and from each syllabus module to the matching NPTEL weeks. It is meant for building reference material (what NPTEL content to study for each course and module).
+
+### Data files
+| File | What it contains |
+|---|---|
+| `src/data/courses.json` | Existing course data. `syllabus.modules` is now filled in (`{index, title, topics}` per module). |
+| `src/data/nptel_mapping.json` | Course-level mapping: up to 3 NPTEL courses per course (NPTEL ids, professors, video/web, similarity score), a `confidence` label, an `is_lab` flag and `candidate_nptel_ids` (the wider pool used for module mapping). |
+| `src/data/nptel_outlines.json` | Week-wise plans of the candidate NPTEL courses, extracted from NPTEL's syllabus PDFs (`{nptel_id: {plan: [{week, topics}], about}}`). Courses without a published week-wise plan have an empty `plan`. |
+| `src/data/nptel_module_mapping.json` | Module-level mapping: for each course module, the best matching NPTEL weeks (possibly from several NPTEL courses), plus `module_coverage` (fraction of modules with a match) and `best_nptel_courses`. |
+
+`confidence` values in `nptel_mapping.json`: `strong` (title/syllabus very similar), `partial` (related, review before use), `manual` (hand-picked closest courses), `none` (nothing similar on NPTEL), `not_applicable` (thesis, project, PhD candidacy, NSS etc.).
+
+### Scripts
+Run all of them from the repository root. The NPTEL course list comes from the NPTELPrep-API repo (`NPTELPrep-API/public/courses.json`).
+
+| Script | Purpose | Usage |
+|---|---|---|
+| `scripts/mapNptel.py` | Course-level mapping. Compares each course name and syllabus with NPTEL course titles (TF-IDF cosine similarity on words and character n-grams), skips theses and projects, applies a small `OVERRIDE` table of manual corrections, and writes `nptel_mapping.json`. | `python scripts/mapNptel.py <NPTELPrep-API/public/courses.json>` |
+| `scripts/splitSyllabusModules.py` | Splits `syllabus.raw` (Course of Study text) at `;` into modules and writes them to `syllabus.modules`. The title is the text before the first `:` when it is a short heading. Modifies the given files in place. | `python scripts/splitSyllabusModules.py src/data/courses.json data/src/data/courses.json` |
+| `scripts/extractNptelOutlines.py` | Downloads the NPTEL syllabus PDF of every matched and candidate NPTEL id from `archive.nptel.ac.in/content/syllabus_pdf/<id>.pdf`, extracts the week-wise course plan and writes `nptel_outlines.json`. The cache directory holds the downloaded PDFs. | `python scripts/extractNptelOutlines.py <cache_dir>` |
+| `scripts/mapModules.py` | For every syllabus module, finds the most similar NPTEL weeks among that course's candidate NPTEL courses (similarity of at least 0.22, at most 4 matches per module and 2 weeks per NPTEL course) and writes `nptel_module_mapping.json`. | `python scripts/mapModules.py <NPTELPrep-API/public/courses.json>` |
+
+### Regenerating everything
+Requirements: Python 3, `scikit-learn`, `numpy`, and `pdftotext` (poppler) on the PATH.
+
+```bash
+python scripts/mapNptel.py ../NPTELPrep-API/public/courses.json
+python scripts/splitSyllabusModules.py src/data/courses.json data/src/data/courses.json
+python scripts/extractNptelOutlines.py /tmp/nptel_pdfs
+python scripts/mapModules.py ../NPTELPrep-API/public/courses.json
+```
+
+### Limitations
+- NPTEL titles carry no description, so course-level matches rest mostly on titles and the Bhilai syllabus text. Matches are similarity-based and should be spot-checked, especially `partial` ones.
+- Only about 60% of the NPTEL courses publish a week-wise plan, so module mapping is impossible for courses whose candidates have none.
+- A module can map to weeks from different NPTEL courses; check the professor and level before using them together.
+- Lab courses are mapped to the related theory course, since NPTEL has few lab courses.
