@@ -7,7 +7,6 @@
 - `Scheduler/src/raw/List of courses V.1.pdf` (6 pages, Winter semester offering list): course offerings/slots/instructors/eligibility/semester-category rows.
 
 All four PDFs were inspected/extracted (pdfplumber/PyMuPDF; table/text extraction with page-level review). Every relevant page was processed.
-
 ## Summary counts
 - Total existing courses (before update): **143**
 - Total courses in Winter PDF (`List of courses V.1.pdf`, data rows): **228**

@@ -1,0 +1,5546 @@
+{
+ "generated_by": "scripts/mapSwayam.py",
+ "semester": "July 2026",
+ "catalog": "src/data/swayam_catalog.json",
+ "scope": "SWAYAM courses from non-NPTEL coordinators (CEC, IIMB, NITTTR, INI, UGC, IGNOU); NPTEL courses: see nptel_mapping.json",
+ "confidence_legend": {
+  "strong": "title/syllabus very similar",
+  "partial": "related, verify before use",
+  "manual": "hand-picked closest SWAYAM courses",
+  "none": "no similar SWAYAM course found",
+  "not_applicable": "thesis/project/candidacy etc."
+ },
+ "stats": {
+  "strong": 23,
+  "partial": 55,
+  "manual": 8,
+  "none": 348,
+  "skipped": 63
+ },
+ "courses": [
+  {
+   "course_code": "NCN100",
+   "course_name": "Practices for Comprehensive Wellbeing",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "NCN101",
+   "course_name": "NATIONAL SERVICE SCHEME",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "NCN102",
+   "course_name": "National Sports Organization",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML511",
+   "course_name": "Physiology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML512",
+   "course_name": "Molecular Biology",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Molecular Biology and Cell signalling",
+     "score": 0.477,
+     "swayam_id": "ini26_hc09",
+     "national_coordinator": "INI",
+     "host_institute": "Aligarh Muslim University, Aligarh",
+     "instructors": "Dr. Mehdi Hayat Shahi",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_hc09/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "BML513",
+   "course_name": "Biochemistry",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Biochemistry and Cell Biology",
+     "score": 0.425,
+     "swayam_id": "cec26_cy12",
+     "national_coordinator": "CEC",
+     "host_institute": "Devi Ahilya Vishwavidyalaya, Indore",
+     "instructors": "Dr. Anjana Jajoo",
+     "credits": 3,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_cy12/preview"
+    },
+    {
+     "title": "Analytical Techniques In Biochemistry",
+     "score": 0.365,
+     "swayam_id": "cec26_cy11",
+     "national_coordinator": "CEC",
+     "host_institute": "All India Institute of Medical Sciences, New Delhi",
+     "instructors": "Dr. Ashok Sharma",
+     "credits": 4,
+     "weeks": 15,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_cy11/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "BMP581",
+   "course_name": "Bioengineering Lab 1",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BMT799",
+   "course_name": "MTech Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL403",
+   "course_name": "Probability and Statistics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CS499",
+   "course_name": "Thesis (BTech)",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL301",
+   "course_name": "Operating Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL302",
+   "course_name": "Compiler Design",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSP352",
+   "course_name": "AI-AUGMENTED SOFTWARE DEVELOPMENT",
+   "is_lab": true,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Agile Software Development",
+     "score": 0.416,
+     "swayam_id": "imb26_mg193",
+     "national_coordinator": "IIMB",
+     "host_institute": "IIM Bangalore",
+     "instructors": "Prof. Saideep Ratnam",
+     "credits": 2,
+     "weeks": 6,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg193/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CSL502",
+   "course_name": "Foundation of Computer Science",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL503",
+   "course_name": "Computer Systems Engineering",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "CIT-001: Fundamentals of Computer Systems",
+     "score": 0.38,
+     "swayam_id": "nou26_cs19",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Mangala Prasad Mishra",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_cs19/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CSL605",
+   "course_name": "Computer Networks and Cyber Security",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSP203",
+   "course_name": "Software Tool & Technologies Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSQ401",
+   "course_name": "BTech Project - I",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL501",
+   "course_name": "Machine Learning",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Machine Learning with Python for Managers",
+     "score": 0.405,
+     "swayam_id": "imb26_mg253",
+     "national_coordinator": "IIMB",
+     "host_institute": "Manipal University Jaipur",
+     "instructors": "Prof. David Campbell",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg253/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "DS499",
+   "course_name": "Thesis (BTech)",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL201",
+   "course_name": "Mathematical Foundations for Data Science",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL502",
+   "course_name": "Basic Mathematics for Data Science and Artificial Intelligence",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "BCS-012 : Basic Mathematics",
+     "score": 0.385,
+     "swayam_id": "nou26_ma08",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Sudhansh Sharma",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_ma08/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "DSP505",
+   "course_name": "Programming Lab for Data Science and Artificial Intelligence",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSP301",
+   "course_name": "AI and ML Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL606",
+   "course_name": "Advance Data Structure and Algorithms",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSQ402",
+   "course_name": "BTech Project - II",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CST799",
+   "course_name": "Thesis (MTech)",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DST799",
+   "course_name": "Thesis (MTech)",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL304",
+   "course_name": "Artificial Intelligence",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Artificial Intelligence and Engineering Economics for Managers",
+     "score": 0.439,
+     "swayam_id": "imb26_mg297",
+     "national_coordinator": "IIMB",
+     "host_institute": "CMR Institute of Technology",
+     "instructors": "Prof. V ILANGO",
+     "credits": 3,
+     "weeks": 10,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg297/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CSL201",
+   "course_name": "Discrete Mathematics",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Discrete Mathematics",
+     "score": 0.641,
+     "swayam_id": "cec26_ma14",
+     "national_coordinator": "CEC",
+     "host_institute": "UNIVERSITY OF CALICUT, MALAPPURAM",
+     "instructors": "Dr. Minirani S",
+     "credits": 2,
+     "weeks": 10,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_ma14/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CSL202",
+   "course_name": "Data Structures",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL303",
+   "course_name": "Database Management Systems",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Database Management System",
+     "score": 0.602,
+     "swayam_id": "ini26_cs06",
+     "national_coordinator": "INI",
+     "host_institute": "Aligarh Muslim University, Aligarh",
+     "instructors": "Prof. M. U. Bokhari",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_cs06/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CSL100",
+   "course_name": "Introduction to programming",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Introduction to C Programming",
+     "score": 0.647,
+     "swayam_id": "imb26_mg261",
+     "national_coordinator": "IIMB",
+     "host_institute": "Manipal University Jaipur",
+     "instructors": "Prof. Priyanka Mathur",
+     "credits": 4,
+     "weeks": 10,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg261/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CYL010",
+   "course_name": "Chemistry-1",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Basic Organic Chemistry",
+     "score": 0.432,
+     "swayam_id": "cec26_cy10",
+     "national_coordinator": "CEC",
+     "host_institute": "Jawaharlal Nehru University",
+     "instructors": "Prof. B. S. Balaji",
+     "credits": 4,
+     "weeks": 15,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_cy10/preview"
+    },
+    {
+     "title": "Chemistry of d – Block Elements, Quantum Chemistry and Spectroscopy",
+     "score": 0.4,
+     "swayam_id": "cec26_cy09",
+     "national_coordinator": "CEC",
+     "host_institute": "Dr. Harisingh Gaur Vishwavidyalaya, Sagar",
+     "instructors": "Dr. Niraj Upadhyay",
+     "credits": 4,
+     "weeks": 16,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_cy09/preview"
+    }
+   ],
+   "note": "generic course name and no syllabus: matched on name only, verify"
+  },
+  {
+   "course_code": "CYP011",
+   "course_name": "Chemistry Lab-I",
+   "is_lab": true,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Basic Organic Chemistry",
+     "score": 0.375,
+     "swayam_id": "cec26_cy10",
+     "national_coordinator": "CEC",
+     "host_institute": "Jawaharlal Nehru University",
+     "instructors": "Prof. B. S. Balaji",
+     "credits": 4,
+     "weeks": 15,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_cy10/preview"
+    }
+   ],
+   "note": "generic course name and no syllabus: matched on name only, verify"
+  },
+  {
+   "course_code": "CYL100",
+   "course_name": "Applied Chemistry",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL101",
+   "course_name": "Environmental Science",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Environmental Science and Engineering",
+     "score": 0.504,
+     "swayam_id": "ntr26_ed176",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. M. Anil Kumar and Dr. M. Seenuvasan",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed176/preview"
+    },
+    {
+     "title": "Environmental Geology",
+     "score": 0.354,
+     "swayam_id": "cec26_ce04",
+     "national_coordinator": "CEC",
+     "host_institute": "Dr. Harisingh Gaur Vishwavidyalaya, Sagar",
+     "instructors": "Dr. G. K. Singh",
+     "credits": 2,
+     "weeks": 8,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_ce04/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CYP102",
+   "course_name": "Chemistry Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "IC103",
+   "course_name": "Material chemistry I",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL202",
+   "course_name": "Signals and Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL201",
+   "course_name": "Digital Design",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECP304",
+   "course_name": "Analog Electronics Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECP301",
+   "course_name": "Communication Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECT799",
+   "course_name": "Thesis (MTech)",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL302",
+   "course_name": "Electromagnetic Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL303",
+   "course_name": "Control System Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL204",
+   "course_name": "Network Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL301",
+   "course_name": "Digital Communication",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECP305",
+   "course_name": "Digital Electronics Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Digital Electronics: Theory and Practice (In Punjabi)",
+     "score": 0.383,
+     "swayam_id": "ntr26_ed137",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. Balwinder Singh Dhaliwal",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "Punjabi",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed137/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "ECL304",
+   "course_name": "Analog Electronics Circuits",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL203",
+   "course_name": "Introduction to Electronics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL573",
+   "course_name": "Advanced Communication Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL570",
+   "course_name": "Matrix Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL572",
+   "course_name": "Advanced Topics in Signal Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL571",
+   "course_name": "Random Variables and Stochastic Processes",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECP541",
+   "course_name": "VLSI Design Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL530",
+   "course_name": "Semiconductor Device Modeling",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL551",
+   "course_name": "CMOS Analog IC Design",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL503",
+   "course_name": "Digital Integrated Circuit Design",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECP540",
+   "course_name": "Microfabrication Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL504",
+   "course_name": "Semiconductor Devices",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EE499",
+   "course_name": "Thesis (BTech)",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL202",
+   "course_name": "Analog Circuits",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL203",
+   "course_name": "Digital Circuits",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Digital Logic and Circuits Simulations",
+     "score": 0.395,
+     "swayam_id": "ini26_cs05",
+     "national_coordinator": "INI",
+     "host_institute": "Banaras Hindu University, Banaras",
+     "instructors": "Dr. Awadhesh Kumar",
+     "credits": 2,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-08-24",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_cs05/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "EEL204",
+   "course_name": "Engineering Electromagnetics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL301",
+   "course_name": "Electrical Machines-II",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL303",
+   "course_name": "Power Electronics",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Application in Power Electronics Engineering",
+     "score": 0.442,
+     "swayam_id": "ntr26_ed160",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. G.A. Rathy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed160/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "EEL505",
+   "course_name": "MACHINE LEARNING FUNDAMENTALS FOR SENSING APPLICATIONS",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEP304",
+   "course_name": "Sensor Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEP305",
+   "course_name": "Power System Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEQ401",
+   "course_name": "Minor Project",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EET799",
+   "course_name": "Thesis (MTech)",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEP501",
+   "course_name": "Control Systems Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEP502",
+   "course_name": "Sensors and Instrumentation Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL601",
+   "course_name": "Advanced Control Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EVL501",
+   "course_name": "Introduction to EV and HEV",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EVL503",
+   "course_name": "Motor Drives",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL521",
+   "course_name": "Renewable and Distributed Energy Systems",
+   "is_lab": false,
+   "confidence": "manual",
+   "swayam_matches": [
+    {
+     "title": "OEY-002: Renewable Energy Technology and Their Uses",
+     "score": null,
+     "swayam_id": "nou26_ge80",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Prof. Sanjay Agarwal",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_ge80/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "EEL621",
+   "course_name": "Advanced Power Electronics",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Application in Power Electronics Engineering",
+     "score": 0.357,
+     "swayam_id": "ntr26_ed160",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. G.A. Rathy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed160/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "EEL201",
+   "course_name": "Circuit and System",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL302",
+   "course_name": "Digital Control",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL225",
+   "course_name": "Self and Society in Modern India",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL010",
+   "course_name": "English-I",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "MEG-10: English Studies in India",
+     "score": 0.442,
+     "swayam_id": "nou26_lg67",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Pema Eden Samdup",
+     "credits": 8,
+     "weeks": 16,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_lg67/preview"
+    },
+    {
+     "title": "MEG-07: Indian English Literature",
+     "score": 0.435,
+     "swayam_id": "nou26_lg64",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Anamika Shukla",
+     "credits": 8,
+     "weeks": 16,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_lg64/preview"
+    },
+    {
+     "title": "BEGLA-136: English at the Workplace",
+     "score": 0.421,
+     "swayam_id": "nou26_lg71",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Vibhuti Gaur",
+     "credits": 6,
+     "weeks": 15,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_lg71/preview"
+    }
+   ],
+   "note": "generic course name and no syllabus: matched on name only, verify"
+  },
+  {
+   "course_code": "LAL100",
+   "course_name": "Introduction to Communication Skills",
+   "is_lab": false,
+   "confidence": "manual",
+   "swayam_matches": [
+    {
+     "title": "Communication Skills",
+     "score": null,
+     "swayam_id": "ini26_ed23",
+     "national_coordinator": "INI",
+     "host_institute": "Banaras Hindu University, Banaras",
+     "instructors": "Dr. Sarvesh Kumar Sr. Professor AK Singh",
+     "credits": 1,
+     "weeks": 4,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-08-24",
+     "end_date": "2026-09-14",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_ed23/preview"
+    },
+    {
+     "title": "BEGAE-182 English Communication Skills",
+     "score": null,
+     "swayam_id": "nou26_ge110",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi National Open University, New Delhi",
+     "instructors": "Dr Anamika Shukla",
+     "credits": 1,
+     "weeks": "NA",
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_ge110/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL201",
+   "course_name": "Microeconomics",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Introductory Microeconomics",
+     "score": 0.455,
+     "swayam_id": "cec26_hs135",
+     "national_coordinator": "CEC",
+     "host_institute": "University of Mysore, Mysore",
+     "instructors": "Dr. Reshma Chengappa",
+     "credits": 5,
+     "weeks": 14,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_hs135/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL221",
+   "course_name": "Indian Writing in English",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Glimpses of Indian Writing in English",
+     "score": 0.502,
+     "swayam_id": "cec26_lg14",
+     "national_coordinator": "CEC",
+     "host_institute": "UNIVERSITY OF CALICUT, MALAPPURAM",
+     "instructors": "Dr.Bindu Ann Philip",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_lg14/preview"
+    },
+    {
+     "title": "MEG-07: Indian English Literature",
+     "score": 0.38,
+     "swayam_id": "nou26_lg64",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Anamika Shukla",
+     "credits": 8,
+     "weeks": 16,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_lg64/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL252",
+   "course_name": "Introduction to Stress and Coping",
+   "is_lab": false,
+   "confidence": "manual",
+   "swayam_matches": [
+    {
+     "title": "Stress Management",
+     "score": null,
+     "swayam_id": "ini26_hs56",
+     "national_coordinator": "INI",
+     "host_institute": "Banaras Hindu University, Banaras",
+     "instructors": "Dr. Shubhra Sinha",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_hs56/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL301",
+   "course_name": "Econometrics I",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Introduction to Financial Econometrics",
+     "score": 0.39,
+     "swayam_id": "imb26_mg278",
+     "national_coordinator": "IIMB",
+     "host_institute": "Cochin University of Science and Technology",
+     "instructors": "Prof. Santhosh Kumar P K",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg278/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL320",
+   "course_name": "INTRODUCTION TO PSYCHOLOGY - I",
+   "is_lab": false,
+   "confidence": "manual",
+   "swayam_matches": [
+    {
+     "title": "General Psychology",
+     "score": null,
+     "swayam_id": "cec26_hs121",
+     "national_coordinator": "CEC",
+     "host_institute": "Savitribai Phule Pune University",
+     "instructors": "Dr. Shradha Sakatkar",
+     "credits": 5,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_hs121/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAN102",
+   "course_name": "Speaking and Writing Skills",
+   "is_lab": false,
+   "confidence": "manual",
+   "swayam_matches": [
+    {
+     "title": "Ability Enhancement Course - Writing Skills",
+     "score": null,
+     "swayam_id": "ini26_hs46",
+     "national_coordinator": "INI",
+     "host_institute": "Banaras Hindu University, Banaras",
+     "instructors": "Vipin K Kadavath Neeraj Sharma",
+     "credits": 2,
+     "weeks": 8,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-08-24",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_hs46/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MA799",
+   "course_name": "Thesis (PhD) Old",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL010",
+   "course_name": "Mathematics-I",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "BCS-012 : Basic Mathematics",
+     "score": 0.636,
+     "swayam_id": "nou26_ma08",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Sudhansh Sharma",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_ma08/preview"
+    }
+   ],
+   "note": "generic course name and no syllabus: matched on name only, verify"
+  },
+  {
+   "course_code": "MAL100",
+   "course_name": "Mathematics-I",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "BCS-012 : Basic Mathematics",
+     "score": 0.47,
+     "swayam_id": "nou26_ma08",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Sudhansh Sharma",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_ma08/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MAL401",
+   "course_name": "Linear Algebra",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL402",
+   "course_name": "Real Analysis",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL404",
+   "course_name": "Modern Algebra",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL511",
+   "course_name": "Additive Nunber Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL512",
+   "course_name": "Partial Differential Equations",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Partial Differential Equations",
+     "score": 0.688,
+     "swayam_id": "cec26_ma21",
+     "national_coordinator": "CEC",
+     "host_institute": "UNIVERSITY OF CALCUTTA",
+     "instructors": "Dr. Alaka Das",
+     "credits": 4,
+     "weeks": 15,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_ma21/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MAL521",
+   "course_name": "Measure Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL600",
+   "course_name": "Introduction to Spectral Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL601",
+   "course_name": "Operator Theory I",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL603",
+   "course_name": "Martingale Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAT899",
+   "course_name": "Thesis (PhD) New",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ME499",
+   "course_name": "Thesis (BTech)",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL211",
+   "course_name": "Thermodynamics",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Thermodynamics & its Application",
+     "score": 0.465,
+     "swayam_id": "nou26_me07",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Shweta Tripathi",
+     "credits": 2,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_me07/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MEL313",
+   "course_name": "Heat and Mass Transfer",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL351",
+   "course_name": "Machining and Machine Tools",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEP371",
+   "course_name": "Thermal and Fluid Engineering Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEP381",
+   "course_name": "Manufacturing and Metrology Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MET799",
+   "course_name": "Thesis (MTech)",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL631",
+   "course_name": "Continuum Mechanics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL501",
+   "course_name": "Advanced Engineering Mathematics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL611",
+   "course_name": "Advanced Fluid Mechanics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL612",
+   "course_name": "Conduction and Radiation Heat Transfer",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL231",
+   "course_name": "Engineering Mechanics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL333",
+   "course_name": "Design of Machine Elements",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL251",
+   "course_name": "Casting, Forming and Welding",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML201",
+   "course_name": "Thermodynamics of Materials",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Thermodynamics & its Application",
+     "score": 0.401,
+     "swayam_id": "nou26_me07",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Shweta Tripathi",
+     "credits": 2,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_me07/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MML202",
+   "course_name": "Structure of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML204",
+   "course_name": "Properties and Phase transformation of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML205",
+   "course_name": "Principle of Extractive Metallurgy",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML301",
+   "course_name": "Materials Characterization-Spectroscopy and other analytical tool",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML302",
+   "course_name": "Iron and Steel Making",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML303",
+   "course_name": "Polymeric Materials and Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMP301",
+   "course_name": "Computational Materials Science and Engineering Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Material Science",
+     "score": 0.351,
+     "swayam_id": "nou26_mm03",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Shashank Shrivastava",
+     "credits": 3,
+     "weeks": 16,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_mm03/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MMP302",
+   "course_name": "Industrial Exposure to Metals Processing",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMP303",
+   "course_name": "Metallurgical/Metallography Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML501",
+   "course_name": "Characterization and Testing of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML502",
+   "course_name": "Thermodynamics and Phase Equilibria",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML504",
+   "course_name": "Materials Synthesis and Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMP510",
+   "course_name": "Materials Synthesis and Characterization Laboratory",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMT799",
+   "course_name": "Thesis (MTech) New",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL201",
+   "course_name": "Fluid Power System",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL203",
+   "course_name": "Circuit and System",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL301",
+   "course_name": "Fundamental of Robotics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL501",
+   "course_name": "Fundamental of Mechatronics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTQ401",
+   "course_name": "Minor Project",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTT799",
+   "course_name": "MTech Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL010",
+   "course_name": "Physics-1",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHP011",
+   "course_name": "Physics Lab-I",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL101",
+   "course_name": "Physics for Engineers",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHP102",
+   "course_name": "Physics Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "UGQ301",
+   "course_name": "Interdisciplinary UG Project",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML101",
+   "course_name": "Biology for Engineers",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML516",
+   "course_name": "Proteins, Prteostasis and Proteomics *",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML602",
+   "course_name": "Immunological Principles and Diagnostic Technologies",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML603",
+   "course_name": "Fundamentals of Genetics and Molecular Biology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML604",
+   "course_name": "Research Methodology and Biostatistics *",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Research Methodology",
+     "score": 0.678,
+     "swayam_id": "cec26_lw10",
+     "national_coordinator": "CEC",
+     "host_institute": "National Law University, Delhi",
+     "instructors": "Prof.G.S.Bajpai",
+     "credits": 4,
+     "weeks": 15,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_lw10/preview"
+    },
+    {
+     "title": "MCO-03: Research Methodology and Statistical Analysis",
+     "score": 0.561,
+     "swayam_id": "nou26_cm14",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Prof. Subodh Kesharwani",
+     "credits": 6,
+     "weeks": 16,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_cm14/preview"
+    },
+    {
+     "title": "Business Research Methodology",
+     "score": 0.546,
+     "swayam_id": "ini26_cm09",
+     "national_coordinator": "INI",
+     "host_institute": "Banaras Hindu University, Banaras",
+     "instructors": "Prof. S.C. Das",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_cm09/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "BMP582",
+   "course_name": "Bioengineering Lab 2",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BMT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BMT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML551",
+   "course_name": "Instrumentation in Biomedical Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML651",
+   "course_name": "Magnetic Resonance Imaging and Contrast Agents",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BMP601",
+   "course_name": "Biomedical Devices Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CS799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL253",
+   "course_name": "Theory of Computation",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL351",
+   "course_name": "Computer Networks",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL505",
+   "course_name": "Cryptography",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL516",
+   "course_name": "Parallelization of Programs",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL601",
+   "course_name": "Network Science",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL604",
+   "course_name": "Mobile and Wireless Networks",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Mobile and Wireless Communication (In Hindi)",
+     "score": 0.398,
+     "swayam_id": "ntr26_ed151",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. Garima Saini",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "Hindi",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed151/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CSL609",
+   "course_name": "CAD for VLSI",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL616",
+   "course_name": "Parameterized Algorithms",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CST895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CST899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL251",
+   "course_name": "Computer Organization & Architecture",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL252",
+   "course_name": "Design and Analysis of Algorithms",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "MCS-211 : Design and Analysis of Algorithms",
+     "score": 0.719,
+     "swayam_id": "nou26_cs25",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Akshay Kumar",
+     "credits": 4,
+     "weeks": 5,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_cs25/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CSL522",
+   "course_name": "Applied Algorithms for Sustainable Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CY799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL020",
+   "course_name": "Chemistry-II",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Basic Organic Chemistry",
+     "score": 0.379,
+     "swayam_id": "cec26_cy10",
+     "national_coordinator": "CEC",
+     "host_institute": "Jawaharlal Nehru University",
+     "instructors": "Prof. B. S. Balaji",
+     "credits": 4,
+     "weeks": 15,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_cy10/preview"
+    }
+   ],
+   "note": "generic course name and no syllabus: matched on name only, verify"
+  },
+  {
+   "course_code": "CYL504",
+   "course_name": "Thermodynamics and Statistical Mechanics",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Thermodynamics & its Application",
+     "score": 0.35,
+     "swayam_id": "nou26_me07",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Shweta Tripathi",
+     "credits": 2,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_me07/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CYL505",
+   "course_name": "Organic Reactions and Reagents",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL506",
+   "course_name": "Bioinorganic Chemistry",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL507",
+   "course_name": "Chemistry of Main Group Elements",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL508",
+   "course_name": "Organic Photochemistry and Pericyclic Reactions",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL510",
+   "course_name": "Physical Organic Chemistry",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Basic Organic Chemistry",
+     "score": 0.47,
+     "swayam_id": "cec26_cy10",
+     "national_coordinator": "CEC",
+     "host_institute": "Jawaharlal Nehru University",
+     "instructors": "Prof. B. S. Balaji",
+     "credits": 4,
+     "weeks": 15,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_cy10/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CYL602",
+   "course_name": "INTERPRETATIVE MOLECULAR SPECTROSCOPY",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL603",
+   "course_name": "Chemistry of Heterocyclic Compounds and Natural Products",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL606",
+   "course_name": "Time-Dependent Quantum Chemistry",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL612",
+   "course_name": "Molecular Modeling and Drug Designing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYP021",
+   "course_name": "Chemistry Lab-II",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYT699",
+   "course_name": "MSc Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DS799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL251",
+   "course_name": "Data Analytics and Visualization",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Data Analytics",
+     "score": 0.451,
+     "swayam_id": "ntr26_ed134",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. Chandan Chakraborty & Dr. Samir Roy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed134/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "DSL253",
+   "course_name": "Statistical Programming",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL351",
+   "course_name": "Big Data Analytics",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Data Analytics",
+     "score": 0.555,
+     "swayam_id": "ntr26_ed134",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. Chandan Chakraborty & Dr. Samir Roy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed134/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "DSL353",
+   "course_name": "Information Security",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Information Security",
+     "score": 0.663,
+     "swayam_id": "cec26_cs13",
+     "national_coordinator": "CEC",
+     "host_institute": "Thapar Institute of Engineering and Technology, Patiala",
+     "instructors": "Dr Maninder Singh",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_cs13/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "DSL507",
+   "course_name": "Data Science for Brain Connectivity",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL601",
+   "course_name": "Information Retrieval",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Information Processing and Retrieval",
+     "score": 0.503,
+     "swayam_id": "ini26_lb04",
+     "national_coordinator": "INI",
+     "host_institute": "Aligarh Muslim University, Aligarh",
+     "instructors": "Dr. Mohammad Nazim Dr. Muzamil Mushtaq",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_lb04/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "DSL605",
+   "course_name": "Deep Learning for Low Resource NLP",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL608",
+   "course_name": "Reinforcement Learning",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSP252",
+   "course_name": "Data Analytics and Visualization Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Data Analytics",
+     "score": 0.42,
+     "swayam_id": "ntr26_ed134",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. Chandan Chakraborty & Dr. Samir Roy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed134/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "DSP352",
+   "course_name": "Big Data Analytics Lab",
+   "is_lab": true,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Data Analytics",
+     "score": 0.531,
+     "swayam_id": "ntr26_ed134",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. Chandan Chakraborty & Dr. Samir Roy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed134/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "DSQ401",
+   "course_name": "BTech Project-I",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DST895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DST899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSV501",
+   "course_name": "AI for Forensics and Biometrics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL101",
+   "course_name": "Basic Electronics Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL211",
+   "course_name": "Microcontroller and Embedded Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL212",
+   "course_name": "Digital Signal Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL213",
+   "course_name": "Communication Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL214",
+   "course_name": "Solid State Devices",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL311",
+   "course_name": "VLSI Technology",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "VLSI Process Technology",
+     "score": 0.479,
+     "swayam_id": "ntr26_ed194",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. D. Suresh",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed194/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "ECL312",
+   "course_name": "FPGA for Digital Design",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL529",
+   "course_name": "Fundamentals of wireless and cellular communications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL532",
+   "course_name": "MOS Device Physics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL550",
+   "course_name": "Organic Electronic Devices",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL5XX",
+   "course_name": "Modern Multi Antenna Communication Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL611",
+   "course_name": "Advance Antenna Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL614",
+   "course_name": "VLSI signal processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECP211",
+   "course_name": "Microcontroller and Embedded Systems Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECP212",
+   "course_name": "Digital Signal Processing lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECP306",
+   "course_name": "Device Fabrication and VLSI Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECT499",
+   "course_name": "Btech Thesis (Honours)",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL574",
+   "course_name": "Machine Learning for CSP",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Machine Learning with Python for Managers",
+     "score": 0.375,
+     "swayam_id": "imb26_mg253",
+     "national_coordinator": "IIMB",
+     "host_institute": "Manipal University Jaipur",
+     "instructors": "Prof. David Campbell",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg253/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "ECL531",
+   "course_name": "Integrated Circuit Technology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EE371",
+   "course_name": "Independent Project",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EE799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL101",
+   "course_name": "Basic Electrical Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL206",
+   "course_name": "Electrical Machines-I",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL207",
+   "course_name": "Power System Analysis",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL510",
+   "course_name": "Advanced Analog & Mixed Signal",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL602",
+   "course_name": "Advanced Sensing Techniques",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL603",
+   "course_name": "Optimal Control",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL622",
+   "course_name": "Power Quality",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL625",
+   "course_name": "Digital Image Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL701",
+   "course_name": "Power Supply Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEP209",
+   "course_name": "Device and Circuit Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEP210",
+   "course_name": "Digital Electronics Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEP306",
+   "course_name": "Machines Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEP307",
+   "course_name": "Instrumentation Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEP308",
+   "course_name": "Control Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEP309",
+   "course_name": "Power Electronics Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Application in Power Electronics Engineering",
+     "score": 0.417,
+     "swayam_id": "ntr26_ed160",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. G.A. Rathy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed160/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "EEP522",
+   "course_name": "Power Electronics Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Application in Power Electronics Engineering",
+     "score": 0.428,
+     "swayam_id": "ntr26_ed160",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. G.A. Rathy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed160/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "EEP523",
+   "course_name": "Power Systems Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EET895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EET899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL208",
+   "course_name": "Sensors and Instrumentation",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL205",
+   "course_name": "Control Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EV799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EVP506",
+   "course_name": "Power Electronics for EV Lab",
+   "is_lab": true,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Application in Power Electronics Engineering",
+     "score": 0.379,
+     "swayam_id": "ntr26_ed160",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. G.A. Rathy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed160/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "EVP602",
+   "course_name": "Drives Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EVT799",
+   "course_name": "MTech Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EVT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EVL 506",
+   "course_name": "Energy Storage Technologies",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LA799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL020",
+   "course_name": "English-II",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "MEG-10: English Studies in India",
+     "score": 0.384,
+     "swayam_id": "nou26_lg67",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Pema Eden Samdup",
+     "credits": 8,
+     "weeks": 16,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_lg67/preview"
+    },
+    {
+     "title": "MEG-07: Indian English Literature",
+     "score": 0.377,
+     "swayam_id": "nou26_lg64",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Anamika Shukla",
+     "credits": 8,
+     "weeks": 16,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_lg64/preview"
+    },
+    {
+     "title": "BEGLA-135:English in Daily Life",
+     "score": 0.357,
+     "swayam_id": "nou26_lg70",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Vibhuti Gaur",
+     "credits": 6,
+     "weeks": 15,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_lg70/preview"
+    }
+   ],
+   "note": "generic course name and no syllabus: matched on name only, verify"
+  },
+  {
+   "course_code": "LAL101",
+   "course_name": "Introduction to Finance",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL200",
+   "course_name": "Macroeconomics",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Foundations of Macroeconomics",
+     "score": 0.445,
+     "swayam_id": "imb26_mg166",
+     "national_coordinator": "IIMB",
+     "host_institute": "IIM Bangalore",
+     "instructors": "Prof. Rupa Chanda",
+     "credits": 2,
+     "weeks": 6,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg166/preview"
+    },
+    {
+     "title": "Intermediate Macroeconomics - I",
+     "score": 0.391,
+     "swayam_id": "cec26_hs131",
+     "national_coordinator": "CEC",
+     "host_institute": "University of Mysore, Mysore",
+     "instructors": "Dr. Venkatesh R",
+     "credits": 5,
+     "weeks": 13,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_hs131/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL227",
+   "course_name": "Women's Literature",
+   "is_lab": false,
+   "confidence": "manual",
+   "swayam_matches": [
+    {
+     "title": "Women's Writing",
+     "score": null,
+     "swayam_id": "cec26_lg27",
+     "national_coordinator": "CEC",
+     "host_institute": "Dibrugarh University, Dibrugarh",
+     "instructors": "Prof. Nasmeem F Akhtar",
+     "credits": 5,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_lg27/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL228",
+   "course_name": "Travel in the pre-modern world",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL229",
+   "course_name": "Indian Literature in Translation",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "MEG-07: Indian English Literature",
+     "score": 0.387,
+     "swayam_id": "nou26_lg64",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Anamika Shukla",
+     "credits": 8,
+     "weeks": 16,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_lg64/preview"
+    },
+    {
+     "title": "Modern Indian Writing In Englsih Translation",
+     "score": 0.357,
+     "swayam_id": "cec26_lg30",
+     "national_coordinator": "CEC",
+     "host_institute": "ST. XAVIER'S UNIVERSITY, KOLKATA",
+     "instructors": "NA",
+     "credits": 5,
+     "weeks": 15,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "NA",
+     "start_date": "NA",
+     "end_date": "NA",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_lg30/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL244",
+   "course_name": "Leadership: An Organizational Behaviour Perspective",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Advanced Organizational Behaviour",
+     "score": 0.399,
+     "swayam_id": "ini26_cm11",
+     "national_coordinator": "INI",
+     "host_institute": "Banaras Hindu University, Banaras",
+     "instructors": "Prof. S.C. Das",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_cm11/preview"
+    },
+    {
+     "title": "Understanding Organizational Behaviour",
+     "score": 0.389,
+     "swayam_id": "imb26_mg208",
+     "national_coordinator": "IIMB",
+     "host_institute": "IIM Sirmaur",
+     "instructors": "Prof. Sanjay Singh",
+     "credits": 2,
+     "weeks": 6,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg208/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL3XX",
+   "course_name": "Psychological Disorders",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Understanding and Dealing with Psychological Disorders",
+     "score": 0.624,
+     "swayam_id": "cec26_hs151",
+     "national_coordinator": "CEC",
+     "host_institute": "Savitribai Phule Pune University",
+     "instructors": "NA",
+     "credits": 5,
+     "weeks": 14,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "NA",
+     "start_date": "NA",
+     "end_date": "NA",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_hs151/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL621",
+   "course_name": "Applied Econometrics",
+   "is_lab": false,
+   "confidence": "manual",
+   "swayam_matches": [
+    {
+     "title": "Econometric Methods",
+     "score": null,
+     "swayam_id": "ini26_cm23",
+     "national_coordinator": "INI",
+     "host_institute": "Aligarh Muslim University, Aligarh",
+     "instructors": "Dr. Md. Imdadul Haque",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_cm23/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL622",
+   "course_name": "Advanced Macroeconomics",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Foundations of Macroeconomics",
+     "score": 0.385,
+     "swayam_id": "imb26_mg166",
+     "national_coordinator": "IIMB",
+     "host_institute": "IIM Bangalore",
+     "instructors": "Prof. Rupa Chanda",
+     "credits": 2,
+     "weeks": 6,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg166/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL711",
+   "course_name": "Modern Indian Literature: Currents and Countercurrents",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL712",
+   "course_name": "Cultural Studies: Theories and Practice",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL713",
+   "course_name": "Urban Writing in South Asia",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL715",
+   "course_name": "Foundational Theories in Memory Studies",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL721",
+   "course_name": "Development Economics-Theory and Policies",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL722",
+   "course_name": "Current Economic Issues",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LALxxx",
+   "course_name": "Urbanisms in Colonial South Asia",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LALXXX",
+   "course_name": "Financial Econometrics",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Introduction to Financial Econometrics",
+     "score": 0.789,
+     "swayam_id": "imb26_mg278",
+     "national_coordinator": "IIMB",
+     "host_institute": "Cochin University of Science and Technology",
+     "instructors": "Prof. Santhosh Kumar P K",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg278/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAN103",
+   "course_name": "Professional Ethics",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Human values and Professional Ethics",
+     "score": 0.516,
+     "swayam_id": "imb26_mg296",
+     "national_coordinator": "IIMB",
+     "host_institute": "University of Kashmir",
+     "instructors": "Prof. Kounsar Jan",
+     "credits": 3,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg296/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAT795",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL 513",
+   "course_name": "Topics in Fixed Point Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL 516",
+   "course_name": "Multivariable Statistical Analysis",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "MCO-03: Research Methodology and Statistical Analysis",
+     "score": 0.381,
+     "swayam_id": "nou26_cm14",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Prof. Subodh Kesharwani",
+     "credits": 6,
+     "weeks": 16,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_cm14/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MAL 604",
+   "course_name": "Stochastic Processes",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL020",
+   "course_name": "Mathematics-II",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "BCS-012 : Basic Mathematics",
+     "score": 0.555,
+     "swayam_id": "nou26_ma08",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Sudhansh Sharma",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_ma08/preview"
+    }
+   ],
+   "note": "generic course name and no syllabus: matched on name only, verify"
+  },
+  {
+   "course_code": "MAL101",
+   "course_name": "Mathematics-II",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "BCS-012 : Basic Mathematics",
+     "score": 0.454,
+     "swayam_id": "nou26_ma08",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Sudhansh Sharma",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_ma08/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MAL405",
+   "course_name": "Differential Equations",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL406",
+   "course_name": "Numerical Analysis",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Numerical Analysis",
+     "score": 0.643,
+     "swayam_id": "cec26_ma19",
+     "national_coordinator": "CEC",
+     "host_institute": "UNIVERSITY OF CALCUTTA",
+     "instructors": "Dr. Madhumangal Pal",
+     "credits": 4,
+     "weeks": 15,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_ma19/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MAL500",
+   "course_name": "Topology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL501",
+   "course_name": "Complex Analysis",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL502",
+   "course_name": "Functional Analysis",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL510",
+   "course_name": "Elementary Number Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL605",
+   "course_name": "Topics in nonlinear analysis",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL6XX",
+   "course_name": "Introduction to Differentiable Manifolds",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAQ699",
+   "course_name": "MSc Project",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ME799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL212",
+   "course_name": "Fluid Mechanics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL214",
+   "course_name": "Applied Thermal Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL252",
+   "course_name": "Fundamentals of Industrial Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL304",
+   "course_name": "Applied Numerical Methods",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Numerical Methods",
+     "score": 0.559,
+     "swayam_id": "cec26_ma15",
+     "national_coordinator": "CEC",
+     "host_institute": "UNIVERSITY OF CALICUT, MALAPPURAM",
+     "instructors": "Dr. Mansoor P",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_ma15/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MEL558",
+   "course_name": "Surface Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL613",
+   "course_name": "Convective Heat Transfer",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL614",
+   "course_name": "Computational Fluid Dynamics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL622",
+   "course_name": "Experimental Methods in Fluids and Thermal Sciences",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL625",
+   "course_name": "Vascular Fluid Mechanics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL632",
+   "course_name": "Fracture Mechanics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL633",
+   "course_name": "Finite Element Method",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Finite Element Methods",
+     "score": 0.588,
+     "swayam_id": "cec26_ma22",
+     "national_coordinator": "CEC",
+     "host_institute": "UNIVERSITY OF CALICUT, MALAPPURAM",
+     "instructors": "NA",
+     "credits": 5,
+     "weeks": 17,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "NA",
+     "start_date": "NA",
+     "end_date": "NA",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_ma22/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MEL637",
+   "course_name": "Wave Propagation in Structures",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL651",
+   "course_name": "Additive Manufacturing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL656",
+   "course_name": "LASER Materials Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEP102",
+   "course_name": "Digital fabrication",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEP302",
+   "course_name": "Engineering and Machine Drawing",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEP376",
+   "course_name": "Solid Mechanics and Dynamics Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MET895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MET899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL232",
+   "course_name": "Mechanics of Solids",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL334",
+   "course_name": "Theory of Mechanisms and Machine",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML 561",
+   "course_name": "Industrial Metallurgical Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML203",
+   "course_name": "Chemical synthesis of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML251",
+   "course_name": "Physical Properties of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML252",
+   "course_name": "Materials Characterization-Scattering and Imaging",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML253",
+   "course_name": "Computational Materials Science and Engineering",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Material Science",
+     "score": 0.389,
+     "swayam_id": "nou26_mm03",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Shashank Shrivastava",
+     "credits": 3,
+     "weeks": 16,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_mm03/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "MML254",
+   "course_name": "Mechanical behavior of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML351",
+   "course_name": "Technologies of Thin-film Fabrication",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML401",
+   "course_name": "Enviornmental Degradation of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML554",
+   "course_name": "Computational methods in Materials science",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML555",
+   "course_name": "Microstructural Engineering of Structural Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML556",
+   "course_name": "Physics of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML557",
+   "course_name": "Deformation Behavior of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMP251",
+   "course_name": "Chemical synthesis and characterization Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMP401",
+   "course_name": "Thin Film Fabrication and Characterization Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMP511",
+   "course_name": "Material Processing, Testing and characterization laboratory",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MT799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL202",
+   "course_name": "Industry 4.0",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL563",
+   "course_name": "Multibody Dynamics with Applications in Robotics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL564",
+   "course_name": "Optimization Techniques for Engineering Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL565",
+   "course_name": "Advanced UAV Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL602",
+   "course_name": "Design and Analysis of Robotic System",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL655",
+   "course_name": "Automation in Production Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTP301",
+   "course_name": "Mechanism Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTP302",
+   "course_name": "Mechatronics Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PH799",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL020",
+   "course_name": "(Prep course) Physics-II",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL401",
+   "course_name": "Classical to Relativistic World",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL507",
+   "course_name": "Statistical Mechanics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL508",
+   "course_name": "Solid State Physics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL509",
+   "course_name": "Nuclear and Particle Physics",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Nuclear and Particle physics",
+     "score": 0.699,
+     "swayam_id": "cec26_ph01",
+     "national_coordinator": "CEC",
+     "host_institute": "Madurai Kamaraj University, Madurai",
+     "instructors": "Dr.G.Sasikala",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_ph01/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "PHL510",
+   "course_name": "Atomic and Molecular Physics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL601",
+   "course_name": "Computational Physics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL607",
+   "course_name": "Experimental and Measurement Techniques",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHP021",
+   "course_name": "Physics lab-II",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHP511",
+   "course_name": "General Physics Laboratory",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHT699",
+   "course_name": "Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHT895",
+   "course_name": "PhD Candidacy",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHT899",
+   "course_name": "PhD Thesis",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BMP501",
+   "course_name": "Biomedical Engineering Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BMP502",
+   "course_name": "Biomedical Devices Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML514",
+   "course_name": "Evolutionary Principles in Health and Disease",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML515",
+   "course_name": "Principles of Epidemiology and Public Health",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Public Health",
+     "score": 0.463,
+     "swayam_id": "ini26_ma11",
+     "national_coordinator": "INI",
+     "host_institute": "Aligarh Muslim University, Aligarh",
+     "instructors": "Prof. G.G.Hammad Ahmad Shadab",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_ma11/preview"
+    },
+    {
+     "title": "Public Health Management",
+     "score": 0.377,
+     "swayam_id": "imb26_mg284",
+     "national_coordinator": "IIMB",
+     "host_institute": "Institute of Public Health Bengaluru",
+     "instructors": "Prof. Narayanan Devadasan",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg284/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "BML601",
+   "course_name": "Advances in Cancer Biology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML611",
+   "course_name": "Biomicrofluidics and Lab-on-Chip",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML612",
+   "course_name": "Bioinformatics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML613",
+   "course_name": "Bionanotechnology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML614",
+   "course_name": "BioMEMS and Biosensors",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML615",
+   "course_name": "Biomaterials Science and Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML616",
+   "course_name": "Bioanalytical Methods",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "BML617",
+   "course_name": "Biomedical Imaging and Signal Analysis",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL400",
+   "course_name": "Chemical Kinetics and Surface Science",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL401",
+   "course_name": "Coordination Chemistry",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL500",
+   "course_name": "Quantum Chemistry",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Chemistry of d – Block Elements, Quantum Chemistry and Spectroscopy",
+     "score": 0.401,
+     "swayam_id": "cec26_cy09",
+     "national_coordinator": "CEC",
+     "host_institute": "Dr. Harisingh Gaur Vishwavidyalaya, Sagar",
+     "instructors": "Dr. Niraj Upadhyay",
+     "credits": 4,
+     "weeks": 16,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_cy09/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CYL501",
+   "course_name": "Stereochemistry and Reaction Mechanism",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYP502",
+   "course_name": "Organic and Inorganic Laboratory",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYP503",
+   "course_name": "Physical and Computational Chemistry Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL509",
+   "course_name": "Molecular Spectroscopy and Computational Chemistry",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL511",
+   "course_name": "An Introduction to Catalyst Design: Function and Application",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL600",
+   "course_name": "Advanced Organic Chemistry",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Basic Organic Chemistry",
+     "score": 0.481,
+     "swayam_id": "cec26_cy10",
+     "national_coordinator": "CEC",
+     "host_institute": "Jawaharlal Nehru University",
+     "instructors": "Prof. B. S. Balaji",
+     "credits": 4,
+     "weeks": 15,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_cy10/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CYL601",
+   "course_name": "Organometallic Chemistry: Principles and Applications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL605",
+   "course_name": "Electron Paramagnetic Resonance (EPR) Spectroscopy and its Applications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL607",
+   "course_name": "Battery Technology and Manufacturing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL608",
+   "course_name": "Density Functional Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL609",
+   "course_name": "Electron Paramagnetic Resonance (EPR) Spectroscopy and its Applications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CYL610",
+   "course_name": "Solar Energy Harvesting Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSP402",
+   "course_name": "Nand to Tetris",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSQ402",
+   "course_name": "BTech Project-II",
+   "is_lab": false,
+   "confidence": "not_applicable",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL504",
+   "course_name": "Graph Theory and Applications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL510",
+   "course_name": "Approximation Algorithms",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL511",
+   "course_name": "Introduction to Formal Verification and its Applications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL512",
+   "course_name": "Parallel Algorithms",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL515",
+   "course_name": "Randomized Algorithms",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL517",
+   "course_name": "Software Defined Networking",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL518",
+   "course_name": "Fundamentals of Distributed Algorithms",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL519",
+   "course_name": "High Performance Computer Architecture",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL559",
+   "course_name": "Computer Systems Design",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "CIT-001: Fundamentals of Computer Systems",
+     "score": 0.407,
+     "swayam_id": "nou26_cs19",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Dr. Mangala Prasad Mishra",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_cs19/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "CSL602",
+   "course_name": "Lightweight Cryptography",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL603",
+   "course_name": "Blockchain Technologies",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL607",
+   "course_name": "Adversarial Machine Learning: Security and Privacy of ML",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL608",
+   "course_name": "Advanced Graph Algorithms",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL610",
+   "course_name": "Lower Bounds and Impossibilities",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL612",
+   "course_name": "Introduction to Computational Complexity",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL613",
+   "course_name": "Social Network Analysis",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL614",
+   "course_name": "Quantum Symmetric-Key Cryptanalysis",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "CSL622",
+   "course_name": "Quantum Computing for Computer Scientists",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL503",
+   "course_name": "Advanced Data Analytics",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Data Analytics",
+     "score": 0.519,
+     "swayam_id": "ntr26_ed134",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. Chandan Chakraborty & Dr. Samir Roy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed134/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "DSL504",
+   "course_name": "Natural Language Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL506",
+   "course_name": "Deep Learning for Computer Vision",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL515",
+   "course_name": "Advanced Programming for Data Science and Artificial Intelligence",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Artificial Intelligence and Engineering Economics for Managers",
+     "score": 0.35,
+     "swayam_id": "imb26_mg297",
+     "national_coordinator": "IIMB",
+     "host_institute": "CMR Institute of Technology",
+     "instructors": "Prof. V ILANGO",
+     "credits": 3,
+     "weeks": 10,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg297/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "DSL602",
+   "course_name": "Digital Speech Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL604",
+   "course_name": "Machine Learning for Edge Applications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "DSL606",
+   "course_name": "Advance Machine Learning",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Machine Learning with Python for Managers",
+     "score": 0.352,
+     "swayam_id": "imb26_mg253",
+     "national_coordinator": "IIMB",
+     "host_institute": "Manipal University Jaipur",
+     "instructors": "Prof. David Campbell",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg253/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "EVL500",
+   "course_name": "Electrochemical Energy Conversion and Storage Technologies",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EVL502",
+   "course_name": "EV Policies and Regulations",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EVL504",
+   "course_name": "Automobiles Technologies",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EVL505",
+   "course_name": "Electrical Engineering for EV",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EVL600",
+   "course_name": "Battery Chemistry- Components and Manufacturing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL509",
+   "course_name": "Power Electronics",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Application in Power Electronics Engineering",
+     "score": 0.443,
+     "swayam_id": "ntr26_ed160",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. G.A. Rathy",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed160/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "EEL523",
+   "course_name": "EV Charging Technology and Infrastructure",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL524",
+   "course_name": "Computer Aided Power System Analysis",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL605",
+   "course_name": "Digital Image Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "EEL623",
+   "course_name": "Multilevel Converters",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECP411",
+   "course_name": "Device Fabrication and VLSI Lab",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL501",
+   "course_name": "Computer Communications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL502",
+   "course_name": "Advanced Digital Communication",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL511",
+   "course_name": "Machine Learning Applications for Wireless Communications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL527",
+   "course_name": "Machine Learning for Signal Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL599",
+   "course_name": "Wireless Communication Security with SDRs",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Mobile and Wireless Communication (In Hindi)",
+     "score": 0.351,
+     "swayam_id": "ntr26_ed151",
+     "national_coordinator": "NITTTR",
+     "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+     "instructors": "Dr. Garima Saini",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE",
+      "DIPLOMA",
+      "SCHOOL"
+     ],
+     "instruction_language": "Hindi",
+     "start_date": "2026-07-20",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed151/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "ECL603",
+   "course_name": "Error Control Coding",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL604",
+   "course_name": "Signal Processing Algorithms to DSP Architectures",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL628",
+   "course_name": "Digital Image Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL660",
+   "course_name": "Sensors and Measurements",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "ECL661",
+   "course_name": "Advanced Antenna Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL202",
+   "course_name": "International Trade",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL212",
+   "course_name": "Macroeconomics",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Foundations of Macroeconomics",
+     "score": 0.445,
+     "swayam_id": "imb26_mg166",
+     "national_coordinator": "IIMB",
+     "host_institute": "IIM Bangalore",
+     "instructors": "Prof. Rupa Chanda",
+     "credits": 2,
+     "weeks": 6,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg166/preview"
+    },
+    {
+     "title": "Intermediate Macroeconomics - I",
+     "score": 0.391,
+     "swayam_id": "cec26_hs131",
+     "national_coordinator": "CEC",
+     "host_institute": "University of Mysore, Mysore",
+     "instructors": "Dr. Venkatesh R",
+     "credits": 5,
+     "weeks": 13,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_hs131/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL222",
+   "course_name": "City in Literature",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL223",
+   "course_name": "Introduction to Partition Literature",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL224",
+   "course_name": "Introduction to Postcolonial Literature",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Postcolonial Literatures",
+     "score": 0.465,
+     "swayam_id": "cec26_lg21",
+     "national_coordinator": "CEC",
+     "host_institute": "Indian Institute of Technology, Roorkee",
+     "instructors": "Dr. Sarbani Banerjee",
+     "credits": 5,
+     "weeks": 15,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_lg21/preview"
+    },
+    {
+     "title": "Introduction to Indian Literature in English: Colonialism to Postcolonialism",
+     "score": 0.445,
+     "swayam_id": "cec26_lg19",
+     "national_coordinator": "CEC",
+     "host_institute": "The English and Foreign Languages University, Hyderabad",
+     "instructors": "Dr. Jai Singh",
+     "credits": 5,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_lg19/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL226",
+   "course_name": "Experiencing the Indian University",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL242",
+   "course_name": "Basics of Organizational Behaviour",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Advanced Organizational Behaviour",
+     "score": 0.551,
+     "swayam_id": "ini26_cm11",
+     "national_coordinator": "INI",
+     "host_institute": "Banaras Hindu University, Banaras",
+     "instructors": "Prof. S.C. Das",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_cm11/preview"
+    },
+    {
+     "title": "Understanding Organizational Behaviour",
+     "score": 0.504,
+     "swayam_id": "imb26_mg208",
+     "national_coordinator": "IIMB",
+     "host_institute": "IIM Sirmaur",
+     "instructors": "Prof. Sanjay Singh",
+     "credits": 2,
+     "weeks": 6,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg208/preview"
+    },
+    {
+     "title": "Advanced Topics in Organizational Behaviour",
+     "score": 0.487,
+     "swayam_id": "imb26_mg209",
+     "national_coordinator": "IIMB",
+     "host_institute": "IIM Sirmaur",
+     "instructors": "Prof. Sanjay Singh",
+     "credits": 2,
+     "weeks": 6,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg209/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL243",
+   "course_name": "Psychology of Memory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL245",
+   "course_name": "Concepts of Personality Psychology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL246",
+   "course_name": "Positive Psychology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL247",
+   "course_name": "Applied Positive Psychology",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Applied Social Psychology",
+     "score": 0.402,
+     "swayam_id": "cec26_hs119",
+     "national_coordinator": "CEC",
+     "host_institute": "Savitribai Phule Pune University",
+     "instructors": "Rujuta Dhananjay Deshmankar",
+     "credits": 4,
+     "weeks": 14,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_hs119/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL248",
+   "course_name": "Understanding Health Behaviour Change",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL249",
+   "course_name": "Introduction to Understanding Psychological Disorder",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Understanding and Dealing with Psychological Disorders",
+     "score": 0.471,
+     "swayam_id": "cec26_hs151",
+     "national_coordinator": "CEC",
+     "host_institute": "Savitribai Phule Pune University",
+     "instructors": "NA",
+     "credits": 5,
+     "weeks": 14,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "NA",
+     "start_date": "NA",
+     "end_date": "NA",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_hs151/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL714",
+   "course_name": "Feminist Theory in Literature",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL731",
+   "course_name": "Advanced Positive Psychology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL732",
+   "course_name": "Positive Organizational Behaviour",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Advanced Organizational Behaviour",
+     "score": 0.5,
+     "swayam_id": "ini26_cm11",
+     "national_coordinator": "INI",
+     "host_institute": "Banaras Hindu University, Banaras",
+     "instructors": "Prof. S.C. Das",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_cm11/preview"
+    },
+    {
+     "title": "Understanding Organizational Behaviour",
+     "score": 0.481,
+     "swayam_id": "imb26_mg208",
+     "national_coordinator": "IIMB",
+     "host_institute": "IIM Sirmaur",
+     "instructors": "Prof. Sanjay Singh",
+     "credits": 2,
+     "weeks": 6,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg208/preview"
+    },
+    {
+     "title": "Advanced Topics in Organizational Behaviour",
+     "score": 0.436,
+     "swayam_id": "imb26_mg209",
+     "national_coordinator": "IIMB",
+     "host_institute": "IIM Sirmaur",
+     "instructors": "Prof. Sanjay Singh",
+     "credits": 2,
+     "weeks": 6,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg209/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL733",
+   "course_name": "Statistical Analysis",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "MCO-03: Research Methodology and Statistical Analysis",
+     "score": 0.397,
+     "swayam_id": "nou26_cm14",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Prof. Subodh Kesharwani",
+     "credits": 6,
+     "weeks": 16,
+     "level": [
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_cm14/preview"
+    },
+    {
+     "title": "Statistical Analysis using SPSS for Beginners",
+     "score": 0.358,
+     "swayam_id": "imb26_mg249",
+     "national_coordinator": "IIMB",
+     "host_institute": "JAIN ( Deemed-to-be University) ,Bengaluru",
+     "instructors": "Prof. Raja Sankaran",
+     "credits": 3,
+     "weeks": 8,
+     "level": [
+      "UG",
+      "PG",
+      "CERTIFICATE"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-10",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/imb26_mg249/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "LAL734",
+   "course_name": "Allied Health Studies",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "LAL735",
+   "course_name": "Culture and the study of human strengths",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML255",
+   "course_name": "Non-Equilibrium Processing of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMP501",
+   "course_name": "Material Characterization Laboratory",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML551",
+   "course_name": "Thermodynamics and Phase Diagram",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML552",
+   "course_name": "Fundamentals of Crystallography",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML553",
+   "course_name": "Material Synthesis and Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MMP553",
+   "course_name": "Material Fabrication Laboratory",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML558",
+   "course_name": "AI and ML for Materials Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML559",
+   "course_name": "Structure and Properties of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML560",
+   "course_name": "Nanomaterials: Characterization and Applications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MML562",
+   "course_name": "Energy Materials & Devices",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL514",
+   "course_name": "Statistical Inference",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL515",
+   "course_name": "Algebraic Topology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL517",
+   "course_name": "Set-Valued and Variational Analysis",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL518",
+   "course_name": "Enumerative Combinatorics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL520",
+   "course_name": "Large Sample Statistical Methods",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL522",
+   "course_name": "Representation Theory of Finite Groups",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MAL602",
+   "course_name": "Operation Theory II",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL414",
+   "course_name": "Internal Combustion Engines",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL416",
+   "course_name": "Power Plant Engineering",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL502",
+   "course_name": "Design of Experiments",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL554",
+   "course_name": "Non-Conventional Machining Processes",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL616",
+   "course_name": "Advances in Interfacial Sciences",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL617",
+   "course_name": "Microfluidics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL618",
+   "course_name": "Thermal Management of Electronics Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL623",
+   "course_name": "Engine Management System and Alternative Fuels",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL624",
+   "course_name": "Energy Conservation and Management",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL634",
+   "course_name": "Nonlinear Vibrations",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL636",
+   "course_name": "Structural Dynamics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL652",
+   "course_name": "Advances in Metal forming and welding",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL655",
+   "course_name": "Automation in Production Systems",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL658",
+   "course_name": "Mechanical Behaviour and Testing of Materials",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MEL659",
+   "course_name": "Advanced Materials and Processing",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL561",
+   "course_name": "Unmanned Aerial Vehicles - I",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL562",
+   "course_name": "Medical Technology and Devices",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "MTL603",
+   "course_name": "Digital Manufacturing",
+   "is_lab": false,
+   "confidence": "manual",
+   "swayam_matches": [
+    {
+     "title": "CAD/CAM Computer Aided Design / Computer Aided Manufacturing",
+     "score": null,
+     "swayam_id": "nou26_me10",
+     "national_coordinator": "IGNOU",
+     "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+     "instructors": "Prof. K.T. Mannan",
+     "credits": 2,
+     "weeks": 6,
+     "level": [
+      "DIPLOMA"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-01",
+     "end_date": "2026-11-15",
+     "url": "https://onlinecourses.swayam2.ac.in/nou26_me10/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "PHL403",
+   "course_name": "Mathematical Physics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL404",
+   "course_name": "Electronics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL501",
+   "course_name": "Classical Mechanics",
+   "is_lab": false,
+   "confidence": "strong",
+   "swayam_matches": [
+    {
+     "title": "Classical Mechanics-I",
+     "score": 0.643,
+     "swayam_id": "ini26_ph03",
+     "national_coordinator": "INI",
+     "host_institute": "Banaras Hindu University, Banaras",
+     "instructors": "Prof. Bhabani Prasad Mandal",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG",
+      "PG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-27",
+     "end_date": "2026-10-12",
+     "url": "https://onlinecourses.swayam2.ac.in/ini26_ph03/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "PHL502",
+   "course_name": "Quantum Mechanics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL505",
+   "course_name": "Electrodynamics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHP506",
+   "course_name": "Electronics Laboratory",
+   "is_lab": true,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL511",
+   "course_name": "Advanced Micro-and Nanofabrication and Electrical Characterization",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL602",
+   "course_name": "Astrophysics and Cosmology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL603",
+   "course_name": "Quantum Field Theory",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL604",
+   "course_name": "Particle Physics",
+   "is_lab": false,
+   "confidence": "partial",
+   "swayam_matches": [
+    {
+     "title": "Nuclear and Particle physics",
+     "score": 0.499,
+     "swayam_id": "cec26_ph01",
+     "national_coordinator": "CEC",
+     "host_institute": "Madurai Kamaraj University, Madurai",
+     "instructors": "Dr.G.Sasikala",
+     "credits": 4,
+     "weeks": 12,
+     "level": [
+      "UG"
+     ],
+     "instruction_language": "English",
+     "start_date": "2026-07-06",
+     "end_date": "2026-10-31",
+     "url": "https://onlinecourses.swayam2.ac.in/cec26_ph01/preview"
+    }
+   ]
+  },
+  {
+   "course_code": "PHL605",
+   "course_name": "Relativistic Matter at finite magnetic field",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL606",
+   "course_name": "Physics of galaxies and interstellar medium",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL608",
+   "course_name": "Quantum Theory of Solids",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL609",
+   "course_name": "Advanced Quantum Mechanics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL610",
+   "course_name": "Science and Technology of Thin Films",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL611",
+   "course_name": "Applied Optics",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL612",
+   "course_name": "Fundamentals of Nanoscience and Nanotechnology",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  },
+  {
+   "course_code": "PHL613",
+   "course_name": "Quantum Materials and Devices: Fundamentals and Applications",
+   "is_lab": false,
+   "confidence": "none",
+   "swayam_matches": []
+  }
+ ]
+}

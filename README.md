@@ -350,3 +350,35 @@ python scripts/mapModules.py ../NPTELPrep-API/public/courses.json
 - Only about 60% of the NPTEL courses publish a week-wise plan, so module mapping is impossible for courses whose candidates have none.
 - A module can map to weeks from different NPTEL courses; check the professor and level before using them together.
 - Lab courses are mapped to the related theory course, since NPTEL has few lab courses.
+
+## SWAYAM Course Mapping
+
+Maps IIT Bhilai courses to similar SWAYAM courses from the non-NPTEL national coordinators (CEC, IIMB, NITTTR, INI, UGC, IGNOU). NPTEL courses are also SWAYAM courses, but they are covered by the NPTEL mapping above, so they are left out here to avoid double-counting.
+
+### Source
+The official "Approved list of SWAYAM courses" for the semester, linked from https://swayam.gov.in/explorer. It is a spreadsheet with one sheet per national coordinator; the July 2026 copy is saved as `src/raw/SWAYAM_July2026_consolidated_list.xlsx`. SWAYAM marks the list as provisional, so re-download it when a new semester list is published.
+
+### Data files
+| File | What it contains |
+|---|---|
+| `src/data/swayam_catalog.json` | Every course in the list (1786 for July 2026, NPTEL included and marked `is_nptel`): `swayam_id` (e.g. `cec26_lg10`), national coordinator, title, discipline, instructors, host institute, `level` (UG/PG/...), NCrF level, `weeks`, `credits`, start/end dates (ISO), aligned programs, instruction language and preview `url`. Values missing from the sheet are `"NA"`. Rows where the sheet's duration is unusable carry `data_flags` and the sheet's value in `weeks_in_sheet`. |
+| `src/data/swayam_mapping.json` | Course-level mapping, same shape and `confidence` labels as `nptel_mapping.json`: up to 3 `swayam_matches` per course, each with score, credits, weeks, level, language and URL. Courses with a generic name and no syllabus (e.g. Mathematics-I) are never labelled `strong` and carry a `note`. |
+
+### Scripts
+| Script | Purpose | Usage |
+|---|---|---|
+| `scripts/buildSwayamCatalog.py` | Reads the xlsx (columns matched by header name, since they differ slightly between sheets) and writes `swayam_catalog.json`. Prints any row it could not read. | `python scripts/buildSwayamCatalog.py [xlsx] ["July 2026"]` |
+| `scripts/mapSwayam.py` | Same method as `mapNptel.py` (TF-IDF on course name x3 + syllabus vs SWAYAM title). Leaves out NPTEL rows and teacher-training/pedagogy courses, strips IGNOU code prefixes such as `MCS-211 :` from titles, and applies `OVERRIDE` (manual picks / no match) and `BLOCK` (drop one wrong candidate) tables. | `python scripts/mapSwayam.py` |
+
+Requirements: Python 3, `openpyxl`, `scikit-learn`, `numpy`.
+
+```bash
+python scripts/buildSwayamCatalog.py src/raw/SWAYAM_July2026_consolidated_list.xlsx "July 2026"
+python scripts/mapSwayam.py
+```
+
+### Limitations
+- The SWAYAM list has titles but no syllabus, so matches rest on titles and the Bhilai syllabus text. Check `partial` matches before use.
+- Most non-NPTEL SWAYAM courses are arts, commerce, management and education courses, so core engineering courses rarely find a match (they are usually on NPTEL instead).
+- Some matches are taught in Hindi or another language; see `instruction_language` on each match.
+- Whether a SWAYAM course can be counted for credit at IIT Bhilai is decided by the institute, not by this mapping.
