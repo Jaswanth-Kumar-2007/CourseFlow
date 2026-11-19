@@ -1,0 +1,127 @@
+{
+  "id": 181,
+  "course_code": "CYL612",
+  "cross_listed_codes": [],
+  "course_name": "Molecular Modeling and Drug Designing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "K12",
+        "slots": [
+          {
+            "id": "K",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "O23",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rukmankesh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CY622"
+    },
+    {
+      "course_code": "CY625",
+      "percentage": 30
+    },
+    {
+      "course_code": "CYL504",
+      "percentage": 10
+    },
+    {
+      "course_code": "BML612",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to drug designing and various steps involved in lead discovery and its optimization. Target identification and validation, hit identification and lead optimization. Drug-like properties and their importance in drug design. Introduction to molecular modeling. The role of target protein and inhibitors/modulators. The types of interactions between drug and target at 30 structural level. Protein structures, their active and allosteric sites, and the modes of binding of small molecules to proteins. Molecular dynamics simulations of proteins and small molecules to understand binding modes. The concept of binding affinity between protein and drug-like molecules and their implications in compound library screening to identify hits. Protein structure prediction and computational protein design. The effect of mutations on protein structures and the concept of protein folding and stability. Machine learning methods in protein structure predictions and drug interactions. Structure- and ligand-based drug designing {SBDD and LBDD) techniques: Molecular docking, similarity search of ligands, quantitative structure-activity relationships (QSAR}, pharmacophore modeling, virtual screening, physiochemical parameters of compounds (ADME properties: absorption, distribution, metabolism, excretion), Lipinski's rule of five. Courses offered in the Discipline of Computer Science and Engineering",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to drug designing and various steps involved in lead discovery and its optimization. Target identification and validation, hit identification and lead optimization. Drug-like properties and their importance in drug design. Introduction to molecular modeling. The role of target protein and inhibitors/modulators. The types of interactions between drug and target at 30 structural level. Protein structures, their active and allosteric sites, and the modes of binding of small molecules to proteins. Molecular dynamics simulations of proteins and small molecules to understand binding modes. The concept of binding affinity between protein and drug-like molecules and their implications in compound library screening to identify hits. Protein structure prediction and computational protein design. The effect of mutations on protein structures and the concept of protein folding and stability. Machine learning methods in protein structure predictions and drug interactions. Structure- and ligand-based drug designing {SBDD and LBDD) techniques: Molecular docking, similarity search of ligands, quantitative structure-activity relationships (QSAR}, pharmacophore modeling, virtual screening, physiochemical parameters of compounds (ADME properties: absorption, distribution, metabolism, excretion), Lipinski's rule of five. Courses offered in the Discipline of Computer Science and Engineering"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

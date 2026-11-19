@@ -1,0 +1,140 @@
+{
+  "id": 207,
+  "course_code": "ECL312",
+  "cross_listed_codes": [],
+  "course_name": "FPGA for Digital Design",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "O23",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nikhil chander"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL201",
+    "expression": {
+      "course_code": "ECL201"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "ECL201"
+    }
+  ],
+  "syllabus": {
+    "raw": "Pre-requisite review: Logic gates, Boolean Algebra, gate-level minimization. Introduction to FPGA: FPGA Interconnection, Design Methodology. Introduction to Hardware Description Languages (HDLs): Classes and Data Types, Concurrent statements and Sequential statements. Design and Analysis of Combinational Circuits: Circuit design and implementation, Adders, Comparators, Multiplexers, Decoders/encoders, Applications. Data storage elements – Latches, Flip-Flops, Register, Memory, Applications, Design and Analysis of Sequential Circuits – State tables and diagrams, State representation in HDLs, Timing in sequential circuits, Shift register, Counters. Lab Activities: Basic VHDL/Verilog programming, Adders, Comparators, Multiplexers, Decoders/encoders, Latches, Flip- Flops, Register, Memory, Shift register, Counters, ADC/DAC.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Pre-requisite review",
+        "topics": "Logic gates, Boolean Algebra, gate-level minimization. Introduction to FPGA: FPGA Interconnection, Design Methodology. Introduction to Hardware Description Languages (HDLs): Classes and Data Types, Concurrent statements and Sequential statements. Design and Analysis of Combinational Circuits: Circuit design and implementation, Adders, Comparators, Multiplexers, Decoders/encoders, Applications. Data storage elements – Latches, Flip-Flops, Register, Memory, Applications, Design and Analysis of Sequential Circuits – State tables and diagrams, State representation in HDLs, Timing in sequential circuits, Shift register, Counters. Lab Activities: Basic VHDL/Verilog programming, Adders, Comparators, Multiplexers, Decoders/encoders, Latches, Flip- Flops, Register, Memory, Shift register, Counters, ADC/DAC"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital System design with PLDs and FPGAs",
+        "score": null,
+        "nptel_ids": [
+          "117108040"
+        ],
+        "professors": [
+          "Prof. Kuruvilla Varghese"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Pre-requisite review",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

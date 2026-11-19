@@ -1,0 +1,89 @@
+{
+  "id": 490,
+  "course_code": "PHL605",
+  "cross_listed_codes": [],
+  "course_name": "Relativistic Matter at finite magnetic field",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Two-body to N-body coupled oscillators to Continuous System, Relativistic ideal and dissipative Hydrodynamics, Magneto Hydrodynamics. Kinetic Theory in presence of magnetic field, quantum aspect of magnetic field, Landau quantization, quantum Hall effect, quantum field theory at finite temperature and magnetic field. Propagators at finite temperature, Propagators at finite magnetic field, Application towards High Energy Nuclear Physics and Astra Physics.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Two-body to N-body coupled oscillators to Continuous System, Relativistic ideal and dissipative Hydrodynamics, Magneto Hydrodynamics. Kinetic Theory in presence of magnetic field, quantum aspect of magnetic field, Landau quantization, quantum Hall effect, quantum field theory at finite temperature and magnetic field. Propagators at finite temperature, Propagators at finite magnetic field, Application towards High Energy Nuclear Physics and Astra Physics"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

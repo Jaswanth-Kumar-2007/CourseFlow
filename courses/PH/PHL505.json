@@ -1,0 +1,121 @@
+{
+  "id": 484,
+  "course_code": "PHL505",
+  "cross_listed_codes": [],
+  "course_name": "Electrodynamics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Vector Analysis, Electrostatics: Coulomb’s law, Electric Field, Gauss’s law, Electric Potential, Poisson’s and Laplace equations, Boundary conditions, Work and Energy in Electrostatics, Conductors, Multipole expansion. Electric field in matter: Dielectrics, Polarization and Bound charge, Electric Susceptibility and Permittivity. Magnetostatics: Lorentz force, Biot-Savart law, Ampere’s law, Magnetic Vector potential, Boundary conditions, Multipole expansion. Magnetic field in matter: Magnetic materials, Magnetization and Bound currents, Ampere law in magnetized materials, Magnetic Susceptibility and Permeability. Electrodynamics: Faraday’s law, Self and mutual inductance. Maxwell's equations. Conservation laws: Continuity equation, Poynting theorem. Electromagnetic waves: Wave equations, Energy and momentum of Electromagnetic waves, Propagation in linear media, Reflection and transmission of Electromagnetic waves, Electromagnetic waves in conductor. Potentials and Field: Scalar and vector potential, Gauge transformations, Coulomb and Lorentz gauges.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Vector Analysis, Electrostatics",
+        "topics": "Coulomb’s law, Electric Field, Gauss’s law, Electric Potential, Poisson’s and Laplace equations, Boundary conditions, Work and Energy in Electrostatics, Conductors, Multipole expansion. Electric field in matter: Dielectrics, Polarization and Bound charge, Electric Susceptibility and Permittivity. Magnetostatics: Lorentz force, Biot-Savart law, Ampere’s law, Magnetic Vector potential, Boundary conditions, Multipole expansion. Magnetic field in matter: Magnetic materials, Magnetization and Bound currents, Ampere law in magnetized materials, Magnetic Susceptibility and Permeability. Electrodynamics: Faraday’s law, Self and mutual inductance. Maxwell's equations. Conservation laws: Continuity equation, Poynting theorem. Electromagnetic waves: Wave equations, Energy and momentum of Electromagnetic waves, Propagation in linear media, Reflection and transmission of Electromagnetic waves, Electromagnetic waves in conductor. Potentials and Field: Scalar and vector potential, Gauge transformations, Coulomb and Lorentz gauges"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Electrodynamics",
+        "score": 0.587,
+        "nptel_ids": [
+          "115101004"
+        ],
+        "professors": [
+          "Prof. Amol Dighe"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "115105132",
+        "title": "Foundations of Classical Electrodynamics",
+        "professor": "Prof. Samudra Roy",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Vector Analysis, Electrostatics",
+        "matches": [
+          {
+            "nptel_id": "115105132",
+            "nptel_title": "Foundations of Classical Electrodynamics",
+            "professor": "Prof. Samudra Roy",
+            "week": 9,
+            "topics": "Vector potential A, Concept of gauge, Multipole expansion, Magnetic dipole, Magnetization , Bound current, Tutorial-3",
+            "score": 0.222
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

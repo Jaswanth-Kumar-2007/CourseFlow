@@ -1,0 +1,134 @@
+{
+  "id": 89,
+  "course_code": "LAL320",
+  "cross_listed_codes": [],
+  "course_name": "INTRODUCTION TO PSYCHOLOGY - I",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1-0",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G12/L-206",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "L-206"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "G3/L-206",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-206"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anindita Ghosh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Psychology",
+        "score": 0.887,
+        "nptel_ids": [
+          "109104105"
+        ],
+        "professors": [
+          "Braj Bhushan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "manual",
+    "matches": [
+      {
+        "title": "General Psychology",
+        "score": null,
+        "swayam_id": "cec26_hs121",
+        "national_coordinator": "CEC",
+        "host_institute": "Savitribai Phule Pune University",
+        "instructors": "Dr. Shradha Sakatkar",
+        "credits": 5,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_hs121/preview"
+      }
+    ]
+  }
+}

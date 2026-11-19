@@ -1,0 +1,231 @@
+{
+  "id": 299,
+  "course_code": "MEL637",
+  "cross_listed_codes": [],
+  "course_name": "Wave Propagation in Structures",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "NA",
+    "lecture": "NA",
+    "tutorial": "NA",
+    "practical": "NA"
+  },
+  "credits": {
+    "min": "NA",
+    "max": "NA"
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ganesh Kolappan Geetha"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL232 (or equivalent)",
+    "expression": {
+      "text": "MEL232 (or equivalent)",
+      "course_codes": [
+        "MEL232"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Structural dynamics and wave propagation; Basics of non-destructive testing, structural health monitoring, practical examples of wave propagation in elastic structures; continuous and discrete Fourier transform, FFT. Fundamentals of wave propagation: sample waveforms, spectral analysis of wave motion; propagating and reconstructing waves, phase velocity, group velocity, dispersion relations, wavenumbers, signal processing and spectral estimation. Waves in 1D: Longitudinal wave propagation in rods, mode conversions, torsional waves in 1D; D'Alembertz solutions, Viscoelastic rod, higher order rod theory; coupled thermos elastic waves. Waves in 2D: Flexural wave propagation in beams, mode conversion; waves in curved beams; higher order beam theories, wave guides; wave propagation in composite beams. Three-dimensional waves: Wave propagation in complex structures, wave propagation in plates (review of elasticity, Navier's equation of motion, boundary and initial conditions, Helmholtz decomposition, dilation and shear waves); plane waves, slowness diagram; Scattering of flexural waves; wave propagation in composite plates.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Structural dynamics and wave propagation"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Basics of non-destructive testing, structural health monitoring, practical examples of wave propagation in elastic structures"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "continuous and discrete Fourier transform, FFT. Fundamentals of wave propagation: sample waveforms, spectral analysis of wave motion"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "propagating and reconstructing waves, phase velocity, group velocity, dispersion relations, wavenumbers, signal processing and spectral estimation. Waves in 1D: Longitudinal wave propagation in rods, mode conversions, torsional waves in 1D"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "D'Alembertz solutions, Viscoelastic rod, higher order rod theory"
+      },
+      {
+        "index": 6,
+        "title": "coupled thermos elastic waves. Waves in 2D",
+        "topics": "Flexural wave propagation in beams, mode conversion"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "waves in curved beams"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "higher order beam theories, wave guides"
+      },
+      {
+        "index": 9,
+        "title": "wave propagation in composite beams. Three-dimensional waves",
+        "topics": "Wave propagation in complex structures, wave propagation in plates (review of elasticity, Navier's equation of motion, boundary and initial conditions, Helmholtz decomposition, dilation and shear waves)"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "plane waves, slowness diagram"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Scattering of flexural waves"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "wave propagation in composite plates"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Wave Propagation in Continuous Media",
+        "score": 0.434,
+        "nptel_ids": [
+          "112105165"
+        ],
+        "professors": [
+          "Prof. A. Dasgupta, Prof. S.P. Kastagir"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "coupled thermos elastic waves. Waves in 2D",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": "wave propagation in composite beams. Three-dimensional waves",
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

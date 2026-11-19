@@ -1,0 +1,141 @@
+{
+  "id": 419,
+  "course_code": "ECL527",
+  "cross_listed_codes": [],
+  "course_name": "Machine Learning for Signal Processing",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DSL501",
+      "percentage": 25
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to real-world signals: Audio, speech, image, and video. Programming Basics. Review of Digital Signal Processing, Signal Representation and Feature Extraction, Optimization-based feature extraction. Machine Learning (ML) basics: Supervised and Unsupervised Learning for Signal Processing, Classification and Regression. Neural Networks and Deep Learning. Real-world applications of ML in Signal Processing: Audio Signal Classification-Time Series Analysis, Long Short- Term Memory, Convolutional Neural Networks, Speech Recognition-Hidden Markov Models, Gaussian Mixture Models, Image and Video Processing-Generative Adversarial Networks, Transfer Learning, Attention models, Biomedical Signal Analysis-Graph Neural Networks. Lab Activities: Basic Python programming, Signal Representation and Feature Extraction, Convolutional Neural Networks, Audio Signal Classification, Speech Recognition, Image and Video Processing, Biomedical Signal Analysis.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to real-world signals",
+        "topics": "Audio, speech, image, and video. Programming Basics. Review of Digital Signal Processing, Signal Representation and Feature Extraction, Optimization-based feature extraction. Machine Learning (ML) basics: Supervised and Unsupervised Learning for Signal Processing, Classification and Regression. Neural Networks and Deep Learning. Real-world applications of ML in Signal Processing: Audio Signal Classification-Time Series Analysis, Long Short- Term Memory, Convolutional Neural Networks, Speech Recognition-Hidden Markov Models, Gaussian Mixture Models, Image and Video Processing-Generative Adversarial Networks, Transfer Learning, Attention models, Biomedical Signal Analysis-Graph Neural Networks. Lab Activities: Basic Python programming, Signal Representation and Feature Extraction, Convolutional Neural Networks, Audio Signal Classification, Speech Recognition, Image and Video Processing, Biomedical Signal Analysis"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Machine Learning,ML",
+        "score": 0.451,
+        "nptel_ids": [
+          "106106202"
+        ],
+        "professors": [
+          "Prof. Carl Gustaf Jansson"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Applied Linear Algebra for Signal Processing, Data Analytics and Machine Learning",
+        "score": 0.432,
+        "nptel_ids": [
+          "108104174"
+        ],
+        "professors": [
+          "Prof. Aditya K. Jagannatham"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Digital Signal Processing",
+        "score": 0.406,
+        "nptel_ids": [
+          "108105055",
+          "108106151",
+          "117102060",
+          "117104070"
+        ],
+        "professors": [
+          "C. S. Ramalingam",
+          "Prof. Govind Sharma",
+          "Prof. S.C. Dutta Roy",
+          "Prof. T.K. Basu"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to real-world signals",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

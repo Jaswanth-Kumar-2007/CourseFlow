@@ -1,0 +1,413 @@
+{
+  "id": 116,
+  "course_code": "MEL231",
+  "cross_listed_codes": [],
+  "course_name": "Engineering Mechanics",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1-0",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME",
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D12/L-205",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "L-205"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "D3/L-205",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-205"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Yogesh Pratap Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Mechanics - Method of Solving Problems - Forces and Force Equilibrium in Plane and Space; Rigid Bodies: Equivalent systems of Forces - Forces and Moments - Couple - Equilibrium in two and three dimensions; Distributed Forces: Center of Gravity and Centroids of Planes and Volumes - Moments of Inertia of Area, Parallel-axis Theorem; Analysis of Structures: Trusses and Frames - Internal forces in members – Beams - Shear Force - Bending Moment; Friction: Wedge, Screws, Belt Friction; Method of Virtual Work: Principle of Virtual Work and its application to solve problems of mechanics; Rigid-body kinematics: Absolute motion - Relative velocity - Relative acceleration - Rotation relative to rotating axes; Rigid-body kinetics: Linear Momentum - Angular momentum - Kinetic energy - Work and energy - Impulse and momentum; Rigid body in three-dimensions: Kinematics - Kinetics – Gyroscopes.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Mechanics - Method of Solving Problems - Forces and Force Equilibrium in Plane and Space"
+      },
+      {
+        "index": 2,
+        "title": "Rigid Bodies",
+        "topics": "Equivalent systems of Forces - Forces and Moments - Couple - Equilibrium in two and three dimensions"
+      },
+      {
+        "index": 3,
+        "title": "Distributed Forces",
+        "topics": "Center of Gravity and Centroids of Planes and Volumes - Moments of Inertia of Area, Parallel-axis Theorem"
+      },
+      {
+        "index": 4,
+        "title": "Analysis of Structures",
+        "topics": "Trusses and Frames - Internal forces in members – Beams - Shear Force - Bending Moment"
+      },
+      {
+        "index": 5,
+        "title": "Friction",
+        "topics": "Wedge, Screws, Belt Friction"
+      },
+      {
+        "index": 6,
+        "title": "Method of Virtual Work",
+        "topics": "Principle of Virtual Work and its application to solve problems of mechanics"
+      },
+      {
+        "index": 7,
+        "title": "Rigid-body kinematics",
+        "topics": "Absolute motion - Relative velocity - Relative acceleration - Rotation relative to rotating axes"
+      },
+      {
+        "index": 8,
+        "title": "Rigid-body kinetics",
+        "topics": "Linear Momentum - Angular momentum - Kinetic energy - Work and energy - Impulse and momentum"
+      },
+      {
+        "index": 9,
+        "title": "Rigid body in three-dimensions",
+        "topics": "Kinematics - Kinetics – Gyroscopes"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Engineering Mechanics",
+        "score": 0.612,
+        "nptel_ids": [
+          "112103108",
+          "112103109",
+          "112106286",
+          "115104094",
+          "122104014",
+          "122104015"
+        ],
+        "professors": [
+          "Prof. K. Ramesh",
+          "Prof. Manoj K Harbola",
+          "Prof. U.S. Dixit",
+          "Prof. U.S. Dixit, Dr. G. Saravana Kumar"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.89,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112107539",
+        "title": "Mechanics",
+        "professor": "Prof. Anjani Kumar Tiwari",
+        "modules_covered": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "nptel_id": "112106286",
+        "title": "Engineering Mechanics",
+        "professor": "Prof. K. Ramesh",
+        "modules_covered": [
+          2,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "112106180",
+        "title": "Engineering Mechanics  Statics and Dynamics",
+        "professor": "Prof. Anubhab Roy",
+        "modules_covered": [
+          8,
+          9
+        ]
+      },
+      {
+        "nptel_id": "112104526",
+        "title": "Basics of Mechanical Engineering - 1",
+        "professor": "Prof. Janakranjan Ramkumar, Prof. Amandeep Singh Oberoi",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Rigid Bodies",
+        "matches": [
+          {
+            "nptel_id": "112107539",
+            "nptel_title": "Mechanics",
+            "professor": "Prof. Anjani Kumar Tiwari",
+            "week": 1,
+            "topics": "Concepts of particles and rigid bodies, vectorial representation of forces and moments, couple moment, reduction of a force system to a force and a couple.",
+            "score": 0.38
+          },
+          {
+            "nptel_id": "112106286",
+            "nptel_title": "Engineering Mechanics",
+            "professor": "Prof. K. Ramesh",
+            "week": 2,
+            "topics": "Equilibrium of Rigid Bodies and Introduction to Trusses",
+            "score": 0.244
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Distributed Forces",
+        "matches": [
+          {
+            "nptel_id": "112107539",
+            "nptel_title": "Mechanics",
+            "professor": "Prof. Anjani Kumar Tiwari",
+            "week": 10,
+            "topics": "Moment of Inertia, parallel axis theorem, perpendicular axis theorem, radius of gyration, product of inertia of composite bodies, moment of inertia about any arbitrary axis, principal axis of inertia.",
+            "score": 0.246
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Analysis of Structures",
+        "matches": [
+          {
+            "nptel_id": "112104526",
+            "nptel_title": "Basics of Mechanical Engineering - 1",
+            "professor": "Prof. Janakranjan Ramkumar, Prof. Amandeep Singh Oberoi",
+            "week": 6,
+            "topics": "Shear force and bending moment diagram Stress concentration and notch sensitivity Spring-mass systems -1 Spring-mass systems -2",
+            "score": 0.236
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Friction",
+        "matches": [
+          {
+            "nptel_id": "112107539",
+            "nptel_title": "Mechanics",
+            "professor": "Prof. Anjani Kumar Tiwari",
+            "week": 6,
+            "topics": "Friction, static and kinetic friction, coefficient of friction, sliding friction, ladder friction, belt friction, rolling resistance.",
+            "score": 0.33
+          },
+          {
+            "nptel_id": "112106286",
+            "nptel_title": "Engineering Mechanics",
+            "professor": "Prof. K. Ramesh",
+            "week": 7,
+            "topics": "Belt friction, Review of particle dynamics, Circular motion",
+            "score": 0.319
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Method of Virtual Work",
+        "matches": [
+          {
+            "nptel_id": "112106286",
+            "nptel_title": "Engineering Mechanics",
+            "professor": "Prof. K. Ramesh",
+            "week": 5,
+            "topics": "Virtual work and Energy relations",
+            "score": 0.372
+          },
+          {
+            "nptel_id": "112107539",
+            "nptel_title": "Mechanics",
+            "professor": "Prof. Anjani Kumar Tiwari",
+            "week": 5,
+            "topics": "Basics of constrained motion, degrees of freedom, generalized coordinates, principle of virtual work for a particle and rigid body, condition for equilibrium for a conservative system.",
+            "score": 0.23
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Rigid-body kinematics",
+        "matches": [
+          {
+            "nptel_id": "112107539",
+            "nptel_title": "Mechanics",
+            "professor": "Prof. Anjani Kumar Tiwari",
+            "week": 11,
+            "topics": "Translation and rotation of rigid bodies, relative velocity and relative acceleration.",
+            "score": 0.49
+          },
+          {
+            "nptel_id": "112106286",
+            "nptel_title": "Engineering Mechanics",
+            "professor": "Prof. K. Ramesh",
+            "week": 8,
+            "topics": "Plane kinematics of rigid bodies, absolute motion and relative motion",
+            "score": 0.381
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": "Rigid-body kinetics",
+        "matches": [
+          {
+            "nptel_id": "112106180",
+            "nptel_title": "Engineering Mechanics  Statics and Dynamics",
+            "professor": "Prof. Anubhab Roy",
+            "week": 11,
+            "topics": "Impulse/Momentum - Example 3 Impulse/Momentum - Example 4 Work Energy Methods - Example 1",
+            "score": 0.355
+          },
+          {
+            "nptel_id": "112107539",
+            "nptel_title": "Mechanics",
+            "professor": "Prof. Anjani Kumar Tiwari",
+            "week": 12,
+            "topics": "Equation of motion, general plane motion and work energy relation, angular momentum, impulse-momentum equation, Euler's equation of motion and three-dimensional motion about a fixed point.",
+            "score": 0.277
+          },
+          {
+            "nptel_id": "112107539",
+            "nptel_title": "Mechanics",
+            "professor": "Prof. Anjani Kumar Tiwari",
+            "week": 9,
+            "topics": "Work energy method, conservation of energy, impulse and momentum relation, conservation of momentum, impact, direct impact and coefficient of restitution, oblique central impact, variable mass problem.",
+            "score": 0.26
+          },
+          {
+            "nptel_id": "112106180",
+            "nptel_title": "Engineering Mechanics  Statics and Dynamics",
+            "professor": "Prof. Anubhab Roy",
+            "week": 10,
+            "topics": "Center of Percussion - Example Impulse/Momentum - Example 1 Impulse/Momentum - Example 2",
+            "score": 0.246
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": "Rigid body in three-dimensions",
+        "matches": [
+          {
+            "nptel_id": "112106180",
+            "nptel_title": "Engineering Mechanics  Statics and Dynamics",
+            "professor": "Prof. Anubhab Roy",
+            "week": 2,
+            "topics": "Example 1 - Statics Example 2 - Rigid Body Systems Example 3 - Rigid Body Systems",
+            "score": 0.246
+          },
+          {
+            "nptel_id": "112106180",
+            "nptel_title": "Engineering Mechanics  Statics and Dynamics",
+            "professor": "Prof. Anubhab Roy",
+            "week": 7,
+            "topics": "Particle Kinematics - Curvilinear Coordinates Rigid Body Kinematics Rotational Motion (Example 1)",
+            "score": 0.234
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

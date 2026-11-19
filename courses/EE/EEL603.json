@@ -1,0 +1,186 @@
+{
+  "id": 229,
+  "course_code": "EEL603",
+  "cross_listed_codes": [],
+  "course_name": "Optimal Control",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sandeep Kumar Soni / New Faculty"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Static Optimization: Introduction – Constraints and Classifications – Sylvester’s Criteria – Hessian Matrix – Unconstraint Optimizations – Steepest Descent Method – Conjugate Gradient Method – Constraint Optimizations – Lagrange Multipliers, KKT Conditions – Convex Optimizations – Linear Programming; Dynamic Optimization: Calculus of Variation – EL Equation – Two points / single point boundary value NL problem – Transversality Condition – Hamiltonian – MATLAB Simulation – Bolza Problem; Optimal Control: Finite time and Infinite time Linear Quadratic Regulator (LQR) – Hamiltonian System – Matrix Differential Riccati Equation (MDRE) – Algebraic Riccati Equation (ARE) – Gain scheduling, Model reference and Self-tuning control problem – Evolutionary methods – Genetic algorithms – MATLAB Toolbox; Robust Controller Design: Concept of close loop robustness and sensitivity analysis – Kharitonov theorem – uncertainty models and Quantitative Feedback Theory (QFT) for robust design – State estimation in noisy environment – Recursive least-squares filters – Optimal & Robust State Feedback Control – the separation principle – Linear Quadratic Gaussian – H- alpha framework.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Static Optimization",
+        "topics": "Introduction – Constraints and Classifications – Sylvester’s Criteria – Hessian Matrix – Unconstraint Optimizations – Steepest Descent Method – Conjugate Gradient Method – Constraint Optimizations – Lagrange Multipliers, KKT Conditions – Convex Optimizations – Linear Programming"
+      },
+      {
+        "index": 2,
+        "title": "Dynamic Optimization",
+        "topics": "Calculus of Variation – EL Equation – Two points / single point boundary value NL problem – Transversality Condition – Hamiltonian – MATLAB Simulation – Bolza Problem"
+      },
+      {
+        "index": 3,
+        "title": "Optimal Control",
+        "topics": "Finite time and Infinite time Linear Quadratic Regulator (LQR) – Hamiltonian System – Matrix Differential Riccati Equation (MDRE) – Algebraic Riccati Equation (ARE) – Gain scheduling, Model reference and Self-tuning control problem – Evolutionary methods – Genetic algorithms – MATLAB Toolbox"
+      },
+      {
+        "index": 4,
+        "title": "Robust Controller Design",
+        "topics": "Concept of close loop robustness and sensitivity analysis – Kharitonov theorem – uncertainty models and Quantitative Feedback Theory (QFT) for robust design – State estimation in noisy environment – Recursive least-squares filters – Optimal & Robust State Feedback Control – the separation principle – Linear Quadratic Gaussian – H- alpha framework"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Optimal Control",
+        "score": 0.649,
+        "nptel_ids": [
+          "108105019",
+          "108107098"
+        ],
+        "professors": [
+          "Prof. Barjeev Tyagi",
+          "Prof. G.D. Ray"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.25,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108107098",
+        "title": "Optimal control",
+        "professor": "Prof. Barjeev Tyagi",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Static Optimization",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Dynamic Optimization",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Optimal Control",
+        "matches": [
+          {
+            "nptel_id": "108107098",
+            "nptel_title": "Optimal control",
+            "professor": "Prof. Barjeev Tyagi",
+            "week": 5,
+            "topics": "Infinite Horizon Regulator Problem (Continued) Analytical Solution of Matrix Differential Riccati Equation (State Transition Matrix Approach) Analytical Solution of Matrix Differential Riccati Equation (Similarity Transformation Approach) Analytical Solution of Matrix Differential Riccati Equation (",
+            "score": 0.263
+          },
+          {
+            "nptel_id": "108107098",
+            "nptel_title": "Optimal control",
+            "professor": "Prof. Barjeev Tyagi",
+            "week": 6,
+            "topics": "Frequency Domain Interpretation of LQR (Linear Time Invariant System) (Continued) LQR with a Specified Degree of Stability Inverse Matrix Riccati Equation Linear Quadratic Tracking System Discrete-Time Optimal Control Systems",
+            "score": 0.224
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Robust Controller Design",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

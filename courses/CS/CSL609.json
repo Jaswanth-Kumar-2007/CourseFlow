@@ -1,0 +1,136 @@
+{
+  "id": 163,
+  "course_code": "CSL609",
+  "cross_listed_codes": [],
+  "course_name": "CAD for VLSI",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Prof. Santosh Biswas"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS558",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: IC design flow, High level design, HDL design Synthesis - Full-custom, standard-cell, gate-array and FGPA, Backend, Verification and Test of ICS. High-level synthesis: Partitioning, scheduling, allocation and binding. Logic Optimization: Review of Karnaugh map and Quine-McCluskey based optimization, Espresso, State assignment and optimization. Physical design automation algorithms: Floor-planning, Partitioning & Placement, Routing: Global routing, Detailed routing. Introduction Verification Techniques: Introduction to Hardware Verification and methodologies, Binary Decision Diagrams (BDDs) and algorithms over BDDs, Combinational equivalence checking, Temporal Logics, Modeling sequential systems and model checking. VLSI Testing: Introduction, Fault models, Fault Simulation, Test generation for combinational circuits, Test generation algorithms for sequential circuits.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "IC design flow, High level design, HDL design Synthesis - Full-custom, standard-cell, gate-array and FGPA, Backend, Verification and Test of ICS. High-level synthesis: Partitioning, scheduling, allocation and binding. Logic Optimization: Review of Karnaugh map and Quine-McCluskey based optimization, Espresso, State assignment and optimization. Physical design automation algorithms: Floor-planning, Partitioning & Placement, Routing: Global routing, Detailed routing. Introduction Verification Techniques: Introduction to Hardware Verification and methodologies, Binary Decision Diagrams (BDDs) and algorithms over BDDs, Combinational equivalence checking, Temporal Logics, Modeling sequential systems and model checking. VLSI Testing: Introduction, Fault models, Fault Simulation, Test generation for combinational circuits, Test generation algorithms for sequential circuits"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "CAD for VLSI Design I",
+        "score": 0.558,
+        "nptel_ids": [
+          "106106088"
+        ],
+        "professors": [
+          "Prof. V. Kamakoti, Prof. Shankar Balachandran"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "CAD for VLSI Design II",
+        "score": 0.528,
+        "nptel_ids": [
+          "106106089"
+        ],
+        "professors": [
+          "Prof. V. Kamakoti, Prof. Shankar Balachandran"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

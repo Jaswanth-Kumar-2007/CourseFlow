@@ -1,0 +1,121 @@
+{
+  "id": 390,
+  "course_code": "CSL603",
+  "cross_listed_codes": [],
+  "course_name": "Blockchain Technologies",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS554",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Evolution of money: Barter system, gold/silver coins, paper notes, money vs credit, banking system, inflation, GDP, recession, digital money. Introduction to cryptography: hash function, cryptographic signature schemes, zero-knowledge proof, multiparty protocol. Bitcoin: transaction, block, blockchain, proof of work, double spending, public vs. private networks. Ethereum: Transaction, block, blockchain, proof of work, proof of stake, NFT, DeFl, sharding. Current research: Token economy, Web3. Regulation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Evolution of money",
+        "topics": "Barter system, gold/silver coins, paper notes, money vs credit, banking system, inflation, GDP, recession, digital money. Introduction to cryptography: hash function, cryptographic signature schemes, zero-knowledge proof, multiparty protocol. Bitcoin: transaction, block, blockchain, proof of work, double spending, public vs. private networks. Ethereum: Transaction, block, blockchain, proof of work, proof of stake, NFT, DeFl, sharding. Current research: Token economy, Web3. Regulation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Blockchain Technology and Applications",
+        "score": 0.405,
+        "nptel_ids": [
+          "106104220"
+        ],
+        "professors": [
+          "Prof. Sandeep Shukla"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Blockchain and its Applications",
+        "score": 0.383,
+        "nptel_ids": [
+          "106105235"
+        ],
+        "professors": [
+          "Prof. Sandip Chakraborty\r\nProf. Shamik Sural"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Evolution of money",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

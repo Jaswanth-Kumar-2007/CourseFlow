@@ -1,0 +1,121 @@
+{
+  "id": 397,
+  "course_code": "CSL622",
+  "cross_listed_codes": [],
+  "course_name": "Quantum Computing for Computer Scientists",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS614",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "The Leap from Classical to Quantum: Classical Deterministic Systems, Probabilistic Systems, Quantum Systems, Dynamic of a Composite System. Basic Quantum Theory- Quantum Information-Qubits, Classical Gates from Quantum Perspective. Reversible gates and reversible computation, Quantum gates, Quantum circuits, Circuit Slicing, (Partial) measurements, Quantum RAM. Protocols: Superdense coding, Quantum Entanglement, Quantum Teleportation. Algorithms: Deutsch’s Algorithm, Quantum search: A simple algorithm, Simon’s algorithm, Amplitude amplification and Grover’s Algorithm, Shor’s algorithm and its impact on Cryptography. Quantum Cryptography, Quantum Key Distribution. Lab Component: Introduction to Qiskit and basic set-up for lab, Functions and Permutations, Superdense coding, Quantum Teleportation, Bernstein-Vazirani algorithm, Deutsch-Josza algorithm, Grover’s algorithm, Simon’s algorithm, Shor’s algorithm",
+    "modules": [
+      {
+        "index": 1,
+        "title": "The Leap from Classical to Quantum",
+        "topics": "Classical Deterministic Systems, Probabilistic Systems, Quantum Systems, Dynamic of a Composite System. Basic Quantum Theory- Quantum Information-Qubits, Classical Gates from Quantum Perspective. Reversible gates and reversible computation, Quantum gates, Quantum circuits, Circuit Slicing, (Partial) measurements, Quantum RAM. Protocols: Superdense coding, Quantum Entanglement, Quantum Teleportation. Algorithms: Deutsch’s Algorithm, Quantum search: A simple algorithm, Simon’s algorithm, Amplitude amplification and Grover’s Algorithm, Shor’s algorithm and its impact on Cryptography. Quantum Cryptography, Quantum Key Distribution. Lab Component: Introduction to Qiskit and basic set-up for lab, Functions and Permutations, Superdense coding, Quantum Teleportation, Bernstein-Vazirani algorithm, Deutsch-Josza algorithm, Grover’s algorithm, Simon’s algorithm, Shor’s algorithm"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Quantum Computing",
+        "score": 0.475,
+        "nptel_ids": [
+          "104104082"
+        ],
+        "professors": [
+          "Prof. Debabrata Goswami"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Quantum Information and Computing",
+        "score": 0.362,
+        "nptel_ids": [
+          "115101092"
+        ],
+        "professors": [
+          "Prof.Dipan Ghosh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "The Leap from Classical to Quantum",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

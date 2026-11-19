@@ -1,0 +1,157 @@
+{
+  "id": 47,
+  "course_code": "ECL204",
+  "cross_listed_codes": [],
+  "course_name": "Network Theory",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A/L-103",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-103"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Bitan Banerjee"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "Nill",
+    "expression": {
+      "text": "Nill"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL201"
+    }
+  ],
+  "syllabus": {
+    "raw": "Overview of network analysis techniques: network theorems, transient and steady-state sinusoidal response. Graphs of networks: current and voltage spaces of graphs and their representations: incidence, cutset and c8ircuit matrices; Tellegen’s Theorem. Linear networks: nodal, modified nodal, cutset, loop analysis. Multiport representation for networks. State space methods: Time domain analysis of R, L, M, C, controlled sources, networks. Introduction to s-domain methods. Network functions, positive real functions, and network synthesis. Butterworth and Chebyshev approximations. Synthesis of lossless two-port networks. Synthesis of lattice all-pass filters.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Overview of network analysis techniques",
+        "topics": "network theorems, transient and steady-state sinusoidal response. Graphs of networks: current and voltage spaces of graphs and their representations: incidence, cutset and c8ircuit matrices"
+      },
+      {
+        "index": 2,
+        "title": "Tellegen’s Theorem. Linear networks",
+        "topics": "nodal, modified nodal, cutset, loop analysis. Multiport representation for networks. State space methods: Time domain analysis of R, L, M, C, controlled sources, networks. Introduction to s-domain methods. Network functions, positive real functions, and network synthesis. Butterworth and Chebyshev approximations. Synthesis of lossless two-port networks. Synthesis of lattice all-pass filters"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Network Analysis",
+        "score": 0.414,
+        "nptel_ids": [
+          "108105159"
+        ],
+        "professors": [
+          "Prof. T.K. Bhattacharya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Complex Network : Theory and Application",
+        "score": 0.413,
+        "nptel_ids": [
+          "106105154"
+        ],
+        "professors": [
+          "Prof. Animesh Mukherjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Overview of network analysis techniques",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Tellegen’s Theorem. Linear networks",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

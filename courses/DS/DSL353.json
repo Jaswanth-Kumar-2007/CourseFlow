@@ -1,0 +1,245 @@
+{
+  "id": 190,
+  "course_code": "DSL353",
+  "cross_listed_codes": [],
+  "course_name": "Information Security",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Souradyuti Paul"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Cryptography: Cipher, hash function, signature schemes; Computer Security: Buffer/Heap overflow, malware, DDoS, social engineering, access control; Network/Database Security: Firewall, spoofing, VPN, IPSec, TOR, SQL injection, cross-site scripting, network traffic analysis, intrusion detection; Policy: Data protection regulation, sensitive personal identity, digital rights.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Cryptography",
+        "topics": "Cipher, hash function, signature schemes"
+      },
+      {
+        "index": 2,
+        "title": "Computer Security",
+        "topics": "Buffer/Heap overflow, malware, DDoS, social engineering, access control"
+      },
+      {
+        "index": 3,
+        "title": "Network/Database Security",
+        "topics": "Firewall, spoofing, VPN, IPSec, TOR, SQL injection, cross-site scripting, network traffic analysis, intrusion detection"
+      },
+      {
+        "index": 4,
+        "title": "Policy",
+        "topics": "Data protection regulation, sensitive personal identity, digital rights"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Information Security-3",
+        "score": 0.613,
+        "nptel_ids": [
+          "106106157"
+        ],
+        "professors": [
+          "Prof. V. Kamakoti"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Information security - IV",
+        "score": 0.558,
+        "nptel_ids": [
+          "106106178"
+        ],
+        "professors": [
+          "Prof. V. Kamakoti, Prof.M J Shankar Raman, Prof.Vasan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Information Security I",
+        "score": 0.554,
+        "nptel_ids": [
+          "106106129"
+        ],
+        "professors": [
+          "Prof. V. Kamakoti"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105162",
+        "title": "Cryptography And Network Security",
+        "professor": "Prof. Sourav Mukhopadhyay",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "106106199",
+        "title": "Information Security - 5 - Secure Systems Engineering",
+        "professor": "Prof. Chester Rebeiro",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Cryptography",
+        "matches": [
+          {
+            "nptel_id": "106105162",
+            "nptel_title": "Cryptography And Network Security",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 9,
+            "topics": "Cryptographic Hash Function, Secure Hash Algorithm (SHA), Digital Signature Standard(DSS).",
+            "score": 0.26
+          },
+          {
+            "nptel_id": "106105162",
+            "nptel_title": "Cryptography And Network Security",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 8,
+            "topics": "Message Authentication, Digital Signature, Key Management, Key Exchange, Hash Function.",
+            "score": 0.241
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Computer Security",
+        "matches": [
+          {
+            "nptel_id": "106106199",
+            "nptel_title": "Information Security - 5 - Secure Systems Engineering",
+            "professor": "Prof. Chester Rebeiro",
+            "week": 4,
+            "topics": "More on heap overflow; Access Control",
+            "score": 0.457
+          },
+          {
+            "nptel_id": "106106199",
+            "nptel_title": "Information Security - 5 - Secure Systems Engineering",
+            "professor": "Prof. Chester Rebeiro",
+            "week": 3,
+            "topics": "Integer overflow and buffer overread and heap overflow",
+            "score": 0.29
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Network/Database Security",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Policy",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Information Security",
+        "score": 0.663,
+        "swayam_id": "cec26_cs13",
+        "national_coordinator": "CEC",
+        "host_institute": "Thapar Institute of Engineering and Technology, Patiala",
+        "instructors": "Dr Maninder Singh",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_cs13/preview"
+      }
+    ]
+  }
+}

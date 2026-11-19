@@ -1,0 +1,176 @@
+{
+  "id": 46,
+  "course_code": "ECL303",
+  "cross_listed_codes": [],
+  "course_name": "Control System Engineering",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B/L-102",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-102"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arzad Alam Kherani"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL202",
+    "expression": {
+      "course_code": "ECL202"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL205"
+    }
+  ],
+  "syllabus": {
+    "raw": "Basics: Introduction to Feedback Control, Block Diagrams, Signal Flow Graph, State Space Representations, Non-linearities, Stability: Routh-Hurwitz Theorem, Steady State Error, Root Locus: P, PI, PD, PID, Lag, Lead, and Lag-Lead Compensator Design, Notch Filters, Frequency Response: Bode Plots, Nyquist Stability Criterion, Gain Margin, Phase Margin, Sensitivity, Design Using Frequency Response, State Space Methods: Pole Placement, Observer Design, and Separation Principle. Synthesis: emulation, I/O mapping design, state feedback control, state observer design, observer based compensator design, LQ optimal control, Kalman filtering, LQG design; Implementation (MATLAB): quantization, sampling and noise of linear time-invariant (LTI) control system design and its extension.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Basics",
+        "topics": "Introduction to Feedback Control, Block Diagrams, Signal Flow Graph, State Space Representations, Non-linearities, Stability: Routh-Hurwitz Theorem, Steady State Error, Root Locus: P, PI, PD, PID, Lag, Lead, and Lag-Lead Compensator Design, Notch Filters, Frequency Response: Bode Plots, Nyquist Stability Criterion, Gain Margin, Phase Margin, Sensitivity, Design Using Frequency Response, State Space Methods: Pole Placement, Observer Design, and Separation Principle. Synthesis: emulation, I/O mapping design, state feedback control, state observer design, observer based compensator design, LQ optimal control, Kalman filtering, LQG design"
+      },
+      {
+        "index": 2,
+        "title": "Implementation (MATLAB)",
+        "topics": "quantization, sampling and noise of linear time-invariant (LTI) control system design and its extension"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Control Engineering",
+        "score": 0.531,
+        "nptel_ids": [
+          "108101037",
+          "108102043",
+          "108102044",
+          "108106098"
+        ],
+        "professors": [
+          "Prof. M. Gopal",
+          "Prof. Ramkrishna.P",
+          "Prof. S.D. Agashe"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "107106081",
+        "title": "Control systems",
+        "professor": "Prof. C.S.Shankar Ram",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Basics",
+        "matches": [
+          {
+            "nptel_id": "107106081",
+            "nptel_title": "Control systems",
+            "professor": "Prof. C.S.Shankar Ram",
+            "week": 11,
+            "topics": "Control System Design via Frequency Response - Lead, Lag and Lag-Lead Compensation.",
+            "score": 0.244
+          },
+          {
+            "nptel_id": "107106081",
+            "nptel_title": "Control systems",
+            "professor": "Prof. C.S.Shankar Ram",
+            "week": 9,
+            "topics": "Frequency Response, Bode Plots, Nyquist Plots.",
+            "score": 0.224
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Implementation (MATLAB)",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

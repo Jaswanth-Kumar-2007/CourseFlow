@@ -1,0 +1,183 @@
+{
+  "id": 86,
+  "course_code": "LAL221",
+  "cross_listed_codes": [
+    {
+      "code": "LA302",
+      "credits": {
+        "min": 2,
+        "max": 4
+      },
+      "for_program": "BTech"
+    }
+  ],
+  "course_name": "Indian Writing in English",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H12/SD-2 202/203",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "SD-2 202/203"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anubhav Pradhan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "LA302",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to IWE: ‘Indianness’ in IWE and its interpretations, tracing the beginnings, literary Phases. Nation and Literary history: Pre-independent literature, Nationalism, Gandhi, nationalist ideals, partition Society and Caste: Literature of 1950s, Representation of social issues, Problematising caste in literature Gender and Sexuality: Women in fiction, the gender question, identity. The resurgence: IWE in the 1980s, Indian fiction as postcolonial literature, regionalism, diaspora. The contemporary: Postmillennial literature, Commercial fiction, Metro reads, Urbanisation, emerging trends.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to IWE",
+        "topics": "‘Indianness’ in IWE and its interpretations, tracing the beginnings, literary Phases. Nation and Literary history: Pre-independent literature, Nationalism, Gandhi, nationalist ideals, partition Society and Caste: Literature of 1950s, Representation of social issues, Problematising caste in literature Gender and Sexuality: Women in fiction, the gender question, identity. The resurgence: IWE in the 1980s, Indian fiction as postcolonial literature, regionalism, diaspora. The contemporary: Postmillennial literature, Commercial fiction, Metro reads, Urbanisation, emerging trends"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Indian Fiction in English",
+        "score": 0.43,
+        "nptel_ids": [
+          "109106135"
+        ],
+        "professors": [
+          "Prof. Merin Simi Raj"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Indian Poetry in English",
+        "score": 0.359,
+        "nptel_ids": [
+          "109107189"
+        ],
+        "professors": [
+          "Prof. Binod Mishra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to IWE",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Glimpses of Indian Writing in English",
+        "score": 0.502,
+        "swayam_id": "cec26_lg14",
+        "national_coordinator": "CEC",
+        "host_institute": "UNIVERSITY OF CALICUT, MALAPPURAM",
+        "instructors": "Dr.Bindu Ann Philip",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_lg14/preview"
+      },
+      {
+        "title": "MEG-07: Indian English Literature",
+        "score": 0.38,
+        "swayam_id": "nou26_lg64",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Anamika Shukla",
+        "credits": 8,
+        "weeks": 16,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_lg64/preview"
+      }
+    ]
+  }
+}

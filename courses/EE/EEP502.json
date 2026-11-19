@@ -1,0 +1,231 @@
+{
+  "id": 74,
+  "course_code": "EEP502",
+  "cross_listed_codes": [],
+  "course_name": "Sensors and Instrumentation Lab",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EE - CI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "Q/DEPT",
+        "slots": [
+          {
+            "id": "Q",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Snehanjan Acharyya"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEP304",
+      "percentage": 40
+    },
+    {
+      "course_code": "EEP307",
+      "percentage": 14
+    }
+  ],
+  "syllabus": {
+    "raw": "Physical Sensor I: Temperature Sensors – Cold junction compensation for thermocouple – linearization of thermistor using bridge circuits; Physical Sensor II: Capacitive and Inductive Sensors– LVDT, Level sensor– Study on linearity, gain error and offset error, hysteresis, calibration and sensitivity; Physical Sensor III: Motion sensors– Velocity and Acceleration sensors; Physical Sensor IV: Load cell – 1, 2, 4 bridge strain gauges, Piezoelectric– charge amplifiers; Signal conditioning circuits: Oscillators– IA– Filters; Biomedical Instrumentation: ECG signal processing– Notch Filters– FFT and Digital Filters; Chemical Sensors: Glucose sensors– Selectivity, Data analysis and Machine Learning; Robot Car movement: Proximity sensors – Track identification; Image Processing: Image smoothing – Edge Detection – region-based segmentation – Object Identification; Computer vision: Face, Facial Expression Recognition – Image Fusion – Gesture Recognition.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Physical Sensor I",
+        "topics": "Temperature Sensors – Cold junction compensation for thermocouple – linearization of thermistor using bridge circuits"
+      },
+      {
+        "index": 2,
+        "title": "Physical Sensor II",
+        "topics": "Capacitive and Inductive Sensors– LVDT, Level sensor– Study on linearity, gain error and offset error, hysteresis, calibration and sensitivity"
+      },
+      {
+        "index": 3,
+        "title": "Physical Sensor III",
+        "topics": "Motion sensors– Velocity and Acceleration sensors"
+      },
+      {
+        "index": 4,
+        "title": "Physical Sensor IV",
+        "topics": "Load cell – 1, 2, 4 bridge strain gauges, Piezoelectric– charge amplifiers"
+      },
+      {
+        "index": 5,
+        "title": "Signal conditioning circuits",
+        "topics": "Oscillators– IA– Filters"
+      },
+      {
+        "index": 6,
+        "title": "Biomedical Instrumentation",
+        "topics": "ECG signal processing– Notch Filters– FFT and Digital Filters"
+      },
+      {
+        "index": 7,
+        "title": "Chemical Sensors",
+        "topics": "Glucose sensors– Selectivity, Data analysis and Machine Learning"
+      },
+      {
+        "index": 8,
+        "title": "Robot Car movement",
+        "topics": "Proximity sensors – Track identification"
+      },
+      {
+        "index": 9,
+        "title": "Image Processing",
+        "topics": "Image smoothing – Edge Detection – region-based segmentation – Object Identification"
+      },
+      {
+        "index": 10,
+        "title": "Computer vision",
+        "topics": "Face, Facial Expression Recognition – Image Fusion – Gesture Recognition"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.1,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108108167",
+        "title": "Introductory Neuroscience & Neuro-Instrumentation",
+        "professor": "Prof. Mahesh Jayachandra",
+        "modules_covered": [
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Physical Sensor I",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Physical Sensor II",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Physical Sensor III",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Physical Sensor IV",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Signal conditioning circuits",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Biomedical Instrumentation",
+        "matches": [
+          {
+            "nptel_id": "108108167",
+            "nptel_title": "Introductory Neuroscience & Neuro-Instrumentation",
+            "professor": "Prof. Mahesh Jayachandra",
+            "week": 4,
+            "topics": "Signal Conditioning for EEG and ECG signal processing with demonstration of ECG signal processing circuits",
+            "score": 0.34
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Chemical Sensors",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": "Robot Car movement",
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": "Image Processing",
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": "Computer vision",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

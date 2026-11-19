@@ -1,0 +1,368 @@
+{
+  "id": 12,
+  "course_code": "CSL302",
+  "cross_listed_codes": [],
+  "course_name": "Compiler Design",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B/L-203",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-203"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "U23/DEPT",
+        "slots": [
+          {
+            "id": "U",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Prof. Santosh Biswas"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL251 and CSL253",
+    "expression": {
+      "all_of": [
+        {
+          "course_code": "CSL251"
+        },
+        {
+          "course_code": "CSL253"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Compiler structure: analysis-synthesis model of compilation – various phases of a compiler – tool based approach to compiler construction; Phases of compiler design: Lexical analysis; syntax analysis; syntax-directed translation; type checking; run time system; intermediate code generation; machine- independent optimizations; code generation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Compiler structure",
+        "topics": "analysis-synthesis model of compilation – various phases of a compiler – tool based approach to compiler construction"
+      },
+      {
+        "index": 2,
+        "title": "Phases of compiler design",
+        "topics": "Lexical analysis"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "syntax analysis"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "syntax-directed translation"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "type checking"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "run time system"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "intermediate code generation"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "machine- independent optimizations"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "code generation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Compiler Design",
+        "score": 0.692,
+        "nptel_ids": [
+          "106104072",
+          "106104123",
+          "106105190",
+          "106106237",
+          "106108052"
+        ],
+        "professors": [
+          "Prof. Sanjeev K Aggarwal",
+          "Prof. Santanu Chattopadhyay",
+          "Prof. Y.N. Srikanth"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105190",
+        "title": "Compiler Design",
+        "professor": "Prof. Santanu Chattopadhyay",
+        "modules_covered": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "nptel_id": "106106237",
+        "title": "Compiler Design",
+        "professor": "",
+        "modules_covered": [
+          4,
+          7,
+          9
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Compiler structure",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Phases of compiler design",
+        "matches": [
+          {
+            "nptel_id": "106105190",
+            "nptel_title": "Compiler Design",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 2,
+            "topics": "Lexical Analysis",
+            "score": 0.591
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105190",
+            "nptel_title": "Compiler Design",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 6,
+            "topics": "Syntax Directed Translation",
+            "score": 0.248
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105190",
+            "nptel_title": "Compiler Design",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 6,
+            "topics": "Syntax Directed Translation",
+            "score": 1.0
+          },
+          {
+            "nptel_id": "106106237",
+            "nptel_title": "Compiler Design",
+            "professor": "",
+            "week": 8,
+            "topics": "S yntax Directed Translation | Concepts covered - SDT, SDD Keywords - Attributes, S- and L-attributed SDD, Applications, Actions within productions",
+            "score": 0.222
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105190",
+            "nptel_title": "Compiler Design",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 7,
+            "topics": "Type Checking and Symbol Tables",
+            "score": 0.609
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105190",
+            "nptel_title": "Compiler Design",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 10,
+            "topics": "Intermediate Code Generation - Part I",
+            "score": 1.0
+          },
+          {
+            "nptel_id": "106105190",
+            "nptel_title": "Compiler Design",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 11,
+            "topics": "Intermediate Code Generation - Part II",
+            "score": 0.846
+          },
+          {
+            "nptel_id": "106106237",
+            "nptel_title": "Compiler Design",
+            "professor": "",
+            "week": 9,
+            "topics": "Intermediate Code Generation | Concepts covered - Syntax Trees and DAGs Keywords - Code generation for while loop",
+            "score": 0.553
+          },
+          {
+            "nptel_id": "106106237",
+            "nptel_title": "Compiler Design",
+            "professor": "",
+            "week": 10,
+            "topics": "Intermediate Code Generation | Concepts covered - IR, Three Address Code Keywords - Discussions and Doubt Clarifications, Static Single Assignment",
+            "score": 0.397
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105190",
+            "nptel_title": "Compiler Design",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 10,
+            "topics": "Intermediate Code Generation - Part I",
+            "score": 0.72
+          },
+          {
+            "nptel_id": "106105190",
+            "nptel_title": "Compiler Design",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 11,
+            "topics": "Intermediate Code Generation - Part II",
+            "score": 0.609
+          },
+          {
+            "nptel_id": "106106237",
+            "nptel_title": "Compiler Design",
+            "professor": "",
+            "week": 9,
+            "topics": "Intermediate Code Generation | Concepts covered - Syntax Trees and DAGs Keywords - Code generation for while loop",
+            "score": 0.496
+          },
+          {
+            "nptel_id": "106106237",
+            "nptel_title": "Compiler Design",
+            "professor": "",
+            "week": 10,
+            "topics": "Intermediate Code Generation | Concepts covered - IR, Three Address Code Keywords - Discussions and Doubt Clarifications, Static Single Assignment",
+            "score": 0.31
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

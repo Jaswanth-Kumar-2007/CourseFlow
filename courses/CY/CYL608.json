@@ -1,0 +1,104 @@
+{
+  "id": 375,
+  "course_code": "CYL608",
+  "cross_listed_codes": [],
+  "course_name": "Density Functional Theory",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CYL500 or PHL502 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "CYL500"
+        },
+        {
+          "course_code": "PHL502"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML554",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Recap of electronic structure theory, Theoretical foundations of DFT, Kohn–Sham DFT, Exchange- correlation approximations, Practical DFT calculations for molecules, DFT for chemical applications, DFT for magnetic and spin-dependent properties, Environment eﬀects in DFT, Density-based chemical interpretation, Foundations of time-dependent quantum mechanics, Density matrix and response formalism, Theoretical foundations of TDDFT, Linear-response TDDFT for computational spectroscopy, Practical TDDFT calculations and limitations, Real-time TDDFT and ultrafast applications.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Recap of electronic structure theory, Theoretical foundations of DFT, Kohn–Sham DFT, Exchange- correlation approximations, Practical DFT calculations for molecules, DFT for chemical applications, DFT for magnetic and spin-dependent properties, Environment eﬀects in DFT, Density-based chemical interpretation, Foundations of time-dependent quantum mechanics, Density matrix and response formalism, Theoretical foundations of TDDFT, Linear-response TDDFT for computational spectroscopy, Practical TDDFT calculations and limitations, Real-time TDDFT and ultrafast applications"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

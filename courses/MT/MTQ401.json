@@ -1,0 +1,141 @@
+{
+  "id": 138,
+  "course_code": "MTQ401",
+  "cross_listed_codes": [],
+  "course_name": "Minor Project",
+  "level": 4,
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 7,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 8,
+      "mandatory": "NA"
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "V/DEPT",
+        "slots": [
+          {
+            "id": "V",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "DUGC_MT"
+      ]
+    },
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "DUGC MT"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Research and system development oriented projects based on problems of practical interest. Students are generally expected to work towards the goals set by the project supervisor. Evaluation would be done based on regular presentations, written reports, and demo of the system developed.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Research and system development oriented projects based on problems of practical interest. Students are generally expected to work towards the goals set by the project supervisor. Evaluation would be done based on regular presentations, written reports, and demo of the system developed"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf",
+      "List of courses V.1.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "not_applicable",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "not_applicable",
+    "matches": []
+  }
+}

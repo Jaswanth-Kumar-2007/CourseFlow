@@ -1,0 +1,148 @@
+{
+  "id": 173,
+  "course_code": "CYL505",
+  "cross_listed_codes": [],
+  "course_name": "Organic Reactions and Reagents",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "CY",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sanjib Banerjee"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "A brief introduction to substitution, elimination, addition, oxidation, reduction, rearrangement and pericyclic reactions. Functional group transformations: alcohols to alkylating agents, Mitsunobu and related reactions, introduction of functional groups by nucleophilic substitution at saturated carbon, nucleophilic cleavage of C-O bonds in ethers and esters and interconversion of carboxylic acid derivatives. Oxidation: Metal based oxidizing reagents: A review and detailed discussion of chromium, manganese, ruthenium, silver and other metal based reagents. Non-metal based oxidizing reagents: DMSO, peroxide, peracid and oxygen based oxidation. Miscellaneous oxidizing reagents like IBX, DMP, CAN, DDQ, periodate etc. Reduction: Homogeneous and heterogeneous; Discussion on borane based racemic and chiral reagents, hydrogenations aluminium, tin, silicon based reducing agents. Dissolving metal reductions. Selectivity and protecting groups: Illustration of chemoselectivity, regioselectivity and stereoselectivity with examples; protecting groups for alcohols, amines, acids, ketones and aldehydes.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "A brief introduction to substitution, elimination, addition, oxidation, reduction, rearrangement and pericyclic reactions. Functional group transformations: alcohols to alkylating agents, Mitsunobu and related reactions, introduction of functional groups by nucleophilic substitution at saturated carbon, nucleophilic cleavage of C-O bonds in ethers and esters and interconversion of carboxylic acid derivatives. Oxidation: Metal based oxidizing reagents: A review and detailed discussion of chromium, manganese, ruthenium, silver and other metal based reagents. Non-metal based oxidizing reagents: DMSO, peroxide, peracid and oxygen based oxidation. Miscellaneous oxidizing reagents like IBX, DMP, CAN, DDQ, periodate etc. Reduction: Homogeneous and heterogeneous"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Discussion on borane based racemic and chiral reagents, hydrogenations aluminium, tin, silicon based reducing agents. Dissolving metal reductions. Selectivity and protecting groups: Illustration of chemoselectivity, regioselectivity and stereoselectivity with examples"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "protecting groups for alcohols, amines, acids, ketones and aldehydes"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Reagents and Organic reactions",
+        "score": 0.692,
+        "nptel_ids": [
+          "104103023"
+        ],
+        "professors": [
+          "Prof. T. Punniyamurthy"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

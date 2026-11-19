@@ -1,0 +1,435 @@
+{
+  "id": 288,
+  "course_code": "MEL212",
+  "cross_listed_codes": [],
+  "course_name": "Fluid Mechanics",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "X",
+        "slots": [
+          {
+            "id": "X",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Udayraj"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Basic ideas of continuum, fluid properties including viscosity, surface tension and vapour pressure; Fluid Statics: Hydrostatic pressure distribution, Manometry, Forces on submerged bodies, Buoyancy and Floatation, Stability of floating bodies, Pressure distribution in rigid body motion; Fluid Kinematics: Lagrangian and Eulerian descriptions, Deformation of fluid element, Strain rates, Vorticity, Flow description using pathline, streamline and streak line; Conservation laws: Reynolds Transport Theorem, Integral form of conservation laws – mass, linear momentum, angular momentum and energy, Differential form of conservation laws, Elementary derivation of Navier-Stokes equations, Exact solution to Navier-Stokes equations: Couette flow and Poiseulle flow etc.; Inviscid flows: Bernoulli equation and applications, overview of various losses; Plane potential flows: Streamfunction-velocity potential, superposition, source, sink, Doublet, flow past a cylinder, circulation, D’Alembert’s Paradox; Dimensional analysis: Buckingham Pi theorem, dimensionless groups, similitude laws and scaling, practical applications; Boundary Layer Theory: Definition of boundary layer thickness, momentum thickness and energy thickness, Blasius solution, Von-Karman Momentum integral equation; Introduction to Turbulent flows: Basic definition and characteristics of turbulent flow, Energy Cascade, Mean and Fluctuating Components, Derivations of Reynolds Averaged Navier-Stokes Equations, Turbulent Flow through a Pipe and Channel, Moody Diagram, Hydrodynamic Smooth and Rough Pipe and Example Problems; Introduction to Compressible flows: High speed gas flow, speed of sound, One-dimensional form of the governing equations, Isentropic gas relations, Velocity measurement using a pitot tube at all Mach numbers.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Basic ideas of continuum, fluid properties including viscosity, surface tension and vapour pressure"
+      },
+      {
+        "index": 2,
+        "title": "Fluid Statics",
+        "topics": "Hydrostatic pressure distribution, Manometry, Forces on submerged bodies, Buoyancy and Floatation, Stability of floating bodies, Pressure distribution in rigid body motion"
+      },
+      {
+        "index": 3,
+        "title": "Fluid Kinematics",
+        "topics": "Lagrangian and Eulerian descriptions, Deformation of fluid element, Strain rates, Vorticity, Flow description using pathline, streamline and streak line"
+      },
+      {
+        "index": 4,
+        "title": "Conservation laws",
+        "topics": "Reynolds Transport Theorem, Integral form of conservation laws – mass, linear momentum, angular momentum and energy, Differential form of conservation laws, Elementary derivation of Navier-Stokes equations, Exact solution to Navier-Stokes equations: Couette flow and Poiseulle flow etc"
+      },
+      {
+        "index": 5,
+        "title": "Inviscid flows",
+        "topics": "Bernoulli equation and applications, overview of various losses"
+      },
+      {
+        "index": 6,
+        "title": "Plane potential flows",
+        "topics": "Streamfunction-velocity potential, superposition, source, sink, Doublet, flow past a cylinder, circulation, D’Alembert’s Paradox"
+      },
+      {
+        "index": 7,
+        "title": "Dimensional analysis",
+        "topics": "Buckingham Pi theorem, dimensionless groups, similitude laws and scaling, practical applications"
+      },
+      {
+        "index": 8,
+        "title": "Boundary Layer Theory",
+        "topics": "Definition of boundary layer thickness, momentum thickness and energy thickness, Blasius solution, Von-Karman Momentum integral equation"
+      },
+      {
+        "index": 9,
+        "title": "Introduction to Turbulent flows",
+        "topics": "Basic definition and characteristics of turbulent flow, Energy Cascade, Mean and Fluctuating Components, Derivations of Reynolds Averaged Navier-Stokes Equations, Turbulent Flow through a Pipe and Channel, Moody Diagram, Hydrodynamic Smooth and Rough Pipe and Example Problems"
+      },
+      {
+        "index": 10,
+        "title": "Introduction to Compressible flows",
+        "topics": "High speed gas flow, speed of sound, One-dimensional form of the governing equations, Isentropic gas relations, Velocity measurement using a pitot tube at all Mach numbers"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Fluid Mechanics",
+        "score": 0.618,
+        "nptel_ids": [
+          "103104043",
+          "103104044",
+          "105101082",
+          "105103095",
+          "105103192",
+          "112104118",
+          "112105171"
+        ],
+        "professors": [
+          "Dr. N. Sahoo, Dr. Subhashisa Dutta",
+          "Dr. T.I. Eldho",
+          "Dr. V. Shankar",
+          "Prof. Gautam Biswas, Prof. Suman Chakraborty",
+          "Prof. Nishith Verma",
+          "Prof. Subashisa Dutta",
+          "Prof. Suman Chakraborty"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Introduction to Fluid Mechanics and Fluid Engineering",
+        "score": 0.49,
+        "nptel_ids": [
+          "112105183"
+        ],
+        "professors": [
+          "Prof. S. Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Fluid Mechanics",
+        "score": 0.484,
+        "nptel_ids": [
+          "112105269"
+        ],
+        "professors": [
+          "Prof. Suman Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.9,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112105269",
+        "title": "Introduction to Fluid Mechanics",
+        "professor": "Prof. Suman Chakraborty",
+        "modules_covered": [
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112105287",
+        "title": "Advanced Concepts in Fluid Mechanics",
+        "professor": "Prof. S. Chakraborty, Prof. Aditya Bandopadhyay",
+        "modules_covered": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "103106158",
+        "title": "Fluid and Particle Mechanics",
+        "professor": "Prof. Sumesh, Prof. Basavaraj Madivala Gurappa",
+        "modules_covered": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "nptel_id": "103102211",
+        "title": "Fluid Mechanics and Its Applications",
+        "professor": "Prof. Vijay Gupta",
+        "modules_covered": [
+          2,
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Fluid Statics",
+        "matches": [
+          {
+            "nptel_id": "103102211",
+            "nptel_title": "Fluid Mechanics and Its Applications",
+            "professor": "Prof. Vijay Gupta",
+            "week": 2,
+            "topics": "Fluid Statics - Pressure; Manometry and Surface Tension; Forces on Submerged Surfaces",
+            "score": 0.286
+          },
+          {
+            "nptel_id": "112105269",
+            "nptel_title": "Introduction to Fluid Mechanics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 4,
+            "topics": "Fluid Statics",
+            "score": 0.242
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Fluid Kinematics",
+        "matches": [
+          {
+            "nptel_id": "112105269",
+            "nptel_title": "Introduction to Fluid Mechanics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 5,
+            "topics": "Fluid Kinematics (Part I)",
+            "score": 0.285
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Conservation laws",
+        "matches": [
+          {
+            "nptel_id": "112105287",
+            "nptel_title": "Advanced Concepts in Fluid Mechanics",
+            "professor": "Prof. S. Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 5,
+            "topics": "Integral forms of Conservation Equations: Reynolds Transport Theorem",
+            "score": 0.241
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Inviscid flows",
+        "matches": [
+          {
+            "nptel_id": "112105269",
+            "nptel_title": "Introduction to Fluid Mechanics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 7,
+            "topics": "Dynamics of Inviscid Flows (Part I)",
+            "score": 0.374
+          },
+          {
+            "nptel_id": "112105287",
+            "nptel_title": "Advanced Concepts in Fluid Mechanics",
+            "professor": "Prof. S. Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 3,
+            "topics": "Dynamics of Inviscid Flows",
+            "score": 0.374
+          },
+          {
+            "nptel_id": "112105269",
+            "nptel_title": "Introduction to Fluid Mechanics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 8,
+            "topics": "Dynamics of Inviscid Flows (Part II)",
+            "score": 0.325
+          },
+          {
+            "nptel_id": "103102211",
+            "nptel_title": "Fluid Mechanics and Its Applications",
+            "professor": "Prof. Vijay Gupta",
+            "week": 10,
+            "topics": "Inviscid flows; Potential flows - I; Potential flows - II",
+            "score": 0.246
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Plane potential flows",
+        "matches": [
+          {
+            "nptel_id": "112105287",
+            "nptel_title": "Advanced Concepts in Fluid Mechanics",
+            "professor": "Prof. S. Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 4,
+            "topics": "Potential Flows",
+            "score": 0.305
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Dimensional analysis",
+        "matches": [
+          {
+            "nptel_id": "103106158",
+            "nptel_title": "Fluid and Particle Mechanics",
+            "professor": "Prof. Sumesh, Prof. Basavaraj Madivala Gurappa",
+            "week": 3,
+            "topics": "Dimensional analysis",
+            "score": 0.273
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": "Boundary Layer Theory",
+        "matches": [
+          {
+            "nptel_id": "103106158",
+            "nptel_title": "Fluid and Particle Mechanics",
+            "professor": "Prof. Sumesh, Prof. Basavaraj Madivala Gurappa",
+            "week": 6,
+            "topics": "Boundary layer theory",
+            "score": 0.408
+          },
+          {
+            "nptel_id": "112105218",
+            "nptel_title": "Advanced Fluid Mechanics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 8,
+            "topics": "Boundary Layer theory (contd.)",
+            "score": 0.337
+          },
+          {
+            "nptel_id": "112105218",
+            "nptel_title": "Advanced Fluid Mechanics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 7,
+            "topics": "Introduction to turbulence (contd.), Boundary Layer theory",
+            "score": 0.249
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": "Introduction to Turbulent flows",
+        "matches": [
+          {
+            "nptel_id": "103106158",
+            "nptel_title": "Fluid and Particle Mechanics",
+            "professor": "Prof. Sumesh, Prof. Basavaraj Madivala Gurappa",
+            "week": 4,
+            "topics": "Turbulent Flow",
+            "score": 0.317
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": "Introduction to Compressible flows",
+        "matches": [
+          {
+            "nptel_id": "112105218",
+            "nptel_title": "Advanced Fluid Mechanics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 11,
+            "topics": "Compressible flows",
+            "score": 0.242
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

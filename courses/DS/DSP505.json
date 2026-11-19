@@ -1,0 +1,209 @@
+{
+  "id": 23,
+  "course_code": "DSP505",
+  "cross_listed_codes": [],
+  "course_name": "Programming Lab for Data Science and Artificial Intelligence",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-2",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "CSE - DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B1/ED-1 212/213",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 212/213"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "R23/DEPT",
+        "slots": [
+          {
+            "id": "R",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Shivam Gupta"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DSP252",
+      "percentage": 40
+    }
+  ],
+  "syllabus": {
+    "raw": "Basic Python Coding and Data handling - Lists, Dictionary, Tuples, Sets, Functions/Recursion, File Handling, Numpy, Pandas; Visualization and Dimensionality - Histograms, Plots (matplotlib, seaborn, and plotly), Dimensionality Reduction and T-SNE; Basic ML - SKLearn - SVM, DT, RF, LR; Deep Learning - Running LSTM, CNN, Transformer using Pytorch/Tensorflow; Low Code Data Analysis and Visualization Tools: Tableau/Alteryx; Graph Analysis - NetworkX, Gephi and Neo4J; Data Storage and Search: SQL, MongoDB, ElasticSearch; Data Scraping – Crawling using API, Scraping Html/CSS, Legality; Big Data handling - Map-Reduce, Hadoop.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Basic Python Coding and Data handling - Lists, Dictionary, Tuples, Sets, Functions/Recursion, File Handling, Numpy, Pandas"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Visualization and Dimensionality - Histograms, Plots (matplotlib, seaborn, and plotly), Dimensionality Reduction and T-SNE"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Basic ML - SKLearn - SVM, DT, RF, LR"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Deep Learning - Running LSTM, CNN, Transformer using Pytorch/Tensorflow"
+      },
+      {
+        "index": 5,
+        "title": "Low Code Data Analysis and Visualization Tools",
+        "topics": "Tableau/Alteryx"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Graph Analysis - NetworkX, Gephi and Neo4J"
+      },
+      {
+        "index": 7,
+        "title": "Data Storage and Search",
+        "topics": "SQL, MongoDB, ElasticSearch"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Data Scraping – Crawling using API, Scraping Html/CSS, Legality"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Big Data handling - Map-Reduce, Hadoop"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Low Code Data Analysis and Visualization Tools",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Data Storage and Search",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

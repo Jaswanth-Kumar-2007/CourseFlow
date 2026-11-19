@@ -1,0 +1,220 @@
+{
+  "id": 342,
+  "course_code": "PHL509",
+  "cross_listed_codes": [],
+  "course_name": "Nuclear and Particle Physics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "PH"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "PH",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sudhanwa Patra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Ground state of Deuteron, Mesons and nuclear force field (Field theory of Nuclear forces); Liquid drop model and Weissacker’s mass formula, Shell model of the nucleus, Fermi gas model Single particle shell model, Collective model of nucleus, rotational motion of the nucleus, vibration of spherical Nuclei; Description of nuclear Reactions, Q-value, derivation of elastic and reaction cross section, description by partial wave analysis, Resonances, Breit-winger one level formula; Accelerators and Detectors. The Standard model of particle physics, particle classification, Spin and parity determination, Isospin, strangeness, hypercharge, and baryon number, lepton number, Gell-Mann-Nishijima Scheme, Quarks in hadrons: Meson and baryon octet, Elementary ideas of SU(3) symmetry, charmonium, charmed mesons and B mesons, Quark spin and colour.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Ground state of Deuteron, Mesons and nuclear force field (Field theory of Nuclear forces)"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Liquid drop model and Weissacker’s mass formula, Shell model of the nucleus, Fermi gas model Single particle shell model, Collective model of nucleus, rotational motion of the nucleus, vibration of spherical Nuclei"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Description of nuclear Reactions, Q-value, derivation of elastic and reaction cross section, description by partial wave analysis, Resonances, Breit-winger one level formula"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Accelerators and Detectors. The Standard model of particle physics, particle classification, Spin and parity determination, Isospin, strangeness, hypercharge, and baryon number, lepton number, Gell-Mann-Nishijima Scheme, Quarks in hadrons: Meson and baryon octet, Elementary ideas of SU(3) symmetry, charmonium, charmed mesons and B mesons, Quark spin and colour"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Nuclear and Particle Physics",
+        "score": 0.669,
+        "nptel_ids": [
+          "115103101"
+        ],
+        "professors": [
+          "Dr. P. Poulose"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "115103101",
+        "title": "Nuclear and Particle Physics",
+        "professor": "Dr. P. Poulose",
+        "modules_covered": [
+          1,
+          3
+        ]
+      },
+      {
+        "nptel_id": "104101137",
+        "title": "Nuclear and Radiochemistry",
+        "professor": "Prof. B.S.Tomar, Prof. P.K.Mohapatra",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "115103101",
+            "nptel_title": "Nuclear and Particle Physics",
+            "professor": "Dr. P. Poulose",
+            "week": 2,
+            "topics": "Nuclear Force",
+            "score": 0.402
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "115103101",
+            "nptel_title": "Nuclear and Particle Physics",
+            "professor": "Dr. P. Poulose",
+            "week": 5,
+            "topics": "Nuclear Reactions",
+            "score": 0.251
+          },
+          {
+            "nptel_id": "104101137",
+            "nptel_title": "Nuclear and Radiochemistry",
+            "professor": "Prof. B.S.Tomar, Prof. P.K.Mohapatra",
+            "week": 5,
+            "topics": "Nuclear reactions",
+            "score": 0.251
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Nuclear and Particle physics",
+        "score": 0.699,
+        "swayam_id": "cec26_ph01",
+        "national_coordinator": "CEC",
+        "host_institute": "Madurai Kamaraj University, Madurai",
+        "instructors": "Dr.G.Sasikala",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_ph01/preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": 147,
+  "course_code": "BML602",
+  "cross_listed_codes": [],
+  "course_name": "Immunological Principles and Diagnostic Technologies",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "BSBM"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "J",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ashish Kumar Tripathi"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "BML101 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "BML101"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Basics of Immunity & Immune Response to Infection: Innate and Adaptive Immunity - Physical and chemical barriers, Innate immune cells and their functions, Overview of adaptive immunity. Immune Cells and Organs - Lymphoid organs and tissues, B-cells, T-cells, macrophages, dendritic cells, Communication between immune cells. Antibodies and Antigen Recognition - Structure and function of antibodies, Antigen recognition and immune specificity. Immune Memory, Fever, and Pathogen Clearance - Mechanisms of immune memory, Fever and inflammatory response, Pathogen elimination by immune system. Techniques in Immunology and Diagnostics: ELISA for Antibody/Antigen Detection - Principles and applications, Case examples in infection diagnosis. Cell Analysis and Sorting (Flow Cytometry & MACS) - Flow cytometry for immune cell profiling, Magnetic-activated cell sorting (MACS), Applications in research and diagnostics. Rapid Antigen Lateral-Flow Tests - Principle and workflow, Examples: COVID-19, Influenza. Antibody-Based Biosensors and Diagnostic Platforms - Introduction to nanoparticle-based and biosensor techniques, Applications in modern diagnostics. Vaccination and Immunization: Principles of Vaccination - How vaccines train the immune system, Immune memory and herd immunity, Role of adjuvants in enhancing immune response. Types of Vaccines - Inactivated, live-attenuated, subunit, vector-based, mRNA vaccines. Importance in Public Health & Myths - Vaccine impact on disease prevention, Common misconceptions and myths.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Basics of Immunity & Immune Response to Infection",
+        "topics": "Innate and Adaptive Immunity - Physical and chemical barriers, Innate immune cells and their functions, Overview of adaptive immunity. Immune Cells and Organs - Lymphoid organs and tissues, B-cells, T-cells, macrophages, dendritic cells, Communication between immune cells. Antibodies and Antigen Recognition - Structure and function of antibodies, Antigen recognition and immune specificity. Immune Memory, Fever, and Pathogen Clearance - Mechanisms of immune memory, Fever and inflammatory response, Pathogen elimination by immune system. Techniques in Immunology and Diagnostics: ELISA for Antibody/Antigen Detection - Principles and applications, Case examples in infection diagnosis. Cell Analysis and Sorting (Flow Cytometry & MACS) - Flow cytometry for immune cell profiling, Magnetic-activated cell sorting (MACS), Applications in research and diagnostics. Rapid Antigen Lateral-Flow Tests - Principle and workflow, Examples: COVID-19, Influenza. Antibody-Based Biosensors and Diagnostic Platforms - Introduction to nanoparticle-based and biosensor techniques, Applications in modern diagnostics. Vaccination and Immunization: Principles of Vaccination - How vaccines train the immune system, Immune memory and herd immunity, Role of adjuvants in enhancing immune response. Types of Vaccines - Inactivated, live-attenuated, subunit, vector-based, mRNA vaccines. Importance in Public Health & Myths - Vaccine impact on disease prevention, Common misconceptions and myths"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Immunology",
+        "score": null,
+        "nptel_ids": [
+          "102105083"
+        ],
+        "professors": [
+          "Prof. Agneyo Ganguly, Prof. S. K Ghosh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Basics of Immunity & Immune Response to Infection",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

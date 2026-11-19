@@ -1,0 +1,110 @@
+{
+  "id": 458,
+  "course_code": "MAL518",
+  "cross_listed_codes": [],
+  "course_name": "Enumerative Combinatorics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MA516",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Basic counting: Sets and multisets, binomial and multinomial coefficients - counting permutations based on the number of cycles, inversions and descents - compositions, integer partitions and set partitions - Eulerian, Catalan and Stirling numbers - q-analogue of binomial and multinomial coefficients. Sieve Methods: Principle of inclusion-exclusion, permutations with restricted positions, Ferrers board. Partially ordered sets: Basic concepts, new posets from old, lattices, distributive lattices, chains in distributive lattices - the Mobius inversion formula, techniques for computing Mobius functions. Hyperplane arrangement and pattern avoidance: The intersection poset and characteristic polynomial of hyperplane arrangements - counting regions in hyperplane arrangements, the finite field method - pattern avoidance in permutations and set partitions.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Basic counting",
+        "topics": "Sets and multisets, binomial and multinomial coefficients - counting permutations based on the number of cycles, inversions and descents - compositions, integer partitions and set partitions - Eulerian, Catalan and Stirling numbers - q-analogue of binomial and multinomial coefficients. Sieve Methods: Principle of inclusion-exclusion, permutations with restricted positions, Ferrers board. Partially ordered sets: Basic concepts, new posets from old, lattices, distributive lattices, chains in distributive lattices - the Mobius inversion formula, techniques for computing Mobius functions. Hyperplane arrangement and pattern avoidance: The intersection poset and characteristic polynomial of hyperplane arrangements - counting regions in hyperplane arrangements, the finite field method - pattern avoidance in permutations and set partitions"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Combinatorics",
+        "score": 0.45,
+        "nptel_ids": [
+          "106108051",
+          "111106155"
+        ],
+        "professors": [
+          "Dr. L. Sunil Chandran",
+          "Prof. Narayanan N"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Basic counting",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

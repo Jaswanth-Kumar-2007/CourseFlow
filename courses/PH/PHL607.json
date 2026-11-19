@@ -1,0 +1,178 @@
+{
+  "id": 345,
+  "course_code": "PHL607",
+  "cross_listed_codes": [],
+  "course_name": "Experimental and Measurement Techniques",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "PH"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Dhruv Pratap Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to structure properties, basic crystallography, Normal and Reciprocal lattice, X-ray diffraction, Ewald Sphere; X-ray Characterization: X-ray diffraction (XRD) technique and analysis methods. Electron Microscopy: Scanning Electron Microscopy (SEM), Energy Dispersive X-ray Spectroscopy (EDS), Electron Backscattered Diffraction (EBSD), Electron Probe Microanalysis (EPMA), Transmission Electron Microscopy (TEM) and diffraction pattern analysis. Surface Probe Microscopy: Atomic Force Microscopy (AFM), Scanning Tunnelling Microscopy (STM); Electron Emission spectroscopies: X-ray Photoelectron Spectroscopy (XPS), Auger Electron Spectroscopy (AES), Ultraviolet Photoelectron Spectroscopy (UPS). Vibrational Spectroscopy: Raman Spectroscopy, Infra-red Spectroscopy, FTIR; Optical Techniques: Absorbance, Fluorescence, and Photoluminescence spectroscopy; Resonance techniques: Nuclear Magnetic Spectroscopy (NMR), Electron Paramagnetic Resonance (EPR); Chromatography: gas and liquid; Time of Flight (TOF) secondary ion mass spectroscopy.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to structure properties, basic crystallography, Normal and Reciprocal lattice, X-ray diffraction, Ewald Sphere"
+      },
+      {
+        "index": 2,
+        "title": "X-ray Characterization",
+        "topics": "X-ray diffraction (XRD) technique and analysis methods. Electron Microscopy: Scanning Electron Microscopy (SEM), Energy Dispersive X-ray Spectroscopy (EDS), Electron Backscattered Diffraction (EBSD), Electron Probe Microanalysis (EPMA), Transmission Electron Microscopy (TEM) and diffraction pattern analysis. Surface Probe Microscopy: Atomic Force Microscopy (AFM), Scanning Tunnelling Microscopy (STM)"
+      },
+      {
+        "index": 3,
+        "title": "Electron Emission spectroscopies",
+        "topics": "X-ray Photoelectron Spectroscopy (XPS), Auger Electron Spectroscopy (AES), Ultraviolet Photoelectron Spectroscopy (UPS). Vibrational Spectroscopy: Raman Spectroscopy, Infra-red Spectroscopy, FTIR"
+      },
+      {
+        "index": 4,
+        "title": "Optical Techniques",
+        "topics": "Absorbance, Fluorescence, and Photoluminescence spectroscopy"
+      },
+      {
+        "index": 5,
+        "title": "Resonance techniques",
+        "topics": "Nuclear Magnetic Spectroscopy (NMR), Electron Paramagnetic Resonance (EPR)"
+      },
+      {
+        "index": 6,
+        "title": "Chromatography",
+        "topics": "gas and liquid"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Time of Flight (TOF) secondary ion mass spectroscopy"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Optical Measurement Techniques in Thermal Sciences",
+        "score": 0.352,
+        "nptel_ids": [
+          "112104039"
+        ],
+        "professors": [
+          "Prof. K. Muralidhar, Prof. P.K. Panigrahi"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "X-ray Characterization",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Electron Emission spectroscopies",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Optical Techniques",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Resonance techniques",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Chromatography",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

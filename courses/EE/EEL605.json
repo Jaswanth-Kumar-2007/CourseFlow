@@ -1,0 +1,208 @@
+{
+  "id": 413,
+  "course_code": "EEL605",
+  "cross_listed_codes": [],
+  "course_name": "Digital Image Processing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Fundamentals – Visual perception, image representation, image sampling and quantization, image interpolation; Intensity transformation – point operations and transformations for enhancement, histogram equalization; Spatial filtering – convolution, linear and order statistic filters, unsharp masking, image smoothing, specialized filters (Gaussian, Laplacian, etc.). Image Transforms and Transform domain processing – discrete Fourier transform, discrete cosine transform; Image restoration – using spatial filters, Weiner filter. Image Segmentation – edge detection, thresholding, binarization, region- based segmentation. Morphological image processing – erosion and dilation, opening and closing, hit- or-miss transform, thinning and shape decomposition. Image compression – fundamentals, lossless coding, predictive coding, transform coding.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Fundamentals – Visual perception, image representation, image sampling and quantization, image interpolation"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Intensity transformation – point operations and transformations for enhancement, histogram equalization"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Spatial filtering – convolution, linear and order statistic filters, unsharp masking, image smoothing, specialized filters (Gaussian, Laplacian, etc.). Image Transforms and Transform domain processing – discrete Fourier transform, discrete cosine transform"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Image restoration – using spatial filters, Weiner filter. Image Segmentation – edge detection, thresholding, binarization, region- based segmentation. Morphological image processing – erosion and dilation, opening and closing, hit- or-miss transform, thinning and shape decomposition. Image compression – fundamentals, lossless coding, predictive coding, transform coding"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital Image Processing",
+        "score": 0.676,
+        "nptel_ids": [
+          "106105032",
+          "117104069",
+          "117105079",
+          "117105135"
+        ],
+        "professors": [
+          "Dr. G. Harit",
+          "Prof. P.K. Biswas",
+          "Prof. Sumana Gupta"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.75,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117105135",
+        "title": "Digital Image Processing",
+        "professor": "Prof. P.K. Biswas",
+        "modules_covered": [
+          1,
+          4
+        ]
+      },
+      {
+        "nptel_id": "108106168",
+        "title": "Image Signal Processing",
+        "professor": "Prof. A. N. Rajagopalan",
+        "modules_covered": [
+          3
+        ]
+      },
+      {
+        "nptel_id": "108106151",
+        "title": "Digital Signal Processing",
+        "professor": "C. S. Ramalingam",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105135",
+            "nptel_title": "Digital Image Processing",
+            "professor": "Prof. P.K. Biswas",
+            "week": 4,
+            "topics": "Image interpolation",
+            "score": 0.448
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108106168",
+            "nptel_title": "Image Signal Processing",
+            "professor": "Prof. A. N. Rajagopalan",
+            "week": 7,
+            "topics": "2D Unitary Transforms, 2D Discrete Fourier Transform, 2D Discrete Cosine Transform",
+            "score": 0.265
+          },
+          {
+            "nptel_id": "108106151",
+            "nptel_title": "Digital Signal Processing",
+            "professor": "C. S. Ramalingam",
+            "week": 12,
+            "topics": "Discrete Fourier Transform 192",
+            "score": 0.222
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105135",
+            "nptel_title": "Digital Image Processing",
+            "professor": "Prof. P.K. Biswas",
+            "week": 13,
+            "topics": "Morphological image processing",
+            "score": 0.261
+          },
+          {
+            "nptel_id": "117105135",
+            "nptel_title": "Digital Image Processing",
+            "professor": "Prof. P.K. Biswas",
+            "week": 12,
+            "topics": "Image segmentation",
+            "score": 0.259
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

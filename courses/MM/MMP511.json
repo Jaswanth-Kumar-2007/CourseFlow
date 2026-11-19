@@ -1,0 +1,187 @@
+{
+  "id": 323,
+  "course_code": "MMP511",
+  "cross_listed_codes": [],
+  "course_name": "Material Processing, Testing and characterization laboratory",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "W",
+        "slots": [
+          {
+            "id": "W",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nithin B",
+        "Dr. Yagnesh Shadangi"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MMP302",
+      "percentage": 25
+    },
+    {
+      "course_code": "MMP303",
+      "percentage": 50
+    }
+  ],
+  "syllabus": {
+    "raw": "Synthesis and processing of ferrous, non-ferrous and advanced materials using liquid metallurgical processing, solid state and semi-solid processing. Calculation of activation energies of the samples processed by solid state processing. Optical Microscopy: (i) One Ferrous Samples and (ii) One non-ferrous samples (Al-based or Cu based or Ti based samples) (iii) quantitative metallography (volume fraction, grain size determination). Sample preparation for optical microscopy through sampling, mounting, grinding, polishing and etching. X-ray Diffraction: Analysis of given diffraction patterns. (i) Indexing the patterns, finding out the system and determination of lattice parameters (ii) determination of strain and crystallite size from a given sample. Scanning Electron Microscopy: SEM observation of (i) Etched sample, (ii) Chemical Analysis by EDX, (iii) Fracture surface of the samples; operating conditions to be noted. Demonstration of Transmission Electron Microscopy: TEM observation of thin foil of metallic samples (i) BF, DF, and selected area diffraction pattern (SADP); (ii) Indexing of the SADP and the determination of zone axis. Calculation of fracture toughness, hardness and modulus using instrumented indentation system for alloys as well as composites. Perform tensile test to determine the following parameters: (i) modulus of elasticity (ii) 0.2% YS (iii) UTS (iv) fracture strength (v) % elongation (vi) % RA and (vii) uniform elongation. Also, draw engineering and true stress-strain curves. Determine work hardening parameters. Strain mapping using digital image correlation technique. Demonstration of fatigue testing and/ or creep testing.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Synthesis and processing of ferrous, non-ferrous and advanced materials using liquid metallurgical processing, solid state and semi-solid processing. Calculation of activation energies of the samples processed by solid state processing. Optical Microscopy: (i) One Ferrous Samples and (ii) One non-ferrous samples (Al-based or Cu based or Ti based samples) (iii) quantitative metallography (volume fraction, grain size determination). Sample preparation for optical microscopy through sampling, mounting, grinding, polishing and etching. X-ray Diffraction: Analysis of given diffraction patterns. (i) Indexing the patterns, finding out the system and determination of lattice parameters (ii) determination of strain and crystallite size from a given sample. Scanning Electron Microscopy: SEM observation of (i) Etched sample, (ii) Chemical Analysis by EDX, (iii) Fracture surface of the samples"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "operating conditions to be noted. Demonstration of Transmission Electron Microscopy: TEM observation of thin foil of metallic samples (i) BF, DF, and selected area diffraction pattern (SADP)"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "(ii) Indexing of the SADP and the determination of zone axis. Calculation of fracture toughness, hardness and modulus using instrumented indentation system for alloys as well as composites. Perform tensile test to determine the following parameters: (i) modulus of elasticity (ii) 0.2% YS (iii) UTS (iv) fracture strength (v) % elongation (vi) % RA and (vii) uniform elongation. Also, draw engineering and true stress-strain curves. Determine work hardening parameters. Strain mapping using digital image correlation technique. Demonstration of fatigue testing and/ or creep testing"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Material Characterization",
+        "score": 0.384,
+        "nptel_ids": [
+          "113106034"
+        ],
+        "professors": [
+          "Dr. S. Sankaran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Characterization of Materials",
+        "score": 0.354,
+        "nptel_ids": [
+          "115103030"
+        ],
+        "professors": [
+          "Dr. A. Perumal"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.33,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113106034",
+        "title": "Material Characterization",
+        "professor": "Dr. S. Sankaran",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 10,
+            "topics": "16. Introduction to transmission electron microscopy (TEM)",
+            "score": 0.295
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

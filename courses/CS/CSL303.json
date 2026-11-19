@@ -1,0 +1,327 @@
+{
+  "id": 32,
+  "course_code": "CSL303",
+  "cross_listed_codes": [
+    {
+      "code": "MAL505",
+      "credits": {
+        "min": 4,
+        "max": 4
+      },
+      "for_program": "MSc"
+    }
+  ],
+  "course_name": "Database Management Systems",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech",
+      "MSc"
+    ],
+    "disciplines": [
+      "CSE",
+      "DSAI",
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D/L-102",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-102"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "Q12/DEPT",
+        "slots": [
+          {
+            "id": "Q",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Amit Kumar Dhar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Database System Concepts: Data models, schemas and instances, database languages, classification; Relational Algebra: SELECT and PROJECT, set operations, JOIN and DIVISION; Entity- relationship (EE) and Enhanced Entity-relationship (EER) models: Entity types, entity sets, attributes and keys; relationship types, relationship sets, roles; subclasses, superclasses and inheritance; DBMS design using relational mapping from EE and EER models; Normalization: Functional dependencies, normal forms based on primary keys, second and third normal forms, Boyce-Codd normal form; Database programming techniques: SQL programming techniques, PHP.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Database System Concepts",
+        "topics": "Data models, schemas and instances, database languages, classification"
+      },
+      {
+        "index": 2,
+        "title": "Relational Algebra",
+        "topics": "SELECT and PROJECT, set operations, JOIN and DIVISION"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Entity- relationship (EE) and Enhanced Entity-relationship (EER) models: Entity types, entity sets, attributes and keys"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "relationship types, relationship sets, roles"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "subclasses, superclasses and inheritance"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "DBMS design using relational mapping from EE and EER models"
+      },
+      {
+        "index": 7,
+        "title": "Normalization",
+        "topics": "Functional dependencies, normal forms based on primary keys, second and third normal forms, Boyce-Codd normal form"
+      },
+      {
+        "index": 8,
+        "title": "Database programming techniques",
+        "topics": "SQL programming techniques, PHP"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Database Systems",
+        "score": 0.42,
+        "nptel_ids": [
+          "106106220"
+        ],
+        "professors": [
+          "Prof. P.Sreenivasa Kumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Database Systems and Design",
+        "score": 0.393,
+        "nptel_ids": [
+          "106106095"
+        ],
+        "professors": [
+          "Prof. P.Sreenivasa Kumar"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Database Design",
+        "score": 0.391,
+        "nptel_ids": [
+          "106106093"
+        ],
+        "professors": [
+          "Dr. S. Srinath, Prof. D. Janaki Ram"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.38,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105175",
+        "title": "Data Base Management System",
+        "professor": "Prof. Partha Pratim Das\r\nProf. Samiran Chattopadhyay\r\nProf. Kausik Datta",
+        "modules_covered": [
+          2,
+          3
+        ]
+      },
+      {
+        "nptel_id": "106106220",
+        "title": "Introduction to Database Systems",
+        "professor": "Prof. P.Sreenivasa Kumar",
+        "modules_covered": [
+          7
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Database System Concepts",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Relational Algebra",
+        "matches": [
+          {
+            "nptel_id": "106105175",
+            "nptel_title": "Data Base Management System",
+            "professor": "Prof. Partha Pratim Das\r\nProf. Samiran Chattopadhyay\r\nProf. Kausik Datta",
+            "week": 3,
+            "topics": "Relational Algebra, Entity-Relationship Model",
+            "score": 0.246
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105175",
+            "nptel_title": "Data Base Management System",
+            "professor": "Prof. Partha Pratim Das\r\nProf. Samiran Chattopadhyay\r\nProf. Kausik Datta",
+            "week": 3,
+            "topics": "Relational Algebra, Entity-Relationship Model",
+            "score": 0.33
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Normalization",
+        "matches": [
+          {
+            "nptel_id": "106106220",
+            "nptel_title": "Introduction to Database Systems",
+            "professor": "Prof. P.Sreenivasa Kumar",
+            "week": 10,
+            "topics": "Normal Forms Module",
+            "score": 0.35
+          },
+          {
+            "nptel_id": "106106220",
+            "nptel_title": "Introduction to Database Systems",
+            "professor": "Prof. P.Sreenivasa Kumar",
+            "week": 9,
+            "topics": "Normal Forms Module",
+            "score": 0.35
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": "Database programming techniques",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Database Management System",
+        "score": 0.602,
+        "swayam_id": "ini26_cs06",
+        "national_coordinator": "INI",
+        "host_institute": "Aligarh Muslim University, Aligarh",
+        "instructors": "Prof. M. U. Bokhari",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-27",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_cs06/preview"
+      }
+    ]
+  }
+}

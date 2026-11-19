@@ -1,0 +1,209 @@
+{
+  "id": 409,
+  "course_code": "EVL600",
+  "cross_listed_codes": [],
+  "course_name": "Battery Chemistry- Components and Manufacturing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "EVL500",
+    "expression": {
+      "course_code": "EVL500"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to Battery materials, Battery chemistries and Battery components; Comparison between different battery chemistry w.r.t. specific power, specific energy, safety, lifespan, performance, cost etc ; Mechanism of metal-ion transport, change in oxidation-reduction state and structural features, Charge balancing during charging and discharging of the metal-ion battery; Different electrode materials for Li- ion, Li-S, Na-ion and K-ion batteries ; State of the art cathode and anode electrode materials ; Limits and demerits of the Cathode and Anode materials in different battery chemistries ; Synthetic methodologies of cathode and anode materials; Selection criteria for electrolytes, separator, conductive additives, binder, current collector and other components of the battery ; State of the art for the electrode manufacturing technologies including wet and advanced dry electrode technologies; In depth understanding of key electrode processing steps and key battery assembly stages; Manufacturing or processing constraints ; Manufacturing of batteries of different formats including Coin cell, Pouch cell, Prismatic cell, cylindrical battery, Hexagonal prism battery, Tab-less battery etc.; Different testing protocols and battery terminologies such as Capacity, Cycle life, SOH, SOC, SOD, DOD, DOC, BMS, C-rate, Ragone plots, Energy density, Power density, Volumetric capacity etc., Factors influencing the performance of batteries like temperature, cycling speed, voltage etc.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Battery materials, Battery chemistries and Battery components"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Comparison between different battery chemistry w.r.t. specific power, specific energy, safety, lifespan, performance, cost etc"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Mechanism of metal-ion transport, change in oxidation-reduction state and structural features, Charge balancing during charging and discharging of the metal-ion battery"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Different electrode materials for Li- ion, Li-S, Na-ion and K-ion batteries"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "State of the art cathode and anode electrode materials"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Limits and demerits of the Cathode and Anode materials in different battery chemistries"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Synthetic methodologies of cathode and anode materials"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Selection criteria for electrolytes, separator, conductive additives, binder, current collector and other components of the battery"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "State of the art for the electrode manufacturing technologies including wet and advanced dry electrode technologies"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "In depth understanding of key electrode processing steps and key battery assembly stages"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Manufacturing or processing constraints"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Manufacturing of batteries of different formats including Coin cell, Pouch cell, Prismatic cell, cylindrical battery, Hexagonal prism battery, Tab-less battery etc"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "Different testing protocols and battery terminologies such as Capacity, Cycle life, SOH, SOC, SOD, DOD, DOC, BMS, C-rate, Ragone plots, Energy density, Power density, Volumetric capacity etc., Factors influencing the performance of batteries like temperature, cycling speed, voltage etc"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

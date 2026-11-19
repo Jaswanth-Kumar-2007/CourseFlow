@@ -1,0 +1,151 @@
+{
+  "id": 213,
+  "course_code": "ECL614",
+  "cross_listed_codes": [],
+  "course_name": "VLSI signal processing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "M",
+        "slots": [
+          {
+            "id": "M",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sreejith T V"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL212, ECL312 can be taken concurrently or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "text": "ECL212, ECL312 can be taken concurrently"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Review of Digital signal processing, Number representations and Quantization Effects in DSP, Graphical representation of DSP algorithms, signal flow graph (SFG), data flow graph (DFG) and dependence graph (DG), high level transformation, critical path. Retiming of DFG, critical path minimization by retiming, loop retiming and iteration bound. Cutset retiming, design of pipelined DSP architectures, examples. Parallel realization of DSP algorithms, idea of unfolding, unfolding theorem, loop unfolding. Polyphase decomposition of transfer functions, hardware efficient parallel realization of FIR filters, 2-parallel and 3-parallel filter architectures. Hardware minimization by folding, folding formula, examples from biquad digital filters. Delay optimization by folding, lifetime analysis, forward- backward data allocation, examples from digital filters. Pipelining digital filters, look ahead techniques, clustered and scattered look ahead, combining parallel processing with pipelining in digital filters.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Review of Digital signal processing, Number representations and Quantization Effects in DSP, Graphical representation of DSP algorithms, signal flow graph (SFG), data flow graph (DFG) and dependence graph (DG), high level transformation, critical path. Retiming of DFG, critical path minimization by retiming, loop retiming and iteration bound. Cutset retiming, design of pipelined DSP architectures, examples. Parallel realization of DSP algorithms, idea of unfolding, unfolding theorem, loop unfolding. Polyphase decomposition of transfer functions, hardware efficient parallel realization of FIR filters, 2-parallel and 3-parallel filter architectures. Hardware minimization by folding, folding formula, examples from biquad digital filters. Delay optimization by folding, lifetime analysis, forward- backward data allocation, examples from digital filters. Pipelining digital filters, look ahead techniques, clustered and scattered look ahead, combining parallel processing with pipelining in digital filters"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "VLSI Signal Processing",
+        "score": 0.629,
+        "nptel_ids": [
+          "108105157"
+        ],
+        "professors": [
+          "Prof. Mrityunjay Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108105157",
+        "title": "VLSI Signal Processing",
+        "professor": "Prof. Mrityunjay Chakraborty",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105157",
+            "nptel_title": "VLSI Signal Processing",
+            "professor": "Prof. Mrityunjay Chakraborty",
+            "week": 1,
+            "topics": "Graphical representation of DSP algorithms, signal flow graph (SFG), data flow graph (DFG) and dependence graph (DG), high level transformation, critical path.",
+            "score": 0.458
+          },
+          {
+            "nptel_id": "108105157",
+            "nptel_title": "VLSI Signal Processing",
+            "professor": "Prof. Mrityunjay Chakraborty",
+            "week": 8,
+            "topics": "Pipelining digital filters, look ahead techniques, clustered and scattered look ahead, combining parallel processing with pipelining in digital filters",
+            "score": 0.441
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "id": 340,
+  "course_code": "PHL507",
+  "cross_listed_codes": [],
+  "course_name": "Statistical Mechanics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "PH"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "PH",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Mahavir Sharma"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Classical Statistical Mechanics: Postulate of classical statistical mechanics, Liouville’s theorem, micro canonical ensemble, Derivation of equipartition theorem, classical ideal gas, Gibb’s Paradox. Canonical ensemble and energy fluctuation, grand canonical ensemble and density fluctuation, Equivalence of canonical and grand canonical ensemble. Quantum Statistical Mechanics: The density matrix, ensembles in quantum statistical mechanics; Ideal gas in micro-canonical and grand canonical ensembles; Equation of state for ideal Fermi gas, Theory of white dwarf stars. Ideal Bose Gas, Photons and Planck’s law, Phonons, Bose-Einstein condensation; Phase Transition: Thermodynamic description of phase transitions, phase transitions of second kind, Discontinuity of specific heat, change in symmetry in a phase transition of second kind. Ising model: Definition of Ising model, One Dimensional Ising model; Ideal Bose Gas, Photons and Planck’s law Phonons, Bose- Einstein condensation; Thermodynamics description of phase transitions, phase transitions of second kind, Discontinuity of specific heat, change in symmetry in a phase transition of second kind.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Classical Statistical Mechanics",
+        "topics": "Postulate of classical statistical mechanics, Liouville’s theorem, micro canonical ensemble, Derivation of equipartition theorem, classical ideal gas, Gibb’s Paradox. Canonical ensemble and energy fluctuation, grand canonical ensemble and density fluctuation, Equivalence of canonical and grand canonical ensemble. Quantum Statistical Mechanics: The density matrix, ensembles in quantum statistical mechanics"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Ideal gas in micro-canonical and grand canonical ensembles"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Equation of state for ideal Fermi gas, Theory of white dwarf stars. Ideal Bose Gas, Photons and Planck’s law, Phonons, Bose-Einstein condensation"
+      },
+      {
+        "index": 4,
+        "title": "Phase Transition",
+        "topics": "Thermodynamic description of phase transitions, phase transitions of second kind, Discontinuity of specific heat, change in symmetry in a phase transition of second kind. Ising model: Definition of Ising model, One Dimensional Ising model"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Ideal Bose Gas, Photons and Planck’s law Phonons, Bose- Einstein condensation"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Thermodynamics description of phase transitions, phase transitions of second kind, Discontinuity of specific heat, change in symmetry in a phase transition of second kind"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Statistical Mechanics",
+        "score": 0.62,
+        "nptel_ids": [
+          "115106111",
+          "115106126"
+        ],
+        "professors": [
+          "Prof. Ashwin Joy",
+          "Prof. Dipanjan Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Advanced Statistical Mechanics",
+        "score": 0.538,
+        "nptel_ids": [
+          "115103028"
+        ],
+        "professors": [
+          "Dr. S.B. Santra"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Basic Statistical Mechanics",
+        "score": 0.538,
+        "nptel_ids": [
+          "104101125"
+        ],
+        "professors": [
+          "Prof. Biman Bagchi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "115106111",
+        "title": "Statistical Mechanics",
+        "professor": "Prof. Ashwin Joy",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "104101125",
+        "title": "Basic Statistical Mechanics",
+        "professor": "Prof. Biman Bagchi",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "104103112",
+        "title": "Thermodynamics: Classical to statistical",
+        "professor": "Prof. Sandip Paul",
+        "modules_covered": [
+          3,
+          5
+        ]
+      },
+      {
+        "nptel_id": "115103113",
+        "title": "Introduction To Statistical Mechanics",
+        "professor": "Prof.Girish S. Setlur",
+        "modules_covered": [
+          3,
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Classical Statistical Mechanics",
+        "matches": [
+          {
+            "nptel_id": "115106111",
+            "nptel_title": "Statistical Mechanics",
+            "professor": "Prof. Ashwin Joy",
+            "week": 8,
+            "topics": "Grand Canonical Ensemble",
+            "score": 0.447
+          },
+          {
+            "nptel_id": "115106111",
+            "nptel_title": "Statistical Mechanics",
+            "professor": "Prof. Ashwin Joy",
+            "week": 6,
+            "topics": "Canonical Ensemble",
+            "score": 0.386
+          },
+          {
+            "nptel_id": "104101125",
+            "nptel_title": "Basic Statistical Mechanics",
+            "professor": "Prof. Biman Bagchi",
+            "week": 6,
+            "topics": "Canonical Ensemble, Grand Canonical Ensemble, isothermal-isobaric ensemble",
+            "score": 0.335
+          },
+          {
+            "nptel_id": "115106126",
+            "nptel_title": "Statistical Mechanics",
+            "professor": "Prof. Dipanjan Chakraborty",
+            "week": 5,
+            "topics": "8: Microcanonical Ensemble: Concept of classical probability density - Liouville equation, incompressible flow in phase space, meaning of ensemble average and time average of a physical quantity, ergodic theory. Equal probability and the microcanonical ensemble. Connection with thermodynamics. Count",
+            "score": 0.248
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "115106111",
+            "nptel_title": "Statistical Mechanics",
+            "professor": "Prof. Ashwin Joy",
+            "week": 5,
+            "topics": "Micro-canonical Ensemble",
+            "score": 0.422
+          },
+          {
+            "nptel_id": "115106111",
+            "nptel_title": "Statistical Mechanics",
+            "professor": "Prof. Ashwin Joy",
+            "week": 8,
+            "topics": "Grand Canonical Ensemble",
+            "score": 0.419
+          },
+          {
+            "nptel_id": "104101125",
+            "nptel_title": "Basic Statistical Mechanics",
+            "professor": "Prof. Biman Bagchi",
+            "week": 5,
+            "topics": "Microcanonical Ensemble, Canonical Ensembles",
+            "score": 0.345
+          },
+          {
+            "nptel_id": "104101125",
+            "nptel_title": "Basic Statistical Mechanics",
+            "professor": "Prof. Biman Bagchi",
+            "week": 6,
+            "topics": "Canonical Ensemble, Grand Canonical Ensemble, isothermal-isobaric ensemble",
+            "score": 0.257
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104103112",
+            "nptel_title": "Thermodynamics: Classical to statistical",
+            "professor": "Prof. Sandip Paul",
+            "week": 11,
+            "topics": "Ideal Bose gas",
+            "score": 0.437
+          },
+          {
+            "nptel_id": "115103113",
+            "nptel_title": "Introduction To Statistical Mechanics",
+            "professor": "Prof.Girish S. Setlur",
+            "week": 5,
+            "topics": "Equation of state of ideal Bose and Fermi gases. Bose Einstein condensation and Fermi degeneracy pressure.",
+            "score": 0.411
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Phase Transition",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104103112",
+            "nptel_title": "Thermodynamics: Classical to statistical",
+            "professor": "Prof. Sandip Paul",
+            "week": 11,
+            "topics": "Ideal Bose gas",
+            "score": 0.536
+          },
+          {
+            "nptel_id": "115103113",
+            "nptel_title": "Introduction To Statistical Mechanics",
+            "professor": "Prof.Girish S. Setlur",
+            "week": 5,
+            "topics": "Equation of state of ideal Bose and Fermi gases. Bose Einstein condensation and Fermi degeneracy pressure.",
+            "score": 0.372
+          },
+          {
+            "nptel_id": "104103112",
+            "nptel_title": "Thermodynamics: Classical to statistical",
+            "professor": "Prof. Sandip Paul",
+            "week": 10,
+            "topics": "Quantum distribution functions: Bose-Einstein Statistics",
+            "score": 0.246
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

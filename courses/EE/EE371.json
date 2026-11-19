@@ -1,0 +1,83 @@
+{
+  "id": 222,
+  "course_code": "EE371",
+  "cross_listed_codes": [],
+  "course_name": "Independent Project",
+  "level": 3,
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nitin Khanna / DUGC"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "not_applicable",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "not_applicable",
+    "matches": []
+  }
+}

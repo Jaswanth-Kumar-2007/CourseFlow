@@ -1,0 +1,446 @@
+{
+  "id": 54,
+  "course_code": "ECL572",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Topics in Signal Processing",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ECE - CSP"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C/L-104",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-104"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "Q23/DEPT",
+        "slots": [
+          {
+            "id": "Q",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Karthikeyan E"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "ECL212",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Review of DFT, FFT, IIR Filters and FIR Filters, Short Time Fourier Transform (STFT), Discrete Cosine Transform, Discrete Wavelet Transform. Multi-rate Digital Signal Processing, Applications of Multirate Signal Processing. Implementation of Digital Filters. Power spectrum estimation: nonparametric and parametric methods. Adaptive filters: Least mean square (LMS) algorithm and its variants; Recursive least squares algorithm and its variants; block adaptive filtering; Kalman filter. Lab Activities: Introduction to Code Composer Studio (CCS), Vivado and Vitis Model Composer; introduction to TMS320C6748, PYNQ-ZU, Kria KV260, and Xilinx Zynq UltraScale+ MPSoC ZCU104 Evaluation Kits; FIR and IIR digital filter design; Short-Time Fourier Transform; Discrete Wavelet Transform; power spectrum estimation; and adaptive filter design.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Review of DFT, FFT, IIR Filters and FIR Filters, Short Time Fourier Transform (STFT), Discrete Cosine Transform, Discrete Wavelet Transform. Multi-rate Digital Signal Processing, Applications of Multirate Signal Processing. Implementation of Digital Filters. Power spectrum estimation: nonparametric and parametric methods. Adaptive filters: Least mean square (LMS) algorithm and its variants"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Recursive least squares algorithm and its variants"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "block adaptive filtering"
+      },
+      {
+        "index": 4,
+        "title": "Kalman filter. Lab Activities",
+        "topics": "Introduction to Code Composer Studio (CCS), Vivado and Vitis Model Composer"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "introduction to TMS320C6748, PYNQ-ZU, Kria KV260, and Xilinx Zynq UltraScale+ MPSoC ZCU104 Evaluation Kits"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "FIR and IIR digital filter design"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Short-Time Fourier Transform"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Discrete Wavelet Transform"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "power spectrum estimation"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "and adaptive filter design"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital Signal Processing",
+        "score": 0.405,
+        "nptel_ids": [
+          "108105055",
+          "108106151",
+          "117102060",
+          "117104070"
+        ],
+        "professors": [
+          "C. S. Ramalingam",
+          "Prof. Govind Sharma",
+          "Prof. S.C. Dutta Roy",
+          "Prof. T.K. Basu"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "VLSI Signal Processing",
+        "score": 0.359,
+        "nptel_ids": [
+          "108105157"
+        ],
+        "professors": [
+          "Prof. Mrityunjay Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.6,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117105134",
+        "title": "Discrete Time Signal Processing",
+        "professor": "Prof. Mrityunjoy Chakraborty",
+        "modules_covered": [
+          1,
+          6,
+          7,
+          10
+        ]
+      },
+      {
+        "nptel_id": "108101174",
+        "title": "Digital Signal Processing and its Applications",
+        "professor": "Prof. V. M. Gadre",
+        "modules_covered": [
+          6,
+          7,
+          8,
+          10
+        ]
+      },
+      {
+        "nptel_id": "117105149",
+        "title": "Signal Processing Techniques And Its Applications",
+        "professor": "Prof. Shyamal Kumar Das Mandal",
+        "modules_covered": [
+          1,
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "108105101",
+        "title": "Biomedical Signal Processing",
+        "professor": "Prof. Sudipta Mukhopadhyay",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105149",
+            "nptel_title": "Signal Processing Techniques And Its Applications",
+            "professor": "Prof. Shyamal Kumar Das Mandal",
+            "week": 9,
+            "topics": "Short Time Fourier Transform(STFT) and Its Application",
+            "score": 0.287
+          },
+          {
+            "nptel_id": "117105149",
+            "nptel_title": "Signal Processing Techniques And Its Applications",
+            "professor": "Prof. Shyamal Kumar Das Mandal",
+            "week": 12,
+            "topics": "Homomorphic Signal Processing and Multirate digital signal processing",
+            "score": 0.231
+          },
+          {
+            "nptel_id": "117105134",
+            "nptel_title": "Discrete Time Signal Processing",
+            "professor": "Prof. Mrityunjoy Chakraborty",
+            "week": 6,
+            "topics": "Basics of Multirate Signal Processing",
+            "score": 0.231
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105101",
+            "nptel_title": "Biomedical Signal Processing",
+            "professor": "Prof. Sudipta Mukhopadhyay",
+            "week": 3,
+            "topics": "Filtering for Removal of artifacts contd.: Optimal Filtering: The Weiner Filter, Adaptive Filtering Selecting Appropriate Filter",
+            "score": 0.296
+          },
+          {
+            "nptel_id": "108105191",
+            "nptel_title": "Introduction To Adaptive Signal Processing",
+            "professor": "Prof. Mrityunjoy Chakraborty",
+            "week": 1,
+            "topics": "Basic principle of adaptive filtering and estimation; probability, random variables, conditional and joint probability densities, statistical independence, correlation and covariance.",
+            "score": 0.226
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Kalman filter. Lab Activities",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105149",
+            "nptel_title": "Signal Processing Techniques And Its Applications",
+            "professor": "Prof. Shyamal Kumar Das Mandal",
+            "week": 11,
+            "topics": "Introduction to Digital Filter design (FIR and IIR)",
+            "score": 0.764
+          },
+          {
+            "nptel_id": "117105134",
+            "nptel_title": "Discrete Time Signal Processing",
+            "professor": "Prof. Mrityunjoy Chakraborty",
+            "week": 4,
+            "topics": "IIR Filter Design",
+            "score": 0.498
+          },
+          {
+            "nptel_id": "108101174",
+            "nptel_title": "Digital Signal Processing and its Applications",
+            "professor": "Prof. V. M. Gadre",
+            "week": 30,
+            "topics": "A: Comparison of FIR And IIR Filter's",
+            "score": 0.474
+          },
+          {
+            "nptel_id": "108101174",
+            "nptel_title": "Digital Signal Processing and its Applications",
+            "professor": "Prof. V. M. Gadre",
+            "week": 21,
+            "topics": "A: Steps for IIR filter design",
+            "score": 0.392
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105149",
+            "nptel_title": "Signal Processing Techniques And Its Applications",
+            "professor": "Prof. Shyamal Kumar Das Mandal",
+            "week": 9,
+            "topics": "Short Time Fourier Transform(STFT) and Its Application",
+            "score": 0.719
+          },
+          {
+            "nptel_id": "117105149",
+            "nptel_title": "Signal Processing Techniques And Its Applications",
+            "professor": "Prof. Shyamal Kumar Das Mandal",
+            "week": 7,
+            "topics": "Discrete Time Fourier Transform(DTFT)",
+            "score": 0.544
+          },
+          {
+            "nptel_id": "108101174",
+            "nptel_title": "Digital Signal Processing and its Applications",
+            "professor": "Prof. V. M. Gadre",
+            "week": 4,
+            "topics": "Lecture 10A: Discrete time fourier transform",
+            "score": 0.46
+          },
+          {
+            "nptel_id": "117105134",
+            "nptel_title": "Discrete Time Signal Processing",
+            "professor": "Prof. Mrityunjoy Chakraborty",
+            "week": 8,
+            "topics": "Fast Fourier Transform",
+            "score": 0.402
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108101174",
+            "nptel_title": "Digital Signal Processing and its Applications",
+            "professor": "Prof. V. M. Gadre",
+            "week": 14,
+            "topics": "A: Z- Transform",
+            "score": 0.334
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105134",
+            "nptel_title": "Discrete Time Signal Processing",
+            "professor": "Prof. Mrityunjoy Chakraborty",
+            "week": 4,
+            "topics": "IIR Filter Design",
+            "score": 0.471
+          },
+          {
+            "nptel_id": "108101174",
+            "nptel_title": "Digital Signal Processing and its Applications",
+            "professor": "Prof. V. M. Gadre",
+            "week": 18,
+            "topics": "B: Specifications For Filter Design",
+            "score": 0.443
+          },
+          {
+            "nptel_id": "117105134",
+            "nptel_title": "Discrete Time Signal Processing",
+            "professor": "Prof. Mrityunjoy Chakraborty",
+            "week": 5,
+            "topics": "FIR Filter Design, Filter Structures",
+            "score": 0.387
+          },
+          {
+            "nptel_id": "108101174",
+            "nptel_title": "Digital Signal Processing and its Applications",
+            "professor": "Prof. V. M. Gadre",
+            "week": 21,
+            "topics": "A: Steps for IIR filter design",
+            "score": 0.371
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

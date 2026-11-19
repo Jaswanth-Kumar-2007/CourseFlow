@@ -1,0 +1,236 @@
+{
+  "id": 329,
+  "course_code": "MTL563",
+  "cross_listed_codes": [],
+  "course_name": "Multibody Dynamics with Applications in Robotics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MT"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Yogesh Pratap Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL101 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL101"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MTL301",
+      "percentage": 8
+    },
+    {
+      "course_code": "MTL602",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Geometry and Mathematical Foundations of Multibody Systems - Basics of joints, links and rigid body mechanisms; degrees of freedom. Spatial description: position, orientation and frames; rotation matrices and their properties; successive rotations; mapping; operators: translation, rotation and transformation. More on representation of orientation: Euler angles, equivalent angle axis, quaternions, etc. Rigid Body Kinematics and Constraints - Linear and angular velocity of a rigid body, skew symmetric angular velocity matrix, space fixed and body fixed angular velocity. Linear and angular acceleration, Coriolis/centripetal acceleration. Velocities and accelerations; joints in multi-body systems, joint variables and constraints due to a joint in multi-body systems. Holonomic and non- holonomic constraints; velocity and acceleration of rigid bodies in a multibody system. Kinematics of serial chains. Dynamics of Multibody Systems - Equilibrium and statics of multi-body system. Mass distribution & inertia. Newton-Euler Formulation: introduction to recursive formulations. Lagrangian dynamics for multibody systems. Application in robotics: comparison of formulations using serial manipulators. Extension to closed loop and parallel mechanisms-examples of planar closed loop mechanisms; angular momentum. Applications to multibody vibration. Simulation and Computational Multibody Dynamics - Forward vs. Inverse Dynamics: Solvi ng Ordinary Differential Equations (ODEs) in multibody. Simulation of different mechanisms using MSC ADAMS and its comparison to analytical results; applications supported by course projects.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Geometry and Mathematical Foundations of Multibody Systems - Basics of joints, links and rigid body mechanisms"
+      },
+      {
+        "index": 2,
+        "title": "degrees of freedom. Spatial description",
+        "topics": "position, orientation and frames"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "rotation matrices and their properties"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "successive rotations"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "mapping"
+      },
+      {
+        "index": 6,
+        "title": "operators",
+        "topics": "translation, rotation and transformation. More on representation of orientation: Euler angles, equivalent angle axis, quaternions, etc. Rigid Body Kinematics and Constraints - Linear and angular velocity of a rigid body, skew symmetric angular velocity matrix, space fixed and body fixed angular velocity. Linear and angular acceleration, Coriolis/centripetal acceleration. Velocities and accelerations"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "joints in multi-body systems, joint variables and constraints due to a joint in multi-body systems. Holonomic and non- holonomic constraints"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "velocity and acceleration of rigid bodies in a multibody system. Kinematics of serial chains. Dynamics of Multibody Systems - Equilibrium and statics of multi-body system. Mass distribution & inertia. Newton-Euler Formulation: introduction to recursive formulations. Lagrangian dynamics for multibody systems. Application in robotics: comparison of formulations using serial manipulators. Extension to closed loop and parallel mechanisms-examples of planar closed loop mechanisms"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "angular momentum. Applications to multibody vibration. Simulation and Computational Multibody Dynamics - Forward vs. Inverse Dynamics: Solvi ng Ordinary Differential Equations (ODEs) in multibody. Simulation of different mechanisms using MSC ADAMS and its comparison to analytical results"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "applications supported by course projects"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.1,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "107106090",
+        "title": "Introduction to robotics",
+        "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "degrees of freedom. Spatial description",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 11,
+            "topics": "Simultaneous Localization and Mapping",
+            "score": 0.351
+          },
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 9,
+            "topics": "Perception, Localisation and mapping",
+            "score": 0.348
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "operators",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

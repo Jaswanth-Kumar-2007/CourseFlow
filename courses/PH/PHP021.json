@@ -1,0 +1,104 @@
+{
+  "id": 346,
+  "course_code": "PHP021",
+  "cross_listed_codes": [],
+  "course_name": "Physics lab-II",
+  "level": 1,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "Prep"
+    ],
+    "disciplines": [
+      "PH"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "W",
+        "slots": [
+          {
+            "id": "W",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sesha Vempati"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Experimental Physics - II",
+        "score": null,
+        "nptel_ids": [
+          "115105120"
+        ],
+        "professors": [
+          "Prof. Amal Kumar Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

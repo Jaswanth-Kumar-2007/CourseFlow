@@ -1,0 +1,227 @@
+{
+  "id": 189,
+  "course_code": "DSL351",
+  "cross_listed_codes": [],
+  "course_name": "Big Data Analytics",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL303",
+    "expression": {
+      "course_code": "CSL303"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction - Course Introduction, Motivation; NOSQL Databases - Different kinds of NOSQL databases and their use cases; Design of distributed program models and abstractions,- MapReduce, Dataflow and Vertex-centric models, for processing volume, velocity, and linked datasets, and for storing and querying over NoSQL datasets Translation of existing architectures to big data- Approaches and design patterns to translate existing data-intensive algorithms and analytics into these distributed programming abstractions. Distributed software architectures- Distributed software architectures, runtime and storage strategies used by Big Data platforms, such as Apache Hadoop, Spark, Storm, Giraph, and Hive to execute applications developed; using these models on commodity clusters and Clouds in a scalable manner; Performance Tuning for Big Data - Optimization and performance tradeoff of Big Data systems.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction - Course Introduction, Motivation"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "NOSQL Databases - Different kinds of NOSQL databases and their use cases"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Design of distributed program models and abstractions,- MapReduce, Dataflow and Vertex-centric models, for processing volume, velocity, and linked datasets, and for storing and querying over NoSQL datasets Translation of existing architectures to big data- Approaches and design patterns to translate existing data-intensive algorithms and analytics into these distributed programming abstractions. Distributed software architectures- Distributed software architectures, runtime and storage strategies used by Big Data platforms, such as Apache Hadoop, Spark, Storm, Giraph, and Hive to execute applications developed"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "using these models on commodity clusters and Clouds in a scalable manner"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Performance Tuning for Big Data - Optimization and performance tradeoff of Big Data systems"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Data analytics",
+        "score": 0.433,
+        "nptel_ids": [
+          "110106072"
+        ],
+        "professors": [
+          "Prof. Nandan Sudarsanam, Dr. Balaraman Ravindran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Big Data Computing",
+        "score": 0.35,
+        "nptel_ids": [
+          "106104189"
+        ],
+        "professors": [
+          "Dr. Rajiv Misra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.2,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106104189",
+        "title": "Big Data Computing",
+        "professor": "Dr. Rajiv Misra",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106104189",
+            "nptel_title": "Big Data Computing",
+            "professor": "Dr. Rajiv Misra",
+            "week": 1,
+            "topics": "Introduction to Big Data",
+            "score": 0.406
+          },
+          {
+            "nptel_id": "106104189",
+            "nptel_title": "Big Data Computing",
+            "professor": "Dr. Rajiv Misra",
+            "week": 3,
+            "topics": "Introduction to Big Data Platforms",
+            "score": 0.308
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Data Analytics",
+        "score": 0.555,
+        "swayam_id": "ntr26_ed134",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. Chandan Chakraborty & Dr. Samir Roy",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed134/preview"
+      }
+    ]
+  }
+}

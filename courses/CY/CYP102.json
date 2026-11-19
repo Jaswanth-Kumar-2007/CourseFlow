@@ -1,0 +1,359 @@
+{
+  "id": 38,
+  "course_code": "CYP102",
+  "cross_listed_codes": [],
+  "course_name": "Chemistry Lab",
+  "level": 1,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "CY",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": "NA"
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "OWQSU/DEPT",
+        "slots": [
+          {
+            "id": "U",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Rukmankesh (IC)",
+        "Dr. Katchala Nanaji",
+        "D r. Torsha Moitra"
+      ]
+    },
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "OWQSU",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Katchala Nanaji (IC)",
+        "Dr. Rukmankesh",
+        "Dr. Torsha Moitra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Indicative Experiments; Synthesis of drugs (Paracetamol and Aspirin); Analysis of Organic Compound; Estimation of Phenol; Estimation of Copper in Brassy Determination of Hardness of Water by EDTA titration; Synthesis of potash alum from scrap aluminium (recycling of aluminium waste); Reaction Kinetics (Ester hydrolysis); Red-ox titration; Acid Strength in Citrus Fruit juice by using pH meter and conductivity meter; Estimation of Cu in brass by colourimetric method.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Indicative Experiments"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Synthesis of drugs (Paracetamol and Aspirin)"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Analysis of Organic Compound"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Estimation of Phenol"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Estimation of Copper in Brassy Determination of Hardness of Water by EDTA titration"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Synthesis of potash alum from scrap aluminium (recycling of aluminium waste)"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Reaction Kinetics (Ester hydrolysis)"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Red-ox titration"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Acid Strength in Citrus Fruit juice by using pH meter and conductivity meter"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Estimation of Cu in brass by colourimetric method"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf",
+      "List of courses V.1.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Chemistry - I",
+        "score": 0.446,
+        "nptel_ids": [
+          "104106072"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Chemistry - II",
+        "score": 0.418,
+        "nptel_ids": [
+          "104106074"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

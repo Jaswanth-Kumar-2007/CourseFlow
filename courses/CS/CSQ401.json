@@ -1,0 +1,115 @@
+{
+  "id": 18,
+  "course_code": "CSQ401",
+  "cross_listed_codes": [],
+  "course_name": "BTech Project - I",
+  "level": 4,
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-6",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 6
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 7,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "T,R/DEPT",
+        "slots": [
+          {
+            "id": "T",
+            "occurrences": [
+              1
+            ]
+          },
+          {
+            "id": "R",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Dhiman Saha",
+        "Dr. Amit Kumar Dhar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Research and development-oriented projects based on problems of practical and theoretical interest. Students are generally expected to work towards the goals set by the project supervisor. Evaluation is done based on regular presentations, written reports.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Research and development-oriented projects based on problems of practical and theoretical interest. Students are generally expected to work towards the goals set by the project supervisor. Evaluation is done based on regular presentations, written reports"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "not_applicable",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "not_applicable",
+    "matches": []
+  }
+}

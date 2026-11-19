@@ -1,0 +1,134 @@
+{
+  "id": 418,
+  "course_code": "ECL511",
+  "cross_listed_codes": [],
+  "course_name": "Machine Learning Applications for Wireless Communications",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "raw": "Old EE522 (100%)",
+      "percentage_raw": "100%"
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Machine Learning: Overview of supervised, un-supervised, reinforcement learning. Introduction to Communication Systems: Application of ML in various OSI layers of a communication system. Use of ML in Real time schedulers. Connections between signal processing, adaptive filtering and machine learning connections between Weiner filtering and regression techniques in ML, filtering techniques such as FIR, IIR and the deep neural Network architectures such as CNN, RNN. Supervised Learning and its applications in wireless systems. Applications in modulation classification, adaptive modulation and coding mechanisms for wireless systems, etc. Un-supervised Learning and its applications in wireless systems. Use of principal component in massive MIMO system design, auto encoders in wireless communications transceiver design, etc. Connections between wireless communications and machine learning. Hidden Markov model and Viterbi algorithm in convolutional decoders.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Machine Learning",
+        "topics": "Overview of supervised, un-supervised, reinforcement learning. Introduction to Communication Systems: Application of ML in various OSI layers of a communication system. Use of ML in Real time schedulers. Connections between signal processing, adaptive filtering and machine learning connections between Weiner filtering and regression techniques in ML, filtering techniques such as FIR, IIR and the deep neural Network architectures such as CNN, RNN. Supervised Learning and its applications in wireless systems. Applications in modulation classification, adaptive modulation and coding mechanisms for wireless systems, etc. Un-supervised Learning and its applications in wireless systems. Use of principal component in massive MIMO system design, auto encoders in wireless communications transceiver design, etc. Connections between wireless communications and machine learning. Hidden Markov model and Viterbi algorithm in convolutional decoders"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Wireless Communication",
+        "score": 0.414,
+        "nptel_ids": [
+          "117102062"
+        ],
+        "professors": [
+          "Prof. Ranjan Bose"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Machine Learning for Engineering and Science Applications",
+        "score": 0.391,
+        "nptel_ids": [
+          "106106198"
+        ],
+        "professors": [
+          "Prof. Balaji Srinivasan, Prof. Ganapathy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Machine Learning And Deep Learning -- Fundamentals And Applications",
+        "score": 0.381,
+        "nptel_ids": [
+          "108103192"
+        ],
+        "professors": [
+          "Prof. M.K. Bhuyan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Machine Learning",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

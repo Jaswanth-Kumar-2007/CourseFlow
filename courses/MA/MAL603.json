@@ -1,0 +1,126 @@
+{
+  "id": 102,
+  "course_code": "MAL603",
+  "cross_listed_codes": [],
+  "course_name": "Martingale Theory",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G/SD-2 202/203",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "SD-2 202/203"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Kuldeep Kumar kataria"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL403 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL403"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MAL402",
+      "percentage": 5
+    },
+    {
+      "course_code": "MAL403",
+      "percentage": 10
+    },
+    {
+      "course_code": "MAL608",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Review of measure theory and conditional expectation: Sigma algebras-measurable functions- Lebesgue integrals-conditional probability-conditional expectation-conditional independence. Discrete Time Martingales: Filtrations-martingales-submartingales and supermartingales-Doob decomposition theorem-discrete stopping times-stopped martingales-optional sampling theorem-maximal and upcrossing inequalities. Continuous time martingales: Continuous stopping times-local martingales- Brownian motion-semimartingales.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Review of measure theory and conditional expectation",
+        "topics": "Sigma algebras-measurable functions- Lebesgue integrals-conditional probability-conditional expectation-conditional independence. Discrete Time Martingales: Filtrations-martingales-submartingales and supermartingales-Doob decomposition theorem-discrete stopping times-stopped martingales-optional sampling theorem-maximal and upcrossing inequalities. Continuous time martingales: Continuous stopping times-local martingales- Brownian motion-semimartingales"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Review of measure theory and conditional expectation",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

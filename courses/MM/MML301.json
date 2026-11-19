@@ -1,0 +1,253 @@
+{
+  "id": 123,
+  "course_code": "MML301",
+  "cross_listed_codes": [],
+  "course_name": "Materials Characterization-Spectroscopy and other analytical tool",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D/L-208",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-208"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Milan Kumar Jena"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Vibrational spectroscopy: Introduction to vibrational spectroscopy, FTIR Sampling Techniques and Methodology, Beyond mid-IR Spectroscopy and Multi-modal Analysis, Microanalysis using FTIR Spectroscopy, Raman spectroscopy, selection rules, applications of Raman spectroscopy; Scanning tunneling, Auger electron, photoelectron (UV and X-ray) -spectroscopies, X-ray absorption near edge fine structure spectroscopy, X-ray fluorescence, etc; NMR: Fundamentals of the NMR, 1H and 13C NMR. 1D NMR techniques: Decoupling, DEPT, relaxation measurement. 2D NMR techniques: Homo- and heteronuclear correlation (COSY, TOCSY, HSQC, HMBC), measurement of the nuclear Overhauser effect (NOESY, ROESY); Mass spectrometry and hybrid methods: Principles and ion sources, structural analysis, analysis of gas and solutions (Eg: GC-MS, LC-MS); analysis of solid samples; ambient mass spectrometry; Other analytical techniques: Thermo gravimetric analysis (TGA), differential thermal analysis (DTA), differential scanning calorimetry (DSC); dynamic mechanical analysis (DMA), Nanoindentation, BET and Langmuir surface area.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Vibrational spectroscopy",
+        "topics": "Introduction to vibrational spectroscopy, FTIR Sampling Techniques and Methodology, Beyond mid-IR Spectroscopy and Multi-modal Analysis, Microanalysis using FTIR Spectroscopy, Raman spectroscopy, selection rules, applications of Raman spectroscopy"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Scanning tunneling, Auger electron, photoelectron (UV and X-ray) -spectroscopies, X-ray absorption near edge fine structure spectroscopy, X-ray fluorescence, etc"
+      },
+      {
+        "index": 3,
+        "title": "NMR",
+        "topics": "Fundamentals of the NMR, 1H and 13C NMR. 1D NMR techniques: Decoupling, DEPT, relaxation measurement. 2D NMR techniques: Homo- and heteronuclear correlation (COSY, TOCSY, HSQC, HMBC), measurement of the nuclear Overhauser effect (NOESY, ROESY)"
+      },
+      {
+        "index": 4,
+        "title": "Mass spectrometry and hybrid methods",
+        "topics": "Principles and ion sources, structural analysis, analysis of gas and solutions (Eg: GC-MS, LC-MS)"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "analysis of solid samples"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "ambient mass spectrometry"
+      },
+      {
+        "index": 7,
+        "title": "Other analytical techniques",
+        "topics": "Thermo gravimetric analysis (TGA), differential thermal analysis (DTA), differential scanning calorimetry (DSC)"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "dynamic mechanical analysis (DMA), Nanoindentation, BET and Langmuir surface area"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Characterization of Materials",
+        "score": 0.357,
+        "nptel_ids": [
+          "115103030"
+        ],
+        "professors": [
+          "Dr. A. Perumal"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.38,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "105106200",
+        "title": "Characterization of Construction Materials",
+        "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+        "modules_covered": [
+          7,
+          8
+        ]
+      },
+      {
+        "nptel_id": "104106122",
+        "title": "Fundamentals of Spectroscopy",
+        "professor": "Prof. Anirban Hazra, Prof. Sayan Bagchi",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Vibrational spectroscopy",
+        "matches": [
+          {
+            "nptel_id": "104106122",
+            "nptel_title": "Fundamentals of Spectroscopy",
+            "professor": "Prof. Anirban Hazra, Prof. Sayan Bagchi",
+            "week": 5,
+            "topics": "Vibrational Spectroscopy",
+            "score": 0.41
+          },
+          {
+            "nptel_id": "104106122",
+            "nptel_title": "Fundamentals of Spectroscopy",
+            "professor": "Prof. Anirban Hazra, Prof. Sayan Bagchi",
+            "week": 6,
+            "topics": "Vibrational Spectroscopy",
+            "score": 0.41
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "NMR",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Mass spectrometry and hybrid methods",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Other analytical techniques",
+        "matches": [
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 5,
+            "topics": "Thermal analysis",
+            "score": 0.26
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 6,
+            "topics": "Surface area measurement",
+            "score": 0.261
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

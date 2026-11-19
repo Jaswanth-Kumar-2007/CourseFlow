@@ -1,0 +1,357 @@
+{
+  "id": 449,
+  "course_code": "MML553",
+  "cross_listed_codes": [],
+  "course_name": "Material Synthesis and Processing",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Definition of synthesis; historical examples of key synthetic discoveries; prospects; Basics of nucleation and growth processes, ceramic synthesis, Scale-up of synthetic processes; Self- Assembly: Supramolecular self-assembly; Gels; 3D self-assembly; Self-assembling monolayers; Sol- Gel Reactions: Synthesis from metal alkoxides; Gelation and calcination, hydrothermal methods; Polymer synthesis: Polymer Design and Synthesis, Reaction Types and Processes, Free Radical Polymerization, Controlled Radical Polymerization, Ionic Polymerization, Homogeneous and Heterogeneous Polymerization, Biomaterials Systems, Polymer Functionalization and Modification: Motivations; Synthesis of Nanomaterials: Solid-liquid interface interactions Influence of reaction conditions on morphological properties of materials; Quantum dots; Nanowires; Carbon nanotubes; combustion methods, Supramolecular Nanostructures; intercalation, and mild methods; Dendrimers; Colloids; Vapor Phase Synthesis: Gas phase reactions; solid substrate-vapor interactions in CVD, PVD. Effect of vapor deposition conditions on growth and morphology thin films; molecular beam epitaxy; Composite Synthesis: Classification of composite materials; Metal matrix systems; Ceramic matrix systems; Polymer matrix systems.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Definition of synthesis"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "historical examples of key synthetic discoveries"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "prospects"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Basics of nucleation and growth processes, ceramic synthesis, Scale-up of synthetic processes"
+      },
+      {
+        "index": 5,
+        "title": "Self- Assembly",
+        "topics": "Supramolecular self-assembly"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Gels"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "3D self-assembly"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Self-assembling monolayers"
+      },
+      {
+        "index": 9,
+        "title": "Sol- Gel Reactions",
+        "topics": "Synthesis from metal alkoxides"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Gelation and calcination, hydrothermal methods"
+      },
+      {
+        "index": 11,
+        "title": "Polymer synthesis",
+        "topics": "Polymer Design and Synthesis, Reaction Types and Processes, Free Radical Polymerization, Controlled Radical Polymerization, Ionic Polymerization, Homogeneous and Heterogeneous Polymerization, Biomaterials Systems, Polymer Functionalization and Modification: Motivations"
+      },
+      {
+        "index": 12,
+        "title": "Synthesis of Nanomaterials",
+        "topics": "Solid-liquid interface interactions Influence of reaction conditions on morphological properties of materials"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "Quantum dots"
+      },
+      {
+        "index": 14,
+        "title": null,
+        "topics": "Nanowires"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "Carbon nanotubes"
+      },
+      {
+        "index": 16,
+        "title": null,
+        "topics": "combustion methods, Supramolecular Nanostructures"
+      },
+      {
+        "index": 17,
+        "title": null,
+        "topics": "intercalation, and mild methods"
+      },
+      {
+        "index": 18,
+        "title": null,
+        "topics": "Dendrimers"
+      },
+      {
+        "index": 19,
+        "title": null,
+        "topics": "Colloids"
+      },
+      {
+        "index": 20,
+        "title": "Vapor Phase Synthesis",
+        "topics": "Gas phase reactions"
+      },
+      {
+        "index": 21,
+        "title": null,
+        "topics": "solid substrate-vapor interactions in CVD, PVD. Effect of vapor deposition conditions on growth and morphology thin films"
+      },
+      {
+        "index": 22,
+        "title": null,
+        "topics": "molecular beam epitaxy"
+      },
+      {
+        "index": 23,
+        "title": "Composite Synthesis",
+        "topics": "Classification of composite materials"
+      },
+      {
+        "index": 24,
+        "title": null,
+        "topics": "Metal matrix systems"
+      },
+      {
+        "index": 25,
+        "title": null,
+        "topics": "Ceramic matrix systems"
+      },
+      {
+        "index": 26,
+        "title": null,
+        "topics": "Polymer matrix systems"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.04,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113104075",
+        "title": "Fundamentals of Material Processing - Part 2",
+        "professor": "Prof. Shashank Shekhar, Prof. Jitesh J Thakkar",
+        "modules_covered": [
+          21
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Self- Assembly",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": "Sol- Gel Reactions",
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": "Polymer synthesis",
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": "Synthesis of Nanomaterials",
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 14,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 16,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 17,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 18,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 19,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 20,
+        "title": "Vapor Phase Synthesis",
+        "matches": []
+      },
+      {
+        "index": 21,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113104075",
+            "nptel_title": "Fundamentals of Material Processing - Part 2",
+            "professor": "Prof. Shashank Shekhar, Prof. Jitesh J Thakkar",
+            "week": 7,
+            "topics": "Chemical Vapor Deposition",
+            "score": 0.294
+          }
+        ]
+      },
+      {
+        "index": 22,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 23,
+        "title": "Composite Synthesis",
+        "matches": []
+      },
+      {
+        "index": 24,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 25,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 26,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

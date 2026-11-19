@@ -1,0 +1,120 @@
+{
+  "id": 154,
+  "course_code": "BML651",
+  "cross_listed_codes": [],
+  "course_name": "Magnetic Resonance Imaging and Contrast Agents",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "BSBM",
+      "BMD"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "BMD",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Mayil Murugan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CYL509",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Principles of MRI - Classical and quantum description of NMR - Theoretical basis of clinical MRI – Imaging and signal processing-instrumentation Fourier Transform, magnetic moment and magnetic field, electromagnetic fields and waves, induction - Advanced coil design -Radiofrequency excitation pulse design. Relaxation times: Saturation transfer – MRI pulse sequences – Basics of image contrast: T1, T2 and T2* weighted images – image analysis for tumor and normal cells- Image quality and artifacts. Contrast agents: Use of contrast media- Gd-complexes as T1 Agents – Iron oxide as T2 agents - CEST agents - Demerits of Gd complexes and alternatives. Courses offered in the Discipline of Chemistry",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Principles of MRI - Classical and quantum description of NMR - Theoretical basis of clinical MRI – Imaging and signal processing-instrumentation Fourier Transform, magnetic moment and magnetic field, electromagnetic fields and waves, induction - Advanced coil design -Radiofrequency excitation pulse design. Relaxation times: Saturation transfer – MRI pulse sequences – Basics of image contrast: T1, T2 and T2* weighted images – image analysis for tumor and normal cells- Image quality and artifacts. Contrast agents: Use of contrast media- Gd-complexes as T1 Agents – Iron oxide as T2 agents - CEST agents - Demerits of Gd complexes and alternatives. Courses offered in the Discipline of Chemistry"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

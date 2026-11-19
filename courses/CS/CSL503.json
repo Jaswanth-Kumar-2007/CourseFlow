@@ -1,0 +1,224 @@
+{
+  "id": 15,
+  "course_code": "CSL503",
+  "cross_listed_codes": [],
+  "course_name": "Computer Systems Engineering",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "M12/ED-1 201/202",
+        "slots": [
+          {
+            "id": "M",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 201/202"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "T23/DEPT",
+        "slots": [
+          {
+            "id": "T",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. SK Subidh Ali"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL250",
+      "percentage": 30
+    },
+    {
+      "course_code": "CSL204",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Processor architecture: Instruction Set Architecture (ISA) – instruction pipelining and hazards – out-of- order execution – speculative execution – superscalar execution – introduction to multi-core processors; Memory hierarchy: Caches – SRAM – DRAM organization; Operating systems: Basics of Linux and shell – kernel mode execution – processes and threads – shell design – kernel programming – CPU Scheduling – memory management; Concurrency - Multi-threaded programming, OS security; System programming: Linkers – loaders – tools for developing large scale applications.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Processor architecture",
+        "topics": "Instruction Set Architecture (ISA) – instruction pipelining and hazards – out-of- order execution – speculative execution – superscalar execution – introduction to multi-core processors"
+      },
+      {
+        "index": 2,
+        "title": "Memory hierarchy",
+        "topics": "Caches – SRAM – DRAM organization"
+      },
+      {
+        "index": 3,
+        "title": "Operating systems",
+        "topics": "Basics of Linux and shell – kernel mode execution – processes and threads – shell design – kernel programming – CPU Scheduling – memory management"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Concurrency - Multi-threaded programming, OS security"
+      },
+      {
+        "index": 5,
+        "title": "System programming",
+        "topics": "Linkers – loaders – tools for developing large scale applications"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Design and Engineering of Computer Systems",
+        "score": 0.551,
+        "nptel_ids": [
+          "106101234"
+        ],
+        "professors": [
+          "Prof. Mythili Vutukuru"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.2,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106101234",
+        "title": "Design and Engineering of Computer Systems",
+        "professor": "Prof. Mythili Vutukuru",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Processor architecture",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Memory hierarchy",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Operating systems",
+        "matches": [
+          {
+            "nptel_id": "106101234",
+            "nptel_title": "Design and Engineering of Computer Systems",
+            "professor": "Prof. Mythili Vutukuru",
+            "week": 3,
+            "topics": "Memory management.",
+            "score": 0.237
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "System programming",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "CIT-001: Fundamentals of Computer Systems",
+        "score": 0.38,
+        "swayam_id": "nou26_cs19",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Mangala Prasad Mishra",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_cs19/preview"
+      }
+    ]
+  }
+}

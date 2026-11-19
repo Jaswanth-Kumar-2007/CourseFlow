@@ -1,0 +1,291 @@
+{
+  "id": 5,
+  "course_code": "BML512",
+  "cross_listed_codes": [],
+  "course_name": "Molecular Biology",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "BSBM"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "BSBM",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D/L-103",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-103"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arun Kumar Upadhyay"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "BML101",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Cell – Cell as a basic unit of life, structure and function. Types of cells, prokaryotic versus eukaryotic cell, their organization. Cell cycle, regulation of mitotic and meiosis cell division. Cell signaling, surface receptors, intracellular signaling and G-protein coupled receptors; Cell Organelles – different types, their organization and function; Chromosomes – Structure, nucleosome, chromatin, concept of genes and their organization and regulation. non-coding DNA, mobile DNA, organelle DNAs. (6 lectures) Cytoskeleton – Microtubules, actin filaments. Molecular motors, exocytosis and endocytosis; Replication – Replication in prokaryotes and eukaryotes, mechanism, regulation, double and single stranded DNA, telomerase. DNA repair mechanism; Transcription – Mechanism in eukaryotes and prokaryotes. RNA processing: poly-A capping and splicing. Heterogeneous nuclear RNA. Lac operon and concept of promoters, activators and repressors of transcription; Translation – Concept of genetic code, degeneracy and mechanism of protein synthesis: initiation, elongation and termination. Role of three types of RNAs in translation; Variants – Concept of reading frames, nonsense, missense, frameshift and point mutations. Genetic analyses of mutations; Molecular techniques – Recombinant DNA technology, model organisms, DNA cloning and characterization, genome wide analyses, gene structure, regulation and expression. Gene therapy. Inactivation of genes.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Cell – Cell as a basic unit of life, structure and function. Types of cells, prokaryotic versus eukaryotic cell, their organization. Cell cycle, regulation of mitotic and meiosis cell division. Cell signaling, surface receptors, intracellular signaling and G-protein coupled receptors"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Cell Organelles – different types, their organization and function"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Chromosomes – Structure, nucleosome, chromatin, concept of genes and their organization and regulation. non-coding DNA, mobile DNA, organelle DNAs. (6 lectures) Cytoskeleton – Microtubules, actin filaments. Molecular motors, exocytosis and endocytosis"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Replication – Replication in prokaryotes and eukaryotes, mechanism, regulation, double and single stranded DNA, telomerase. DNA repair mechanism"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Transcription – Mechanism in eukaryotes and prokaryotes. RNA processing: poly-A capping and splicing. Heterogeneous nuclear RNA. Lac operon and concept of promoters, activators and repressors of transcription"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Translation – Concept of genetic code, degeneracy and mechanism of protein synthesis: initiation, elongation and termination. Role of three types of RNAs in translation"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Variants – Concept of reading frames, nonsense, missense, frameshift and point mutations. Genetic analyses of mutations"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Molecular techniques – Recombinant DNA technology, model organisms, DNA cloning and characterization, genome wide analyses, gene structure, regulation and expression. Gene therapy. Inactivation of genes"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Molecular Biology",
+        "score": 0.604,
+        "nptel_ids": [
+          "102103341"
+        ],
+        "professors": [
+          "Prof. Vishal Trivedi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Molecular Cell Biology",
+        "score": 0.52,
+        "nptel_ids": [
+          "102106025"
+        ],
+        "professors": [
+          "Prof. Devarajan Karunagaran"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.38,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "102103341",
+        "title": "Molecular Biology",
+        "professor": "Prof. Vishal Trivedi",
+        "modules_covered": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102103341",
+            "nptel_title": "Molecular Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 13,
+            "topics": "Replication (Part 1)",
+            "score": 0.293
+          },
+          {
+            "nptel_id": "102103341",
+            "nptel_title": "Molecular Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 14,
+            "topics": "Replication (Part 2)",
+            "score": 0.293
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102103341",
+            "nptel_title": "Molecular Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 6,
+            "topics": "Transcription",
+            "score": 0.248
+          },
+          {
+            "nptel_id": "102103341",
+            "nptel_title": "Molecular Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 8,
+            "topics": "RNA",
+            "score": 0.229
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102103341",
+            "nptel_title": "Molecular Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 7,
+            "topics": "Translation",
+            "score": 0.26
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Molecular Biology and Cell signalling",
+        "score": 0.477,
+        "swayam_id": "ini26_hc09",
+        "national_coordinator": "INI",
+        "host_institute": "Aligarh Muslim University, Aligarh",
+        "instructors": "Dr. Mehdi Hayat Shahi",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-27",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_hc09/preview"
+      }
+    ]
+  }
+}

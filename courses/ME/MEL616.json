@@ -1,0 +1,106 @@
+{
+  "id": 466,
+  "course_code": "MEL616",
+  "cross_listed_codes": [],
+  "course_name": "Advances in Interfacial Sciences",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL212 (or equivalent)",
+    "expression": {
+      "text": "MEL212 (or equivalent)",
+      "course_codes": [
+        "MEL212"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "ME616"
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction-Scope of the course and Basic concepts of interfaces and fundamentals of governing equations, Liquid-fluid interface science and governing equations, Solid-liquid interface science and governing equations, Special phenomena at solid-liquid and liquid-fluid interfaces. Capillarity-Deformable interfaces: Emphasis on the effect of surface tension, liquid at interfaces, Surface curvature, Contact Angles and measurement. Surface wettability-Hydrophilic, hydrophobic, superhydrophobic surfaces, and variable wettability gradient surfaces for bio-applications. Hydrodynamics of wetting: thin film wetting, droplets, bubbles, puddles and waves, Instability of fluid films. Droplet impact-Fluid dynamics aspect: spreading, receding, bouncing, nonbouncing, partial bouncing, splashing. The partial differential equations and their solutions for these problem. Scaling approximations. Experimental and Numerical methods that can be used for these problems. Droplet evaporation-Fluid dynamics and heat transfer aspect; conduction, convection, mass transfer via diffusion. The partial differential equations and their solutions for these problem. Experimental and Numerical that can be used for two-phase flow and heat transfer problems. Surfactants-Applications: Soap films and bubbles in detail. Microfluidics-Basics of manipulation of fluids in a microchannel and its applications. Boiling and heat transfer in microchannel. Colloids-Colloidal Deposits and its interfacial science. Special Topics-Applications in Forensic science, biotechnology, energy and sustainable environment. Some lab demonstration on Solid-liquid-Fluid interface characterization, Water droplet impact on micropillared substrates, Water droplet evaporation: Coffee-ring effect and inner deposit effect.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction-Scope of the course and Basic concepts of interfaces and fundamentals of governing equations, Liquid-fluid interface science and governing equations, Solid-liquid interface science and governing equations, Special phenomena at solid-liquid and liquid-fluid interfaces. Capillarity-Deformable interfaces: Emphasis on the effect of surface tension, liquid at interfaces, Surface curvature, Contact Angles and measurement. Surface wettability-Hydrophilic, hydrophobic, superhydrophobic surfaces, and variable wettability gradient surfaces for bio-applications. Hydrodynamics of wetting: thin film wetting, droplets, bubbles, puddles and waves, Instability of fluid films. Droplet impact-Fluid dynamics aspect: spreading, receding, bouncing, nonbouncing, partial bouncing, splashing. The partial differential equations and their solutions for these problem. Scaling approximations. Experimental and Numerical methods that can be used for these problems. Droplet evaporation-Fluid dynamics and heat transfer aspect"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "conduction, convection, mass transfer via diffusion. The partial differential equations and their solutions for these problem. Experimental and Numerical that can be used for two-phase flow and heat transfer problems. Surfactants-Applications: Soap films and bubbles in detail. Microfluidics-Basics of manipulation of fluids in a microchannel and its applications. Boiling and heat transfer in microchannel. Colloids-Colloidal Deposits and its interfacial science. Special Topics-Applications in Forensic science, biotechnology, energy and sustainable environment. Some lab demonstration on Solid-liquid-Fluid interface characterization, Water droplet impact on micropillared substrates, Water droplet evaporation: Coffee-ring effect and inner deposit effect"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

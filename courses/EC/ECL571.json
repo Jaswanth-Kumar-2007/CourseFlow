@@ -1,0 +1,1052 @@
+{
+  "id": 55,
+  "course_code": "ECL571",
+  "cross_listed_codes": [],
+  "course_name": "Random Variables and Stochastic Processes",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ECE - CSP"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D/L-104",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-104"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sreejith T. V"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DSL201",
+      "percentage": 5
+    },
+    {
+      "course_code": "MAL401",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Module I: Probability Theory and Random Variables: Axioms of probability; conditional probability and Bayes’ theorem; independence; random variables and distribution functions; discrete and continuous distributions; expectation, variance, higher-order moments; conditional expectation and variance decomposition; joint and conditional distributions; random vectors and covariance matrices; transformations of random variables; moment generating functions; multivariate normal distribution and its structural properties. Module II: Limit Theorems and Stochastic Processes: Modes of convergence (almost sure, in probability, in mean square, and in distribution); weak and strong laws of large numbers; central limit theorem; definition and classification of stochastic processes; mean and autocovariance functions; wide-sense stationarity; power spectral density; linear systems with stochastic inputs; Gaussian processes and their second-order characterization. Module III: Markov and Poisson Processes: Discrete-time Markov chains; transition probability matrices; Chapman– Kolmogorov equations; classification of states (transient, recurrent, periodic); stationary distributions and limiting behavior; Poisson process and memoryless property; interarrival time distributions; birth– death processes; introduction to continuous-time Markov chains; generator matrices and steady-state behavior. Module IV: Estimation and Detection Theory: Statistical decision framework; Bayesian estimation; maximum likelihood estimation; linear minimum mean-square error estimation; hypothesis testing; Neyman–Pearson lemma; likelihood ratio tests; performance measures of detectors; Cramér– Rao lower bound and efficiency of estimators.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module I",
+        "topics": "Probability Theory and Random Variables: Axioms of probability"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "conditional probability and Bayes’ theorem"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "independence"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "random variables and distribution functions"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "discrete and continuous distributions"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "expectation, variance, higher-order moments"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "conditional expectation and variance decomposition"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "joint and conditional distributions"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "random vectors and covariance matrices"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "transformations of random variables"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "moment generating functions"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "multivariate normal distribution and its structural properties. Module II: Limit Theorems and Stochastic Processes: Modes of convergence (almost sure, in probability, in mean square, and in distribution)"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "weak and strong laws of large numbers"
+      },
+      {
+        "index": 14,
+        "title": null,
+        "topics": "central limit theorem"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "definition and classification of stochastic processes"
+      },
+      {
+        "index": 16,
+        "title": null,
+        "topics": "mean and autocovariance functions"
+      },
+      {
+        "index": 17,
+        "title": null,
+        "topics": "wide-sense stationarity"
+      },
+      {
+        "index": 18,
+        "title": null,
+        "topics": "power spectral density"
+      },
+      {
+        "index": 19,
+        "title": null,
+        "topics": "linear systems with stochastic inputs"
+      },
+      {
+        "index": 20,
+        "title": "Gaussian processes and their second-order characterization. Module III",
+        "topics": "Markov and Poisson Processes: Discrete-time Markov chains"
+      },
+      {
+        "index": 21,
+        "title": null,
+        "topics": "transition probability matrices"
+      },
+      {
+        "index": 22,
+        "title": null,
+        "topics": "Chapman– Kolmogorov equations"
+      },
+      {
+        "index": 23,
+        "title": null,
+        "topics": "classification of states (transient, recurrent, periodic)"
+      },
+      {
+        "index": 24,
+        "title": null,
+        "topics": "stationary distributions and limiting behavior"
+      },
+      {
+        "index": 25,
+        "title": null,
+        "topics": "Poisson process and memoryless property"
+      },
+      {
+        "index": 26,
+        "title": null,
+        "topics": "interarrival time distributions"
+      },
+      {
+        "index": 27,
+        "title": null,
+        "topics": "birth– death processes"
+      },
+      {
+        "index": 28,
+        "title": null,
+        "topics": "introduction to continuous-time Markov chains"
+      },
+      {
+        "index": 29,
+        "title": "generator matrices and steady-state behavior. Module IV",
+        "topics": "Estimation and Detection Theory: Statistical decision framework"
+      },
+      {
+        "index": 30,
+        "title": null,
+        "topics": "Bayesian estimation"
+      },
+      {
+        "index": 31,
+        "title": null,
+        "topics": "maximum likelihood estimation"
+      },
+      {
+        "index": 32,
+        "title": null,
+        "topics": "linear minimum mean-square error estimation"
+      },
+      {
+        "index": 33,
+        "title": null,
+        "topics": "hypothesis testing"
+      },
+      {
+        "index": 34,
+        "title": null,
+        "topics": "Neyman–Pearson lemma"
+      },
+      {
+        "index": 35,
+        "title": null,
+        "topics": "likelihood ratio tests"
+      },
+      {
+        "index": 36,
+        "title": null,
+        "topics": "performance measures of detectors"
+      },
+      {
+        "index": 37,
+        "title": null,
+        "topics": "Cramér– Rao lower bound and efficiency of estimators"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Stochastic Processes",
+        "score": 0.471,
+        "nptel_ids": [
+          "111102014",
+          "111102098",
+          "111103022"
+        ],
+        "professors": [
+          "Dr. S. Dharmaraja",
+          "Dr. S. Dharmaraja, Dr. N. Selvaraju"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Stochastic Processes - 1",
+        "score": 0.436,
+        "nptel_ids": [
+          "111102096"
+        ],
+        "professors": [
+          "Dr. S. Dharmaraja"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Probability and Random Variables/ Processes for Wireless Communications",
+        "score": 0.411,
+        "nptel_ids": [
+          "117104117"
+        ],
+        "professors": [
+          "Prof. Aditya K. Jagannatham"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.54,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111102518",
+        "title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+        "professor": "Prof. S Dharmaraja",
+        "modules_covered": [
+          4,
+          5,
+          6,
+          8,
+          10,
+          11,
+          14,
+          15,
+          22,
+          27
+        ]
+      },
+      {
+        "nptel_id": "111102098",
+        "title": "Stochastic Processes",
+        "professor": "Dr. S. Dharmaraja",
+        "modules_covered": [
+          1,
+          7,
+          15,
+          19,
+          20,
+          22,
+          24,
+          27,
+          28
+        ]
+      },
+      {
+        "nptel_id": "108103185",
+        "title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+        "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+        "modules_covered": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          10,
+          13,
+          14
+        ]
+      },
+      {
+        "nptel_id": "111102096",
+        "title": "Stochastic Processes - 1",
+        "professor": "Dr. S. Dharmaraja",
+        "modules_covered": [
+          1,
+          7,
+          15,
+          19,
+          22,
+          24,
+          27
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module I",
+        "matches": [
+          {
+            "nptel_id": "111102098",
+            "nptel_title": "Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 2,
+            "topics": "Probability theory refresher (contd.) 1. Problems in random variables and distributions 2. Problems in Sequence of random variables",
+            "score": 0.327
+          },
+          {
+            "nptel_id": "111102096",
+            "nptel_title": "Stochastic Processes - 1",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 2,
+            "topics": "Probability theory refresher (contd.) Problems in random variables and distributions; Problems in Sequence of random variables",
+            "score": 0.327
+          },
+          {
+            "nptel_id": "111102111",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 6,
+            "topics": "Functions of Several Random Variables",
+            "score": 0.296
+          },
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 4,
+            "topics": "(Some important probability distributions );    (Continuous Random Variables); (Probability Density Function)",
+            "score": 0.255
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 2,
+            "topics": "(Conditional probability);      (Some Examples);    (Bayes Theorem)",
+            "score": 0.672
+          },
+          {
+            "nptel_id": "110101141",
+            "nptel_title": "Introduction to Stochastic Processes",
+            "professor": "Prof. Manjesh hanawal",
+            "week": 1,
+            "topics": "Introduction to events, probability, conditional probability, Bayes rule",
+            "score": 0.533
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110101141",
+            "nptel_title": "Introduction to Stochastic Processes",
+            "professor": "Prof. Manjesh hanawal",
+            "week": 4,
+            "topics": "Jointly distributed random variables, covariance and independence",
+            "score": 0.255
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 6,
+            "topics": "(Two Random Variables);    (Joint distribution functions);   (Examples)",
+            "score": 0.559
+          },
+          {
+            "nptel_id": "111102111",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 6,
+            "topics": "Functions of Several Random Variables",
+            "score": 0.534
+          },
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 3,
+            "topics": "(Discrete Random Variables);       (Examples); (Probability Mass Functions and Cumulative Distribution Functions )",
+            "score": 0.431
+          },
+          {
+            "nptel_id": "111102518",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+            "professor": "Prof. S Dharmaraja",
+            "week": 6,
+            "topics": "Functions of Several Random Variables 1. functions of several random variables 2. order statistics 3. Conditional distributions, random sum.",
+            "score": 0.348
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102518",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+            "professor": "Prof. S Dharmaraja",
+            "week": 4,
+            "topics": "Standard Distributions 1. Some common discrete distributions 2. Some common continuous distributions. 3. Some applications of random variable",
+            "score": 0.368
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102518",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+            "professor": "Prof. S Dharmaraja",
+            "week": 3,
+            "topics": "Moments and Inequalities 1. Mean and variance 2. Higher order moments, moments inequalities 3. Generating functions.",
+            "score": 0.504
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 8,
+            "topics": "(Correlation and Covariance);   (Conditional Expectation); (Application of Conditional Expectation in Prediction)",
+            "score": 0.4
+          },
+          {
+            "nptel_id": "109104104",
+            "nptel_title": "Probability and Stochastic for Finance II",
+            "professor": "Dr. Joydeep Dutta",
+            "week": 6,
+            "topics": "Conditional Expectation, Martingales, Brownian Motion",
+            "score": 0.328
+          },
+          {
+            "nptel_id": "111102098",
+            "nptel_title": "Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 9,
+            "topics": "Martingales 1. Conditional Expectation and filtration 2. Definition and simple examples",
+            "score": 0.268
+          },
+          {
+            "nptel_id": "111102096",
+            "nptel_title": "Stochastic Processes - 1",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 9,
+            "topics": "Martingales; Conditional Expectation and filteration; Definition and simple examples",
+            "score": 0.264
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 7,
+            "topics": "(Conditional Distributions);     (Examples);      (Functions of more than one random variables)",
+            "score": 0.382
+          },
+          {
+            "nptel_id": "111102518",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+            "professor": "Prof. S Dharmaraja",
+            "week": 6,
+            "topics": "Functions of Several Random Variables 1. functions of several random variables 2. order statistics 3. Conditional distributions, random sum.",
+            "score": 0.236
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102111",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 6,
+            "topics": "Functions of Several Random Variables",
+            "score": 0.493
+          },
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 5,
+            "topics": "(Some important continuous random variables );  (Examples); (Functions of random variables)",
+            "score": 0.401
+          },
+          {
+            "nptel_id": "110101141",
+            "nptel_title": "Introduction to Stochastic Processes",
+            "professor": "Prof. Manjesh hanawal",
+            "week": 5,
+            "topics": "Transformation of random variables and their distributions",
+            "score": 0.368
+          },
+          {
+            "nptel_id": "111102518",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+            "professor": "Prof. S Dharmaraja",
+            "week": 6,
+            "topics": "Functions of Several Random Variables 1. functions of several random variables 2. order statistics 3. Conditional distributions, random sum.",
+            "score": 0.326
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102518",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+            "professor": "Prof. S Dharmaraja",
+            "week": 3,
+            "topics": "Moments and Inequalities 1. Mean and variance 2. Higher order moments, moments inequalities 3. Generating functions.",
+            "score": 0.226
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110101141",
+            "nptel_title": "Introduction to Stochastic Processes",
+            "professor": "Prof. Manjesh hanawal",
+            "week": 8,
+            "topics": "Strong and weak law of large numbers, central limit theorem",
+            "score": 0.38
+          },
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 10,
+            "topics": "(The Central Limit Theorem);     (The Strong Law of Large Numbers); (Applications)",
+            "score": 0.308
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110101141",
+            "nptel_title": "Introduction to Stochastic Processes",
+            "professor": "Prof. Manjesh hanawal",
+            "week": 8,
+            "topics": "Strong and weak law of large numbers, central limit theorem",
+            "score": 0.519
+          },
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 10,
+            "topics": "(The Central Limit Theorem);     (The Strong Law of Large Numbers); (Applications)",
+            "score": 0.514
+          },
+          {
+            "nptel_id": "111102518",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+            "professor": "Prof. S Dharmaraja",
+            "week": 8,
+            "topics": "Limiting Distributions 1. Modes of convergences 2. Law of large numbers 3. Central limit theorem.",
+            "score": 0.434
+          },
+          {
+            "nptel_id": "109104104",
+            "nptel_title": "Probability and Stochastic for Finance II",
+            "professor": "Dr. Joydeep Dutta",
+            "week": 5,
+            "topics": "Basic Probability, Interesting problems in Probability, Random variables, Distribution Functions and Independence, Chebyshev's Inequality, Borel-Cantelli Lemmas and related issues, Law of Large Numbers and Central Limit Theorem",
+            "score": 0.281
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102098",
+            "nptel_title": "Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 3,
+            "topics": "Definition and simple stochastic process 1. Definition, classification and Examples 2. Simple stochastic processes",
+            "score": 0.483
+          },
+          {
+            "nptel_id": "111102096",
+            "nptel_title": "Stochastic Processes - 1",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 3,
+            "topics": "Definition and simple stochastic process; Definition, classification and Examples; Simple stochastic processes",
+            "score": 0.483
+          },
+          {
+            "nptel_id": "111102111",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 9,
+            "topics": "Introduction to Stochastic Processes (SPs)",
+            "score": 0.363
+          },
+          {
+            "nptel_id": "111102518",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+            "professor": "Prof. S Dharmaraja",
+            "week": 9,
+            "topics": "Introduction to Stochastic Processes (SPs) 1. Definition and examples of SPs, Classification of random processes according to state space and parameter space 2. Some common stochastic processes, examples 3. Weakly stationary and strongly stationary processes, Moving average and auto regressive proce",
+            "score": 0.252
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 17,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 18,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 19,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102098",
+            "nptel_title": "Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 8,
+            "topics": "Applications of CTMC 1. Queueing networks 2. Communication systems 3. Stochastic Petri Nets",
+            "score": 0.224
+          },
+          {
+            "nptel_id": "111102096",
+            "nptel_title": "Stochastic Processes - 1",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 8,
+            "topics": "Applications of CTMC; Queueing networks; Communication systems; Stochastic Petri Nets",
+            "score": 0.224
+          }
+        ]
+      },
+      {
+        "index": 20,
+        "title": "Gaussian processes and their second-order characterization. Module III",
+        "matches": [
+          {
+            "nptel_id": "111102111",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 10,
+            "topics": "Discrete-time Markov Chains (DTMCs)",
+            "score": 0.4
+          },
+          {
+            "nptel_id": "111102111",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 11,
+            "topics": "Continuous-time Markov Chains (CTMCs)",
+            "score": 0.297
+          },
+          {
+            "nptel_id": "111102098",
+            "nptel_title": "Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 7,
+            "topics": "Continuous-time Markov Chains (contd.) 1. M/M/1 Queueing model",
+            "score": 0.253
+          },
+          {
+            "nptel_id": "111102098",
+            "nptel_title": "Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 6,
+            "topics": "Continuous-time Markov chains 1. Definition, Kolmogrov Differential Equation and Infinitesimal Generator Matrix 2. Limiting and Stationary Distributions, Birth Death Processes 3. Poisson processes",
+            "score": 0.244
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 22,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102096",
+            "nptel_title": "Stochastic Processes - 1",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 4,
+            "topics": "Discrete-time Markov chains; Introduction, Definition and Transition Probability Matrix Chapman-Kolmogorov Equations; Classification of States and Limiting Distributions",
+            "score": 0.421
+          },
+          {
+            "nptel_id": "111102098",
+            "nptel_title": "Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 4,
+            "topics": "iscrete-time Markov chains 1. Introduction, Definition and Transition Probability Matrix 2. Chapman-Kolmogorov Equations 3. Classification of States and Limiting Distributions",
+            "score": 0.407
+          },
+          {
+            "nptel_id": "111102518",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+            "professor": "Prof. S Dharmaraja",
+            "week": 10,
+            "topics": "Discrete-time Markov Chains (DTMCs) 1. Definition and examples of DTMC, transition probability matrix, Chapman-Kolmogorov equations 2. Calculation of n-step transition probabilities, limiting probabilities, classification of states ergodicity 3. Stationary distribution, random walk and gambler's rui",
+            "score": 0.276
+          }
+        ]
+      },
+      {
+        "index": 23,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110101141",
+            "nptel_title": "Introduction to Stochastic Processes",
+            "professor": "Prof. Manjesh hanawal",
+            "week": 9,
+            "topics": "Discrete Markov chains. Stopping time and Strong Markov property Classification of Transient and Recurrent states",
+            "score": 0.277
+          }
+        ]
+      },
+      {
+        "index": 24,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102098",
+            "nptel_title": "Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 5,
+            "topics": "Discrete-time Markov chains (contd.) 1. Limiting and Stationary Distributions 2. Limiting Distributions, Ergodicity and stationary distributions 3. Time Reversible Markov Chain, Application of Irreducible Markov chains in Queueing Models 4. Reducible Markov Chains",
+            "score": 0.381
+          },
+          {
+            "nptel_id": "111102096",
+            "nptel_title": "Stochastic Processes - 1",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 5,
+            "topics": "Discrete-time Markov chains (contd.); Limiting and Stationary Distributions; Limiting Distributions, Ergodicity and stationary distributions. Time Reversible Markov Chain, Application of Irreducible Markov chains in Queueing Models; Reducible Markov Chains",
+            "score": 0.381
+          },
+          {
+            "nptel_id": "111102111",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 8,
+            "topics": "Limiting Distributions",
+            "score": 0.347
+          },
+          {
+            "nptel_id": "111102096",
+            "nptel_title": "Stochastic Processes - 1",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 6,
+            "topics": "Continuous-time Markov chains; Definition, Kolmogrov Differential Equation and Infinitesimal Generator Matrix Limiting and Stationary Distributions, Birth Death Processes; Poisson processes",
+            "score": 0.226
+          }
+        ]
+      },
+      {
+        "index": 25,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 26,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 27,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102518",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes (Tamil)",
+            "professor": "Prof. S Dharmaraja",
+            "week": 11,
+            "topics": "Continuous-time Markov Chains (CTMCs) 1. Definition and examples of CTMC, Kolmogorov equations, infinitesimal generator 2. Definition of Birth death processes, examples, Pure birth processes, pure death processes, Poisson process 3. Steady state probabilities, Time-dependent probabilities.",
+            "score": 0.408
+          },
+          {
+            "nptel_id": "111102098",
+            "nptel_title": "Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 6,
+            "topics": "Continuous-time Markov chains 1. Definition, Kolmogrov Differential Equation and Infinitesimal Generator Matrix 2. Limiting and Stationary Distributions, Birth Death Processes 3. Poisson processes",
+            "score": 0.378
+          },
+          {
+            "nptel_id": "111102096",
+            "nptel_title": "Stochastic Processes - 1",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 6,
+            "topics": "Continuous-time Markov chains; Definition, Kolmogrov Differential Equation and Infinitesimal Generator Matrix Limiting and Stationary Distributions, Birth Death Processes; Poisson processes",
+            "score": 0.378
+          }
+        ]
+      },
+      {
+        "index": 28,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110101141",
+            "nptel_title": "Introduction to Stochastic Processes",
+            "professor": "Prof. Manjesh hanawal",
+            "week": 12,
+            "topics": "Introduction to Continuous Markov Chains",
+            "score": 0.699
+          },
+          {
+            "nptel_id": "111102111",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 11,
+            "topics": "Continuous-time Markov Chains (CTMCs)",
+            "score": 0.698
+          },
+          {
+            "nptel_id": "111102098",
+            "nptel_title": "Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 7,
+            "topics": "Continuous-time Markov Chains (contd.) 1. M/M/1 Queueing model",
+            "score": 0.593
+          },
+          {
+            "nptel_id": "111102111",
+            "nptel_title": "Introduction to Probability Theory and Stochastic Processes",
+            "professor": "Dr. S. Dharmaraja",
+            "week": 10,
+            "topics": "Discrete-time Markov Chains (DTMCs)",
+            "score": 0.509
+          }
+        ]
+      },
+      {
+        "index": 29,
+        "title": "generator matrices and steady-state behavior. Module IV",
+        "matches": []
+      },
+      {
+        "index": 30,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 31,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 32,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 33,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 34,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 35,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 36,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 37,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

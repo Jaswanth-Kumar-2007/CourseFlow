@@ -1,0 +1,146 @@
+{
+  "id": 132,
+  "course_code": "MMP510",
+  "cross_listed_codes": [],
+  "course_name": "Materials Synthesis and Characterization Laboratory",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "W/DEPT",
+        "slots": [
+          {
+            "id": "W",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Ashutosh Kumar and Dr. Amit Kumar Mishra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MMP251",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Synthesis: Synthesis of Ceramic materials using solid state reaction, sol gel, hydrothermal, and reflux methods. Synthesis of low dimensional materials: e.g. graphene, Bi2Se3, Fabrication of PVDF thin film using spin coating/dip coating. Structural Characterization: X-ray Diffraction: Analysis of given diffraction patterns. (i) Indexing the patterns, (ii) finding the crystal structure and determination of lattice parameters (iii) Determination of strain and crystallite size, (iv) XRD Profile fitting. Optical Spectroscopy: UV-visible, FTIR/Raman Investigations of synthesized samples. Thermal Properties: Thermal Diffusivity, Density and Thermal conductivity of ceramic samples, Calculation of thermodynamic parameters using DSC analysis. Electrical Properties: Two-Probe, Four-Probe and Vander Pauw method for Resistivity Measurement, Measurement of (i) Magnetoresistance, (ii) Hall coefficient, (iii) Dielectric constant and (iv) Seebeck coefficient.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Synthesis",
+        "topics": "Synthesis of Ceramic materials using solid state reaction, sol gel, hydrothermal, and reflux methods. Synthesis of low dimensional materials: e.g. graphene, Bi2Se3, Fabrication of PVDF thin film using spin coating/dip coating. Structural Characterization: X-ray Diffraction: Analysis of given diffraction patterns. (i) Indexing the patterns, (ii) finding the crystal structure and determination of lattice parameters (iii) Determination of strain and crystallite size, (iv) XRD Profile fitting. Optical Spectroscopy: UV-visible, FTIR/Raman Investigations of synthesized samples. Thermal Properties: Thermal Diffusivity, Density and Thermal conductivity of ceramic samples, Calculation of thermodynamic parameters using DSC analysis. Electrical Properties: Two-Probe, Four-Probe and Vander Pauw method for Resistivity Measurement, Measurement of (i) Magnetoresistance, (ii) Hall coefficient, (iii) Dielectric constant and (iv) Seebeck coefficient"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Characterization of Materials",
+        "score": 0.406,
+        "nptel_ids": [
+          "115103030"
+        ],
+        "professors": [
+          "Dr. A. Perumal"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Material Characterization",
+        "score": 0.361,
+        "nptel_ids": [
+          "113106034"
+        ],
+        "professors": [
+          "Dr. S. Sankaran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Synthesis",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

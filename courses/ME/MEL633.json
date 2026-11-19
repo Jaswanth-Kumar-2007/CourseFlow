@@ -1,0 +1,324 @@
+{
+  "id": 298,
+  "course_code": "MEL633",
+  "cross_listed_codes": [],
+  "course_name": "Finite Element Method",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1-0",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H12",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "H3",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anshul Faye"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL232 (or equivalent)",
+    "expression": {
+      "text": "MEL232 (or equivalent)",
+      "course_codes": [
+        "MEL232"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction and historical background; Development of Weak forms of governing equations: Elasticity and Heat transfer; Finite element formulation (static/steady-state and time dependent); One- Dimensional Problems: Bar element – Beam element – Application to trusses and frames; Two and Three dimensional FEM: Plane Problems, Axisymmetric problems - Isoparametric elements - Triangular, Quadrilateral, Tetrahedral and Hexahedral Elements; Vibration, and stability problems.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction and historical background"
+      },
+      {
+        "index": 2,
+        "title": "Development of Weak forms of governing equations",
+        "topics": "Elasticity and Heat transfer"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Finite element formulation (static/steady-state and time dependent)"
+      },
+      {
+        "index": 4,
+        "title": "One- Dimensional Problems",
+        "topics": "Bar element – Beam element – Application to trusses and frames"
+      },
+      {
+        "index": 5,
+        "title": "Two and Three dimensional FEM",
+        "topics": "Plane Problems, Axisymmetric problems - Isoparametric elements - Triangular, Quadrilateral, Tetrahedral and Hexahedral Elements"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Vibration, and stability problems"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Finite Element Method",
+        "score": 0.706,
+        "nptel_ids": [
+          "112104115",
+          "112104116",
+          "112105308"
+        ],
+        "professors": [
+          "Prof. Biswanath Banerjee\r\nProf. Amit Shaw",
+          "Prof. C.S. Upadhyay",
+          "Prof. P.M. Dixit"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Introduction to Finite Element Method",
+        "score": 0.615,
+        "nptel_ids": [
+          "112106135"
+        ],
+        "professors": [
+          "Dr. R. Krishnakumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112105308",
+        "title": "Finite Element Method",
+        "professor": "Prof. Biswanath Banerjee\r\nProf. Amit Shaw",
+        "modules_covered": [
+          3,
+          4
+        ]
+      },
+      {
+        "nptel_id": "112106294",
+        "title": "Computational Fluid Dynamics using Finite Volume Method",
+        "professor": "Prof. Kameswararao Anupindi",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "112104193",
+        "title": "Basics of Finite Element Analysis-I",
+        "professor": "Prof. Nachiketa Tiwari",
+        "modules_covered": [
+          3
+        ]
+      },
+      {
+        "nptel_id": "112103295",
+        "title": "Finite Element Method: Variational Methods to Computer Programming",
+        "professor": "Prof. Atanu Banerjee, Prof. Arup Nandy",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Development of Weak forms of governing equations",
+        "matches": [
+          {
+            "nptel_id": "112106294",
+            "nptel_title": "Computational Fluid Dynamics using Finite Volume Method",
+            "professor": "Prof. Kameswararao Anupindi",
+            "week": 2,
+            "topics": "Classification of governing equations",
+            "score": 0.271
+          },
+          {
+            "nptel_id": "112106294",
+            "nptel_title": "Computational Fluid Dynamics using Finite Volume Method",
+            "professor": "Prof. Kameswararao Anupindi",
+            "week": 1,
+            "topics": "Review of governing equations",
+            "score": 0.27
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112105308",
+            "nptel_title": "Finite Element Method",
+            "professor": "Prof. Biswanath Banerjee\r\nProf. Amit Shaw",
+            "week": 5,
+            "topics": "Finite element formulation for Timoshenko beams.",
+            "score": 0.355
+          },
+          {
+            "nptel_id": "112105308",
+            "nptel_title": "Finite Element Method",
+            "professor": "Prof. Biswanath Banerjee\r\nProf. Amit Shaw",
+            "week": 4,
+            "topics": "Finite element formulation for Euler-Bernoulli beams.",
+            "score": 0.324
+          },
+          {
+            "nptel_id": "112104193",
+            "nptel_title": "Basics of Finite Element Analysis-I",
+            "professor": "Prof. Nachiketa Tiwari",
+            "week": 7,
+            "topics": "Time dependent problems",
+            "score": 0.277
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "One- Dimensional Problems",
+        "matches": [
+          {
+            "nptel_id": "112105308",
+            "nptel_title": "Finite Element Method",
+            "professor": "Prof. Biswanath Banerjee\r\nProf. Amit Shaw",
+            "week": 6,
+            "topics": "Finite element formulation for plane trusses and frames computer implementation.",
+            "score": 0.295
+          },
+          {
+            "nptel_id": "112103295",
+            "nptel_title": "Finite Element Method: Variational Methods to Computer Programming",
+            "professor": "Prof. Atanu Banerjee, Prof. Arup Nandy",
+            "week": 4,
+            "topics": "Beam Formulation: Variational statement from governing differential equation; Boundary terms; Hermite shape functions for beam element Beam Element with Computer Programming: Finite element equation, Element matrices, Assembly, Solution, Post-processing, Implementing arbitrary distributive load; Num",
+            "score": 0.242
+          },
+          {
+            "nptel_id": "112105308",
+            "nptel_title": "Finite Element Method",
+            "professor": "Prof. Biswanath Banerjee\r\nProf. Amit Shaw",
+            "week": 9,
+            "topics": "Finite element formulation for two-dimensional problems in linear elasticity; Formulation.",
+            "score": 0.223
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Two and Three dimensional FEM",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Finite Element Methods",
+        "score": 0.588,
+        "swayam_id": "cec26_ma22",
+        "national_coordinator": "CEC",
+        "host_institute": "UNIVERSITY OF CALICUT, MALAPPURAM",
+        "instructors": "NA",
+        "credits": 5,
+        "weeks": 17,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "NA",
+        "start_date": "NA",
+        "end_date": "NA",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_ma22/preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "id": 157,
+  "course_code": "CSL253",
+  "cross_listed_codes": [],
+  "course_name": "Theory of Computation",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "H1",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rishi Ranjan Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL201 and CSL202",
+    "expression": {
+      "all_of": [
+        {
+          "course_code": "CSL201"
+        },
+        {
+          "course_code": "CSL202"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Alphabets, languages finite state machines; Context Free Grammars and Context-Free Languages, Parse trees, PushDown Automata, CYK algorithm; Turing machines, Variants; Undecidability theory, Space and Time complexity, NP-Completeness.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Alphabets, languages finite state machines"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Context Free Grammars and Context-Free Languages, Parse trees, PushDown Automata, CYK algorithm"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Turing machines, Variants"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Undecidability theory, Space and Time complexity, NP-Completeness"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Theory of Computation",
+        "score": 0.676,
+        "nptel_ids": [
+          "106104028",
+          "106104148",
+          "106106242"
+        ],
+        "professors": [
+          "Prof. Raghunath Tewari",
+          "Prof. Somenath Biswas",
+          "Prof. Subrahmanyam Kalyanasundaram"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.75,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105196",
+        "title": "Introduction to Automata, Languages and Computation",
+        "professor": "Prof. Sourav Mukhopadhyay",
+        "modules_covered": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "nptel_id": "106106242",
+        "title": "Theory of Computation",
+        "professor": "Prof. Subrahmanyam Kalyanasundaram",
+        "modules_covered": [
+          2,
+          3
+        ]
+      },
+      {
+        "nptel_id": "106104148",
+        "title": "Theory of Computation",
+        "professor": "Prof. Raghunath Tewari",
+        "modules_covered": [
+          3
+        ]
+      },
+      {
+        "nptel_id": "106104227",
+        "title": "Computational Complexity Theory",
+        "professor": "Prof. Raghunath Tewari",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105196",
+            "nptel_title": "Introduction to Automata, Languages and Computation",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 6,
+            "topics": "Context-free grammars and context-free languages Chomsky normal form, closure properties",
+            "score": 0.512
+          },
+          {
+            "nptel_id": "106106242",
+            "nptel_title": "Theory of Computation",
+            "professor": "Prof. Subrahmanyam Kalyanasundaram",
+            "week": 3,
+            "topics": "Pumping Lemma for regular languages, Myhill-Nerode Theorem, Context-free grammars",
+            "score": 0.304
+          },
+          {
+            "nptel_id": "106106242",
+            "nptel_title": "Theory of Computation",
+            "professor": "Prof. Subrahmanyam Kalyanasundaram",
+            "week": 4,
+            "topics": "Chomsky Normal Form, CYK Algorithm, Closure properties of CFLs, Pushdown Automata",
+            "score": 0.293
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105196",
+            "nptel_title": "Introduction to Automata, Languages and Computation",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 10,
+            "topics": "Turing machines and variants",
+            "score": 1.0
+          },
+          {
+            "nptel_id": "106104148",
+            "nptel_title": "Theory of Computation",
+            "professor": "Prof. Raghunath Tewari",
+            "week": 6,
+            "topics": "Properties of CFLs, DCFLs, Turing Machines and its variants",
+            "score": 0.623
+          },
+          {
+            "nptel_id": "106105196",
+            "nptel_title": "Introduction to Automata, Languages and Computation",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 11,
+            "topics": "Time complexity of Turing machines",
+            "score": 0.475
+          },
+          {
+            "nptel_id": "106106242",
+            "nptel_title": "Theory of Computation",
+            "professor": "Prof. Subrahmanyam Kalyanasundaram",
+            "week": 5,
+            "topics": "Equivalence of PDAs and CFGs, Pumping Lemma for CFLs, Introduction to Turing machines",
+            "score": 0.274
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106104227",
+            "nptel_title": "Computational Complexity Theory",
+            "professor": "Prof. Raghunath Tewari",
+            "week": 1,
+            "topics": "NP Completeness",
+            "score": 0.457
+          },
+          {
+            "nptel_id": "106105196",
+            "nptel_title": "Introduction to Automata, Languages and Computation",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 12,
+            "topics": "P and NP, NP- completeness",
+            "score": 0.379
+          },
+          {
+            "nptel_id": "106105196",
+            "nptel_title": "Introduction to Automata, Languages and Computation",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 11,
+            "topics": "Time complexity of Turing machines",
+            "score": 0.256
+          },
+          {
+            "nptel_id": "106106229",
+            "nptel_title": "Computational Complexity",
+            "professor": "Prof. Subrahmanyam Kalyanasundaram",
+            "week": 1,
+            "topics": "Introduction to the course, Polynomial time reductions, P and NP classes, Review of NP Completeness, P vs NP",
+            "score": 0.228
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

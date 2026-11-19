@@ -1,0 +1,143 @@
+{
+  "id": 392,
+  "course_code": "CSL608",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Graph Algorithms",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL252",
+    "expression": {
+      "course_code": "CSL252"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL252",
+      "percentage": 15
+    },
+    {
+      "course_code": "CS608",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Review of polynomial time reductions, NP-completeness. Exact exponential algorithms. Efficient algorithms on special graph classes: perfect graphs, cographs, interval graphs, permutation graphs Parameterized Algorithms: fixed-parameter algorithms, kernelization, bounded search trees, iterative compression, parameterized reductions and intractability, tree-decompositions and tree-width.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Review of polynomial time reductions, NP-completeness. Exact exponential algorithms. Efficient algorithms on special graph classes: perfect graphs, cographs, interval graphs, permutation graphs Parameterized Algorithms: fixed-parameter algorithms, kernelization, bounded search trees, iterative compression, parameterized reductions and intractability, tree-decompositions and tree-width"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Graph Algorithms",
+        "score": 0.495,
+        "nptel_ids": [
+          "106108468"
+        ],
+        "professors": [
+          "Prof. C. Pandu Rangan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Advanced Graph Theory",
+        "score": 0.427,
+        "nptel_ids": [
+          "106104170"
+        ],
+        "professors": [
+          "Dr.Rajiv Misra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106106230",
+        "title": "Parameterized Algorithms",
+        "professor": "Prof. Neeldhara Misra, Prof. Saket Saurabh",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106230",
+            "nptel_title": "Parameterized Algorithms",
+            "professor": "Prof. Neeldhara Misra, Prof. Saket Saurabh",
+            "week": 2,
+            "topics": "Bounded Search Trees",
+            "score": 0.223
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

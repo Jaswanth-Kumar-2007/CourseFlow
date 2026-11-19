@@ -1,0 +1,98 @@
+{
+  "id": 352,
+  "course_code": "BMP502",
+  "cross_listed_codes": [],
+  "course_name": "Biomedical Devices Lab",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "0-0-2",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "BMP581",
+      "percentage": 10
+    },
+    {
+      "course_code": "BMP582",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Bioinstrumentation: Principles of sensors, signal processing, and data acquisition formeasuring physiological parameters. Rehabilitation and Assistive Devices: Overview of devices like wheelchairs, prosthetics, and other aids for improving quality of life. Medical Device Design and Prototyping: medical device design and prototyping. Hands on training on medical equipment: patient monitor, fetal monitors, Infant Incubators, Phototherapy Lights, mechanical ventilator, anesthesia machine, cardiac pacemakers, defibrillators, surgical lasers, etc. Therapeutic Devices: Principles and design of devices such as infusion pumps, ventilators, electrosurgical units, and implants.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Bioinstrumentation",
+        "topics": "Principles of sensors, signal processing, and data acquisition formeasuring physiological parameters. Rehabilitation and Assistive Devices: Overview of devices like wheelchairs, prosthetics, and other aids for improving quality of life. Medical Device Design and Prototyping: medical device design and prototyping. Hands on training on medical equipment: patient monitor, fetal monitors, Infant Incubators, Phototherapy Lights, mechanical ventilator, anesthesia machine, cardiac pacemakers, defibrillators, surgical lasers, etc. Therapeutic Devices: Principles and design of devices such as infusion pumps, ventilators, electrosurgical units, and implants"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Bioinstrumentation",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

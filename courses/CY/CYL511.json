@@ -1,0 +1,99 @@
+{
+  "id": 370,
+  "course_code": "CYL511",
+  "cross_listed_codes": [],
+  "course_name": "An Introduction to Catalyst Design: Function and Application",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CYL401",
+    "expression": {
+      "course_code": "CYL401"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Basic introduction, green catalysis and various parameters to determine the green catalysis, catalyst poisoning, transition state model, homogeneous catalysis and heterogenous catalysis. Engineering a catalyst: preparative protocol and characterization techniques. Concepts in catalyst: rationale behind designing a catalyst, functional groups associated with various catalytic reactions, main-group catalysis, transition metal-based catalysis, tandem catalysis; frustrated Lewis pair (FLP) systems and molecular activation leading to catalytic reactions. Catalyst Function: selected examples of industrially important catalytic processes and their mechanistic understanding, various important oxidation and reduction reactions, hydrocarbon activation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Basic introduction, green catalysis and various parameters to determine the green catalysis, catalyst poisoning, transition state model, homogeneous catalysis and heterogenous catalysis. Engineering a catalyst: preparative protocol and characterization techniques. Concepts in catalyst: rationale behind designing a catalyst, functional groups associated with various catalytic reactions, main-group catalysis, transition metal-based catalysis, tandem catalysis"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "frustrated Lewis pair (FLP) systems and molecular activation leading to catalytic reactions. Catalyst Function: selected examples of industrially important catalytic processes and their mechanistic understanding, various important oxidation and reduction reactions, hydrocarbon activation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

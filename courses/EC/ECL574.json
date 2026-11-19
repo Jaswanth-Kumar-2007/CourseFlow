@@ -1,0 +1,364 @@
+{
+  "id": 220,
+  "course_code": "ECL574",
+  "cross_listed_codes": [],
+  "course_name": "Machine Learning for CSP",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ECE - CSP"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H12",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "N23",
+        "slots": [
+          {
+            "id": "N",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arzad Alam Kherani"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DSL501",
+      "percentage": 25
+    },
+    {
+      "course_code": "ECL527",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to real-world signals: audio, speech, image, video, communication and RF signals; optimization techniques: gradient descent, stochastic gradient descent, regularization; machine learning: supervised and unsupervised learning, classification and regression; neural networks and deep learning; Real-world applications of ML in Signal Processing and Communication. Lab Activities: Basic Python programming for signal and communication data processing, audio signal classification, speech recognition using Gaussian Mixture Models, convolutional neural networks for image classification, image and video processing using Generative Adversarial Networks, biomedical signal analysis using Graph Neural Networks, CNN for modulation classification, Autoencoder for end-to-end communication system, RNN/RL for CSI estimation, and machine learning for uplink transmission power control.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to real-world signals",
+        "topics": "audio, speech, image, video, communication and RF signals"
+      },
+      {
+        "index": 2,
+        "title": "optimization techniques",
+        "topics": "gradient descent, stochastic gradient descent, regularization"
+      },
+      {
+        "index": 3,
+        "title": "machine learning",
+        "topics": "supervised and unsupervised learning, classification and regression"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "neural networks and deep learning"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Real-world applications of ML in Signal Processing and Communication. Lab Activities: Basic Python programming for signal and communication data processing, audio signal classification, speech recognition using Gaussian Mixture Models, convolutional neural networks for image classification, image and video processing using Generative Adversarial Networks, biomedical signal analysis using Graph Neural Networks, CNN for modulation classification, Autoencoder for end-to-end communication system, RNN/RL for CSI estimation, and machine learning for uplink transmission power control"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Machine Learning,ML",
+        "score": 0.456,
+        "nptel_ids": [
+          "106106202"
+        ],
+        "professors": [
+          "Prof. Carl Gustaf Jansson"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Machine Learning",
+        "score": 0.424,
+        "nptel_ids": [
+          "106105152",
+          "106106139"
+        ],
+        "professors": [
+          "Dr. Balaraman Ravindran",
+          "Prof. S. Sarkar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Mathematics for Machine Learning",
+        "score": 0.403,
+        "nptel_ids": [
+          "111105489"
+        ],
+        "professors": [
+          "Prof. Debjani Chakraborty,  Prof. Debashree Guha Adhya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.6,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111105489",
+        "title": "Mathematics for Machine Learning",
+        "professor": "Prof. Debjani Chakraborty,  Prof. Debashree Guha Adhya",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "106105215",
+        "title": "Deep Learning",
+        "professor": "Prof. P.K. Biswas",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "111107137",
+        "title": "Essential Mathematics for Machine Learning",
+        "professor": "Prof. S.K. Gupta, Dr. Sanjeev Kumar",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "106105247",
+        "title": "Foundations And Applications Of Machine Learning (Bengali)",
+        "professor": "Prof. Adway Mitra",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to real-world signals",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "optimization techniques",
+        "matches": [
+          {
+            "nptel_id": "111105489",
+            "nptel_title": "Mathematics for Machine Learning",
+            "professor": "Prof. Debjani Chakraborty,  Prof. Debashree Guha Adhya",
+            "week": 5,
+            "topics": "Accelerating Gradient Descent, Stochastic Gradient Descent and its applications (NN)",
+            "score": 0.598
+          },
+          {
+            "nptel_id": "106105215",
+            "nptel_title": "Deep Learning",
+            "professor": "Prof. P.K. Biswas",
+            "week": 3,
+            "topics": "Optimization Techniques, Gradient Descent, Batch Optimization",
+            "score": 0.594
+          },
+          {
+            "nptel_id": "111105489",
+            "nptel_title": "Mathematics for Machine Learning",
+            "professor": "Prof. Debjani Chakraborty,  Prof. Debashree Guha Adhya",
+            "week": 3,
+            "topics": "Gradient and Sub-gradient descent for non- smooth functions",
+            "score": 0.315
+          },
+          {
+            "nptel_id": "111107137",
+            "nptel_title": "Essential Mathematics for Machine Learning",
+            "professor": "Prof. S.K. Gupta, Dr. Sanjeev Kumar",
+            "week": 9,
+            "topics": "Numerical Optimization in Machine Learning, Gradient Descent and other optimization algorithms in machine learning.",
+            "score": 0.279
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "machine learning",
+        "matches": [
+          {
+            "nptel_id": "106105247",
+            "nptel_title": "Foundations And Applications Of Machine Learning (Bengali)",
+            "professor": "Prof. Adway Mitra",
+            "week": 6,
+            "topics": "Unsupervised Learning",
+            "score": 0.55
+          },
+          {
+            "nptel_id": "106105247",
+            "nptel_title": "Foundations And Applications Of Machine Learning (Bengali)",
+            "professor": "Prof. Adway Mitra",
+            "week": 1,
+            "topics": "Motivations of AI/ML, Feature-based representation, Supervised and unsupervised learning",
+            "score": 0.355
+          },
+          {
+            "nptel_id": "106106236",
+            "nptel_title": "Introduction to Machine Learning (Tamil)",
+            "professor": "Prof. Arun Rajkumar, Prof. Arun Rajkumar",
+            "week": 4,
+            "topics": "Supervised Learning - Classification; Topics: Naive Bayes.",
+            "score": 0.317
+          },
+          {
+            "nptel_id": "106106236",
+            "nptel_title": "Introduction to Machine Learning (Tamil)",
+            "professor": "Prof. Arun Rajkumar, Prof. Arun Rajkumar",
+            "week": 3,
+            "topics": "Supervised Learning - Classification; Topics: K-NN, Decision Tree.",
+            "score": 0.295
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108103192",
+            "nptel_title": "Machine Learning And Deep Learning -- Fundamentals And Applications",
+            "professor": "Prof. M.K. Bhuyan",
+            "week": 11,
+            "topics": "Introduction to Deep Neural Networks Introduction to Deep Learning, Convolutional Neural Networks (CNN), Vanishing and Exploding Gradients in Deep Neural Networks, LeNet - 5, AlexNet, VGGNet, GoogleNet, and ResNet.",
+            "score": 0.407
+          },
+          {
+            "nptel_id": "106106202",
+            "nptel_title": "Machine Learning,ML",
+            "professor": "Prof. Carl Gustaf Jansson",
+            "week": 6,
+            "topics": "Machine Learning based Artificial Neural Networks",
+            "score": 0.336
+          },
+          {
+            "nptel_id": "106106184",
+            "nptel_title": "Deep Learning",
+            "professor": "Prof. Sudarshan Iyengar,Dr. Padmavati",
+            "week": 3,
+            "topics": "FeedForward Neural Networks, Backpropagation",
+            "score": 0.309
+          },
+          {
+            "nptel_id": "106106198",
+            "nptel_title": "Machine Learning for Engineering and Science Applications",
+            "professor": "Prof. Balaji Srinivasan, Prof. Ganapathy",
+            "week": 7,
+            "topics": "Convolutional Neural Networks 2 - Training, Transfer Learning, Applications",
+            "score": 0.3
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Machine Learning with Python for Managers",
+        "score": 0.375,
+        "swayam_id": "imb26_mg253",
+        "national_coordinator": "IIMB",
+        "host_institute": "Manipal University Jaipur",
+        "instructors": "Prof. David Campbell",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg253/preview"
+      }
+    ]
+  }
+}

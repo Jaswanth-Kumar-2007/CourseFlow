@@ -1,0 +1,118 @@
+{
+  "id": 377,
+  "course_code": "CYL610",
+  "cross_listed_codes": [],
+  "course_name": "Solar Energy Harvesting Materials",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Light harvesting materials, Light mater interaction, the concept of diffusion length, exciton binding energy, transport gap, mobility, lifetime and metal-semiconductor junction. Excited state electron transfer kinetics. Conjugated polymer-based systems and their synthesis and properties, donor-acceptor systems, electron transfer mechanism, in organic systems, doping and band-gap engineering inorganic semiconductors. Dye, Quantum dot, and perovskite-based systems. Solar to value-added product generation using such systems. Artificial photosynthesis, Hybrid semiconductors and composite semiconductors, introduction to light to energy storage using hybrid and composite semiconductors. A comparison of various classes of semiconductors-based solar cells with their working principle.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Light harvesting materials, Light mater interaction, the concept of diffusion length, exciton binding energy, transport gap, mobility, lifetime and metal-semiconductor junction. Excited state electron transfer kinetics. Conjugated polymer-based systems and their synthesis and properties, donor-acceptor systems, electron transfer mechanism, in organic systems, doping and band-gap engineering inorganic semiconductors. Dye, Quantum dot, and perovskite-based systems. Solar to value-added product generation using such systems. Artificial photosynthesis, Hybrid semiconductors and composite semiconductors, introduction to light to energy storage using hybrid and composite semiconductors. A comparison of various classes of semiconductors-based solar cells with their working principle"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Selection Of Nanomaterials For Energy Harvesting And Storage Application",
+        "score": 0.361,
+        "nptel_ids": [
+          "112107283"
+        ],
+        "professors": [
+          "Prof. Kaushik Pal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Solar Energy Technology",
+        "score": 0.352,
+        "nptel_ids": [
+          "112105050",
+          "112105051"
+        ],
+        "professors": [
+          "Prof. V.V. Satyamurty"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

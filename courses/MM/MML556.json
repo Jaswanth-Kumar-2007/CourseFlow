@@ -1,0 +1,147 @@
+{
+  "id": 319,
+  "course_code": "MML556",
+  "cross_listed_codes": [],
+  "course_name": "Physics of Materials",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ashutosh Kumar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "PHL508",
+      "percentage": 10
+    },
+    {
+      "course_code": "MML251",
+      "percentage": 15
+    },
+    {
+      "course_code": "CYL500",
+      "percentage": 5
+    },
+    {
+      "course_code": "MML202",
+      "percentage": 3
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Materials Properties: Electrical, Magnetic, and Thermal; Importance of physical properties in applications, Basics of Quantum Mechanics for materials science, Fundamentals of Electronic Structure: Atomic Structure and Bonding, Drude model for electronic and thermal conductivity, The Sommerfield theory of Metals, Fermi-Dirac distribution, Ground State of Electron, The periodic potential, Bloch's theorem, Nearly free electron approximation, The Kronig-Penney Model and tight binding approximation, Origin of bands, Energy bands in 1-D and 3-D, Conductors, Semiconductors and Insulators, Mechanism of electronic and ionic charge transport in solids. Electronic Properties: Dielectric properties of materials, Polarization (electronic, ionic & orientational), Electrical resistivity: Two-probe, Four-Probe methods, Magnetoresistance, and Hall effect. I-V curve and Resistive switching, Ferroelectric and Piezoelectric properties of materials. Thermal Properties: Specific heat capacity, Phonons, Thermal diffusivity, Thermal conductivity, Thermal expansion. Measurement Techniques: Thermal Conductivity, Diffusivity, Specific heat capacity, Magnetic Properties: Basic concepts of magnetism: Magnetic moment and susceptibility. Types of magnetism, Magnetic Hysteresis, Curie temperature, Soft and hard magnets and their applications. Magnetic materials in technology: magnetic sensors, magnetic data storage. Introduction to spintronics, Materials for spintronics (Heusler alloys, topological insulators). Magnetocaloric effect and refrigeration application, Measurement Techniques: VSM, SQUID. Thermoelectric Properties: Thermoelectric and its Applications. Thermoelectric Parameters, Figure of merit and Conversion efficiency, Novel strategies to develop efficient thermoelectric materials, Materials at different temperature ranges: Low temperature (Bi-Sb based alloys, FeSb2), Mid Temperature (Chalcogenides, Skutterudites, BiCuSeO), High Temperature (Lanthanum telluride, SiGe etc), Physics at Nanoscale, Size effects on physical properties.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Materials Properties",
+        "topics": "Electrical, Magnetic, and Thermal"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Importance of physical properties in applications, Basics of Quantum Mechanics for materials science, Fundamentals of Electronic Structure: Atomic Structure and Bonding, Drude model for electronic and thermal conductivity, The Sommerfield theory of Metals, Fermi-Dirac distribution, Ground State of Electron, The periodic potential, Bloch's theorem, Nearly free electron approximation, The Kronig-Penney Model and tight binding approximation, Origin of bands, Energy bands in 1-D and 3-D, Conductors, Semiconductors and Insulators, Mechanism of electronic and ionic charge transport in solids. Electronic Properties: Dielectric properties of materials, Polarization (electronic, ionic & orientational), Electrical resistivity: Two-probe, Four-Probe methods, Magnetoresistance, and Hall effect. I-V curve and Resistive switching, Ferroelectric and Piezoelectric properties of materials. Thermal Properties: Specific heat capacity, Phonons, Thermal diffusivity, Thermal conductivity, Thermal expansion. Measurement Techniques: Thermal Conductivity, Diffusivity, Specific heat capacity, Magnetic Properties: Basic concepts of magnetism: Magnetic moment and susceptibility. Types of magnetism, Magnetic Hysteresis, Curie temperature, Soft and hard magnets and their applications. Magnetic materials in technology: magnetic sensors, magnetic data storage. Introduction to spintronics, Materials for spintronics (Heusler alloys, topological insulators). Magnetocaloric effect and refrigeration application, Measurement Techniques: VSM, SQUID. Thermoelectric Properties: Thermoelectric and its Applications. Thermoelectric Parameters, Figure of merit and Conversion efficiency, Novel strategies to develop efficient thermoelectric materials, Materials at different temperature ranges: Low temperature (Bi-Sb based alloys, FeSb2), Mid Temperature (Chalcogenides, Skutterudites, BiCuSeO), High Temperature (Lanthanum telluride, SiGe etc), Physics at Nanoscale, Size effects on physical properties"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Physics of Materials",
+        "score": 0.633,
+        "nptel_ids": [
+          "113106039",
+          "113106040"
+        ],
+        "professors": [
+          "Dr. Prathap Haridoss"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Materials Properties",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

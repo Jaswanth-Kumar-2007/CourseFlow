@@ -1,0 +1,348 @@
+{
+  "id": 314,
+  "course_code": "MML254",
+  "cross_listed_codes": [],
+  "course_name": "Mechanical behavior of Materials",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Shobhit Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML202",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Force distributions in structures (review); failure in context, Displacement → strain; Internal forces: stress, Tensorial stress and strain; transformations; Introduction to elasticity, plasticity and theory of failure, Elastic constants (atomistic origin), State of stress in 2D/3D, Transformation of stress, Principal stresses, Mohr Circle, Stress-strain relationships in isotropic and anisotropic materials, Viscoelasticity; Mechanical testing of materials : tensile test, hardness, toughness, etc; Theoretical Strength, Concept of Dislocations, Slip, Burger Vector and Stress and Strain fields of Dislocations, Energy of Dislocations, Forces on dislocation, Line tension, Motion of Dislocations, Peierls Model, Concept of slip systems; Dislocation in crystal systems, Source of dislocations and multiplication, Stacking faults and energy; Strengthening mechanisms : Strain hardening, Solid Solution Strengthening, Precipitation and Dispersion Strengthening, Grain Boundary and Hall-Petch relation, Martensitic Strengthening; Creep, Time-dependent plasticity, Deformation mechanism maps of elastoplasticity; Fracture: Evolution of fracture models: ultimate failure, Microstructural mechanisms of fracture strengthening; Fatigue: Failure below fracture stress: insidious failure, Empirical fatigue models, Microstructural mechanisms of prolonged fatigue lifetime.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Force distributions in structures (review)"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "failure in context, Displacement → strain"
+      },
+      {
+        "index": 3,
+        "title": "Internal forces",
+        "topics": "stress, Tensorial stress and strain"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "transformations"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Introduction to elasticity, plasticity and theory of failure, Elastic constants (atomistic origin), State of stress in 2D/3D, Transformation of stress, Principal stresses, Mohr Circle, Stress-strain relationships in isotropic and anisotropic materials, Viscoelasticity"
+      },
+      {
+        "index": 6,
+        "title": "Mechanical testing of materials",
+        "topics": "tensile test, hardness, toughness, etc"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Theoretical Strength, Concept of Dislocations, Slip, Burger Vector and Stress and Strain fields of Dislocations, Energy of Dislocations, Forces on dislocation, Line tension, Motion of Dislocations, Peierls Model, Concept of slip systems"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Dislocation in crystal systems, Source of dislocations and multiplication, Stacking faults and energy"
+      },
+      {
+        "index": 9,
+        "title": "Strengthening mechanisms",
+        "topics": "Strain hardening, Solid Solution Strengthening, Precipitation and Dispersion Strengthening, Grain Boundary and Hall-Petch relation, Martensitic Strengthening"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Creep, Time-dependent plasticity, Deformation mechanism maps of elastoplasticity"
+      },
+      {
+        "index": 11,
+        "title": "Fracture",
+        "topics": "Evolution of fracture models: ultimate failure, Microstructural mechanisms of fracture strengthening"
+      },
+      {
+        "index": 12,
+        "title": "Fatigue",
+        "topics": "Failure below fracture stress: insidious failure, Empirical fatigue models, Microstructural mechanisms of prolonged fatigue lifetime"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Mechanical Behavior of Materials",
+        "score": 0.659,
+        "nptel_ids": [
+          "113106101"
+        ],
+        "professors": [
+          "Prof. S. Sankaran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.42,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113104104",
+        "title": "Mechanical Behaviour of Materials (Part – I)",
+        "professor": "Prof. Shashank Shekhar\r\nProf. Sudhanshu Shekhar Singh",
+        "modules_covered": [
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "nptel_id": "113106101",
+        "title": "Mechanical Behavior of Materials",
+        "professor": "Prof. S. Sankaran",
+        "modules_covered": [
+          9,
+          12
+        ]
+      },
+      {
+        "nptel_id": "113104105",
+        "title": "Mechanical Behaviour of Materials (Part - II)",
+        "professor": "Prof. Shashank Shekhar, Prof. Sudhanshu Shekhar Singh",
+        "modules_covered": [
+          10
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Internal forces",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113104104",
+            "nptel_title": "Mechanical Behaviour of Materials (Part – I)",
+            "professor": "Prof. Shashank Shekhar\r\nProf. Sudhanshu Shekhar Singh",
+            "week": 2,
+            "topics": "Mohr's circle, Stress-strain relationships in isotropic and anisotropic materials",
+            "score": 0.542
+          },
+          {
+            "nptel_id": "113104104",
+            "nptel_title": "Mechanical Behaviour of Materials (Part – I)",
+            "professor": "Prof. Shashank Shekhar\r\nProf. Sudhanshu Shekhar Singh",
+            "week": 1,
+            "topics": "Introduction, Origin of elasticity, Stress as a tensor, Transformation of stress, Principal stresses,",
+            "score": 0.317
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Mechanical testing of materials",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113104104",
+            "nptel_title": "Mechanical Behaviour of Materials (Part – I)",
+            "professor": "Prof. Shashank Shekhar\r\nProf. Sudhanshu Shekhar Singh",
+            "week": 6,
+            "topics": "Dislocations: characteristics, stress and strain fields of dislocations, Energy of dislocations, Dislocation motion: glide",
+            "score": 0.419
+          },
+          {
+            "nptel_id": "113104104",
+            "nptel_title": "Mechanical Behaviour of Materials (Part – I)",
+            "professor": "Prof. Shashank Shekhar\r\nProf. Sudhanshu Shekhar Singh",
+            "week": 7,
+            "topics": "Dislocation motion: Cross-slip and climb, steps in dislocations, slip systems, More on slip systems",
+            "score": 0.303
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": "Strengthening mechanisms",
+        "matches": [
+          {
+            "nptel_id": "113106101",
+            "nptel_title": "Mechanical Behavior of Materials",
+            "professor": "Prof. S. Sankaran",
+            "week": 5,
+            "topics": "Solid solution strengthening, Grain boundary strengthening, Particle hardening, High temperature deformation of amorphous; crystalline materials",
+            "score": 0.364
+          },
+          {
+            "nptel_id": "113104104",
+            "nptel_title": "Mechanical Behaviour of Materials (Part – I)",
+            "professor": "Prof. Shashank Shekhar\r\nProf. Sudhanshu Shekhar Singh",
+            "week": 10,
+            "topics": "Solid solution strengthening: Interaction with dislocations, Yield point phenomenon; Grain boundary strengthening",
+            "score": 0.322
+          },
+          {
+            "nptel_id": "113104104",
+            "nptel_title": "Mechanical Behaviour of Materials (Part – I)",
+            "professor": "Prof. Shashank Shekhar\r\nProf. Sudhanshu Shekhar Singh",
+            "week": 9,
+            "topics": "Strengthening mechanisms: Precipitation strengthening: basic Criteria, precipitate characteristics, mechanisms, effect of temperature; Dispersion Strengthening",
+            "score": 0.296
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113104105",
+            "nptel_title": "Mechanical Behaviour of Materials (Part - II)",
+            "professor": "Prof. Shashank Shekhar, Prof. Sudhanshu Shekhar Singh",
+            "week": 8,
+            "topics": "Creep: Testing, Mechanisms: Diffusional related, Dislocations related, Grain boundary sliding, Harper Dorn, Power Law, Deformation Mechanism Maps",
+            "score": 0.223
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": "Fracture",
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": "Fatigue",
+        "matches": [
+          {
+            "nptel_id": "113106101",
+            "nptel_title": "Mechanical Behavior of Materials",
+            "professor": "Prof. S. Sankaran",
+            "week": 12,
+            "topics": "Fatigue failure models - Fatigue life calculations, High cycle fatigue design- Surface fatigue failure models- dynamic contact",
+            "score": 0.251
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

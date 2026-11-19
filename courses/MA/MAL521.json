@@ -1,0 +1,186 @@
+{
+  "id": 99,
+  "course_code": "MAL521",
+  "cross_listed_codes": [],
+  "course_name": "Measure Theory",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "J/SD-2 206/207",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "SD-2 206/207"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Bharat Talwar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL402 or equivalent.",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL402"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MA500",
+      "percentage": 40
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction and Motivation: Measure theory, Jordan measurability and Jordan content, Basic properties of Jordan content and connection with Riemann integrals. Lebesgue Outer Measure and Construction of Lebesgue Measure: Motivation and definition of Lebesgue outer measure on R^n Properties of Lebesgue outer measure R^n, Caratheodory extension theorem. Lebesgue Measurable Sets and Special Constructions: Lebesgue measurability, Vitali and Cantor sets, Boolean and sigma algebras. Abstract measure spaces with examples: Borel and Radon measures, Metric outer measures, Lebesgue-Stieljes measures, Hausdorff measures and dimension. Measurable Functions and Lebesgue Integration: Measurable functions and abstract Lebesgue integration, Monotone convergence theorem, Fatou’s lemma, Tonnelli’s theorem. Modes of Convergence: Borel-Cantelli Lemma, Dominated convergence theorem, the space L^1, Various modes of convergence and their inter-dependence. Reisz Representation Theorem and Product Measures: Riesz representation theorem, examples of measures constructed via RRT, Product measures and Fubini-Tonnelli theorem. Maximal Functions and Differentiation: Hardy-Littlewood Maximal inequality and Lebesgue’s differentiation theorem.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction and Motivation",
+        "topics": "Measure theory, Jordan measurability and Jordan content, Basic properties of Jordan content and connection with Riemann integrals. Lebesgue Outer Measure and Construction of Lebesgue Measure: Motivation and definition of Lebesgue outer measure on R^n Properties of Lebesgue outer measure R^n, Caratheodory extension theorem. Lebesgue Measurable Sets and Special Constructions: Lebesgue measurability, Vitali and Cantor sets, Boolean and sigma algebras. Abstract measure spaces with examples: Borel and Radon measures, Metric outer measures, Lebesgue-Stieljes measures, Hausdorff measures and dimension. Measurable Functions and Lebesgue Integration: Measurable functions and abstract Lebesgue integration, Monotone convergence theorem, Fatou’s lemma, Tonnelli’s theorem. Modes of Convergence: Borel-Cantelli Lemma, Dominated convergence theorem, the space L^1, Various modes of convergence and their inter-dependence. Reisz Representation Theorem and Product Measures: Riesz representation theorem, examples of measures constructed via RRT, Product measures and Fubini-Tonnelli theorem. Maximal Functions and Differentiation: Hardy-Littlewood Maximal inequality and Lebesgue’s differentiation theorem"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Measure theory",
+        "score": 0.621,
+        "nptel_ids": [
+          "111101100",
+          "111106140",
+          "111108135"
+        ],
+        "professors": [
+          "Prof. E. K. Narayanan",
+          "Prof. Inder K Rana",
+          "Prof. Indrava Roy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111106140",
+        "title": "Measure Theory",
+        "professor": "Prof. Indrava Roy",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "111101100",
+        "title": "Measure theory",
+        "professor": "Prof. Inder K Rana",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction and Motivation",
+        "matches": [
+          {
+            "nptel_id": "111106140",
+            "nptel_title": "Measure Theory",
+            "professor": "Prof. Indrava Roy",
+            "week": 6,
+            "topics": "Measurable functions and abstract Lebesgue integration, Monotone convergence theorem, Fatou's lemma, Tonnelli's theorem.",
+            "score": 0.413
+          },
+          {
+            "nptel_id": "111106140",
+            "nptel_title": "Measure Theory",
+            "professor": "Prof. Indrava Roy",
+            "week": 5,
+            "topics": "Abstract measure spaces with examples: Borel and Radon measures, Metric outer measures, Lebesgue-Stieljes measures, Hausdorff measures and dimension* (extra content)",
+            "score": 0.407
+          },
+          {
+            "nptel_id": "111101100",
+            "nptel_title": "Measure theory",
+            "professor": "Prof. Inder K Rana",
+            "week": 10,
+            "topics": "A Outer Measure and its Properties",
+            "score": 0.245
+          },
+          {
+            "nptel_id": "111101100",
+            "nptel_title": "Measure theory",
+            "professor": "Prof. Inder K Rana",
+            "week": 18,
+            "topics": "B  Monotone Convergence Theorem and Fatou's Lemma",
+            "score": 0.227
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "id": 88,
+  "course_code": "LAL301",
+  "cross_listed_codes": [],
+  "course_name": "Econometrics I",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G/L-101",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-101"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rekha Ravindran"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "LAL200, LAL201",
+    "expression": {
+      "text": "LAL200, LAL201",
+      "course_codes": [
+        "LAL200",
+        "LAL201"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "LAL621",
+      "percentage": 10
+    },
+    {
+      "course_code": "MA513",
+      "percentage": 10
+    },
+    {
+      "course_code": "MA509",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Foundation in econometrics-Nature and scope of econometrics- Economic theory and econometrics -Nature and Source of Economic Data- types of data- cross section, time series and panel data -Scope of data analysis using STATA/R. Single linear Regression model: Two-variable regression analysis- Population regression function-significance of stochastic disturbance term-SRF- method of OLS. Classical Linear Regression Model -Assumptions of OLS/CLRM- Properties of OLS estimators- Gauss-Markov Theorem- Interval estimation and hypothesis testing, problem of prediction. Multiple regression analysis: The three-variable model-OLS estimation of partial regression coefficients-Multiple coefficients of determination R2 and adjusted R2- Problem of inference-Testing the overall significance -Chow test. Assumptions of CLRM: Relaxing the assumption of · CLRM and its problems; Multicollinearity- Nature, consequences, detection and remedial measures. Heteroskedasticity-Nature, consequences, detection and remedial measures. Autocorrelation- Nature, consequences, detection, and remedial measures. Extension of Regression models: Regression through the origin; Functional forms of regression models; Elasticity measure and Semi-log models. Estimation of Cobb-Douglas production function; Dummy variable; ANOVA models; ANCOVA models; Dummy variable trap. Panel Data Models foundation: Introduction to panel data -Fixed Effects Model - Random Effects Model. Time Series Data Modelling foundation: Introduction to time series-Tests for Stationarity - Distributed Lag Models.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Foundation in econometrics-Nature and scope of econometrics- Economic theory and econometrics -Nature and Source of Economic Data- types of data- cross section, time series and panel data -Scope of data analysis using STATA/R. Single linear Regression model: Two-variable regression analysis- Population regression function-significance of stochastic disturbance term-SRF- method of OLS. Classical Linear Regression Model -Assumptions of OLS/CLRM- Properties of OLS estimators- Gauss-Markov Theorem- Interval estimation and hypothesis testing, problem of prediction. Multiple regression analysis: The three-variable model-OLS estimation of partial regression coefficients-Multiple coefficients of determination R2 and adjusted R2- Problem of inference-Testing the overall significance -Chow test. Assumptions of CLRM: Relaxing the assumption of · CLRM and its problems"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Multicollinearity- Nature, consequences, detection and remedial measures. Heteroskedasticity-Nature, consequences, detection and remedial measures. Autocorrelation- Nature, consequences, detection, and remedial measures. Extension of Regression models: Regression through the origin"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Functional forms of regression models"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Elasticity measure and Semi-log models. Estimation of Cobb-Douglas production function"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Dummy variable"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "ANOVA models"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "ANCOVA models"
+      },
+      {
+        "index": 8,
+        "title": "Dummy variable trap. Panel Data Models foundation",
+        "topics": "Introduction to panel data -Fixed Effects Model - Random Effects Model. Time Series Data Modelling foundation: Introduction to time series-Tests for Stationarity - Distributed Lag Models"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Econometrics",
+        "score": 0.475,
+        "nptel_ids": [
+          "130106001"
+        ],
+        "professors": [
+          "Prof. Sabuj Kumar Mandal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Engineering Econometrics",
+        "score": 0.475,
+        "nptel_ids": [
+          "110105093"
+        ],
+        "professors": [
+          "Dr. Rudra P. Pradhan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Applied Econometrics",
+        "score": 0.464,
+        "nptel_ids": [
+          "110105153",
+          "110106165"
+        ],
+        "professors": [
+          "Prof. Sabuj Kumar Mandal",
+          "Prof. Tutan Ahmed"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "130106001",
+        "title": "Introduction to Econometrics",
+        "professor": "Prof. Sabuj Kumar Mandal",
+        "modules_covered": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "nptel_id": "109104182",
+        "title": "Applied Statistics and Econometrics",
+        "professor": "Prof. Deep Mukherjee",
+        "modules_covered": [
+          1,
+          5
+        ]
+      },
+      {
+        "nptel_id": "110106165",
+        "title": "Applied Econometrics",
+        "professor": "Prof. Sabuj Kumar Mandal",
+        "modules_covered": [
+          8
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "130106001",
+            "nptel_title": "Introduction to Econometrics",
+            "professor": "Prof. Sabuj Kumar Mandal",
+            "week": 2,
+            "topics": "Introduction to Classical Linear Regression Model- Two variable classical linear regression model, Assumptions of Classical Linear Regression Model",
+            "score": 0.27
+          },
+          {
+            "nptel_id": "109104182",
+            "nptel_title": "Applied Statistics and Econometrics",
+            "professor": "Prof. Deep Mukherjee",
+            "week": 7,
+            "topics": "Classical linear regression model (CLRM) and statistical inference (5)",
+            "score": 0.223
+          },
+          {
+            "nptel_id": "130106001",
+            "nptel_title": "Introduction to Econometrics",
+            "professor": "Prof. Sabuj Kumar Mandal",
+            "week": 3,
+            "topics": "Classical Linear Regression Model assumptions, Estimation of the regression model, Properties of Ordinary Least Square estimators",
+            "score": 0.22
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "130106001",
+            "nptel_title": "Introduction to Econometrics",
+            "professor": "Prof. Sabuj Kumar Mandal",
+            "week": 10,
+            "topics": "Dummy variable model for testing seasonal fluctuation: Introduction, Analysis, Dummy variable trap; Relaxing the assumptions of Classical Linear Regression Model: Multicollinearity-Introduction- Consequences-Detection-Remedial measures; Autocorrelation-Introduction-Consequences-Detection- Remedial m",
+            "score": 0.458
+          },
+          {
+            "nptel_id": "130106001",
+            "nptel_title": "Introduction to Econometrics",
+            "professor": "Prof. Sabuj Kumar Mandal",
+            "week": 11,
+            "topics": "Heteroskedasticity: Introduction- Consequences-Detection-Remedial measures; Qualitative Response Models: Linear Probability Model,Logit Model",
+            "score": 0.411
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "109104182",
+            "nptel_title": "Applied Statistics and Econometrics",
+            "professor": "Prof. Deep Mukherjee",
+            "week": 10,
+            "topics": "Dummy variable and its uses (2), Logit model (3)",
+            "score": 0.537
+          },
+          {
+            "nptel_id": "130106001",
+            "nptel_title": "Introduction to Econometrics",
+            "professor": "Prof. Sabuj Kumar Mandal",
+            "week": 9,
+            "topics": "Dummy variable models continued, Application of Difference-In-Difference for impact evaluation, Statistical Analysis of the Dummy variable models",
+            "score": 0.511
+          },
+          {
+            "nptel_id": "130106001",
+            "nptel_title": "Introduction to Econometrics",
+            "professor": "Prof. Sabuj Kumar Mandal",
+            "week": 10,
+            "topics": "Dummy variable model for testing seasonal fluctuation: Introduction, Analysis, Dummy variable trap; Relaxing the assumptions of Classical Linear Regression Model: Multicollinearity-Introduction- Consequences-Detection-Remedial measures; Autocorrelation-Introduction-Consequences-Detection- Remedial m",
+            "score": 0.335
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": "Dummy variable trap. Panel Data Models foundation",
+        "matches": [
+          {
+            "nptel_id": "110106165",
+            "nptel_title": "Applied Econometrics",
+            "professor": "Prof. Sabuj Kumar Mandal",
+            "week": null,
+            "topics": "1. Instrumental Variable (IV) Estimation and Two Stage Least Squares 1. Omitted variable bias 2. Statistical inference with IV estimator 3. IV estimation of the Multiple Regression Model 4. Two stage least squares with single and multiple endogenous explanatory variables 5. Examples and estimation u",
+            "score": 0.237
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Introduction to Financial Econometrics",
+        "score": 0.39,
+        "swayam_id": "imb26_mg278",
+        "national_coordinator": "IIMB",
+        "host_institute": "Cochin University of Science and Technology",
+        "instructors": "Prof. Santhosh Kumar P K",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg278/preview"
+      }
+    ]
+  }
+}

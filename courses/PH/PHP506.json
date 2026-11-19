@@ -1,0 +1,121 @@
+{
+  "id": 485,
+  "course_code": "PHP506",
+  "cross_listed_codes": [],
+  "course_name": "Electronics Laboratory",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "0-0-6",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 6
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "P-N junction diode characteristics, Study of diode circuit and power supply, Special diode (SCR and TRIAC) characteristics. Bipolar junction transistor (BJT) - characteristics, JFET characteristics, MOSFET characteristics, Study of Logic gates, Study of De Morgan’s Laws. Applications of Operational Amplifier.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "P-N junction diode characteristics, Study of diode circuit and power supply, Special diode (SCR and TRIAC) characteristics. Bipolar junction transistor (BJT) - characteristics, JFET characteristics, MOSFET characteristics, Study of Logic gates, Study of De Morgan’s Laws. Applications of Operational Amplifier"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Electronics",
+        "score": 0.386,
+        "nptel_ids": [
+          "115102014"
+        ],
+        "professors": [
+          "Prof. D.C. Dube"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108101091",
+        "title": "Basic Electronics",
+        "professor": "Prof. Mahesh B. Patil",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 22,
+            "topics": "Bipolar Junction Transistor-1  Lecture 23 : Bipolar Junction Transistor-2  Lecture 24 : Bipolar Junction Transistor-3",
+            "score": 0.228
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

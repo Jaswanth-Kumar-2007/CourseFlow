@@ -1,0 +1,95 @@
+{
+  "id": 200,
+  "course_code": "DSV501",
+  "cross_listed_codes": [],
+  "course_name": "AI for Forensics and Biometrics",
+  "level": 5,
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "TBD",
+    "lecture": "NA",
+    "tutorial": "NA",
+    "practical": "NA"
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "TBD",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anil Kumar Sao"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Biometrics",
+        "score": 0.534,
+        "nptel_ids": [
+          "106104119"
+        ],
+        "professors": [
+          "Prof. Phalguni Gupta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

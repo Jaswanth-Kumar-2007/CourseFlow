@@ -1,0 +1,353 @@
+{
+  "id": 399,
+  "course_code": "DSL504",
+  "cross_listed_codes": [],
+  "course_name": "Natural Language Processing",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DS504",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Basic Text Processing: Tokenization, Stemming, Spelling Correction; Language Modelling: N-grams, smoothing; Morphology, Parts of Speech Tagging; Syntax: PCFGs, Dependency Parsing; Semantics: Topic Models; Distributional Semantics; Lexical Semantics, Word Sense Disambiguation, Word Vectors; Deep Learning for NLP: Basic and Advanced Models (Seq-to-Seq, CBN, BERT) Information Extraction and NLP tasks: Relation extraction; named entity recognition, coreference resolution, sentiment analysis, document summarization.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Basic Text Processing",
+        "topics": "Tokenization, Stemming, Spelling Correction"
+      },
+      {
+        "index": 2,
+        "title": "Language Modelling",
+        "topics": "N-grams, smoothing"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Morphology, Parts of Speech Tagging"
+      },
+      {
+        "index": 4,
+        "title": "Syntax",
+        "topics": "PCFGs, Dependency Parsing"
+      },
+      {
+        "index": 5,
+        "title": "Semantics",
+        "topics": "Topic Models"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Distributional Semantics"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Lexical Semantics, Word Sense Disambiguation, Word Vectors"
+      },
+      {
+        "index": 8,
+        "title": "Deep Learning for NLP",
+        "topics": "Basic and Advanced Models (Seq-to-Seq, CBN, BERT) Information Extraction and NLP tasks: Relation extraction"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "named entity recognition, coreference resolution, sentiment analysis, document summarization"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Natural Language Processing",
+        "score": 0.666,
+        "nptel_ids": [
+          "106101007",
+          "106105158"
+        ],
+        "professors": [
+          "Prof. Pawan Goyal",
+          "Prof. Pushpak Bhattacharyya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Applied Natural Language Processing",
+        "score": 0.573,
+        "nptel_ids": [
+          "106106211"
+        ],
+        "professors": [
+          "Prof. Ramaseshan R"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105158",
+        "title": "Natural Language Processing",
+        "professor": "Prof. Pawan Goyal",
+        "modules_covered": [
+          1,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "109105205",
+        "title": "Introduction To Language And Linguistics",
+        "professor": "Dr. Dripta Piplai (Mondal)\r\n,   Dr. Bornini Lahiri",
+        "modules_covered": [
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "106106211",
+        "title": "Applied Natural Language Processing",
+        "professor": "Prof. Ramaseshan R",
+        "modules_covered": [
+          1,
+          7
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Basic Text Processing",
+        "matches": [
+          {
+            "nptel_id": "106105158",
+            "nptel_title": "Natural Language Processing",
+            "professor": "Prof. Pawan Goyal",
+            "week": 1,
+            "topics": "Introduction and Basic Text Processing",
+            "score": 0.505
+          },
+          {
+            "nptel_id": "106105158",
+            "nptel_title": "Natural Language Processing",
+            "professor": "Prof. Pawan Goyal",
+            "week": 2,
+            "topics": "Spelling Correction, Language Modeling",
+            "score": 0.341
+          },
+          {
+            "nptel_id": "106106211",
+            "nptel_title": "Applied Natural Language Processing",
+            "professor": "Prof. Ramaseshan R",
+            "week": 4,
+            "topics": "Spelling correction - Edit distance",
+            "score": 0.321
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Language Modelling",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "109105205",
+            "nptel_title": "Introduction To Language And Linguistics",
+            "professor": "Dr. Dripta Piplai (Mondal)\r\n,   Dr. Bornini Lahiri",
+            "week": 4,
+            "topics": "Morphology",
+            "score": 0.329
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Syntax",
+        "matches": [
+          {
+            "nptel_id": "106105158",
+            "nptel_title": "Natural Language Processing",
+            "professor": "Prof. Pawan Goyal",
+            "week": 6,
+            "topics": "Dependency Parsing",
+            "score": 0.68
+          },
+          {
+            "nptel_id": "106105158",
+            "nptel_title": "Natural Language Processing",
+            "professor": "Prof. Pawan Goyal",
+            "week": 5,
+            "topics": "Syntax - Constituency Parsing",
+            "score": 0.274
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Semantics",
+        "matches": [
+          {
+            "nptel_id": "106105158",
+            "nptel_title": "Natural Language Processing",
+            "professor": "Prof. Pawan Goyal",
+            "week": 9,
+            "topics": "Topic Models",
+            "score": 0.853
+          },
+          {
+            "nptel_id": "109105205",
+            "nptel_title": "Introduction To Language And Linguistics",
+            "professor": "Dr. Dripta Piplai (Mondal)\r\n,   Dr. Bornini Lahiri",
+            "week": 6,
+            "topics": "Syntax and Semantics",
+            "score": 0.295
+          },
+          {
+            "nptel_id": "106105158",
+            "nptel_title": "Natural Language Processing",
+            "professor": "Prof. Pawan Goyal",
+            "week": 8,
+            "topics": "Lexical Semantics",
+            "score": 0.282
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105158",
+            "nptel_title": "Natural Language Processing",
+            "professor": "Prof. Pawan Goyal",
+            "week": 7,
+            "topics": "Distributional Semantics",
+            "score": 1.0
+          },
+          {
+            "nptel_id": "109105205",
+            "nptel_title": "Introduction To Language And Linguistics",
+            "professor": "Dr. Dripta Piplai (Mondal)\r\n,   Dr. Bornini Lahiri",
+            "week": 6,
+            "topics": "Syntax and Semantics",
+            "score": 0.292
+          },
+          {
+            "nptel_id": "106105158",
+            "nptel_title": "Natural Language Processing",
+            "professor": "Prof. Pawan Goyal",
+            "week": 8,
+            "topics": "Lexical Semantics",
+            "score": 0.28
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105158",
+            "nptel_title": "Natural Language Processing",
+            "professor": "Prof. Pawan Goyal",
+            "week": 8,
+            "topics": "Lexical Semantics",
+            "score": 0.454
+          },
+          {
+            "nptel_id": "106106211",
+            "nptel_title": "Applied Natural Language Processing",
+            "professor": "Prof. Ramaseshan R",
+            "week": 7,
+            "topics": "Vector Space Model - word vectors, GloVe/Word2Vec model, word embedding",
+            "score": 0.245
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": "Deep Learning for NLP",
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

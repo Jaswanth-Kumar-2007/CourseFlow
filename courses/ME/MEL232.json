@@ -1,0 +1,337 @@
+{
+  "id": 307,
+  "course_code": "MEL232",
+  "cross_listed_codes": [],
+  "course_name": "Mechanics of Solids",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1-0",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME",
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "J12",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "J3",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ganesh Kolappan Geetha"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Deformable bodies - Analysis of deformable bodies - Solution of some statically indeterminate problems; Stress: Introduction to stress, Plane stress, Equilibrium equations - Stress transformation in plane stress - Mohr’s Circle - Thin cylinders; Strain: Introduction to deformation and strain - Plane strain - Strain transformation - Measurement of strains using strain Gauge and strain rosette; Stress-strain relationship: Tension and compression test of metallic bars - Hooke’s law for uniaxial and multi-axial loading - Thermal strains - Equations of elasticity, Introduction of Fatigue behavior and S-N curve - Theories of Failure - Stress concentration; Torsion: Torsion of circular shafts - Torsion of elastic hollow shaft - Introduction to torsion of rectangular shafts - Torsion of thin-walled shafts; Bending: Pure bending of beams - Moment-Curvature relationship - Stress-strain relation in bending - Elastic beams with transverse forces - Transverse shear stresses - Built-up beams - Composite beams; Deflection of beams: Governing equation - Deflection using the moment of integration - Method of superposition - Energy methods - Castigliano’s theorem; Buckling of Columns: Stability of equilibrium - Elastic instability of flexible columns - Critical loads for different boundary conditions of columns.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Deformable bodies - Analysis of deformable bodies - Solution of some statically indeterminate problems"
+      },
+      {
+        "index": 2,
+        "title": "Stress",
+        "topics": "Introduction to stress, Plane stress, Equilibrium equations - Stress transformation in plane stress - Mohr’s Circle - Thin cylinders"
+      },
+      {
+        "index": 3,
+        "title": "Strain",
+        "topics": "Introduction to deformation and strain - Plane strain - Strain transformation - Measurement of strains using strain Gauge and strain rosette"
+      },
+      {
+        "index": 4,
+        "title": "Stress-strain relationship",
+        "topics": "Tension and compression test of metallic bars - Hooke’s law for uniaxial and multi-axial loading - Thermal strains - Equations of elasticity, Introduction of Fatigue behavior and S-N curve - Theories of Failure - Stress concentration"
+      },
+      {
+        "index": 5,
+        "title": "Torsion",
+        "topics": "Torsion of circular shafts - Torsion of elastic hollow shaft - Introduction to torsion of rectangular shafts - Torsion of thin-walled shafts"
+      },
+      {
+        "index": 6,
+        "title": "Bending",
+        "topics": "Pure bending of beams - Moment-Curvature relationship - Stress-strain relation in bending - Elastic beams with transverse forces - Transverse shear stresses - Built-up beams - Composite beams"
+      },
+      {
+        "index": 7,
+        "title": "Deflection of beams",
+        "topics": "Governing equation - Deflection using the moment of integration - Method of superposition - Energy methods - Castigliano’s theorem"
+      },
+      {
+        "index": 8,
+        "title": "Buckling of Columns",
+        "topics": "Stability of equilibrium - Elastic instability of flexible columns - Critical loads for different boundary conditions of columns"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Mechanics of Solids",
+        "score": 0.626,
+        "nptel_ids": [
+          "105102090",
+          "105104160",
+          "105106116"
+        ],
+        "professors": [
+          "Dr. Priyanka Ghosh",
+          "Prof. M.S. Sivakumar",
+          "Prof. Y. Nath"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "105106116",
+        "title": "Mechanics of solids",
+        "professor": "Prof. M.S. Sivakumar",
+        "modules_covered": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "105104160",
+        "title": "Mechanics of Solids",
+        "professor": "Dr. Priyanka Ghosh",
+        "modules_covered": [
+          1,
+          5,
+          7,
+          8
+        ]
+      },
+      {
+        "nptel_id": "112102284",
+        "title": "Solid Mechanics",
+        "professor": "Prof. Ajeet Kumar",
+        "modules_covered": [
+          7
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "105104160",
+            "nptel_title": "Mechanics of Solids",
+            "professor": "Dr. Priyanka Ghosh",
+            "week": 2,
+            "topics": "Introduction to Mechanics of Deformable Bodies",
+            "score": 0.486
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Stress",
+        "matches": [
+          {
+            "nptel_id": "105106116",
+            "nptel_title": "Mechanics of solids",
+            "professor": "Prof. M.S. Sivakumar",
+            "week": 3,
+            "topics": "Concept of stress at a point, Plane stress case: transformations of stresses at a point, Principal stresses and Mohr's circle",
+            "score": 0.308
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Strain",
+        "matches": [
+          {
+            "nptel_id": "105106116",
+            "nptel_title": "Mechanics of solids",
+            "professor": "Prof. M.S. Sivakumar",
+            "week": 4,
+            "topics": "Displacement field, Concept of strain at a point, Plane strain case: transformation of strain at a point, Principal strains and Mohr's circle, Strain rosette",
+            "score": 0.306
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Stress-strain relationship",
+        "matches": [
+          {
+            "nptel_id": "105106116",
+            "nptel_title": "Mechanics of solids",
+            "professor": "Prof. M.S. Sivakumar",
+            "week": 5,
+            "topics": "Discussion of experimental results on 1D material behavior, Concepts of elasticity, plasticity, strain hardening, failure (fracture/yielding), Idealization of 1D stress-strain curve, Generalized Hooke's law (with and without thermal strains) for isotropic materials, Complete equations of elasticity",
+            "score": 0.234
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Torsion",
+        "matches": [
+          {
+            "nptel_id": "105106116",
+            "nptel_title": "Mechanics of solids",
+            "professor": "Prof. M.S. Sivakumar",
+            "week": 7,
+            "topics": "Torsion of circular shafts and thin-walled tubes (plastic analysis and rectangular shafts not to be discussed",
+            "score": 0.461
+          },
+          {
+            "nptel_id": "105104160",
+            "nptel_title": "Mechanics of Solids",
+            "professor": "Dr. Priyanka Ghosh",
+            "week": 7,
+            "topics": "Torsion",
+            "score": 0.408
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Bending",
+        "matches": [
+          {
+            "nptel_id": "105106116",
+            "nptel_title": "Mechanics of solids",
+            "professor": "Prof. M.S. Sivakumar",
+            "week": 8,
+            "topics": "Moment curvature relationship for pure bending of beams with symmetric cross-section, bending stress, shear stress (shear center and plastic analysis not to be discussed)",
+            "score": 0.342
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Deflection of beams",
+        "matches": [
+          {
+            "nptel_id": "112102284",
+            "nptel_title": "Solid Mechanics",
+            "professor": "Prof. Ajeet Kumar",
+            "week": 11,
+            "topics": "Energy methods, Reciprocal relations, Castigliano's theorem, Deflection of straight and curved beams using energy method",
+            "score": 0.299
+          },
+          {
+            "nptel_id": "105104160",
+            "nptel_title": "Mechanics of Solids",
+            "professor": "Dr. Priyanka Ghosh",
+            "week": 11,
+            "topics": "Deflection using Strain Energy Method",
+            "score": 0.279
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": "Buckling of Columns",
+        "matches": [
+          {
+            "nptel_id": "105104160",
+            "nptel_title": "Mechanics of Solids",
+            "professor": "Dr. Priyanka Ghosh",
+            "week": 12,
+            "topics": "Stability of Equilibrium: Buckling",
+            "score": 0.287
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

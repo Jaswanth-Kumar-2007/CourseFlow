@@ -1,0 +1,127 @@
+{
+  "id": 164,
+  "course_code": "CSL616",
+  "cross_listed_codes": [],
+  "course_name": "Parameterized Algorithms",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Vinod Reddy"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CS202/CSL252",
+    "expression": {
+      "text": "CS202/CSL252",
+      "course_codes": [
+        "CS202",
+        "CSL252"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS608",
+      "percentage": 40
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Parameterized Algorithms, Kernelization - Formal definitions, Kernels for Vertex cover, edge clique cover, Crown decomposition: vertex cover, Kernels based on Linear programming. Bounded Search trees - illustration of technique, Vertex cover, Feedback vertex set, Vertex cover above LP, Closest string. Iterative compression - illustration of technique, Feedback vertex set in tournaments, Feedback vertex set (FVS), Odd cycle transversal. Randomization methods in parameterized algorithms - Randomized algorithm for FVS, Color coding technique: longest path, Random separation. Tree-width - Formal definition of path-width, path-decomposition, tree-width, tree-decomposition. Dynamic programming on graphs of bounded treewidth, Weighted independent set, Dominating set, Graph coloring. Advanced Kernelization algorithms - Turing kernelization: max leaf subtree, Connected vertex cover on planar graphs, A quadratic kernal for FVS. Parameterized Intractability - Formal definition of parameterized reductions, Examples of parameterized reductions, W-hierarchy. Lower bounds based on ETH and Kernelization - ETH: motivation and basic results, Consequences of ETH for parameterized complexity.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Parameterized Algorithms, Kernelization - Formal definitions, Kernels for Vertex cover, edge clique cover, Crown decomposition: vertex cover, Kernels based on Linear programming. Bounded Search trees - illustration of technique, Vertex cover, Feedback vertex set, Vertex cover above LP, Closest string. Iterative compression - illustration of technique, Feedback vertex set in tournaments, Feedback vertex set (FVS), Odd cycle transversal. Randomization methods in parameterized algorithms - Randomized algorithm for FVS, Color coding technique: longest path, Random separation. Tree-width - Formal definition of path-width, path-decomposition, tree-width, tree-decomposition. Dynamic programming on graphs of bounded treewidth, Weighted independent set, Dominating set, Graph coloring. Advanced Kernelization algorithms - Turing kernelization: max leaf subtree, Connected vertex cover on planar graphs, A quadratic kernal for FVS. Parameterized Intractability - Formal definition of parameterized reductions, Examples of parameterized reductions, W-hierarchy. Lower bounds based on ETH and Kernelization - ETH: motivation and basic results, Consequences of ETH for parameterized complexity"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Parameterized Algorithms",
+        "score": 0.629,
+        "nptel_ids": [
+          "106106230"
+        ],
+        "professors": [
+          "Prof. Neeldhara Misra, Prof. Saket Saurabh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "id": 29,
+  "course_code": "CSL304",
+  "cross_listed_codes": [],
+  "course_name": "Artificial Intelligence",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE",
+      "DSAI",
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F/ED-1 203/204",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 203/204"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "W23/DEPT",
+        "slots": [
+          {
+            "id": "W",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Soumajit Pramanik"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction - Course Introduction, Motivation; Problem solving by search - State Space, Problem Reduction, Graph Search, Game Playing, Constraint Satisfaction; Automated Reasoning - Proposition and first order logic, inference and deduction, resolution refutation, answer extraction, knowledge based systems, logic programming and constrained logic programming, non-monotonic reasoning; Planning - State-space, plan space and partial order planning, planning algorithms; Reasoning under uncertainty - Probabilistic reasoning, belief networks, Fuzzy logic; Reinforcement Learning - MDP, Policy Search, Q-Learning, Applications.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction - Course Introduction, Motivation"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Problem solving by search - State Space, Problem Reduction, Graph Search, Game Playing, Constraint Satisfaction"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Automated Reasoning - Proposition and first order logic, inference and deduction, resolution refutation, answer extraction, knowledge based systems, logic programming and constrained logic programming, non-monotonic reasoning"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Planning - State-space, plan space and partial order planning, planning algorithms"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Reasoning under uncertainty - Probabilistic reasoning, belief networks, Fuzzy logic"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Reinforcement Learning - MDP, Policy Search, Q-Learning, Applications"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Artificial Intelligence",
+        "score": 0.625,
+        "nptel_ids": [
+          "106105077",
+          "106105078"
+        ],
+        "professors": [
+          "Prof. Anupam Basu, Prof. S. Sarkar",
+          "Prof. S. Sarkar, Prof. P. Mitra"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "An Introduction to Artificial Intelligence",
+        "score": 0.546,
+        "nptel_ids": [
+          "106102220"
+        ],
+        "professors": [
+          "Prof. Mausam"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Fundamentals Of Artificial Intelligence",
+        "score": 0.513,
+        "nptel_ids": [
+          "112103280"
+        ],
+        "professors": [
+          "Prof. Shyamanta M. Hazarika"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112103280",
+        "title": "Fundamentals Of Artificial Intelligence",
+        "professor": "Prof. Shyamanta M. Hazarika",
+        "modules_covered": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "106102220",
+        "title": "An Introduction to Artificial Intelligence",
+        "professor": "Prof. Mausam",
+        "modules_covered": [
+          2,
+          6
+        ]
+      },
+      {
+        "nptel_id": "106106126",
+        "title": "Artificial Intelligence: Search Methods for Problem Solving",
+        "professor": "Prof. Deepak Khemani",
+        "modules_covered": [
+          4
+        ]
+      },
+      {
+        "nptel_id": "106106226",
+        "title": "Artificial Intelligence Search Methods For Problem Solving",
+        "professor": "Prof. Deepak Khemani",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103280",
+            "nptel_title": "Fundamentals Of Artificial Intelligence",
+            "professor": "Prof. Shyamanta M. Hazarika",
+            "week": 2,
+            "topics": "Problem Solving by search",
+            "score": 0.451
+          },
+          {
+            "nptel_id": "106102220",
+            "nptel_title": "An Introduction to Artificial Intelligence",
+            "professor": "Prof. Mausam",
+            "week": 6,
+            "topics": "Constraint Satisfaction",
+            "score": 0.373
+          },
+          {
+            "nptel_id": "112103280",
+            "nptel_title": "Fundamentals Of Artificial Intelligence",
+            "professor": "Prof. Shyamanta M. Hazarika",
+            "week": 3,
+            "topics": "Problem Solving by search (contd)",
+            "score": 0.363
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103280",
+            "nptel_title": "Fundamentals Of Artificial Intelligence",
+            "professor": "Prof. Shyamanta M. Hazarika",
+            "week": 8,
+            "topics": "Planning",
+            "score": 0.359
+          },
+          {
+            "nptel_id": "106106126",
+            "nptel_title": "Artificial Intelligence: Search Methods for Problem Solving",
+            "professor": "Prof. Deepak Khemani",
+            "week": 8,
+            "topics": "Automated Planning: Domain Independent Planning, Blocks World, Forward &Backward Search, Goal Stack Planning, Plan Space Planning",
+            "score": 0.232
+          },
+          {
+            "nptel_id": "106106226",
+            "nptel_title": "Artificial Intelligence Search Methods For Problem Solving",
+            "professor": "Prof. Deepak Khemani",
+            "week": 8,
+            "topics": "Automated Planning: Domain Independent Planning, Blocks World, Forward &Backward Search, Goal Stack Planning, Plan Space Planning",
+            "score": 0.232
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103280",
+            "nptel_title": "Fundamentals Of Artificial Intelligence",
+            "professor": "Prof. Shyamanta M. Hazarika",
+            "week": 7,
+            "topics": "Reasoning under uncertainty",
+            "score": 0.495
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106102220",
+            "nptel_title": "An Introduction to Artificial Intelligence",
+            "professor": "Prof. Mausam",
+            "week": 11,
+            "topics": "Reinforcement Learning",
+            "score": 0.467
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Artificial Intelligence and Engineering Economics for Managers",
+        "score": 0.439,
+        "swayam_id": "imb26_mg297",
+        "national_coordinator": "IIMB",
+        "host_institute": "CMR Institute of Technology",
+        "instructors": "Prof. V ILANGO",
+        "credits": 3,
+        "weeks": 10,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg297/preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "id": 279,
+  "course_code": "MAL406",
+  "cross_listed_codes": [],
+  "course_name": "Numerical Analysis",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "MA",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "H2",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Swati Yadav"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL100 or Equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL100"
+        },
+        {
+          "text": "Equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL304",
+      "percentage": 60
+    }
+  ],
+  "syllabus": {
+    "raw": "Linear systems of equations: direct and iterative schemes- computational costs of each scheme- ill conditioning and convergence analysis- sources of errors; Nonlinear equations: Solutions of nonlinear equations- Numerical Schemes for non-linear systems- bisection method-Newton's method and its variants- fixed point iterations- convergence analysis; Interpolation: Finite differences- polynomial interpolation- Hermite interpolation- spline interpolation; Numerical integration: Trapezoidal and Simpson's rules - Gaussian quadrature - Richardson extrapolation; Initial value problems: Taylor series method - Euler and modified Euler methods - Runge-Kutta methods - single step - multistep methods – order – consistency - stability and convergence analysis; Boundary value problems: Shooting and finite difference methods.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Linear systems of equations",
+        "topics": "direct and iterative schemes- computational costs of each scheme- ill conditioning and convergence analysis- sources of errors"
+      },
+      {
+        "index": 2,
+        "title": "Nonlinear equations",
+        "topics": "Solutions of nonlinear equations- Numerical Schemes for non-linear systems- bisection method-Newton's method and its variants- fixed point iterations- convergence analysis"
+      },
+      {
+        "index": 3,
+        "title": "Interpolation",
+        "topics": "Finite differences- polynomial interpolation- Hermite interpolation- spline interpolation"
+      },
+      {
+        "index": 4,
+        "title": "Numerical integration",
+        "topics": "Trapezoidal and Simpson's rules - Gaussian quadrature - Richardson extrapolation"
+      },
+      {
+        "index": 5,
+        "title": "Initial value problems",
+        "topics": "Taylor series method - Euler and modified Euler methods - Runge-Kutta methods - single step - multistep methods – order – consistency - stability and convergence analysis"
+      },
+      {
+        "index": 6,
+        "title": "Boundary value problems",
+        "topics": "Shooting and finite difference methods"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Numerical Analysis",
+        "score": 0.628,
+        "nptel_ids": [
+          "108108079",
+          "111101165",
+          "111106101",
+          "111107062"
+        ],
+        "professors": [
+          "Prof. R. Usha",
+          "Prof. Roshan Lal, Dr. Sandip Banerjee",
+          "Prof. S. Baskar",
+          "Prof. Vittal Rao"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Advanced Numerical Analysis",
+        "score": 0.517,
+        "nptel_ids": [
+          "103101009"
+        ],
+        "professors": [
+          "Prof. Sachin C. Patwardhan"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Advanced Numerical Analysis",
+        "score": 0.517,
+        "nptel_ids": [
+          "103101111"
+        ],
+        "professors": [
+          "Prof. Sachin C. Patwardhan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111101165",
+        "title": "Numerical Analysis",
+        "professor": "Prof. S. Baskar",
+        "modules_covered": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "111107105",
+        "title": "Numerical methods",
+        "professor": "Prof. Ameeya Kumar Nayak, Prof. Sanjeev Kumar",
+        "modules_covered": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112104318",
+        "title": "Applied Numerical Methods",
+        "professor": "Prof. Malay K. Das",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Linear systems of equations",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Nonlinear equations",
+        "matches": [
+          {
+            "nptel_id": "111101165",
+            "nptel_title": "Numerical Analysis",
+            "professor": "Prof. S. Baskar",
+            "week": 7,
+            "topics": "Nonlinear Equations (Continued): Fixed-point iteration method, Newton's method for system of nonlinear equations ;Tutorial Session for Week 6 and 7, and Python implementation.",
+            "score": 0.356
+          },
+          {
+            "nptel_id": "111107105",
+            "nptel_title": "Numerical methods",
+            "professor": "Prof. Ameeya Kumar Nayak, Prof. Sanjeev Kumar",
+            "week": 2,
+            "topics": "Roots of Nonlinear Equations (Bisection method, Regula-Falsi method, Newton-Raphson method, Fixed point iteration method, convergence criteria )",
+            "score": 0.334
+          },
+          {
+            "nptel_id": "111101165",
+            "nptel_title": "Numerical Analysis",
+            "professor": "Prof. S. Baskar",
+            "week": 6,
+            "topics": "Nonlinear Equations: Bisection method, Regula-falsi method, Secant method, Newton-Raphson method, Stopping criteria. Convergence analysis ;Tutorial Session for Week 5 and Python implementation.",
+            "score": 0.283
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Interpolation",
+        "matches": [
+          {
+            "nptel_id": "111101165",
+            "nptel_title": "Numerical Analysis",
+            "professor": "Prof. S. Baskar",
+            "week": 9,
+            "topics": "Piecewise Interpolation: Piecewise polynomial interpolation, Hermite interpolation, Cubic spline interpolations. Tutorial Session for Week 8 and 9, and Python implementation.",
+            "score": 0.424
+          },
+          {
+            "nptel_id": "112104318",
+            "nptel_title": "Applied Numerical Methods",
+            "professor": "Prof. Malay K. Das",
+            "week": 5,
+            "topics": "Interpolation, finite difference, numerical differentiation",
+            "score": 0.292
+          },
+          {
+            "nptel_id": "111101165",
+            "nptel_title": "Numerical Analysis",
+            "professor": "Prof. S. Baskar",
+            "week": 8,
+            "topics": "Polynomial Interpolation: Lagrange form, Newton's form, divided differences, error analysis.",
+            "score": 0.236
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Numerical integration",
+        "matches": [
+          {
+            "nptel_id": "111107105",
+            "nptel_title": "Numerical methods",
+            "professor": "Prof. Ameeya Kumar Nayak, Prof. Sanjeev Kumar",
+            "week": 7,
+            "topics": "Integration (Trapezoidal and Simpson's rules for integration)",
+            "score": 0.568
+          },
+          {
+            "nptel_id": "111101165",
+            "nptel_title": "Numerical Analysis",
+            "professor": "Prof. S. Baskar",
+            "week": 10,
+            "topics": "Numerical Integration: Rectangle rule, Mid-point rule, Trapezoidal rule, Simpson's rule, Gaussian quadrature rule, error analysis ;Numerical Differentiation: Method of undetermined coefficients, error analysis.",
+            "score": 0.243
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Initial value problems",
+        "matches": [
+          {
+            "nptel_id": "111101165",
+            "nptel_title": "Numerical Analysis",
+            "professor": "Prof. S. Baskar",
+            "week": 11,
+            "topics": "Tutorial Session for Week 10 and Python implementation. Numerical Methods for ODEs: Initial Value Problems for First Order ODEs - Euler methods, Modified Euler methods, error analysis, Runge-Kutta method of order 2 and 4.",
+            "score": 0.361
+          },
+          {
+            "nptel_id": "111107105",
+            "nptel_title": "Numerical methods",
+            "professor": "Prof. Ameeya Kumar Nayak, Prof. Sanjeev Kumar",
+            "week": 8,
+            "topics": "Solution of first order and second order ordinary differential equations (Euler method, Euler modified method, Runge-Kutta methods, Milne PC method)",
+            "score": 0.325
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Boundary value problems",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Numerical Analysis",
+        "score": 0.643,
+        "swayam_id": "cec26_ma19",
+        "national_coordinator": "CEC",
+        "host_institute": "UNIVERSITY OF CALCUTTA",
+        "instructors": "Dr. Madhumangal Pal",
+        "credits": 4,
+        "weeks": 15,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_ma19/preview"
+      }
+    ]
+  }
+}

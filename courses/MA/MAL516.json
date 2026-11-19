@@ -1,0 +1,122 @@
+{
+  "id": 274,
+  "course_code": "MAL 516",
+  "cross_listed_codes": [],
+  "course_name": "Multivariable Statistical Analysis",
+  "level": 5,
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Lakshmi Kanta Patra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Multivariable Calculus",
+        "score": 0.433,
+        "nptel_ids": [
+          "111107108"
+        ],
+        "professors": [
+          "Dr. Sanjeev Kumar, Prof. S. K. Gupta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "MCO-03: Research Methodology and Statistical Analysis",
+        "score": 0.381,
+        "swayam_id": "nou26_cm14",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Prof. Subodh Kesharwani",
+        "credits": 6,
+        "weeks": 16,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_cm14/preview"
+      }
+    ]
+  }
+}

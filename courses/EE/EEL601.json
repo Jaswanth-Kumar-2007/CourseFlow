@@ -1,0 +1,196 @@
+{
+  "id": 75,
+  "course_code": "EEL601",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Control Theory",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EE - CI",
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "MTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C/L-203",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-203"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sandeep Kumar Soni"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL302",
+      "percentage": 30
+    }
+  ],
+  "syllabus": {
+    "raw": "State Variable Modelling: linear vector space and State model – Invariance – Generalized Eigen Values and Eigen Vectors – Minimal realization of SISO, SIMO, MISO transfer function – State Transition Matrix – Controllability and Observability; Modern Control Design: State Feedback Controller – State Observer – Control Observer based controller design– Reduced order observer design– Internal stability of a system– Singular Value Decomposition (SVD) – Model decomposition and Decoupling by state feedback– Disturbance rejection, sensitivity, and complementary sensitivity functions; Digital Controller: Discretization (Impulse Invariance, Bilinear etc) – FIR and IIR Realization – DFT – Aliasing and Frequency Warping – Solution to Difference Equation – Z domain Transfer Function – State Transition Matrix – State Feedback Controller and State Observer in Discrete Domain – MATLAB Simulation; Nonlinear System: Fundamental Nonlinearity – Describing functions – Examples: Cart Pendulum etc. – Linearization, input-state linearization, input-output linearization – Jacobian – Phase plane analysis – Singular points characterization– Limit Cycles– Lyapunov Stability Criteria– Aizermans and Kalmans conjecture; Nonlinear Control: Lure Problem– Popov’s hyperstability theorem– Disturbance issues in nonlinear control– Concept of variable-structure controller and sliding mode control– Application: flight control, magnetic levitation and robotic manipulator.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "State Variable Modelling",
+        "topics": "linear vector space and State model – Invariance – Generalized Eigen Values and Eigen Vectors – Minimal realization of SISO, SIMO, MISO transfer function – State Transition Matrix – Controllability and Observability"
+      },
+      {
+        "index": 2,
+        "title": "Modern Control Design",
+        "topics": "State Feedback Controller – State Observer – Control Observer based controller design– Reduced order observer design– Internal stability of a system– Singular Value Decomposition (SVD) – Model decomposition and Decoupling by state feedback– Disturbance rejection, sensitivity, and complementary sensitivity functions"
+      },
+      {
+        "index": 3,
+        "title": "Digital Controller",
+        "topics": "Discretization (Impulse Invariance, Bilinear etc) – FIR and IIR Realization – DFT – Aliasing and Frequency Warping – Solution to Difference Equation – Z domain Transfer Function – State Transition Matrix – State Feedback Controller and State Observer in Discrete Domain – MATLAB Simulation"
+      },
+      {
+        "index": 4,
+        "title": "Nonlinear System",
+        "topics": "Fundamental Nonlinearity – Describing functions – Examples: Cart Pendulum etc. – Linearization, input-state linearization, input-output linearization – Jacobian – Phase plane analysis – Singular points characterization– Limit Cycles– Lyapunov Stability Criteria– Aizermans and Kalmans conjecture"
+      },
+      {
+        "index": 5,
+        "title": "Nonlinear Control",
+        "topics": "Lure Problem– Popov’s hyperstability theorem– Disturbance issues in nonlinear control– Concept of variable-structure controller and sliding mode control– Application: flight control, magnetic levitation and robotic manipulator"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Advanced Control Systems",
+        "score": 0.457,
+        "nptel_ids": [
+          "108103007"
+        ],
+        "professors": [
+          "Prof. S. Majhi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Advanced Process Control",
+        "score": 0.396,
+        "nptel_ids": [
+          "103101003"
+        ],
+        "professors": [
+          "Prof. Sachin C. Patwardhan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "State Variable Modelling",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Modern Control Design",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Digital Controller",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Nonlinear System",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Nonlinear Control",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

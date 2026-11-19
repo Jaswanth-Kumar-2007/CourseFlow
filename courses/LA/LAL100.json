@@ -1,0 +1,337 @@
+{
+  "id": 84,
+  "course_code": "LAL100",
+  "cross_listed_codes": [],
+  "course_name": "Introduction to Communication Skills",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-1-0",
+    "lecture": 1,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G2/L-201,L-202,L-205",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "L-201,L-202,L-205"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "G3/Batch-1 L-201,Batch-2 L-202,Batch -3\nL-205,Batch -4 L-206,Batch -5 L-207,\nBatch-6 L-208",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sruthi Vinayan",
+        "Dr. Ritika Verma",
+        "Dr. Anubhav Pradhan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Barriers to communication: Basic concepts – Communication Models; Components of communication: Rhetoric and Argumentatio Models and Strategies; Strategies for reading: Reading Methods, Skimming, Scanning, Intensive, and Extensive; Towards careful enunciation: Basics of phonetics; Techniques, common pitfalls; Making presentations: Public Speaking vs Presentations – Presentation styles; Structure and content, Persuasive Speech – Non- verbal communication; Handling group discussions: Types of group discussions, Basic structure; Time Management – Strategies; Writing for technical purposes: Fundamentals of Technical Writing – Types of Documents; Structure and Format – Common Pitfalls; Communication for workplaces: Etiquettes of Professional Communication – Situations at Workplace; Communication Ethics.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Barriers to communication",
+        "topics": "Basic concepts – Communication Models"
+      },
+      {
+        "index": 2,
+        "title": "Components of communication",
+        "topics": "Rhetoric and Argumentatio Models and Strategies"
+      },
+      {
+        "index": 3,
+        "title": "Strategies for reading",
+        "topics": "Reading Methods, Skimming, Scanning, Intensive, and Extensive"
+      },
+      {
+        "index": 4,
+        "title": "Towards careful enunciation",
+        "topics": "Basics of phonetics"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Techniques, common pitfalls"
+      },
+      {
+        "index": 6,
+        "title": "Making presentations",
+        "topics": "Public Speaking vs Presentations – Presentation styles"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Structure and content, Persuasive Speech – Non- verbal communication"
+      },
+      {
+        "index": 8,
+        "title": "Handling group discussions",
+        "topics": "Types of group discussions, Basic structure"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Time Management – Strategies"
+      },
+      {
+        "index": 10,
+        "title": "Writing for technical purposes",
+        "topics": "Fundamentals of Technical Writing – Types of Documents"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Structure and Format – Common Pitfalls"
+      },
+      {
+        "index": 12,
+        "title": "Communication for workplaces",
+        "topics": "Etiquettes of Professional Communication – Situations at Workplace"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "Communication Ethics"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Communication Skills",
+        "score": 0.583,
+        "nptel_ids": [
+          "109104030",
+          "109104031"
+        ],
+        "professors": [
+          "Dr. T. Ravichandran"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Barriers to communication",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Components of communication",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Strategies for reading",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Towards careful enunciation",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Making presentations",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": "Handling group discussions",
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": "Writing for technical purposes",
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": "Communication for workplaces",
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "manual",
+    "matches": [
+      {
+        "title": "Communication Skills",
+        "score": null,
+        "swayam_id": "ini26_ed23",
+        "national_coordinator": "INI",
+        "host_institute": "Banaras Hindu University, Banaras",
+        "instructors": "Dr. Sarvesh Kumar Sr. Professor AK Singh",
+        "credits": 1,
+        "weeks": 4,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-08-24",
+        "end_date": "2026-09-14",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_ed23/preview"
+      },
+      {
+        "title": "BEGAE-182 English Communication Skills",
+        "score": null,
+        "swayam_id": "nou26_ge110",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi National Open University, New Delhi",
+        "instructors": "Dr Anamika Shukla",
+        "credits": 1,
+        "weeks": "NA",
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_ge110/preview"
+      }
+    ]
+  }
+}

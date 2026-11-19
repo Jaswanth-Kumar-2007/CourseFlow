@@ -1,0 +1,442 @@
+{
+  "id": 9,
+  "course_code": "MAL403",
+  "cross_listed_codes": [
+    {
+      "code": "IC105",
+      "credits": {
+        "min": 4,
+        "max": 4
+      },
+      "for_program": "NA"
+    }
+  ],
+  "course_name": "Probability and Statistics",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech",
+      "MSc"
+    ],
+    "disciplines": [
+      "CS",
+      "DS",
+      "EE",
+      "ECE",
+      "MT",
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "MSc",
+      "discipline": "MA",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C/L-209(LH300)",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-209(LH300)"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "H3/Batch-1 L-201,Batch-2 L-202,Batch -3\nL-205,Batch -4 L-206,Batch -5 L-207,\nBatch-6 L-208",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Lakshmi Kanta Patra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL100 or Equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL100"
+        },
+        {
+          "text": "Equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to set algebra-sigma algebra-Borel sigma algebra-sequence of sets and its limits-limsup and liminf of sequence of sets; Axiomatic definition of probability-probability space-properties of probability functions-conditional probability-Bayes’ rule-independence of events-continuity of probability functions-Borel Cantelli lemmas; Random variables-distribution function and its property- probability mass and density functions-symmetric distribution and its properties-expectation-moments- moment generating function-Markov inequality- Chebyshev’s inequality; Joint distributions-marginal and conditional distributions-moments-independence of random variables-covariance, and correlation- joint moment generating functions-additive properties of random variables-functions of random variables-ordered Statistics; Special distributions: Discrete uniform-Bernoulli-binomial-geometric- negative binomial-hypergeometric-Poisson-exponential-gamma-normal-bivariate normal distribution; Population-sample-parameters-distributions of the sample mean and the sample variance for a normal population-Chi-Square-t and F distributions-law of large numbers–central limit theorem-point estimation-method of moments-maximum likelihood estimator-unbiasedness; Testing of hypothesis: Null and alternate hypothesis-Neyman Pearson fundamental lemma and its applications-tests for one sample and two sample problems for normal populations-tests for proportions-confidence interval estimation-confidence interval for parameters of normal population.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to set algebra-sigma algebra-Borel sigma algebra-sequence of sets and its limits-limsup and liminf of sequence of sets"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Axiomatic definition of probability-probability space-properties of probability functions-conditional probability-Bayes’ rule-independence of events-continuity of probability functions-Borel Cantelli lemmas"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Random variables-distribution function and its property- probability mass and density functions-symmetric distribution and its properties-expectation-moments- moment generating function-Markov inequality- Chebyshev’s inequality"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Joint distributions-marginal and conditional distributions-moments-independence of random variables-covariance, and correlation- joint moment generating functions-additive properties of random variables-functions of random variables-ordered Statistics"
+      },
+      {
+        "index": 5,
+        "title": "Special distributions",
+        "topics": "Discrete uniform-Bernoulli-binomial-geometric- negative binomial-hypergeometric-Poisson-exponential-gamma-normal-bivariate normal distribution"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Population-sample-parameters-distributions of the sample mean and the sample variance for a normal population-Chi-Square-t and F distributions-law of large numbers–central limit theorem-point estimation-method of moments-maximum likelihood estimator-unbiasedness"
+      },
+      {
+        "index": 7,
+        "title": "Testing of hypothesis",
+        "topics": "Null and alternate hypothesis-Neyman Pearson fundamental lemma and its applications-tests for one sample and two sample problems for normal populations-tests for proportions-confidence interval estimation-confidence interval for parameters of normal population"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Probability and Statistics",
+        "score": 0.645,
+        "nptel_ids": [
+          "111105041",
+          "111105090"
+        ],
+        "professors": [
+          "Prof. Somesh Kumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to probability and Statistics",
+        "score": 0.555,
+        "nptel_ids": [
+          "111106112"
+        ],
+        "professors": [
+          "Prof. G. Srinivasan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111102134",
+        "title": "Advanced Probability Theory",
+        "professor": "Prof. Niladri Chatterjee",
+        "modules_covered": [
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "nptel_id": "111102160",
+        "title": "Introduction to Probability Theory and Statistics",
+        "professor": "Prof. S Dharmaraja",
+        "modules_covered": [
+          4,
+          7
+        ]
+      },
+      {
+        "nptel_id": "108103185",
+        "title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+        "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+        "modules_covered": [
+          4,
+          6
+        ]
+      },
+      {
+        "nptel_id": "111104146",
+        "title": "Essentials of Data Science With R Software _ 1: Probability and Statistical Inference",
+        "professor": "Prof. Shalabh",
+        "modules_covered": [
+          4,
+          7
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106104233",
+            "nptel_title": "Probability for Computer Science",
+            "professor": "Prof. Nitin Saxena",
+            "week": 2,
+            "topics": "Sigma algebra. Conditional probability",
+            "score": 0.307
+          },
+          {
+            "nptel_id": "111105090",
+            "nptel_title": "Probability and Statistics",
+            "professor": "Prof. Somesh Kumar",
+            "week": 1,
+            "topics": "1. Sets, Classes, Collections 2. Sequence of Sets 3. Ring, Field (Algebra) 4. Sigma-Ring, Sigma-Field, Monotone Class 5. Random Experiment, Events 6. Definitions of Probability 7. Properties of Probability Function-I 8. Properties of Probability Function-II",
+            "score": 0.221
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102134",
+            "nptel_title": "Advanced Probability Theory",
+            "professor": "Prof. Niladri Chatterjee",
+            "week": 2,
+            "topics": "Conditional Probability, Bayes Theorem, Probability on Finite Sample Spaces. Independence of Events..",
+            "score": 0.308
+          },
+          {
+            "nptel_id": "111106112",
+            "nptel_title": "Introduction to probability and Statistics",
+            "professor": "Prof. G. Srinivasan",
+            "week": 3,
+            "topics": "Probability concepts, conditional probability, Bayes theorm",
+            "score": 0.259
+          },
+          {
+            "nptel_id": "111104089",
+            "nptel_title": "Probability and Stochastics for finance",
+            "professor": "Dr. Joydeep Dutta",
+            "week": 5,
+            "topics": "Basic Probability, Interesting problems in Probability, Random variables, Distribution Functions and Independence, Chebyshev's Inequality, Borel-Cantelli Lemmas and related issues, Law of Large Numbers and Central Limit Theorem",
+            "score": 0.221
+          },
+          {
+            "nptel_id": "109104104",
+            "nptel_title": "Probability and Stochastic for Finance II",
+            "professor": "Dr. Joydeep Dutta",
+            "week": 5,
+            "topics": "Basic Probability, Interesting problems in Probability, Random variables, Distribution Functions and Independence, Chebyshev's Inequality, Borel-Cantelli Lemmas and related issues, Law of Large Numbers and Central Limit Theorem",
+            "score": 0.221
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102134",
+            "nptel_title": "Advanced Probability Theory",
+            "professor": "Prof. Niladri Chatterjee",
+            "week": 6,
+            "topics": "Generating Functions and their properties: Moment Generating Function Characteristic Functions and Probability Generating Function",
+            "score": 0.268
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102160",
+            "nptel_title": "Introduction to Probability Theory and Statistics",
+            "professor": "Prof. S Dharmaraja",
+            "week": 6,
+            "topics": "Functions of Several Random Variables",
+            "score": 0.415
+          },
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 7,
+            "topics": "(Conditional Distributions);     (Examples);      (Functions of more than one random variables)",
+            "score": 0.384
+          },
+          {
+            "nptel_id": "111104146",
+            "nptel_title": "Essentials of Data Science With R Software _ 1: Probability and Statistical Inference",
+            "professor": "Prof. Shalabh",
+            "week": 5,
+            "topics": "Sampling distributions and Functions of random variables",
+            "score": 0.326
+          },
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 5,
+            "topics": "(Some important continuous random variables );  (Examples); (Functions of random variables)",
+            "score": 0.294
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Special distributions",
+        "matches": [
+          {
+            "nptel_id": "111102134",
+            "nptel_title": "Advanced Probability Theory",
+            "professor": "Prof. Niladri Chatterjee",
+            "week": 3,
+            "topics": "Introduction to Random variables - discrete & continuous Random variables Discrete random variables - Uniform, Bernoulli, Binomial, Geometric, Poisson Distributions, Hypergeometric, Negative Binomial",
+            "score": 0.386
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108103185",
+            "nptel_title": "Probability and Random Processes (प्रायिकता एवं यादृच्छिक प्रक्रियाएँ)",
+            "professor": "Prof. Rohit Sinha, Prof. Ribhu",
+            "week": 10,
+            "topics": "(The Central Limit Theorem);     (The Strong Law of Large Numbers); (Applications)",
+            "score": 0.273
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Testing of hypothesis",
+        "matches": [
+          {
+            "nptel_id": "111104146",
+            "nptel_title": "Essentials of Data Science With R Software _ 1: Probability and Statistical Inference",
+            "professor": "Prof. Shalabh",
+            "week": 10,
+            "topics": "Confidence interval estimation and test of hypothesis",
+            "score": 0.331
+          },
+          {
+            "nptel_id": "111104146",
+            "nptel_title": "Essentials of Data Science With R Software _ 1: Probability and Statistical Inference",
+            "professor": "Prof. Shalabh",
+            "week": 9,
+            "topics": "Point and confidence interval estimation",
+            "score": 0.319
+          },
+          {
+            "nptel_id": "111106415",
+            "nptel_title": "Introduction to Statistics",
+            "professor": "Prof. Sameen Naqvi",
+            "week": 11,
+            "topics": "Analyzing Data - Confidence Interval Estimation",
+            "score": 0.28
+          },
+          {
+            "nptel_id": "111102160",
+            "nptel_title": "Introduction to Probability Theory and Statistics",
+            "professor": "Prof. S Dharmaraja",
+            "week": 11,
+            "topics": "Testing of Hypothesis",
+            "score": 0.237
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

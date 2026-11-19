@@ -1,0 +1,144 @@
+{
+  "id": 297,
+  "course_code": "MEL632",
+  "cross_listed_codes": [],
+  "course_name": "Fracture Mechanics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "NA",
+    "lecture": "NA",
+    "tutorial": "NA",
+    "practical": "NA"
+  },
+  "credits": {
+    "min": "NA",
+    "max": "NA"
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "J",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anshul Faye"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL232 (or equivalent)",
+    "expression": {
+      "text": "MEL232 (or equivalent)",
+      "course_codes": [
+        "MEL232"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "ME632",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Background and historical aspects of fracture, Fracture mechanics at different scales, Fracture Mechanics based design approach, Effect of materials on fracture. Energy release rate: Theoretical strength of materials, stress concentration due to a flaw, Griffith’s theory, Energy release rate, R-curve. Stress field near crack-tip: Modes of fracture, LEFM, Williams’ asymptotic method, Westergaard’s approach, Stress intensity factor and its calculation. Elasto-plastic fracture mechanics (EPFM): Small-scale yielding, Determination of crack-tip plastic zone size, CTOD, Path independent integral, relationship between J and G. Mixed-mode crack initiation and growth, Fatigue failure.Test methods, Numerical analysis of cracks.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Background and historical aspects of fracture, Fracture mechanics at different scales, Fracture Mechanics based design approach, Effect of materials on fracture. Energy release rate: Theoretical strength of materials, stress concentration due to a flaw, Griffith’s theory, Energy release rate, R-curve. Stress field near crack-tip: Modes of fracture, LEFM, Williams’ asymptotic method, Westergaard’s approach, Stress intensity factor and its calculation. Elasto-plastic fracture mechanics (EPFM): Small-scale yielding, Determination of crack-tip plastic zone size, CTOD, Path independent integral, relationship between J and G. Mixed-mode crack initiation and growth, Fatigue failure.Test methods, Numerical analysis of cracks"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Engineering Fracture Mechanics",
+        "score": 0.581,
+        "nptel_ids": [
+          "112106065"
+        ],
+        "professors": [
+          "Prof. K. Ramesh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112106065",
+        "title": "Engineering Fracture Mechanics",
+        "professor": "Prof. K. Ramesh",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "112106065",
+            "nptel_title": "Engineering Fracture Mechanics",
+            "professor": "Prof. K. Ramesh",
+            "week": 4,
+            "topics": "Energy Release Rate",
+            "score": 0.266
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

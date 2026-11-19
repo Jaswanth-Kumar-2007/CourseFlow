@@ -1,0 +1,103 @@
+{
+  "id": 415,
+  "course_code": "ECP411",
+  "cross_listed_codes": [],
+  "course_name": "Device Fabrication and VLSI Lab",
+  "level": 4,
+  "nature": "P",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL311",
+    "expression": {
+      "course_code": "ECL311"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to device fabrication, Substrate handling and processing, Thin film deposition using different methods, Metal deposition by e-beam/thermal evaporation, optical lithography, Dielectric film preparation, Fabrication of parallel plate capacitor and Capacitance measurement, Fabrication of MOS structure/TFT/sensor, Designing circuits on simulation tools.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to device fabrication, Substrate handling and processing, Thin film deposition using different methods, Metal deposition by e-beam/thermal evaporation, optical lithography, Dielectric film preparation, Fabrication of parallel plate capacitor and Capacitance measurement, Fabrication of MOS structure/TFT/sensor, Designing circuits on simulation tools"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Fundamentals of electronic device fabrication",
+        "score": 0.423,
+        "nptel_ids": [
+          "113106062"
+        ],
+        "professors": [
+          "Prof. Parasuraman S"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

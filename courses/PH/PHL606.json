@@ -1,0 +1,89 @@
+{
+  "id": 491,
+  "course_code": "PHL606",
+  "cross_listed_codes": [],
+  "course_name": "Physics of galaxies and interstellar medium",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Basics of gas dynamics, instabilities, shocks, supernovae, super bubbles, ionization fronts, basic magnetohydrodynamics, cosmic rays. Interstellar medium: phases of interstellar medium, molecular clouds and star formation, radiative processes in interstellar medium, Magnetic field in interstellar medium and galaxies. Galaxies: types of galaxies, components of galaxies, dynamics of gas and stars in galaxies, rotation curves of galaxies, cosmological perturbations and their growth, dark matter haloes, formation and evolution of galaxies, intergalactic medium, supermassive blackholes.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Basics of gas dynamics, instabilities, shocks, supernovae, super bubbles, ionization fronts, basic magnetohydrodynamics, cosmic rays. Interstellar medium: phases of interstellar medium, molecular clouds and star formation, radiative processes in interstellar medium, Magnetic field in interstellar medium and galaxies. Galaxies: types of galaxies, components of galaxies, dynamics of gas and stars in galaxies, rotation curves of galaxies, cosmological perturbations and their growth, dark matter haloes, formation and evolution of galaxies, intergalactic medium, supermassive blackholes"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

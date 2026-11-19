@@ -1,0 +1,168 @@
+{
+  "id": 410,
+  "course_code": "EEL509",
+  "cross_listed_codes": [],
+  "course_name": "Power Electronics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL20X, EEL15X",
+    "expression": {
+      "text": "EEL20X, EEL15X"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EE509"
+    }
+  ],
+  "syllabus": {
+    "raw": "Power semiconductor devices: Diode- Thyristor- Triac- GTO- MOSFET- IGBT- Materials (Silicon, Silicon Carbide, Gallium Nitride), Controlled and Uncontrolled Rectifiers, 3 phase rectifiers, DC to DC conversion: Buck- Boost converters. Single phase and three phase inverters. Pulse width modulation techniques. Group Project Presentations.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Power semiconductor devices",
+        "topics": "Diode- Thyristor- Triac- GTO- MOSFET- IGBT- Materials (Silicon, Silicon Carbide, Gallium Nitride), Controlled and Uncontrolled Rectifiers, 3 phase rectifiers, DC to DC conversion: Buck- Boost converters. Single phase and three phase inverters. Pulse width modulation techniques. Group Project Presentations"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Power Electronics",
+        "score": 0.647,
+        "nptel_ids": [
+          "108101038",
+          "108102145",
+          "108105066"
+        ],
+        "professors": [
+          "Prof. B.G. Fernandes, Prof. Kishore Chatterjee",
+          "Prof. D.Prasad, Prof. N.K. De, Dr. D.Kastha, Prof. Sabyasachi Sengupta",
+          "Prof. G.Bhuvaneshwari"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108102145",
+        "title": "Power Electronics",
+        "professor": "Prof. G.Bhuvaneshwari",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "117103148",
+        "title": "Design of Power Electronic Converters",
+        "professor": "Prof. Shabari Nath",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Power semiconductor devices",
+        "matches": [
+          {
+            "nptel_id": "108102145",
+            "nptel_title": "Power Electronics",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 8,
+            "topics": "DC-AC Inverters: Single-phase and three-phase, modulation techniques",
+            "score": 0.238
+          },
+          {
+            "nptel_id": "117103148",
+            "nptel_title": "Design of Power Electronic Converters",
+            "professor": "Prof. Shabari Nath",
+            "week": 2,
+            "topics": "Power semiconductor devices",
+            "score": 0.225
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Application in Power Electronics Engineering",
+        "score": 0.443,
+        "swayam_id": "ntr26_ed160",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. G.A. Rathy",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed160/preview"
+      }
+    ]
+  }
+}

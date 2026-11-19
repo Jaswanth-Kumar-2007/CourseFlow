@@ -1,0 +1,169 @@
+{
+  "id": 404,
+  "course_code": "DSL606",
+  "cross_listed_codes": [],
+  "course_name": "Advance Machine Learning",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Privacy of data-Differentially Private ML. Federated learning Convergence Analysis of Federated Learning Algorithms. Biases and Fairness: Fair representation learning-fairness through input manipulation-Fair NLP-Fairness in vision representations-Fair causal reasoning. Interpretability and transparency: feature interaction for interpretability-Example and visualization-based methods- interpreting deep neural networks.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Privacy of data-Differentially Private ML. Federated learning Convergence Analysis of Federated Learning Algorithms. Biases and Fairness: Fair representation learning-fairness through input manipulation-Fair NLP-Fairness in vision representations-Fair causal reasoning. Interpretability and transparency: feature interaction for interpretability-Example and visualization-based methods- interpreting deep neural networks"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Machine Learning,ML",
+        "score": 0.49,
+        "nptel_ids": [
+          "106106202"
+        ],
+        "professors": [
+          "Prof. Carl Gustaf Jansson"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Machine Learning",
+        "score": 0.45,
+        "nptel_ids": [
+          "106105152",
+          "106106139"
+        ],
+        "professors": [
+          "Dr. Balaraman Ravindran",
+          "Prof. S. Sarkar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Machine Learning (Ml) In Hindi",
+        "score": 0.41,
+        "nptel_ids": [
+          "106106247"
+        ],
+        "professors": [
+          "Prof. Anubha Gupta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106101466",
+        "title": "Distributed Optimization and Machine Learning",
+        "professor": "Prof. Mayank Baranwal",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106101466",
+            "nptel_title": "Distributed Optimization and Machine Learning",
+            "professor": "Prof. Mayank Baranwal",
+            "week": 11,
+            "topics": "1. Introduction to Federated Learning 2. Data Heterogeneity in Federated Learning",
+            "score": 0.229
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Machine Learning with Python for Managers",
+        "score": 0.352,
+        "swayam_id": "imb26_mg253",
+        "national_coordinator": "IIMB",
+        "host_institute": "Manipal University Jaipur",
+        "instructors": "Prof. David Campbell",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg253/preview"
+      }
+    ]
+  }
+}

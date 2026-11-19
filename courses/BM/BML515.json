@@ -1,0 +1,134 @@
+{
+  "id": 354,
+  "course_code": "BML515",
+  "cross_listed_codes": [],
+  "course_name": "Principles of Epidemiology and Public Health",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "BML101 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "BML101"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Module 1: Introduction to Epidemiology and Public Health - Introduction of the basic concepts and historical development of epidemiology and public health, natural history of disease, levels of prevention, importance of public health systems in disease control and healthcare planning. Module 2: Measurement of Disease spreading - Introduction of epidemiological measures of association such as relative risk, odds ratio, and attributable risk, concepts of sensitivity, specificity, predictive values, and the importance of diagnostic accuracy in public health and clinical research. Module 3: Disease Frequency and Association - The quantitative foundations of epidemiology (calculate and interpret disease frequency measures including incidence, prevalence, morbidity, mortality, attack rates, and case fatality rates) Module 4: Epidemiological Study Designs - Epidemiological study designs used in biomedical and public health research, descriptive, analytical, and experimental epidemiology. cross-sectional studies, case-control studies, cohort studies, randomized controlled trials, and systematic reviews. understanding bias, confounding variables, and errors in epidemiological investigations. Module 5: Infectious Disease Epidemiology - Epidemiology of infectious diseases and their transmission dynamics. chain of infection, reservoirs, vectors, modes of transmission, and outbreak patterns. concepts of reproductive number (RO), epidemic curves, and herd immunity. Emerging and re-emerging infectious diseases, zoonotic diseases, and pandemic preparedness strategies. Case studies involving tuberculosis, malaria, dengue, and COVID-19. Module 6: Disease Surveillance - Disease surveillance systems and outbreak investigation methodologies. Passive, active, and sentinel surveillance systems, role of surveillance in public health decision-making. systematic steps. Module 7: Outbreak Investigation - Outbreak investigation, including case identification, contact tracing, field epidemiology, laboratory confirmation, and data interpretation. Module 8: Disease Surveillance and Outbreak Investigation - National and international public health agencies such as WHO, CDC, and ICMR will be discussed in the context of disease monitoring and response. Module 9: Non-Communicable Diseases and Global Health - The epidemiology of non-communicable diseases (NCDs) and major global health challenges, epidemiology of cancer, cardiovascular diseases, diabetes, respiratory disorders, and mental health conditions. Environmental and occupational health risks, including air pollution and climate change, global burden of disease, health inequalities, and the impact of socioeconomic and lifestyle factors on population health. Module 10: Modern Epidemiology and Future Perspectives - Introduction modern and emerging areas in epidemiology and public health. Molecular epidemiology, genomic surveillance, precision public health, and biomarker-based disease prediction. Digital· epidemiology, artificial intelligence in healthcare, Ethical considerations in epidemiological research, including data privacy, healthcare equity, and public health policies.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "topics": "Introduction to Epidemiology and Public Health - Introduction of the basic concepts and historical development of epidemiology and public health, natural history of disease, levels of prevention, importance of public health systems in disease control and healthcare planning. Module 2: Measurement of Disease spreading - Introduction of epidemiological measures of association such as relative risk, odds ratio, and attributable risk, concepts of sensitivity, specificity, predictive values, and the importance of diagnostic accuracy in public health and clinical research. Module 3: Disease Frequency and Association - The quantitative foundations of epidemiology (calculate and interpret disease frequency measures including incidence, prevalence, morbidity, mortality, attack rates, and case fatality rates) Module 4: Epidemiological Study Designs - Epidemiological study designs used in biomedical and public health research, descriptive, analytical, and experimental epidemiology. cross-sectional studies, case-control studies, cohort studies, randomized controlled trials, and systematic reviews. understanding bias, confounding variables, and errors in epidemiological investigations. Module 5: Infectious Disease Epidemiology - Epidemiology of infectious diseases and their transmission dynamics. chain of infection, reservoirs, vectors, modes of transmission, and outbreak patterns. concepts of reproductive number (RO), epidemic curves, and herd immunity. Emerging and re-emerging infectious diseases, zoonotic diseases, and pandemic preparedness strategies. Case studies involving tuberculosis, malaria, dengue, and COVID-19. Module 6: Disease Surveillance - Disease surveillance systems and outbreak investigation methodologies. Passive, active, and sentinel surveillance systems, role of surveillance in public health decision-making. systematic steps. Module 7: Outbreak Investigation - Outbreak investigation, including case identification, contact tracing, field epidemiology, laboratory confirmation, and data interpretation. Module 8: Disease Surveillance and Outbreak Investigation - National and international public health agencies such as WHO, CDC, and ICMR will be discussed in the context of disease monitoring and response. Module 9: Non-Communicable Diseases and Global Health - The epidemiology of non-communicable diseases (NCDs) and major global health challenges, epidemiology of cancer, cardiovascular diseases, diabetes, respiratory disorders, and mental health conditions. Environmental and occupational health risks, including air pollution and climate change, global burden of disease, health inequalities, and the impact of socioeconomic and lifestyle factors on population health. Module 10: Modern Epidemiology and Future Perspectives - Introduction modern and emerging areas in epidemiology and public health. Molecular epidemiology, genomic surveillance, precision public health, and biomarker-based disease prediction. Digital· epidemiology, artificial intelligence in healthcare, Ethical considerations in epidemiological research, including data privacy, healthcare equity, and public health policies"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Public Health",
+        "score": 0.463,
+        "swayam_id": "ini26_ma11",
+        "national_coordinator": "INI",
+        "host_institute": "Aligarh Muslim University, Aligarh",
+        "instructors": "Prof. G.G.Hammad Ahmad Shadab",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-27",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_ma11/preview"
+      },
+      {
+        "title": "Public Health Management",
+        "score": 0.377,
+        "swayam_id": "imb26_mg284",
+        "national_coordinator": "IIMB",
+        "host_institute": "Institute of Public Health Bengaluru",
+        "instructors": "Prof. Narayanan Devadasan",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg284/preview"
+      }
+    ]
+  }
+}

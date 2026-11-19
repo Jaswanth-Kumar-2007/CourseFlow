@@ -1,0 +1,158 @@
+{
+  "id": 50,
+  "course_code": "ECL304",
+  "cross_listed_codes": [],
+  "course_name": "Analog Electronics Circuits",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D/L-201",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-201"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nikhil Chander"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL203",
+    "expression": {
+      "course_code": "ECL203"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Scope and applications of analog electronic circuits. Amplifier models: Voltage amplifier, current amplifier, transconductance amplifier and transresistance amplifier. BJT and MOSFET amplifier analysis: Biasing schemes, bias stability, various configurations and their features, small signal analysis, low frequency transistor models, estimation of voltage gain, input resistance, output resistance. Feedback topologies: Voltage series, current series, voltage shunt, current shunt, effect of feedback on gain, bandwidth etc. Oscillators: Review of the basic concept, Barkhausen criterion, RC oscillators, LC oscillators, non-sinusoidal oscillators. Differential amplifier: Differential amplifier, configurations, DC and AC analysis, calculation of differential gain, common mode gain, CMRR and ICMR. constant current bias, cascaded differential amplifier stages, level translator. Current mirror: Basic topology and its variants. OP-AMP configurations: inverting, non-inverting, differential amplifier configurations, negative feedback, voltage gain, input & output impedance, Bandwidth. Linear and non- linear applications of op-amp. Active filters: Low pass, high pass, bandpass and bandstop, design guidelines. Digital-to-analog converters (DAC): Weighted resistor, R-2R ladder, resistor string etc. Analog-to-digital converters (ADC): Single slope, dual slope, successive approximation, flash etc.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Scope and applications of analog electronic circuits. Amplifier models: Voltage amplifier, current amplifier, transconductance amplifier and transresistance amplifier. BJT and MOSFET amplifier analysis: Biasing schemes, bias stability, various configurations and their features, small signal analysis, low frequency transistor models, estimation of voltage gain, input resistance, output resistance. Feedback topologies: Voltage series, current series, voltage shunt, current shunt, effect of feedback on gain, bandwidth etc. Oscillators: Review of the basic concept, Barkhausen criterion, RC oscillators, LC oscillators, non-sinusoidal oscillators. Differential amplifier: Differential amplifier, configurations, DC and AC analysis, calculation of differential gain, common mode gain, CMRR and ICMR. constant current bias, cascaded differential amplifier stages, level translator. Current mirror: Basic topology and its variants. OP-AMP configurations: inverting, non-inverting, differential amplifier configurations, negative feedback, voltage gain, input & output impedance, Bandwidth. Linear and non- linear applications of op-amp. Active filters: Low pass, high pass, bandpass and bandstop, design guidelines. Digital-to-analog converters (DAC): Weighted resistor, R-2R ladder, resistor string etc. Analog-to-digital converters (ADC): Single slope, dual slope, successive approximation, flash etc"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "ANALOG ELECTRONIC CIRCUITS",
+        "score": 0.578,
+        "nptel_ids": [
+          "108102095"
+        ],
+        "professors": [
+          "Prof. S.C. Dutta Roy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Analog Electronic Circuits",
+        "score": 0.564,
+        "nptel_ids": [
+          "108102112",
+          "108105158"
+        ],
+        "professors": [
+          "Dr. Shouribrata Chatterjee",
+          "Prof. Pradip Mandal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Analog Electronic Circuits - IITM",
+        "score": 0.483,
+        "nptel_ids": [
+          "108106188"
+        ],
+        "professors": [
+          "Prof. Shanthi Pavan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

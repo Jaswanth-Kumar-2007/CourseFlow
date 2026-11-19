@@ -1,0 +1,140 @@
+{
+  "id": 403,
+  "course_code": "DSL604",
+  "cross_listed_codes": [],
+  "course_name": "Machine Learning for Edge Applications",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL501",
+      "percentage": 20
+    },
+    {
+      "course_code": "DSL503",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Introductory Topics: Introduction to Internet of Things (loT) - Edge computing paradigms-Introduction to Machine Learning- Introduction to Neural Networks. Data management: Data Privacy, Scalability. Predictive analysis to support edge application deployment. Image Classification: Applications - Convolutional Neural Networks. Time Series Analysis: Applications - Model Training. Audio Classification: Applications - MFCC- Model Training. Optimization: Energy Optimization - Latency Optimization - Memory Optimization. Debugging. Privacy, Security and Deployment. Integrating cloud, loT, edge infrastructures: System Modeling and Research Challenges in federating edge resources.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introductory Topics",
+        "topics": "Introduction to Internet of Things (loT) - Edge computing paradigms-Introduction to Machine Learning- Introduction to Neural Networks. Data management: Data Privacy, Scalability. Predictive analysis to support edge application deployment. Image Classification: Applications - Convolutional Neural Networks. Time Series Analysis: Applications - Model Training. Audio Classification: Applications - MFCC- Model Training. Optimization: Energy Optimization - Latency Optimization - Memory Optimization. Debugging. Privacy, Security and Deployment. Integrating cloud, loT, edge infrastructures: System Modeling and Research Challenges in federating edge resources"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Machine Learning for Engineering and Science Applications",
+        "score": 0.426,
+        "nptel_ids": [
+          "106106198"
+        ],
+        "professors": [
+          "Prof. Balaji Srinivasan, Prof. Ganapathy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Machine Learning And Deep Learning -- Fundamentals And Applications",
+        "score": 0.404,
+        "nptel_ids": [
+          "108103192"
+        ],
+        "professors": [
+          "Prof. M.K. Bhuyan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Machine Learning",
+        "score": 0.402,
+        "nptel_ids": [
+          "106105152",
+          "106106139"
+        ],
+        "professors": [
+          "Dr. Balaraman Ravindran",
+          "Prof. S. Sarkar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introductory Topics",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

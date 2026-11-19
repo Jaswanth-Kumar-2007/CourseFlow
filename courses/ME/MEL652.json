@@ -1,0 +1,134 @@
+{
+  "id": 473,
+  "course_code": "MEL652",
+  "cross_listed_codes": [],
+  "course_name": "Advances in Metal forming and welding",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL251",
+    "expression": {
+      "course_code": "MEL251"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL251",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Metal Forming: Introduction: Metal forming processes, definition, advantages, disadvantages, forming equipment. Theory of plasticity: stress-strain relation, strain-displacement, incompressibility, strain compatibility, yield criteria, flow rule. Theories in Metal forming: slip line field, upper bound and lower bound theorem, slab analysis. Bulk Forming Processes and sheet metal forming application. Welding: Advanced fusion welding technique (Magnetically impelled arc welding, GTAW, electron beam welding). Welding metallurgy: Solidification, Recrystallization mechanism. Defects in welding, Residual stresses, Inspection and testing of weldments, formability of welded material.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Metal Forming",
+        "topics": "Introduction: Metal forming processes, definition, advantages, disadvantages, forming equipment. Theory of plasticity: stress-strain relation, strain-displacement, incompressibility, strain compatibility, yield criteria, flow rule. Theories in Metal forming: slip line field, upper bound and lower bound theorem, slab analysis. Bulk Forming Processes and sheet metal forming application. Welding: Advanced fusion welding technique (Magnetically impelled arc welding, GTAW, electron beam welding). Welding metallurgy: Solidification, Recrystallization mechanism. Defects in welding, Residual stresses, Inspection and testing of weldments, formability of welded material"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Forming",
+        "score": 0.388,
+        "nptel_ids": [
+          "112106153"
+        ],
+        "professors": [
+          "Dr. R. Chandramouli"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Materials Processing (Casting, Forming and Welding)",
+        "score": 0.366,
+        "nptel_ids": [
+          "112103528"
+        ],
+        "professors": [
+          "Prof. Swarup Bag"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Mechanics of Sheet Metal Forming",
+        "score": 0.353,
+        "nptel_ids": [
+          "112103420"
+        ],
+        "professors": [
+          "Prof. R Ganesh Narayanan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Metal Forming",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

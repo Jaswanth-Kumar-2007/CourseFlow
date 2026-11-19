@@ -1,0 +1,213 @@
+{
+  "id": 137,
+  "course_code": "MTL501",
+  "cross_listed_codes": [],
+  "course_name": "Fundamental of Mechatronics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C12/L-205",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "L-205"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "W23/DEPT",
+        "slots": [
+          {
+            "id": "W",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr Saikat Sahoo",
+        "Dr. Ashish Kumar Sahu"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL333",
+      "percentage": 25
+    },
+    {
+      "course_code": "EEL208",
+      "percentage": 25
+    },
+    {
+      "course_code": "MEL231",
+      "percentage": 25
+    }
+  ],
+  "syllabus": {
+    "raw": "Basics of measurement and Instrumentation: Characteristics, calibration and Error Analysis; Electrical Measurements: (i) bridge circuits for measurements, (ii) wattmeter and energy meter (iii) dynamometers, potentiometers and instrument transformers; An introduction to sensors: (i) temperature sensors (ii) force and pressure sensors (iii) motion sensors and LVDT, (iv) flow sensors (v) Hall effect sensors. Signal conditioning circuit, design (bridge and filter circuits, instrument amplifier) and microcontroller based signal processing and display (using Arduino board); Forces and Moments transmitted by Slender Members: Axial force distribution - Shear force distribution - Bending moment distribution, Stress and Strain: Stress - Plane stress - Strain -Plane strain - Mohr's circle, Stress-Strain Relations: Tensile test - Elastic Stress-Strain relation - Stress concentration - Stress due to torsion - Stress due to bending, Column buckling; Basics of Mechanisms: Kinematic pairs, diagrams, and inversion, Analysis of Mechanisms: Displacement, velocity, and acceleration - Analysis of planar linkages - Dynamic force analysis; Inertia forces, Basics of Dynamic components: Gears and gear trains - Cam - Flywheel -Gyroscope; Lab module: Material property testing [2], Manufacturing methods [3], Development of mechanisms.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Basics of measurement and Instrumentation",
+        "topics": "Characteristics, calibration and Error Analysis"
+      },
+      {
+        "index": 2,
+        "title": "Electrical Measurements",
+        "topics": "(i) bridge circuits for measurements, (ii) wattmeter and energy meter (iii) dynamometers, potentiometers and instrument transformers"
+      },
+      {
+        "index": 3,
+        "title": "An introduction to sensors",
+        "topics": "(i) temperature sensors (ii) force and pressure sensors (iii) motion sensors and LVDT, (iv) flow sensors (v) Hall effect sensors. Signal conditioning circuit, design (bridge and filter circuits, instrument amplifier) and microcontroller based signal processing and display (using Arduino board)"
+      },
+      {
+        "index": 4,
+        "title": "Forces and Moments transmitted by Slender Members",
+        "topics": "Axial force distribution - Shear force distribution - Bending moment distribution, Stress and Strain: Stress - Plane stress - Strain -Plane strain - Mohr's circle, Stress-Strain Relations: Tensile test - Elastic Stress-Strain relation - Stress concentration - Stress due to torsion - Stress due to bending, Column buckling"
+      },
+      {
+        "index": 5,
+        "title": "Basics of Mechanisms",
+        "topics": "Kinematic pairs, diagrams, and inversion, Analysis of Mechanisms: Displacement, velocity, and acceleration - Analysis of planar linkages - Dynamic force analysis"
+      },
+      {
+        "index": 6,
+        "title": "Inertia forces, Basics of Dynamic components",
+        "topics": "Gears and gear trains - Cam - Flywheel -Gyroscope"
+      },
+      {
+        "index": 7,
+        "title": "Lab module",
+        "topics": "Material property testing [2], Manufacturing methods [3], Development of mechanisms"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Mechatronics",
+        "score": 0.446,
+        "nptel_ids": [
+          "112107298"
+        ],
+        "professors": [
+          "Prof. Pushparaj Mani Pathak"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Basics of measurement and Instrumentation",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Electrical Measurements",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "An introduction to sensors",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Forces and Moments transmitted by Slender Members",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Basics of Mechanisms",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Inertia forces, Basics of Dynamic components",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Lab module",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

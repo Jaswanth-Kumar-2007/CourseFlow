@@ -1,0 +1,577 @@
+{
+  "id": 332,
+  "course_code": "MTL602",
+  "cross_listed_codes": [],
+  "course_name": "Design and Analysis of Robotic System",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Saikat Sahoo"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MTL301",
+      "percentage": 25
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to robotics- History, growth; Robot applications- Manufacturing industry, defense, rehabilitation, medical etc., Laws of Robotics; Robot mechanisms; Kinematics- coordinate transformations, DH parameters; Forward kinematics, Inverse Kinematics, Jacobians, Statics, Trajectory Planning; Actuators: electrical, pneumatic, etc.; Sensors, sensor integration; Control – PWM, joint motion control, feedback control, Computed torque control; Perception, Localisation and mapping, Simultaneous Localization and Mapping; Probabilistic robotics, Path planning, Breadth-first &amp; Depth-first search; Dijkstra; A-star; D-star; Voronoi; Potential Field; Hybrid approaches; Introduction to Reinforcement Learning.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to robotics- History, growth"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Robot applications- Manufacturing industry, defense, rehabilitation, medical etc., Laws of Robotics"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Robot mechanisms"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Kinematics- coordinate transformations, DH parameters"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Forward kinematics, Inverse Kinematics, Jacobians, Statics, Trajectory Planning"
+      },
+      {
+        "index": 6,
+        "title": "Actuators",
+        "topics": "electrical, pneumatic, etc"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Sensors, sensor integration"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Control – PWM, joint motion control, feedback control, Computed torque control"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Perception, Localisation and mapping, Simultaneous Localization and Mapping"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Probabilistic robotics, Path planning, Breadth-first &amp"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Depth-first search"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Dijkstra"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "A-star"
+      },
+      {
+        "index": 14,
+        "title": null,
+        "topics": "D-star"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "Voronoi"
+      },
+      {
+        "index": 16,
+        "title": null,
+        "topics": "Potential Field"
+      },
+      {
+        "index": 17,
+        "title": null,
+        "topics": "Hybrid approaches"
+      },
+      {
+        "index": 18,
+        "title": null,
+        "topics": "Introduction to Reinforcement Learning"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "System Analysis and Design",
+        "score": 0.41,
+        "nptel_ids": [
+          "106108102",
+          "106108103"
+        ],
+        "professors": [
+          "Prof. V. Rajaraman"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.89,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "107106090",
+        "title": "Introduction to robotics",
+        "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          13,
+          14,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "nptel_id": "112104298",
+        "title": "Introduction to Robotics",
+        "professor": "Prof. Ashish Dutta",
+        "modules_covered": [
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112105249",
+        "title": "Robotics",
+        "professor": "Prof. Dilip Kumar Pratihar",
+        "modules_covered": [
+          3
+        ]
+      },
+      {
+        "nptel_id": "112104316",
+        "title": "Advanced Robotics",
+        "professor": "Prof. Ashish Dutta",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 1,
+            "topics": "Introduction to robotics- History, growth; Robot applications- Manufacturing industry, defense, rehabilitation, medical etc., Laws of Robotics",
+            "score": 0.536
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 1,
+            "topics": "Introduction to robotics- History, growth; Robot applications- Manufacturing industry, defense, rehabilitation, medical etc., Laws of Robotics",
+            "score": 0.851
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 2,
+            "topics": "Robot mechanisms; Kinematics- coordinate transformations, DH parameters",
+            "score": 0.452
+          },
+          {
+            "nptel_id": "112105249",
+            "nptel_title": "Robotics",
+            "professor": "Prof. Dilip Kumar Pratihar",
+            "week": 5,
+            "topics": "Robot Dynamics",
+            "score": 0.29
+          },
+          {
+            "nptel_id": "112105249",
+            "nptel_title": "Robotics",
+            "professor": "Prof. Dilip Kumar Pratihar",
+            "week": 3,
+            "topics": "Robot Kinematics",
+            "score": 0.28
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 2,
+            "topics": "Robot mechanisms; Kinematics- coordinate transformations, DH parameters",
+            "score": 0.825
+          },
+          {
+            "nptel_id": "112104298",
+            "nptel_title": "Introduction to Robotics",
+            "professor": "Prof. Ashish Dutta",
+            "week": 3,
+            "topics": "DH Parameters",
+            "score": 0.559
+          },
+          {
+            "nptel_id": "112104316",
+            "nptel_title": "Advanced Robotics",
+            "professor": "Prof. Ashish Dutta",
+            "week": 2,
+            "topics": "DH Parameters",
+            "score": 0.559
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 4,
+            "topics": "Jacobians, Statics, Trajectory Planning",
+            "score": 0.687
+          },
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 3,
+            "topics": "Forward kinematics, Inverse Kinematics",
+            "score": 0.659
+          },
+          {
+            "nptel_id": "112104298",
+            "nptel_title": "Introduction to Robotics",
+            "professor": "Prof. Ashish Dutta",
+            "week": 4,
+            "topics": "Forward Kinematics",
+            "score": 0.476
+          },
+          {
+            "nptel_id": "112104298",
+            "nptel_title": "Introduction to Robotics",
+            "professor": "Prof. Ashish Dutta",
+            "week": 5,
+            "topics": "Inverse Kinematics",
+            "score": 0.459
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Actuators",
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 5,
+            "topics": "Actuators (electrical)- DC motors, BLDC servo motors",
+            "score": 0.319
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 6,
+            "topics": "Sensors , sensor integration",
+            "score": 1.0
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 7,
+            "topics": "Control - PWM, joint motion control, feedback control",
+            "score": 0.816
+          },
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 8,
+            "topics": "Computed torque control",
+            "score": 0.57
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 9,
+            "topics": "Perception, Localisation and mapping",
+            "score": 0.706
+          },
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 11,
+            "topics": "Simultaneous Localization and Mapping",
+            "score": 0.702
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 10,
+            "topics": "Probabilistic robotics, Path planning, BFS; DFS; Dijkstra; A-star; D-star; Voronoi; Potential Field; Hybrid approaches",
+            "score": 0.362
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 2,
+            "topics": "Single source shortest paths: Dijkstra",
+            "score": 0.358
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 3,
+            "topics": "Single source shortest paths: Dijkstra",
+            "score": 0.358
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 10,
+            "topics": "Probabilistic robotics, Path planning, BFS; DFS; Dijkstra; A-star; D-star; Voronoi; Potential Field; Hybrid approaches",
+            "score": 0.31
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 10,
+            "topics": "Probabilistic robotics, Path planning, BFS; DFS; Dijkstra; A-star; D-star; Voronoi; Potential Field; Hybrid approaches",
+            "score": 0.31
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 16,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 10,
+            "topics": "Probabilistic robotics, Path planning, BFS; DFS; Dijkstra; A-star; D-star; Voronoi; Potential Field; Hybrid approaches",
+            "score": 0.27
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 10,
+            "topics": "Probabilistic robotics, Path planning, BFS; DFS; Dijkstra; A-star; D-star; Voronoi; Potential Field; Hybrid approaches",
+            "score": 0.291
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "107106090",
+            "nptel_title": "Introduction to robotics",
+            "professor": "Dr. Krishna Vasudevan, Dr. T Asokan, Dr. Balaraman Ravindran",
+            "week": 12,
+            "topics": "Introduction to Reinforcement Learning",
+            "score": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": 460,
+  "course_code": "MAL522",
+  "cross_listed_codes": [],
+  "course_name": "Representation Theory of Finite Groups",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL404 or equivalent.",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL404"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Module 1: Basic theory - Representations, sub-representations, Invariant subspaces, Group algebra and G-modules, Constructing new representations (direct sums, tensor products, duals, symmetric and exterior powers, restriction), Irreducible and semisimple representations, Maschke's theorem, Schur's lemma. Module 2: Character theory - Characters and orthogonality relations, Regular Representation, Number of irreducible representations, Character tables. Module 3: Induction - Induced representations, Character of an induced representation, Frobenius reciprocity formula, Mackey's irreducibility criterion. Module 4: Applications and Advanced Topics - Representation theory of symmetric groups and alternating groups, Burnside's paqb theorem, Decomposition of group algebra, Artin's theorem on Induced characters, Elementary subgroups and Brauer's theorem.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "topics": "Basic theory - Representations, sub-representations, Invariant subspaces, Group algebra and G-modules, Constructing new representations (direct sums, tensor products, duals, symmetric and exterior powers, restriction), Irreducible and semisimple representations, Maschke's theorem, Schur's lemma. Module 2: Character theory - Characters and orthogonality relations, Regular Representation, Number of irreducible representations, Character tables. Module 3: Induction - Induced representations, Character of an induced representation, Frobenius reciprocity formula, Mackey's irreducibility criterion. Module 4: Applications and Advanced Topics - Representation theory of symmetric groups and alternating groups, Burnside's paqb theorem, Decomposition of group algebra, Artin's theorem on Induced characters, Elementary subgroups and Brauer's theorem"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

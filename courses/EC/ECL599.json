@@ -1,0 +1,130 @@
+{
+  "id": 420,
+  "course_code": "ECL599",
+  "cross_listed_codes": [],
+  "course_name": "Wireless Communication Security with SDRs",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EE515",
+      "percentage": 50
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Wireless Communications using SDRS: Physical layer security schemes, Spreading techniques and their application in jamming-resilient communication. Security analysis of simple systems: Key-Fobs. Bluetooth Security analysis: Protocol Description followed by sniffer analysis. WiFi Security analysis: Protocol Description followed by sniffer analysis. LTE Security analysis: Protocol Description followed by sniffer analysis. Study of attack models for selective protocols.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Wireless Communications using SDRS",
+        "topics": "Physical layer security schemes, Spreading techniques and their application in jamming-resilient communication. Security analysis of simple systems: Key-Fobs. Bluetooth Security analysis: Protocol Description followed by sniffer analysis. WiFi Security analysis: Protocol Description followed by sniffer analysis. LTE Security analysis: Protocol Description followed by sniffer analysis. Study of attack models for selective protocols"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Wireless Communication",
+        "score": 0.473,
+        "nptel_ids": [
+          "117102062"
+        ],
+        "professors": [
+          "Prof. Ranjan Bose"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Wireless Communications using SDRS",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Mobile and Wireless Communication (In Hindi)",
+        "score": 0.351,
+        "swayam_id": "ntr26_ed151",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. Garima Saini",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "Hindi",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed151/preview"
+      }
+    ]
+  }
+}

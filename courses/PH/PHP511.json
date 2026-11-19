@@ -1,0 +1,132 @@
+{
+  "id": 347,
+  "course_code": "PHP511",
+  "cross_listed_codes": [],
+  "course_name": "General Physics Laboratory",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-6",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 6
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "PH"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "PH",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "O,Q",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              1
+            ]
+          },
+          {
+            "id": "Q",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Dhruv Pratap Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Gamma Ray spectrometer, GM Counter, Frank Hertz Experiment. Optical Fiber characterization, Michelson Interferometer. Zeeman effect, Magnetic Hysterisis loop, Electron Spin resonance. Magnetoresistance using Four Probe Method. Confocal Raman Spectrometer-1, Confocal Raman Spectrometer-2.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Gamma Ray spectrometer, GM Counter, Frank Hertz Experiment. Optical Fiber characterization, Michelson Interferometer. Zeeman effect, Magnetic Hysterisis loop, Electron Spin resonance. Magnetoresistance using Four Probe Method. Confocal Raman Spectrometer-1, Confocal Raman Spectrometer-2"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Experimental Physics I",
+        "score": null,
+        "nptel_ids": [
+          "115105110"
+        ],
+        "professors": [
+          "Prof. Amal Kumar Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

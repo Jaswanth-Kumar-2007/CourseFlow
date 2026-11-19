@@ -1,0 +1,109 @@
+{
+  "id": 367,
+  "course_code": "CYP502",
+  "cross_listed_codes": [],
+  "course_name": "Organic and Inorganic Laboratory",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "0-0-6",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 6
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Inorganic Lab: Synthesis and characterization of coordination compounds (2 experiments); Study their magnetic moment. Synthesis and characterization of oraganometallic compounds (2 experiments). Catalytic reaction and techniques; Purification and separation techniques (1 experiment), Characterization through analytical techniques, Qualitative determination of compounds, molecules and elements, Quantitative estimation of compounds, molecules and elements. Organic Lab: Separation of an Unknown Mixture: Acid-Base Solvent Extraction. Nitration Reaction: Thin layer chromatography and column chromatography. Grignard Reaction: Preparation of a grignard reagent, synthesis of triphenylmethanol. Wittig Reaction: Synthesis of alkene from aldehyde. Synthesis of organic (bio)molecules via acid/amine coupling and other coupling strategies and their molecular characterization using different analytical tools, target oriented synthesis of (bio)macromolecules and their molecular characterization, investigation of the physicochemical properties of the synthesized (bio)(macro)molecules.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Inorganic Lab",
+        "topics": "Synthesis and characterization of coordination compounds (2 experiments)"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Study their magnetic moment. Synthesis and characterization of oraganometallic compounds (2 experiments). Catalytic reaction and techniques"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Purification and separation techniques (1 experiment), Characterization through analytical techniques, Qualitative determination of compounds, molecules and elements, Quantitative estimation of compounds, molecules and elements. Organic Lab: Separation of an Unknown Mixture: Acid-Base Solvent Extraction. Nitration Reaction: Thin layer chromatography and column chromatography. Grignard Reaction: Preparation of a grignard reagent, synthesis of triphenylmethanol. Wittig Reaction: Synthesis of alkene from aldehyde. Synthesis of organic (bio)molecules via acid/amine coupling and other coupling strategies and their molecular characterization using different analytical tools, target oriented synthesis of (bio)macromolecules and their molecular characterization, investigation of the physicochemical properties of the synthesized (bio)(macro)molecules"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Inorganic Lab",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

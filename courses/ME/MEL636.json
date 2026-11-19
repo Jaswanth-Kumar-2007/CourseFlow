@@ -1,0 +1,189 @@
+{
+  "id": 472,
+  "course_code": "MEL636",
+  "cross_listed_codes": [],
+  "course_name": "Structural Dynamics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL231",
+    "expression": {
+      "course_code": "MEL231"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL334",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: DOF, Harmonic motion, Periodic motion- Introduction to spring, mass and damper, fundamental definitions and assumptions. Single degree of freedom system: Equation of motion - Free vibration without and with viscous damping – Logarithmic decrement. Forced vibrations: Without and with viscous damping – Vibration isolation – Base excitation, Response due to general periodic loading, Impulse response function, Duhamel integral. Two degrees of freedom system: Free vibrations without and with damping, Natural modes – Forced vibration without and with damping. Multi-degree of freedom system: Free vibration without and with damping, normal modes, natural frequencies – Forced vibrations without and with damping – Mass normalization, stiffness normalization – Variable separable solution. Vibration of continuous systems: Vibrating strings – Longitudinal and Torsional vibration of rods – Vibration of beams.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "DOF, Harmonic motion, Periodic motion- Introduction to spring, mass and damper, fundamental definitions and assumptions. Single degree of freedom system: Equation of motion - Free vibration without and with viscous damping – Logarithmic decrement. Forced vibrations: Without and with viscous damping – Vibration isolation – Base excitation, Response due to general periodic loading, Impulse response function, Duhamel integral. Two degrees of freedom system: Free vibrations without and with damping, Natural modes – Forced vibration without and with damping. Multi-degree of freedom system: Free vibration without and with damping, normal modes, natural frequencies – Forced vibrations without and with damping – Mass normalization, stiffness normalization – Variable separable solution. Vibration of continuous systems: Vibrating strings – Longitudinal and Torsional vibration of rods – Vibration of beams"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Structural Dynamics",
+        "score": 0.616,
+        "nptel_ids": [
+          "105101006",
+          "105106151"
+        ],
+        "professors": [
+          "Dr. P. Banerji",
+          "Prof. Ramancharala Pradeep Kumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Vibration and Structural Dynamics",
+        "score": 0.483,
+        "nptel_ids": [
+          "101105081"
+        ],
+        "professors": [
+          "Prof. Mira Mitra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "105103347",
+        "title": "Structural Vibration",
+        "professor": "Prof. Arunasis Chakarborty",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "105101209",
+        "title": "Dynamics of Structures",
+        "professor": "Prof. Manish Kumar",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "114106038",
+        "title": "Dynamics of Ocean Structures",
+        "professor": "Dr. Srinivasan Chandrasekaran",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "101105081",
+        "title": "Vibration and Structural Dynamics",
+        "professor": "Prof. Mira Mitra",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "105103347",
+            "nptel_title": "Structural Vibration",
+            "professor": "Prof. Arunasis Chakarborty",
+            "week": 5,
+            "topics": "Energy in Free Vibration, Viscous, and Coulomb Damping models, Logarithmic Decrement,",
+            "score": 0.233
+          },
+          {
+            "nptel_id": "105101209",
+            "nptel_title": "Dynamics of Structures",
+            "professor": "Prof. Manish Kumar",
+            "week": 2,
+            "topics": "Free Vibration",
+            "score": 0.223
+          },
+          {
+            "nptel_id": "114106038",
+            "nptel_title": "Dynamics of Ocean Structures",
+            "professor": "Dr. Srinivasan Chandrasekaran",
+            "week": 2,
+            "topics": "Single degree-of-freedom",
+            "score": 0.222
+          },
+          {
+            "nptel_id": "101105081",
+            "nptel_title": "Vibration and Structural Dynamics",
+            "professor": "Prof. Mira Mitra",
+            "week": 4,
+            "topics": "Multi-degree of freedom (MDOF), Normal modes of vibration, natural frequencies and mode shapes",
+            "score": 0.22
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

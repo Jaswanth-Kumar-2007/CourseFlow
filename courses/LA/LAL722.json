@@ -1,0 +1,123 @@
+{
+  "id": 267,
+  "course_code": "LAL722",
+  "cross_listed_codes": [],
+  "course_name": "Current Economic Issues",
+  "level": "NA",
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "PhD"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sreelakshmi R"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "LA329 or equivalent course",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "LA329"
+        },
+        {
+          "text": "equivalent course"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Development: Economic growth-Labor & unemployment- poverty, inequality, health, education- gig- economy-Agglomeration- Structural transformation. International capital flow: illicit fund flow- foreign aid-social protection policies- Role and policies of World Bank, IMF, ILO and ADB in development. Trade: Trade reforms- Tariffs and Quotas-Trade wars & geopolitics -Global value chains & supply chains- Carbon tariff-Trade Finance- FDI & FPl-Exchange rate volatility - Regional & Free trade agreements; UNCTAD& WTO. Finance: Banking sector reforms - Financial markets - Commodities Markets – Financial crisis - Capital Inflows/Outflows. Corporate Finance: Influence of Corporate Governance on Sustainable Investing - Financial models, Asset pricing Models - Regulations and Green Investment-Financial crisis and market bubbles. Energy: Circular Economy - Sustainable Development - Net-zero Economy – Renewable Energy- Energy Efficiency Climate Change - Green GDP - Energy Efficiency. Environment: Biodiversity and Ecosystem - Ecosystem services – Ecosystem Restoration - Valuation of Externalities - Environmental Pollution and Remediation. Public Finance: Tax reforms- Revenue & public expenditure -digital currencies & taxation-fiscal federalism- Public goods-direct benefit transfers- health insurance­ pension-public debt management - infrastructure-PPP model-fiscal policy- corruption­ tax evasion-black money- economic policy implementation and evaluation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Development",
+        "topics": "Economic growth-Labor & unemployment- poverty, inequality, health, education- gig- economy-Agglomeration- Structural transformation. International capital flow: illicit fund flow- foreign aid-social protection policies- Role and policies of World Bank, IMF, ILO and ADB in development. Trade: Trade reforms- Tariffs and Quotas-Trade wars & geopolitics -Global value chains & supply chains- Carbon tariff-Trade Finance- FDI & FPl-Exchange rate volatility - Regional & Free trade agreements"
+      },
+      {
+        "index": 2,
+        "title": "UNCTAD& WTO. Finance",
+        "topics": "Banking sector reforms - Financial markets - Commodities Markets – Financial crisis - Capital Inflows/Outflows. Corporate Finance: Influence of Corporate Governance on Sustainable Investing - Financial models, Asset pricing Models - Regulations and Green Investment-Financial crisis and market bubbles. Energy: Circular Economy - Sustainable Development - Net-zero Economy – Renewable Energy- Energy Efficiency Climate Change - Green GDP - Energy Efficiency. Environment: Biodiversity and Ecosystem - Ecosystem services – Ecosystem Restoration - Valuation of Externalities - Environmental Pollution and Remediation. Public Finance: Tax reforms- Revenue & public expenditure -digital currencies & taxation-fiscal federalism- Public goods-direct benefit transfers- health insurance­ pension-public debt management - infrastructure-PPP model-fiscal policy- corruption­ tax evasion-black money- economic policy implementation and evaluation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Development",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "UNCTAD& WTO. Finance",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

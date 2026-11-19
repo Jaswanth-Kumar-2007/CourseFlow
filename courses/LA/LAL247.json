@@ -1,0 +1,126 @@
+{
+  "id": 436,
+  "course_code": "LAL247",
+  "cross_listed_codes": [],
+  "course_name": "Applied Positive Psychology",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "LAL246",
+    "expression": {
+      "course_code": "LAL246"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "LA365",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Meaning and purpose of applied positive psychology, Theories in applied positive psychology and character strengths- Learned optimism -PERMAH theory- LIFE Model- versions of character strengths, Characteristics of the mind that lead us to move in negative spirals- counteracting these cognitive biases, Internet based interventions and their effects - Techniques and problems related to online interventions - how to make them feasible and effective, Gratitude and closure- introduction to open memories— reframing process— grateful reappraisal, Culture and subjective well-being- interdependent self-construal and independent self-construal— identifying the self in the culture- strategies to use these to improve subjective well-being, Buffering and building mental health— integrated findings on physical health, organizational health, and inter-personal processes- critique and future directions.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Meaning and purpose of applied positive psychology, Theories in applied positive psychology and character strengths- Learned optimism -PERMAH theory- LIFE Model- versions of character strengths, Characteristics of the mind that lead us to move in negative spirals- counteracting these cognitive biases, Internet based interventions and their effects - Techniques and problems related to online interventions - how to make them feasible and effective, Gratitude and closure- introduction to open memories— reframing process— grateful reappraisal, Culture and subjective well-being- interdependent self-construal and independent self-construal— identifying the self in the culture- strategies to use these to improve subjective well-being, Buffering and building mental health— integrated findings on physical health, organizational health, and inter-personal processes- critique and future directions"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Positive Psychology",
+        "score": 0.573,
+        "nptel_ids": [
+          "109102157"
+        ],
+        "professors": [
+          "Prof. Kamlesh Singh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Applied Social Psychology",
+        "score": 0.402,
+        "swayam_id": "cec26_hs119",
+        "national_coordinator": "CEC",
+        "host_institute": "Savitribai Phule Pune University",
+        "instructors": "Rujuta Dhananjay Deshmankar",
+        "credits": 4,
+        "weeks": 14,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_hs119/preview"
+      }
+    ]
+  }
+}

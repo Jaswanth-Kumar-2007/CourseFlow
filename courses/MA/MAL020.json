@@ -1,0 +1,134 @@
+{
+  "id": 276,
+  "course_code": "MAL020",
+  "cross_listed_codes": [],
+  "course_name": "Mathematics-II",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "Prep"
+    ],
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "H1",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arnab Patra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Mathematics II",
+        "score": 0.923,
+        "nptel_ids": [
+          "122104018",
+          "122107036"
+        ],
+        "professors": [
+          "Dr. Tanuja Srivastava, Prof. H.G. Sharma, Dr. Sunita Gakkhar",
+          "Prof. P. Chandra, Prof. A.K. Lal, Prof. V. Raghavendra, Prof. G. Santhanam"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "BCS-012 : Basic Mathematics",
+        "score": 0.555,
+        "swayam_id": "nou26_ma08",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Sudhansh Sharma",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_ma08/preview"
+      }
+    ]
+  }
+}

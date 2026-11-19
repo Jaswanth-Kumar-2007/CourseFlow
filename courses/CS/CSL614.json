@@ -1,0 +1,112 @@
+{
+  "id": 396,
+  "course_code": "CSL614",
+  "cross_listed_codes": [],
+  "course_name": "Quantum Symmetric-Key Cryptanalysis",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL503",
+    "expression": {
+      "course_code": "CSL503"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS614",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Overview of quantum information and quantum computing: Qubits, quantum states, quantum gates, Superdense coding, Quantum circuits and reversible computation, (Partial) measurements, Quantum Entanglement, Quantum Teleportation, Deutsch's Algorithm. Quantum search: A simple searching algorithm: the Deutsch-Jozsa algorithm, Simon's algorithm, Amplitude amplification and Grover's Algorithm, Brassard Hoyer Tapp (BHT) Algorithm. Shor's factoring algorithm and its impact on cryptography. Quantum Cryptanalysis: Quantum Adversarial/Attack Models, Application of Simon's and Grover's search algorithm in symmetric key cryptanalysis (Grover-meets-Simon, Offline Simon's Algorithm), Quantum security analysis of AES, Quantum collision finding on hash functions. Quantum resource estimation: Synthesis and optimization of quantum circuits. Quantum Programming with Qiskit and ProjectQ.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Overview of quantum information and quantum computing",
+        "topics": "Qubits, quantum states, quantum gates, Superdense coding, Quantum circuits and reversible computation, (Partial) measurements, Quantum Entanglement, Quantum Teleportation, Deutsch's Algorithm. Quantum search: A simple searching algorithm: the Deutsch-Jozsa algorithm, Simon's algorithm, Amplitude amplification and Grover's Algorithm, Brassard Hoyer Tapp (BHT) Algorithm. Shor's factoring algorithm and its impact on cryptography. Quantum Cryptanalysis: Quantum Adversarial/Attack Models, Application of Simon's and Grover's search algorithm in symmetric key cryptanalysis (Grover-meets-Simon, Offline Simon's Algorithm), Quantum security analysis of AES, Quantum collision finding on hash functions. Quantum resource estimation: Synthesis and optimization of quantum circuits. Quantum Programming with Qiskit and ProjectQ"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104104082",
+        "title": "Quantum Computing",
+        "professor": "Prof. Debabrata Goswami",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Overview of quantum information and quantum computing",
+        "matches": [
+          {
+            "nptel_id": "104104082",
+            "nptel_title": "Quantum Computing",
+            "professor": "Prof. Debabrata Goswami",
+            "week": 5,
+            "topics": "Deutsch and Deutsch-Jozsa algorithms;  Grover's Search Algorithm",
+            "score": 0.243
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

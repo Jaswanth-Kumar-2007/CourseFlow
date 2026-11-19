@@ -1,0 +1,126 @@
+{
+  "id": 39,
+  "course_code": "IC103",
+  "cross_listed_codes": [],
+  "course_name": "Material chemistry I",
+  "level": 1,
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sanjib Banerjee"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Chemistry of Materials",
+        "score": 0.521,
+        "nptel_ids": [
+          "104103019",
+          "104104011"
+        ],
+        "professors": [
+          "Dr. M. Quereshi",
+          "Prof. S. Sundar Manoharan"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Chemistry - I",
+        "score": 0.471,
+        "nptel_ids": [
+          "104106072"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Chemistry - II",
+        "score": 0.408,
+        "nptel_ids": [
+          "104106074"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "id": 289,
+  "course_code": "MEL214",
+  "cross_listed_codes": [],
+  "course_name": "Applied Thermal Engineering",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1-0",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A12",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "A3",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Pravesh C Shukla"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL211",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Various Thermodynamics Systems: Simple Steam Power Plant, Gas Turbines, Internal Combustion Engines, Domestic Refrigerators, Air Conditioners, Jet Propulsion, Rocket Propulsion, Gas Compressors; Vapor Power Cycles: Actual vapor power cycle processes, Rankine and Carnot Cycles, Mean temperature of heat addition, Reheating cycle, Regenerative Cycles, Reheat- Regenerative Cycles, Exergy Analysis of Vapor Power Cycles, Binary Vapor Power Cycles; Gas Power Cycles: Carnot cycles, Stirling Cycles, Ericsson Cycles, Air Standard Cycles, Otto Cycles, Diesel Cycle, Dual Cycles, Comparison of Otto, Diesel and Dual Cycles, Lenoir Cycle, Atkinson Cycle, Brayton Cycles, Aircraft Propulsion; Cogeneration and Combined Cycles: Combined gas-steam power Plant, Different arrangements in combined cycles; Basics of Refrigeration Cycles: Reversed Heat Engines Cycles, Vapor Compression Refrigeration Cycles, Gas Cycle Refrigeration; Gas Compressors: Compression Processes, Work of Compression, Reciprocating compressors, Single-Stage Reciprocating Air Compressors, Volumetric Efficiency, Multistage Compression.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Various Thermodynamics Systems",
+        "topics": "Simple Steam Power Plant, Gas Turbines, Internal Combustion Engines, Domestic Refrigerators, Air Conditioners, Jet Propulsion, Rocket Propulsion, Gas Compressors"
+      },
+      {
+        "index": 2,
+        "title": "Vapor Power Cycles",
+        "topics": "Actual vapor power cycle processes, Rankine and Carnot Cycles, Mean temperature of heat addition, Reheating cycle, Regenerative Cycles, Reheat- Regenerative Cycles, Exergy Analysis of Vapor Power Cycles, Binary Vapor Power Cycles"
+      },
+      {
+        "index": 3,
+        "title": "Gas Power Cycles",
+        "topics": "Carnot cycles, Stirling Cycles, Ericsson Cycles, Air Standard Cycles, Otto Cycles, Diesel Cycle, Dual Cycles, Comparison of Otto, Diesel and Dual Cycles, Lenoir Cycle, Atkinson Cycle, Brayton Cycles, Aircraft Propulsion"
+      },
+      {
+        "index": 4,
+        "title": "Cogeneration and Combined Cycles",
+        "topics": "Combined gas-steam power Plant, Different arrangements in combined cycles"
+      },
+      {
+        "index": 5,
+        "title": "Basics of Refrigeration Cycles",
+        "topics": "Reversed Heat Engines Cycles, Vapor Compression Refrigeration Cycles, Gas Cycle Refrigeration"
+      },
+      {
+        "index": 6,
+        "title": "Gas Compressors",
+        "topics": "Compression Processes, Work of Compression, Reciprocating compressors, Single-Stage Reciprocating Air Compressors, Volumetric Efficiency, Multistage Compression"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Thermal Engineering: Basic and Applied",
+        "score": 0.519,
+        "nptel_ids": [
+          "112103316"
+        ],
+        "professors": [
+          "Prof. Pranab K. Mondal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.83,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112103275",
+        "title": "Applied Thermodynamics For Engineers",
+        "professor": "Prof. Dipankar N. Basu",
+        "modules_covered": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "101104063",
+        "title": "Engineering Thermodynamics",
+        "professor": "Dr. D.P. Mishra",
+        "modules_covered": [
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112103316",
+        "title": "Thermal Engineering: Basic and Applied",
+        "professor": "Prof. Pranab K. Mondal",
+        "modules_covered": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112103307",
+        "title": "Applied Thermodynamics",
+        "professor": "Prof. Niranjan Sahoo, Prof. Pranab K. Mondal",
+        "modules_covered": [
+          4,
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Various Thermodynamics Systems",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Vapor Power Cycles",
+        "matches": [
+          {
+            "nptel_id": "112103275",
+            "nptel_title": "Applied Thermodynamics For Engineers",
+            "professor": "Prof. Dipankar N. Basu",
+            "week": 7,
+            "topics": "Vapor Power Cycles",
+            "score": 0.575
+          },
+          {
+            "nptel_id": "101104063",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Dr. D.P. Mishra",
+            "week": 10,
+            "topics": "Power Cycles: Rankine cycle - Ideal, Reheat and Regenerative Rankine cycles.",
+            "score": 0.349
+          },
+          {
+            "nptel_id": "112103316",
+            "nptel_title": "Thermal Engineering: Basic and Applied",
+            "professor": "Prof. Pranab K. Mondal",
+            "week": 4,
+            "topics": "Modified steam power cycles: Regenerative steam power cycles, analysis, ideal working fluid for the steam power cycle, Numerical problems.",
+            "score": 0.256
+          },
+          {
+            "nptel_id": "112103316",
+            "nptel_title": "Thermal Engineering: Basic and Applied",
+            "professor": "Prof. Pranab K. Mondal",
+            "week": 3,
+            "topics": "Steam Power cycles: Rankine cycle and analysis, reheat cycle and analysis, Numerical problems.",
+            "score": 0.233
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Gas Power Cycles",
+        "matches": [
+          {
+            "nptel_id": "101104063",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Dr. D.P. Mishra",
+            "week": 11,
+            "topics": "Gas Power Cycles: Gas Power Cycles; Otto cycle, Diesel cycle, Dual cycle and Brayton cycle.",
+            "score": 0.491
+          },
+          {
+            "nptel_id": "112103275",
+            "nptel_title": "Applied Thermodynamics For Engineers",
+            "professor": "Prof. Dipankar N. Basu",
+            "week": 4,
+            "topics": "Air Standard Cycles",
+            "score": 0.328
+          },
+          {
+            "nptel_id": "112106419",
+            "nptel_title": "Applied Thermodynamics",
+            "professor": "Prof. V. Raghavan",
+            "week": 6,
+            "topics": "1) Worked example on Brayton cycle with intercooling and reheat. 2) Brayton cycle with reheat, regeneration and intercooling. 3) Air standard Otto cycle and worked example of air standard Otto cycle. 4) Air standard Diesel cycle 5) Worked example of air standard Diesel cycle 6) Ideal vapor compressi",
+            "score": 0.226
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Cogeneration and Combined Cycles",
+        "matches": [
+          {
+            "nptel_id": "112103275",
+            "nptel_title": "Applied Thermodynamics For Engineers",
+            "professor": "Prof. Dipankar N. Basu",
+            "week": 8,
+            "topics": "Cogeneration & Combined Cycles",
+            "score": 0.639
+          },
+          {
+            "nptel_id": "112103307",
+            "nptel_title": "Applied Thermodynamics",
+            "professor": "Prof. Niranjan Sahoo, Prof. Pranab K. Mondal",
+            "week": 2,
+            "topics": "Steam Power System",
+            "score": 0.276
+          },
+          {
+            "nptel_id": "112103307",
+            "nptel_title": "Applied Thermodynamics",
+            "professor": "Prof. Niranjan Sahoo, Prof. Pranab K. Mondal",
+            "week": 4,
+            "topics": "Steam Power System",
+            "score": 0.276
+          },
+          {
+            "nptel_id": "112103316",
+            "nptel_title": "Thermal Engineering: Basic and Applied",
+            "professor": "Prof. Pranab K. Mondal",
+            "week": 11,
+            "topics": "Gas Turbine cycle: Types of gas turbine engines, thermodynamic cycles, combined cycles, compressor, and multistage compression with intercooling, efficiencies, Numerical problems.",
+            "score": 0.254
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Basics of Refrigeration Cycles",
+        "matches": [
+          {
+            "nptel_id": "101104063",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Dr. D.P. Mishra",
+            "week": 12,
+            "topics": "Refrigeration Cycles: Vapor compression refrigeration, Absorption refrigeration and Gas refrigeration Cycles.",
+            "score": 0.618
+          },
+          {
+            "nptel_id": "112103275",
+            "nptel_title": "Applied Thermodynamics For Engineers",
+            "professor": "Prof. Dipankar N. Basu",
+            "week": 9,
+            "topics": "Refrigeration Cycles",
+            "score": 0.593
+          },
+          {
+            "nptel_id": "101104067",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Dr. Jayant K. Singh",
+            "week": 7,
+            "topics": "Power & Refrigeration Cycles",
+            "score": 0.461
+          },
+          {
+            "nptel_id": "112103316",
+            "nptel_title": "Thermal Engineering: Basic and Applied",
+            "professor": "Prof. Pranab K. Mondal",
+            "week": 12,
+            "topics": "Refrigeration cycle: Vapor compression refrigeration cycle and its analysis, Numerical problems.",
+            "score": 0.356
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Gas Compressors",
+        "matches": [
+          {
+            "nptel_id": "112103307",
+            "nptel_title": "Applied Thermodynamics",
+            "professor": "Prof. Niranjan Sahoo, Prof. Pranab K. Mondal",
+            "week": 12,
+            "topics": "Reciprocating Air Compressor",
+            "score": 0.27
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "id": 312,
+  "course_code": "MML252",
+  "cross_listed_codes": [],
+  "course_name": "Materials Characterization-Scattering and Imaging",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nithin B",
+        "Dr. Yagnesh Shadangi"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML501",
+      "percentage": 50
+    }
+  ],
+  "syllabus": {
+    "raw": "Scattering: optical scattering, absorption, transmission, reflection, polarization, excitation and de- excitation; types of radiations; common bases of the spectroscopic/measurement techniques like signal-to-noise ratio, resolution, etc; Diffraction: optical, elastic interaction of X-ray with matter; X-ray scattering techniques, Laue method; crystal structure determination, powder XRD, GI-XRD, X-ray stress measurements; X-ray spectroscopy, Phase diagram determination, residual stress measurement, crystallite size, neutron diffraction, electron diffraction (RHEED etc); Imaging: optical imaging, light optics, microscope components, possibilities and limitations, different modes of microscopy, scanning electron microscopy, secondary electron and backscattered electron imaging, atomic force microscopy, magnetic force microscopy, electric force microscopy etc scanning tunneling microscopy, transmission electron microscopy, STEM; Types of electron-matter interactions and electronic emission; scanning (SEM+EDX) and transmission microscopy (TEM), electronic diffraction (SAED etc), scanning transmission electron microscopy, etc.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Scattering",
+        "topics": "optical scattering, absorption, transmission, reflection, polarization, excitation and de- excitation"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "types of radiations"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "common bases of the spectroscopic/measurement techniques like signal-to-noise ratio, resolution, etc"
+      },
+      {
+        "index": 4,
+        "title": "Diffraction",
+        "topics": "optical, elastic interaction of X-ray with matter"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "X-ray scattering techniques, Laue method"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "crystal structure determination, powder XRD, GI-XRD, X-ray stress measurements"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "X-ray spectroscopy, Phase diagram determination, residual stress measurement, crystallite size, neutron diffraction, electron diffraction (RHEED etc)"
+      },
+      {
+        "index": 8,
+        "title": "Imaging",
+        "topics": "optical imaging, light optics, microscope components, possibilities and limitations, different modes of microscopy, scanning electron microscopy, secondary electron and backscattered electron imaging, atomic force microscopy, magnetic force microscopy, electric force microscopy etc scanning tunneling microscopy, transmission electron microscopy, STEM"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Types of electron-matter interactions and electronic emission"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "scanning (SEM+EDX) and transmission microscopy (TEM), electronic diffraction (SAED etc), scanning transmission electron microscopy, etc"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Characterization of Materials",
+        "score": 0.405,
+        "nptel_ids": [
+          "115103030"
+        ],
+        "professors": [
+          "Dr. A. Perumal"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Material Characterization",
+        "score": 0.365,
+        "nptel_ids": [
+          "113106034"
+        ],
+        "professors": [
+          "Dr. S. Sankaran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.3,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "105106200",
+        "title": "Characterization of Construction Materials",
+        "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+        "modules_covered": [
+          4,
+          8,
+          10
+        ]
+      },
+      {
+        "nptel_id": "113106034",
+        "title": "Material Characterization",
+        "professor": "Dr. S. Sankaran",
+        "modules_covered": [
+          8,
+          10
+        ]
+      },
+      {
+        "nptel_id": "113105100",
+        "title": "Scanning Electron / Ion / Probe Microscopy in Materials Characterization",
+        "professor": "Prof. Debabrata Pradhan",
+        "modules_covered": [
+          8
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Scattering",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Diffraction",
+        "matches": [
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 3,
+            "topics": "X-ray diffraction",
+            "score": 0.279
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": "Imaging",
+        "matches": [
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 8,
+            "topics": "Scanning electron microscopy",
+            "score": 0.403
+          },
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 4,
+            "topics": "6. Introduction to Scanning electron microscopy (SEM)",
+            "score": 0.292
+          },
+          {
+            "nptel_id": "113105100",
+            "nptel_title": "Scanning Electron / Ion / Probe Microscopy in Materials Characterization",
+            "professor": "Prof. Debabrata Pradhan",
+            "week": 6,
+            "topics": "Work function measurement, Scanning tunneling spectroscopy, and Imaging the surface states. Atomic force microscopy (AFM), fabrication of cantilevers, calculation of spring constant.",
+            "score": 0.23
+          },
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 10,
+            "topics": "16. Introduction to transmission electron microscopy (TEM)",
+            "score": 0.228
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 10,
+            "topics": "16. Introduction to transmission electron microscopy (TEM)",
+            "score": 0.405
+          },
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 8,
+            "topics": "Scanning electron microscopy",
+            "score": 0.376
+          },
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 4,
+            "topics": "6. Introduction to Scanning electron microscopy (SEM)",
+            "score": 0.33
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

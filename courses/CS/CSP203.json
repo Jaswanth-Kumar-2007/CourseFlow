@@ -1,0 +1,201 @@
+{
+  "id": 17,
+  "course_code": "CSP203",
+  "cross_listed_codes": [],
+  "course_name": "Software Tool & Technologies Lab",
+  "level": 2,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-4",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 4
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B1/ED-1 203/204",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 203/204"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "U12, S12/DEPT",
+        "slots": [
+          {
+            "id": "U",
+            "occurrences": [
+              1,
+              2
+            ]
+          },
+          {
+            "id": "S",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Anand M Baswade"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL100",
+    "expression": {
+      "course_code": "CSL100"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Basics of Linux: Linux commands – text editors; Scripting languages; Web programming; Plotting tools; Document processing tools; Version control systems; Debuggers, such as gdb; Containerization with Docker.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Basics of Linux",
+        "topics": "Linux commands – text editors"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Scripting languages"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Web programming"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Plotting tools"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Document processing tools"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Version control systems"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Debuggers, such as gdb"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Containerization with Docker"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Basics of Linux",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

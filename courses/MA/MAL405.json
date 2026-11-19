@@ -1,0 +1,228 @@
+{
+  "id": 278,
+  "course_code": "MAL405",
+  "cross_listed_codes": [],
+  "course_name": "Differential Equations",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "MA",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "H3",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Pawan Kumar Mishra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "(MAL100 and MAL101) or Equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "text": "MAL100 and MAL101"
+        },
+        {
+          "text": "Equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MAL101",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "First order linear differential equations: Introduction to ODE, review of solution methods for linear first order differential equations; First order nonlinear differential equations: Cauchy-Picard theorem- continuation of solutions; Second order linear differential equations: Solution methods by variation of parameters and Wronskian- order reduction methods-undetermined coefficients; Series solutions- Series solutions of second order differential equations-Legendre and Bessel’s equations and properties-two point boundary value problem-Sturm-Liouville theory; Linear systems: Linear system with constant coefficients-fundamental solutions; First order linear and quasi-linear partial differential equations: Cauchy problem-method of characteristics; Second order partial differential equations: Classification of second order PDEs- physical motivation- Laplace, heat and wave equations- solutions using separation of variables, similarity methods, transform methods and power series method.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "First order linear differential equations",
+        "topics": "Introduction to ODE, review of solution methods for linear first order differential equations"
+      },
+      {
+        "index": 2,
+        "title": "First order nonlinear differential equations",
+        "topics": "Cauchy-Picard theorem- continuation of solutions"
+      },
+      {
+        "index": 3,
+        "title": "Second order linear differential equations",
+        "topics": "Solution methods by variation of parameters and Wronskian- order reduction methods-undetermined coefficients"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Series solutions- Series solutions of second order differential equations-Legendre and Bessel’s equations and properties-two point boundary value problem-Sturm-Liouville theory"
+      },
+      {
+        "index": 5,
+        "title": "Linear systems",
+        "topics": "Linear system with constant coefficients-fundamental solutions"
+      },
+      {
+        "index": 6,
+        "title": "First order linear and quasi-linear partial differential equations",
+        "topics": "Cauchy problem-method of characteristics"
+      },
+      {
+        "index": 7,
+        "title": "Second order partial differential equations",
+        "topics": "Classification of second order PDEs- physical motivation- Laplace, heat and wave equations- solutions using separation of variables, similarity methods, transform methods and power series method"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Ordinary Differential Equations",
+        "score": null,
+        "nptel_ids": [
+          "111104031",
+          "111104521"
+        ],
+        "professors": [
+          "Prof. Kaushik Bal",
+          "Prof. V. Raghavendra"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.14,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111104521",
+        "title": "Ordinary Differential Equations",
+        "professor": "Prof. Kaushik Bal",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "First order linear differential equations",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "First order nonlinear differential equations",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Second order linear differential equations",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111104521",
+            "nptel_title": "Ordinary Differential Equations",
+            "professor": "Prof. Kaushik Bal",
+            "week": 9,
+            "topics": "Sturm-Liouville Theory for second order equations. Properties of the eigenfunctions, Spectrum of Linear Operators.",
+            "score": 0.336
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Linear systems",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "First order linear and quasi-linear partial differential equations",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Second order partial differential equations",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

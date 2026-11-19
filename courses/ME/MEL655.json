@@ -1,0 +1,249 @@
+{
+  "id": 474,
+  "course_code": "MEL655",
+  "cross_listed_codes": [],
+  "course_name": "Automation in Production Systems",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to manufacturing, Manufacturing system concept. Production concept, Production/Product relationship and mathematical models, Principles of automation and strategies, Basic elements of an automated system, Advanced automation functions and levels of automation; Introduction to NC, CNC technology, DNC, Control systems in CNC system, CNC programming techniques: Word address format and Computer-assisted part programming; Introduction to Robotics; Group Technology and cellular manufacturing, Opitz System and GT benefits; Flexible manufacturing systems (FMS); Process planning and computer-assisted process planning; Automated materials handling and storage systems.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to manufacturing, Manufacturing system concept. Production concept, Production/Product relationship and mathematical models, Principles of automation and strategies, Basic elements of an automated system, Advanced automation functions and levels of automation"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Introduction to NC, CNC technology, DNC, Control systems in CNC system, CNC programming techniques: Word address format and Computer-assisted part programming"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Introduction to Robotics"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Group Technology and cellular manufacturing, Opitz System and GT benefits"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Flexible manufacturing systems (FMS)"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Process planning and computer-assisted process planning"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Automated materials handling and storage systems"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Automation in Production Systems and Management",
+        "score": 0.586,
+        "nptel_ids": [
+          "110105155"
+        ],
+        "professors": [
+          "Prof. Pradip Kumar Ray"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.57,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "110105155",
+        "title": "Automation in Production Systems and Management",
+        "professor": "Prof. Pradip Kumar Ray",
+        "modules_covered": [
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112103293",
+        "title": "Automation in Manufacturing",
+        "professor": "Dr. Shrikrishna N. Joshi",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "106106144",
+        "title": "Introduction to Operating Systems",
+        "professor": "Prof. Chester Rebeiro",
+        "modules_covered": [
+          3
+        ]
+      },
+      {
+        "nptel_id": "110107130",
+        "title": "Toyota Production System",
+        "professor": "Prof. Rajat Agarwal",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103293",
+            "nptel_title": "Automation in Manufacturing",
+            "professor": "Dr. Shrikrishna N. Joshi",
+            "week": 12,
+            "topics": "CNC technology: basic elements, interpolators and programming.",
+            "score": 0.234
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106144",
+            "nptel_title": "Introduction to Operating Systems",
+            "professor": "Prof. Chester Rebeiro",
+            "week": 1,
+            "topics": "Introduction",
+            "score": 0.264
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110105155",
+            "nptel_title": "Automation in Production Systems and Management",
+            "professor": "Prof. Pradip Kumar Ray",
+            "week": 7,
+            "topics": "Cellular Manufacturing Systems",
+            "score": 0.342
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110105155",
+            "nptel_title": "Automation in Production Systems and Management",
+            "professor": "Prof. Pradip Kumar Ray",
+            "week": 8,
+            "topics": "Flexible Manufacturing Systems: Part-I",
+            "score": 0.765
+          },
+          {
+            "nptel_id": "110105155",
+            "nptel_title": "Automation in Production Systems and Management",
+            "professor": "Prof. Pradip Kumar Ray",
+            "week": 9,
+            "topics": "Flexible Manufacturing Systems: Part-II",
+            "score": 0.666
+          },
+          {
+            "nptel_id": "110107130",
+            "nptel_title": "Toyota Production System",
+            "professor": "Prof. Rajat Agarwal",
+            "week": 6,
+            "topics": "(1) Lean Vs Agile Manufacturing (2) Sustainable Manufacturing-I (3) Sustainable Manufacturing-II (4) Flexible Manufacturing System (5) Benchmarking",
+            "score": 0.231
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

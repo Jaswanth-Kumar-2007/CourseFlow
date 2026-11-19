@@ -1,0 +1,121 @@
+{
+  "id": 489,
+  "course_code": "PHL604",
+  "cross_listed_codes": [],
+  "course_name": "Particle Physics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "The Standard model of particle physics, particle classification, fermions and bosons, lepton flavors, quark flavors, electromagnetic, weak and strong processes, Spin and parity determination, lsospin, strangeness, hypercharge, and baryon number, lepton number, Gell- Mann-Nishijima Scheme. Quarks in hadrons: Meson and baryon octet, Elementary ideas of SU(3) symmetry, charmonium, charmed mesons and B mesons, Quark spin and colour. Dirac equation, scattering processes of spin- 1/2 particles (Feynmans rules as thumb rule). Propagators Current-current interactions, weak interaction, Fermi theory Gauge symmetries, spontaneous symmetry breaking, Higgs mechanism Electroweak interaction, Glashow-Salam- Weinberg model Introduction to QCD, structure of hadrons (form factors, structure functions), parton model, Deep inelastic scattering.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "The Standard model of particle physics, particle classification, fermions and bosons, lepton flavors, quark flavors, electromagnetic, weak and strong processes, Spin and parity determination, lsospin, strangeness, hypercharge, and baryon number, lepton number, Gell- Mann-Nishijima Scheme. Quarks in hadrons: Meson and baryon octet, Elementary ideas of SU(3) symmetry, charmonium, charmed mesons and B mesons, Quark spin and colour. Dirac equation, scattering processes of spin- 1/2 particles (Feynmans rules as thumb rule). Propagators Current-current interactions, weak interaction, Fermi theory Gauge symmetries, spontaneous symmetry breaking, Higgs mechanism Electroweak interaction, Glashow-Salam- Weinberg model Introduction to QCD, structure of hadrons (form factors, structure functions), parton model, Deep inelastic scattering"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Nuclear and Particle Physics",
+        "score": 0.484,
+        "nptel_ids": [
+          "115103101"
+        ],
+        "professors": [
+          "Dr. P. Poulose"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Nuclear and Particle physics",
+        "score": 0.499,
+        "swayam_id": "cec26_ph01",
+        "national_coordinator": "CEC",
+        "host_institute": "Madurai Kamaraj University, Madurai",
+        "instructors": "Dr.G.Sasikala",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_ph01/preview"
+      }
+    ]
+  }
+}

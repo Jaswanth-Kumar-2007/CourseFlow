@@ -1,0 +1,157 @@
+{
+  "id": 43,
+  "course_code": "ECP301",
+  "cross_listed_codes": [],
+  "course_name": "Communication Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "Q/DEPT",
+        "slots": [
+          {
+            "id": "Q",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Sreejith T. V"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL213",
+    "expression": {
+      "course_code": "ECL213"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to SDR & USRP: Full Adder, Signal Multiplier, python API, Analog: AM, FM, PM Modulator and Demodulator. Use a live audio source. Local FM radio station playout, FM live transmissions (an audio file will be sent via USRP and received on mobile). Digital: C, FSK, PSK Modulator and Demodulator. Use a live audio source. Sampling Theorem, PCM: Three cases of Nyquist Criteria, PCM Modulation and Demodulation, LoRa Application LoRaWAN Packet (chirp spread spectrum) transmitter and receiver. WiFi Application: WiFi Beacon Reception. LTE Applications: Synchronization and orthogonality. LTE Applications: System Information Reception and Cell Id. Bluetooth Application: Bluetooth Low Energy Service Discovery. RFID/NFC: Manchester Encoding.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to SDR & USRP",
+        "topics": "Full Adder, Signal Multiplier, python API, Analog: AM, FM, PM Modulator and Demodulator. Use a live audio source. Local FM radio station playout, FM live transmissions (an audio file will be sent via USRP and received on mobile). Digital: C, FSK, PSK Modulator and Demodulator. Use a live audio source. Sampling Theorem, PCM: Three cases of Nyquist Criteria, PCM Modulation and Demodulation, LoRa Application LoRaWAN Packet (chirp spread spectrum) transmitter and receiver. WiFi Application: WiFi Beacon Reception. LTE Applications: Synchronization and orthogonality. LTE Applications: System Information Reception and Cell Id. Bluetooth Application: Bluetooth Low Energy Service Discovery. RFID/NFC: Manchester Encoding"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Data Communication",
+        "score": 0.405,
+        "nptel_ids": [
+          "106105082"
+        ],
+        "professors": [
+          "Prof. Ajit Pal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Digital Communication",
+        "score": 0.385,
+        "nptel_ids": [
+          "117101051",
+          "117105077"
+        ],
+        "professors": [
+          "Prof. Bikash Kumar Dey",
+          "Prof. R.V. Rajakumar, Prof. Saswat Chakrabarti"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "DIGITAL COMMUNICATION",
+        "score": 0.385,
+        "nptel_ids": [
+          "108102096"
+        ],
+        "professors": [
+          "Prof. Surendra Prasad"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to SDR & USRP",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "id": 134,
+  "course_code": "MTL201",
+  "cross_listed_codes": [
+    {
+      "code": "MT201",
+      "credits": {
+        "min": 4,
+        "max": 4
+      },
+      "for_program": "BTech"
+    }
+  ],
+  "course_name": "Fluid Power System",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E/ED-1 207/208",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 207/208"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "O23/DEPT",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Ashish Kumar Sahu"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Types of power systems – Physical properties of fluids – Types of fluids and fluid power systems – Application of fluid power systems; Hydraulic systems: Pumps – Actuators – valves – circuits design and analysis – Ancillary hydraulic devices; Pneumatic systems: Compressors – Air preparation units – circuit design; Advanced systems: Servo-hydraulics – Electro-pneumatics – Digital systems; Lab-practise: computer simulation of hydraulic and pneumatic circuits – design development and deployment of pneumatic systems.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Types of power systems – Physical properties of fluids – Types of fluids and fluid power systems – Application of fluid power systems"
+      },
+      {
+        "index": 2,
+        "title": "Hydraulic systems",
+        "topics": "Pumps – Actuators – valves – circuits design and analysis – Ancillary hydraulic devices"
+      },
+      {
+        "index": 3,
+        "title": "Pneumatic systems",
+        "topics": "Compressors – Air preparation units – circuit design"
+      },
+      {
+        "index": 4,
+        "title": "Advanced systems",
+        "topics": "Servo-hydraulics – Electro-pneumatics – Digital systems"
+      },
+      {
+        "index": 5,
+        "title": "Lab-practise",
+        "topics": "computer simulation of hydraulic and pneumatic circuits – design development and deployment of pneumatic systems"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Fluid Power Control",
+        "score": 0.467,
+        "nptel_ids": [
+          "112106175"
+        ],
+        "professors": [
+          "Prof. Jagadeesha T"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Power Systems Analysis",
+        "score": 0.369,
+        "nptel_ids": [
+          "108104051"
+        ],
+        "professors": [
+          "Prof. Arindam Ghosh"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Power System Analysis",
+        "score": 0.364,
+        "nptel_ids": [
+          "108105067",
+          "117105140"
+        ],
+        "professors": [
+          "Prof. A.K. Sinha",
+          "Prof. Debapriya Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.2,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112103421",
+        "title": "Power Plant System Engineering",
+        "professor": "Prof. Niranjan Sahoo",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "112103421",
+            "nptel_title": "Power Plant System Engineering",
+            "professor": "Prof. Niranjan Sahoo",
+            "week": 3,
+            "topics": "Vapour Power Systems - 1",
+            "score": 0.317
+          },
+          {
+            "nptel_id": "112103421",
+            "nptel_title": "Power Plant System Engineering",
+            "professor": "Prof. Niranjan Sahoo",
+            "week": 2,
+            "topics": "Vapour Power Systems - 1",
+            "score": 0.317
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Hydraulic systems",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Pneumatic systems",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Advanced systems",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Lab-practise",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

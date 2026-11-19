@@ -1,0 +1,152 @@
+{
+  "id": 35,
+  "course_code": "CYP011",
+  "cross_listed_codes": [],
+  "course_name": "Chemistry Lab-I",
+  "level": 1,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "S/DEPT",
+        "slots": [
+          {
+            "id": "S",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Mehboob Alam (IC)",
+        "Dr. Hemanta Kumar Kisan",
+        "Dr. Katchala Nanaji"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Chemistry - I",
+        "score": 0.533,
+        "nptel_ids": [
+          "104106072"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Organic Chemistry Lab Certification",
+        "score": 0.501,
+        "nptel_ids": [
+          "104106108"
+        ],
+        "professors": [
+          "Prof. Harinath Chakrapani"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Chemistry - II",
+        "score": 0.462,
+        "nptel_ids": [
+          "104106074"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Basic Organic Chemistry",
+        "score": 0.375,
+        "swayam_id": "cec26_cy10",
+        "national_coordinator": "CEC",
+        "host_institute": "Jawaharlal Nehru University",
+        "instructors": "Prof. B. S. Balaji",
+        "credits": 4,
+        "weeks": 15,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_cy10/preview"
+      }
+    ]
+  }
+}

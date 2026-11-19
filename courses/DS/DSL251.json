@@ -1,0 +1,270 @@
+{
+  "id": 187,
+  "course_code": "DSL251",
+  "cross_listed_codes": [],
+  "course_name": "Data Analytics and Visualization",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "DSL201",
+    "expression": {
+      "course_code": "DSL201"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to Data science workflow; Data Collection and Exploratory Analysis: Automated methods for data collection, Data and Visualization Models, Data wrangling and cleaning, and Exploratory data analysis; Building Models for: Classification, Clustering, Regression; Model evaluation: statistical tests for significance of predictors; Time-series Analysis: Characteristics, Regression, Exploratory data analysis, ARIMA Models; Visualization Design: Introduction, Abstractions, Validation, Marks and Channels; Visualization of Different Data Types: Tabular Data, Multidimensional Data, Spatial Data, Graphs, Text Data; Assorted Topics: Graphical Perception, Interaction dynamics for Visual Analysis, Using Space Effectively, Stacked Graphs, Geometry & Aesthetics.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Data science workflow"
+      },
+      {
+        "index": 2,
+        "title": "Data Collection and Exploratory Analysis",
+        "topics": "Automated methods for data collection, Data and Visualization Models, Data wrangling and cleaning, and Exploratory data analysis"
+      },
+      {
+        "index": 3,
+        "title": "Building Models for",
+        "topics": "Classification, Clustering, Regression"
+      },
+      {
+        "index": 4,
+        "title": "Model evaluation",
+        "topics": "statistical tests for significance of predictors"
+      },
+      {
+        "index": 5,
+        "title": "Time-series Analysis",
+        "topics": "Characteristics, Regression, Exploratory data analysis, ARIMA Models"
+      },
+      {
+        "index": 6,
+        "title": "Visualization Design",
+        "topics": "Introduction, Abstractions, Validation, Marks and Channels"
+      },
+      {
+        "index": 7,
+        "title": "Visualization of Different Data Types",
+        "topics": "Tabular Data, Multidimensional Data, Spatial Data, Graphs, Text Data"
+      },
+      {
+        "index": 8,
+        "title": "Assorted Topics",
+        "topics": "Graphical Perception, Interaction dynamics for Visual Analysis, Using Space Effectively, Stacked Graphs, Geometry & Aesthetics"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Data analytics",
+        "score": 0.383,
+        "nptel_ids": [
+          "110106072"
+        ],
+        "professors": [
+          "Prof. Nandan Sudarsanam, Dr. Balaraman Ravindran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.25,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "110107492",
+        "title": "HR Analytics",
+        "professor": "Prof. Santosh Rangnekar, Prof. Abhishek Singh",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "106107220",
+        "title": "Data Analytics with Python",
+        "professor": "Prof. A. Ramesh",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110107492",
+            "nptel_title": "HR Analytics",
+            "professor": "Prof. Santosh Rangnekar, Prof. Abhishek Singh",
+            "week": 3,
+            "topics": "Data science framework",
+            "score": 0.397
+          },
+          {
+            "nptel_id": "110107492",
+            "nptel_title": "HR Analytics",
+            "professor": "Prof. Santosh Rangnekar, Prof. Abhishek Singh",
+            "week": 1,
+            "topics": "Introduction to data visualization",
+            "score": 0.367
+          },
+          {
+            "nptel_id": "106107220",
+            "nptel_title": "Data Analytics with Python",
+            "professor": "Prof. A. Ramesh",
+            "week": 1,
+            "topics": "Introduction to data analytics and Python fundamentals",
+            "score": 0.236
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Data Collection and Exploratory Analysis",
+        "matches": [
+          {
+            "nptel_id": "110107492",
+            "nptel_title": "HR Analytics",
+            "professor": "Prof. Santosh Rangnekar, Prof. Abhishek Singh",
+            "week": 1,
+            "topics": "Introduction to data visualization",
+            "score": 0.238
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Building Models for",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Model evaluation",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Time-series Analysis",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Visualization Design",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Visualization of Different Data Types",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": "Assorted Topics",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Data Analytics",
+        "score": 0.451,
+        "swayam_id": "ntr26_ed134",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. Chandan Chakraborty & Dr. Samir Roy",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed134/preview"
+      }
+    ]
+  }
+}

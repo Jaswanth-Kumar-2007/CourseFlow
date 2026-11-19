@@ -1,0 +1,349 @@
+{
+  "id": 224,
+  "course_code": "EEL101",
+  "cross_listed_codes": [],
+  "course_name": "Basic Electrical Engineering",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "U12",
+        "slots": [
+          {
+            "id": "U",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nitin Khanna",
+        "Dr. Lalit Sahu",
+        "Dr. Shashank Kurm",
+        "Dr. Avishek Adhikari",
+        "Dr. Shailendra",
+        "Dr. Krishna Murari"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "DC and AC Circuits: Voltage and current sources, Dependent Sources, Kirchoff current and voltage laws, Star-Delta, Superposition, Thevenin and Norton Theorems. Telegen, Millman, Compensation, MPT Theorems. Phasor, Complex Impedance and Complex Power. Analysis of single-phase ac circuits in complex domain, Resonance. LTI System. Balanced Three-phase circuits in star and delta connections. 3 phase wattmeter, Energy meter. Transformers: Magnetic materials, BH characteristics, ideal and practical transformer, equivalent circuit, losses in transformers, regulation and efficiency. Auto-transformer and three-phase transformer connections. Electrical Machines: Generation of rotating magnetic fields, Construction and working of a three-phase induction motor, Significance of torque-slip characteristic. Loss components and efficiency, starting and speed control of induction motor. Single Phase Induction Motor. Construction, working, torque-speed characteristic and speed control of separately excited and self-excited dc motor. Stepper motors and encoders. Electrical Installations: Components of LT Switchgear: Switch Fuse Unit (SFU), MCB, ELCB, MCCB, Types of Wires and Cables, Earthing. Types of Batteries, Important Characteristics for Batteries. Elementary calculations for energy consumption, power factor improvement and battery backup. List of Experiments: Basic safety precautions. Introduction and use of measuring instruments – voltmeter, ammeter, multi-meter, oscilloscope. Characteristics of practical resistors, capacitors and inductors; Impedance calculation in RL, RC and RLC Circuit. Voltage and Current Phasor, Signal parameters, Resonance in RLC. Non sinusoidal Signals; Transformers: Observation of the no-load current waveform on an oscilloscope (non-sinusoidal wave-shape due to B-H curve nonlinearity should be shown along with a discussion about harmonics). Loading of a transformer: measurement of primary and secondary voltages and currents, and power; Three-phase transformers: Star and Delta connections. Voltage and Current relationships (line-line voltage, phase-to-neutral voltage, line and phase currents). Phase-shifts between the primary and secondary side. Cumulative three-phase power in balanced three-phase circuits; Demonstration of cut-out sections of machines: dc machine (commutator-brush arrangement), induction machine (squirrel cage rotor), and single-phase induction machine.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "DC and AC Circuits",
+        "topics": "Voltage and current sources, Dependent Sources, Kirchoff current and voltage laws, Star-Delta, Superposition, Thevenin and Norton Theorems. Telegen, Millman, Compensation, MPT Theorems. Phasor, Complex Impedance and Complex Power. Analysis of single-phase ac circuits in complex domain, Resonance. LTI System. Balanced Three-phase circuits in star and delta connections. 3 phase wattmeter, Energy meter. Transformers: Magnetic materials, BH characteristics, ideal and practical transformer, equivalent circuit, losses in transformers, regulation and efficiency. Auto-transformer and three-phase transformer connections. Electrical Machines: Generation of rotating magnetic fields, Construction and working of a three-phase induction motor, Significance of torque-slip characteristic. Loss components and efficiency, starting and speed control of induction motor. Single Phase Induction Motor. Construction, working, torque-speed characteristic and speed control of separately excited and self-excited dc motor. Stepper motors and encoders. Electrical Installations: Components of LT Switchgear: Switch Fuse Unit (SFU), MCB, ELCB, MCCB, Types of Wires and Cables, Earthing. Types of Batteries, Important Characteristics for Batteries. Elementary calculations for energy consumption, power factor improvement and battery backup. List of Experiments: Basic safety precautions. Introduction and use of measuring instruments – voltmeter, ammeter, multi-meter, oscilloscope. Characteristics of practical resistors, capacitors and inductors"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Impedance calculation in RL, RC and RLC Circuit. Voltage and Current Phasor, Signal parameters, Resonance in RLC. Non sinusoidal Signals"
+      },
+      {
+        "index": 3,
+        "title": "Transformers",
+        "topics": "Observation of the no-load current waveform on an oscilloscope (non-sinusoidal wave-shape due to B-H curve nonlinearity should be shown along with a discussion about harmonics). Loading of a transformer: measurement of primary and secondary voltages and currents, and power"
+      },
+      {
+        "index": 4,
+        "title": "Three-phase transformers",
+        "topics": "Star and Delta connections. Voltage and Current relationships (line-line voltage, phase-to-neutral voltage, line and phase currents). Phase-shifts between the primary and secondary side. Cumulative three-phase power in balanced three-phase circuits"
+      },
+      {
+        "index": 5,
+        "title": "Demonstration of cut-out sections of machines",
+        "topics": "dc machine (commutator-brush arrangement), induction machine (squirrel cage rotor), and single-phase induction machine"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Electrical Engineering",
+        "score": 0.437,
+        "nptel_ids": [
+          "108102185"
+        ],
+        "professors": [
+          "Prof. Bhim Singh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Basic Electrical Technology",
+        "score": 0.426,
+        "nptel_ids": [
+          "108105053",
+          "108108076"
+        ],
+        "professors": [
+          "Prof. L. Umanand",
+          "Prof. N.K. De, Prof. G.D. Roy, Prof. T.K. Bhattacharya"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Basic Electrical Circuits",
+        "score": 0.415,
+        "nptel_ids": [
+          "108106172",
+          "117106108"
+        ],
+        "professors": [
+          "Dr. Nagendra Krishnapura",
+          "Prof. Gajendranath Chowdary"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.6,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108102146",
+        "title": "Electrical Machines",
+        "professor": "Prof. G.Bhuvaneshwari",
+        "modules_covered": [
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "108105112",
+        "title": "Fundamentals of Electrical Engineering",
+        "professor": "Prof. Debapriya Das",
+        "modules_covered": [
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "108102185",
+        "title": "Introduction to Electrical Engineering",
+        "professor": "Prof. Bhim Singh",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "DC and AC Circuits",
+        "matches": [
+          {
+            "nptel_id": "108102146",
+            "nptel_title": "Electrical Machines",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 11,
+            "topics": "Single-phase induction motor",
+            "score": 0.227
+          },
+          {
+            "nptel_id": "108102146",
+            "nptel_title": "Electrical Machines",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 9,
+            "topics": "Single-phase induction motor",
+            "score": 0.227
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Transformers",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Three-phase transformers",
+        "matches": [
+          {
+            "nptel_id": "108102146",
+            "nptel_title": "Electrical Machines",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 5,
+            "topics": "Single-phase and Three-phase transformers",
+            "score": 0.223
+          },
+          {
+            "nptel_id": "108105112",
+            "nptel_title": "Fundamentals of Electrical Engineering",
+            "professor": "Prof. Debapriya Das",
+            "week": 10,
+            "topics": "Single Phase Transformers",
+            "score": 0.22
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Demonstration of cut-out sections of machines",
+        "matches": [
+          {
+            "nptel_id": "108102185",
+            "nptel_title": "Introduction to Electrical Engineering",
+            "professor": "Prof. Bhim Singh",
+            "week": 10,
+            "topics": "Three Phase Induction Machines and Single Phase Induction",
+            "score": 0.3
+          },
+          {
+            "nptel_id": "108102146",
+            "nptel_title": "Electrical Machines",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 9,
+            "topics": "Single-phase induction motor",
+            "score": 0.269
+          },
+          {
+            "nptel_id": "108102146",
+            "nptel_title": "Electrical Machines",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 11,
+            "topics": "Single-phase induction motor",
+            "score": 0.269
+          },
+          {
+            "nptel_id": "108105112",
+            "nptel_title": "Fundamentals of Electrical Engineering",
+            "professor": "Prof. Debapriya Das",
+            "week": 11,
+            "topics": "Three Phase Induction Machines",
+            "score": 0.251
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": 140,
+  "course_code": "PHL010",
+  "cross_listed_codes": [],
+  "course_name": "Physics-1",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "PH"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I/SD-1 110/111",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "SD-1 110/111"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "E3/SD-1 110/111",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "SD-1 110/111"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sabyasachi Ghosh",
+        "Dr. Ravi Kashikar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Engineering Physics I",
+        "score": 0.476,
+        "nptel_ids": [
+          "122107035"
+        ],
+        "professors": [
+          "Prof. G.D. Verma, Prof.  M. K. Srivastava                                       , Prof. B. K. Patra, Prof. Rajdeep Chatterjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Physics of Materials",
+        "score": 0.456,
+        "nptel_ids": [
+          "113106039",
+          "113106040"
+        ],
+        "professors": [
+          "Dr. Prathap Haridoss"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Mathematical Physics - 1",
+        "score": 0.432,
+        "nptel_ids": [
+          "115103036"
+        ],
+        "professors": [
+          "Dr. Saurabh Basu"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

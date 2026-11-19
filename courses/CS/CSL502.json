@@ -1,0 +1,316 @@
+{
+  "id": 14,
+  "course_code": "CSL502",
+  "cross_listed_codes": [],
+  "course_name": "Foundation of Computer Science",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I/ED-1 201/202",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 201/202"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Barun Gorain",
+        "Dr. I Vinod Kumar Reddy"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL253",
+      "percentage": 10
+    },
+    {
+      "course_code": "CSL201",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Basic proof techniques, Set, relation and Function; Advanced Counting and combinatorics; Advance topics in Graph theory and Number theory; Review of Regular languages, Context free languages and grammars, turing machines; Undecidability theory, Time and Space bounded computation; Advanced topics and computability theory; Intractability; Advanced topics of complexity theory.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Basic proof techniques, Set, relation and Function"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Advanced Counting and combinatorics"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Advance topics in Graph theory and Number theory"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Review of Regular languages, Context free languages and grammars, turing machines"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Undecidability theory, Time and Space bounded computation"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Advanced topics and computability theory"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Intractability"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Advanced topics of complexity theory"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Discrete Mathematics",
+        "score": null,
+        "nptel_ids": [
+          "106103205",
+          "106106183",
+          "111104026",
+          "111106086",
+          "111107058"
+        ],
+        "professors": [
+          "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+          "Dr. Sugata Gangopadhyay, Dr. Aditi Gangopadhyay",
+          "Prof. A.K. Lal",
+          "Prof. Benny George K, Prof. Sajith Gopalan",
+          "Prof. Sourav Chakraborty"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106106183",
+        "title": "Discrete Mathematics",
+        "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+        "modules_covered": [
+          2,
+          3,
+          6,
+          8
+        ]
+      },
+      {
+        "nptel_id": "106103205",
+        "title": "Discrete Mathematics",
+        "professor": "Prof. Benny George K, Prof. Sajith Gopalan",
+        "modules_covered": [
+          2,
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106183",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+            "week": 1,
+            "topics": "Counting",
+            "score": 0.392
+          },
+          {
+            "nptel_id": "106103205",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Prof. Benny George K, Prof. Sajith Gopalan",
+            "week": 9,
+            "topics": "Recurrences,Combinatorics",
+            "score": 0.246
+          },
+          {
+            "nptel_id": "106103205",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Prof. Benny George K, Prof. Sajith Gopalan",
+            "week": 10,
+            "topics": "Combinatorics,Graph Theory",
+            "score": 0.232
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106103205",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Prof. Benny George K, Prof. Sajith Gopalan",
+            "week": 4,
+            "topics": "Set Theory,Number Theory",
+            "score": 0.513
+          },
+          {
+            "nptel_id": "106103205",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Prof. Benny George K, Prof. Sajith Gopalan",
+            "week": 5,
+            "topics": "Number Theory",
+            "score": 0.48
+          },
+          {
+            "nptel_id": "106106183",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+            "week": 8,
+            "topics": "Graph Theory - 02",
+            "score": 0.299
+          },
+          {
+            "nptel_id": "106106183",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+            "week": 7,
+            "topics": "Graph Theory - 01",
+            "score": 0.293
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106183",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+            "week": 12,
+            "topics": "Advanced Topics",
+            "score": 0.548
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106183",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+            "week": 12,
+            "topics": "Advanced Topics",
+            "score": 0.589
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

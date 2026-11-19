@@ -1,0 +1,119 @@
+{
+  "id": 361,
+  "course_code": "BML616",
+  "cross_listed_codes": [],
+  "course_name": "Bioanalytical Methods",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Modern approaches in Bioanalysis and Bioassays. Spectroscopic techniques: UV-Visible spectroscopy, Fluorescence spectroscopy, IR spectroscopy, CD spectroscopy, and NMR and Mass spectroscopy/spectrometry. Microscopic Techniques: Light Microscopy; Fluorescence microscopy, atomic force microscope, Electron microscope, Scanning electron microscopy, Transmission Electron microscope. Application of microscope in analyzing biological samples. Electrophoretic Techniques: Electrophoresis; Principle, Design of horizontal and vertical gel electrophoresis apparatus, performing electrophoresis techniques, application of electrophoresis in analyzing macromolecules. Chromatographic Techniques Chromatographic techniques; Principles, Column chromatography, HPLC, TLC, Paper chromatography. Imaging Techniques: X-ray, MRI, PET, fluorescence, and ultrasound imaging techniques.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Modern approaches in Bioanalysis and Bioassays. Spectroscopic techniques: UV-Visible spectroscopy, Fluorescence spectroscopy, IR spectroscopy, CD spectroscopy, and NMR and Mass spectroscopy/spectrometry. Microscopic Techniques: Light Microscopy"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Fluorescence microscopy, atomic force microscope, Electron microscope, Scanning electron microscopy, Transmission Electron microscope. Application of microscope in analyzing biological samples. Electrophoretic Techniques: Electrophoresis"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Principle, Design of horizontal and vertical gel electrophoresis apparatus, performing electrophoresis techniques, application of electrophoresis in analyzing macromolecules. Chromatographic Techniques Chromatographic techniques"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Principles, Column chromatography, HPLC, TLC, Paper chromatography. Imaging Techniques: X-ray, MRI, PET, fluorescence, and ultrasound imaging techniques"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

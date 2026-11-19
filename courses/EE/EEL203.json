@@ -1,0 +1,232 @@
+{
+  "id": 64,
+  "course_code": "EEL203",
+  "cross_listed_codes": [],
+  "course_name": "Digital Circuits",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E12/L-105",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "L-105"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Snehanjan Acharyya"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL101",
+    "expression": {
+      "course_code": "ECL101"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to digital systems – logic families, Combinational Circuits – Logic gates, Boolean Algebra, gate-level minimization, Circuit design and implementation, Adders, Comparators, Multiplexers, Decoders/encoders, Applications; Data storage elements – Latches, Flip-Flops, Registers, Memory; Sequential Circuits – State tables and diagrams, State representation in HDLs, Timing in sequential circuits, Shift register, Counters.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to digital systems – logic families, Combinational Circuits – Logic gates, Boolean Algebra, gate-level minimization, Circuit design and implementation, Adders, Comparators, Multiplexers, Decoders/encoders, Applications"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Data storage elements – Latches, Flip-Flops, Registers, Memory"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Sequential Circuits – State tables and diagrams, State representation in HDLs, Timing in sequential circuits, Shift register, Counters"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital Circuits",
+        "score": 0.655,
+        "nptel_ids": [
+          "108105113",
+          "117103064"
+        ],
+        "professors": [
+          "Prof. Anil Mahanta, Prof. Roy Paily Palanthinkal",
+          "Prof. Santanu Chattopadhyay"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Digital Circuits and Systems",
+        "score": 0.562,
+        "nptel_ids": [
+          "117106086",
+          "117106114"
+        ],
+        "professors": [
+          "Prof. S. Srinivasan",
+          "Prof. Shankar Balachandran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108105113",
+        "title": "Digital Circuits",
+        "professor": "Prof. Santanu Chattopadhyay",
+        "modules_covered": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105113",
+            "nptel_title": "Digital Circuits",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 4,
+            "topics": "Logic Gates",
+            "score": 0.278
+          },
+          {
+            "nptel_id": "108105113",
+            "nptel_title": "Digital Circuits",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 2,
+            "topics": "Boolean Algebra",
+            "score": 0.232
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105113",
+            "nptel_title": "Digital Circuits",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 7,
+            "topics": "Sequential Circuits - Latches and Flip-flops",
+            "score": 0.463
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105113",
+            "nptel_title": "Digital Circuits",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 7,
+            "topics": "Sequential Circuits - Latches and Flip-flops",
+            "score": 0.227
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Digital Logic and Circuits Simulations",
+        "score": 0.395,
+        "swayam_id": "ini26_cs05",
+        "national_coordinator": "INI",
+        "host_institute": "Banaras Hindu University, Banaras",
+        "instructors": "Dr. Awadhesh Kumar",
+        "credits": 2,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-08-24",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_cs05/preview"
+      }
+    ]
+  }
+}

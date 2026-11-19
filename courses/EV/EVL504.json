@@ -1,0 +1,149 @@
+{
+  "id": 407,
+  "course_code": "EVL504",
+  "cross_listed_codes": [],
+  "course_name": "Automobiles Technologies",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to Vehicle Design: Types of chassis layout with reference to power plant locations and drives of EVs. Vehicle frames design for EVs. Unitised frame body construction, Loads acting on vehicle frame. Transmission systems: Different types of gearboxes, Conventional gearbox, Manual transmission, Automatic transmission, and Continuous Transmission Systems; Transmission systems for EVs; Drives and Motos in EVs; Torque and Speed Variation in EVs. Suspension system: Need of suspension system, types of suspension, suspension springs, constructional details and characteristics of leaf, coil and torsion bar springs. Independent suspension, Rubber suspension, Pneumatic suspension, Shock absorbers. Steering system: Front axle and Steering System: Types of front axle. Constructions details. Materials. Front wheel geometry viz. Castor, Camber, King pin inclination, Toe-in. Conditions for true rolling motion of wheels during steering. Steering geometry. Braking: Classification of brakes, drum brake & disc brakes. Constructional details-Theory of braking. Mechanical hydraulic and Pneumatic brakes. Power and power assisted brakes-different types of retarders like eddy current and hydraulic retarder. Anti-lock braking systems, Regenerative Braking Systems. Vehicle Handling, Stability and Safety: Structural Design- Terminology and Overview of Vehicle Structure Types, Structural Design from EV perspective, Vehicle Safety for EVs. Battery Safety; Materials Design and Material Utilization. Aerodynamics and Transportation Vehicle: Body Design, Aerodynamics; Interior and Exterior Noise; Instrumentation. Combustion Vehicles Vs Electric Vehicles, Prospects of Electric Vehicles, Electric and Hybrid Vehicles.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Vehicle Design",
+        "topics": "Types of chassis layout with reference to power plant locations and drives of EVs. Vehicle frames design for EVs. Unitised frame body construction, Loads acting on vehicle frame. Transmission systems: Different types of gearboxes, Conventional gearbox, Manual transmission, Automatic transmission, and Continuous Transmission Systems"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Transmission systems for EVs"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Drives and Motos in EVs"
+      },
+      {
+        "index": 4,
+        "title": "Torque and Speed Variation in EVs. Suspension system",
+        "topics": "Need of suspension system, types of suspension, suspension springs, constructional details and characteristics of leaf, coil and torsion bar springs. Independent suspension, Rubber suspension, Pneumatic suspension, Shock absorbers. Steering system: Front axle and Steering System: Types of front axle. Constructions details. Materials. Front wheel geometry viz. Castor, Camber, King pin inclination, Toe-in. Conditions for true rolling motion of wheels during steering. Steering geometry. Braking: Classification of brakes, drum brake & disc brakes. Constructional details-Theory of braking. Mechanical hydraulic and Pneumatic brakes. Power and power assisted brakes-different types of retarders like eddy current and hydraulic retarder. Anti-lock braking systems, Regenerative Braking Systems. Vehicle Handling, Stability and Safety: Structural Design- Terminology and Overview of Vehicle Structure Types, Structural Design from EV perspective, Vehicle Safety for EVs. Battery Safety"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Materials Design and Material Utilization. Aerodynamics and Transportation Vehicle: Body Design, Aerodynamics"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Interior and Exterior Noise"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Instrumentation. Combustion Vehicles Vs Electric Vehicles, Prospects of Electric Vehicles, Electric and Hybrid Vehicles"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Vehicle Design",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Torque and Speed Variation in EVs. Suspension system",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

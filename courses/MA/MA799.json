@@ -1,0 +1,109 @@
+{
+  "id": 91,
+  "course_code": "MA799",
+  "cross_listed_codes": [],
+  "course_name": "Thesis (PhD) Old",
+  "level": "NA",
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "X-X-X",
+    "lecture": "NA",
+    "tutorial": "NA",
+    "practical": "NA"
+  },
+  "credits": {
+    "min": 6,
+    "max": 30
+  },
+  "eligibility": {
+    "programs": [
+      "PhD"
+    ],
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "DPGC_MA"
+      ]
+    },
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "DPGC MA"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf",
+      "List of courses V.1.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "not_applicable",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "not_applicable",
+    "matches": []
+  }
+}

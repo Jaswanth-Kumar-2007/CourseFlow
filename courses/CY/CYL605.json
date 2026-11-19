@@ -1,0 +1,112 @@
+{
+  "id": 373,
+  "course_code": "CYL605",
+  "cross_listed_codes": [],
+  "course_name": "Electron Paramagnetic Resonance (EPR) Spectroscopy and its Applications",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CYL508",
+      "percentage": 5
+    },
+    {
+      "course_code": "CYL602",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Principles of EPR - Presentation of the spectrum-EPR spectrum of hydrogen atom (first-order treatment), g factors, Hyperfine splitting: nuclear spin (I = 1/2, 1, 3/2, 5/2) interaction with electron spin, hyperfine coupling constants, EPR spectra of organic radicals (AA and AB type), EPR spectra of heteronuclear compounds, McConnell's relation, Introduction to multi-electron systems: zero-field splitting, multi-electron systems, Kramer’s degeneracy. Applications of EPR spectra for inorganic compounds (Cu2+, Ni2+, Fe3+, V4+, Mn2+ and Cr3+and etc), structure and geometry predictions, anisotropy in the hyperfine coupling constant. Characterization of Metalloproteins. EPR Imaging.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Principles of EPR - Presentation of the spectrum-EPR spectrum of hydrogen atom (first-order treatment), g factors, Hyperfine splitting: nuclear spin (I = 1/2, 1, 3/2, 5/2) interaction with electron spin, hyperfine coupling constants, EPR spectra of organic radicals (AA and AB type), EPR spectra of heteronuclear compounds, McConnell's relation, Introduction to multi-electron systems: zero-field splitting, multi-electron systems, Kramer’s degeneracy. Applications of EPR spectra for inorganic compounds (Cu2+, Ni2+, Fe3+, V4+, Mn2+ and Cr3+and etc), structure and geometry predictions, anisotropy in the hyperfine coupling constant. Characterization of Metalloproteins. EPR Imaging"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Principles and Applications of Electron Paramagnetic Resonance Spectroscopy",
+        "score": 0.609,
+        "nptel_ids": [
+          "104106048"
+        ],
+        "professors": [
+          "Prof. Ranjan Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

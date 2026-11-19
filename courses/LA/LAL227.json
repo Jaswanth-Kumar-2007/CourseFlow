@@ -1,0 +1,122 @@
+{
+  "id": 255,
+  "course_code": "LAL227",
+  "cross_listed_codes": [],
+  "course_name": "Women's Literature",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G2",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sruthi Vinayan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to women’s writings: early women’s writings – idea of gender. Women as writer: stereotypes of women’s representation – identity and subjectivity. Sexuality and desire: problematizing patriarchy – writing the body – performativity of gender. Gender and ethnicity: space and gender – imagining the nation – feminist writings from India. Post-feminism: cyborg feminism – contemporary discourses.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to women’s writings",
+        "topics": "early women’s writings – idea of gender. Women as writer: stereotypes of women’s representation – identity and subjectivity. Sexuality and desire: problematizing patriarchy – writing the body – performativity of gender. Gender and ethnicity: space and gender – imagining the nation – feminist writings from India. Post-feminism: cyborg feminism – contemporary discourses"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to women’s writings",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "manual",
+    "matches": [
+      {
+        "title": "Women's Writing",
+        "score": null,
+        "swayam_id": "cec26_lg27",
+        "national_coordinator": "CEC",
+        "host_institute": "Dibrugarh University, Dibrugarh",
+        "instructors": "Prof. Nasmeem F Akhtar",
+        "credits": 5,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_lg27/preview"
+      }
+    ]
+  }
+}

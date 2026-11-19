@@ -1,0 +1,225 @@
+{
+  "id": 416,
+  "course_code": "ECL501",
+  "cross_listed_codes": [],
+  "course_name": "Computer Communications",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL351",
+      "percentage": 25
+    }
+  ],
+  "syllabus": {
+    "raw": "Communication Networks basics. Circuit Switched Networks. Switching Concepts. Layered Architecture, Introduction to DLL Layer. MAC Protocols – Ethernet, Wireless LAN, PON. Network Layer – IP; Routing Algorithms and Associated Protocols; Transport Layer and its performance modelling; Introduction to Queuing. Application of Queuing theory for Design of Circuit Networks. Performance analysis of CSMA CD, CSMA CA; Hands-on with Python network programming.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Communication Networks basics. Circuit Switched Networks. Switching Concepts. Layered Architecture, Introduction to DLL Layer. MAC Protocols – Ethernet, Wireless LAN, PON. Network Layer – IP"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Routing Algorithms and Associated Protocols"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Transport Layer and its performance modelling"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Introduction to Queuing. Application of Queuing theory for Design of Circuit Networks. Performance analysis of CSMA CD, CSMA CA"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Hands-on with Python network programming"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Data Communications",
+        "score": 0.399,
+        "nptel_ids": [
+          "106108098"
+        ],
+        "professors": [
+          "Prof. H.S. Jamadagni"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Optical communications",
+        "score": 0.361,
+        "nptel_ids": [
+          "117104127"
+        ],
+        "professors": [
+          "Dr. Pradeep Kumar K"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.8,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117105148",
+        "title": "Communication Networks",
+        "professor": "Prof. Goutam Das",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 5,
+            "topics": "MAC Protocols - Ethernet, Wireless LAN, PON",
+            "score": 0.528
+          },
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 4,
+            "topics": "Layered Architecture, Introduction to DLL Layer",
+            "score": 0.468
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 7,
+            "topics": "Routing Algorithms and Associated Protocols",
+            "score": 1.0
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 8,
+            "topics": "Transport Layer",
+            "score": 0.602
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 11,
+            "topics": "Performance analysis of CSMA CD, CSMA CA",
+            "score": 0.658
+          },
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 10,
+            "topics": "Application of Queuing theory for Design of Circuit Networks",
+            "score": 0.625
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

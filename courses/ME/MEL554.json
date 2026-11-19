@@ -1,0 +1,175 @@
+{
+  "id": 465,
+  "course_code": "MEL554",
+  "cross_listed_codes": [],
+  "course_name": "Non-Conventional Machining Processes",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL351",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to non-conventional machining, classification of non-conventional machining processes. Electro-Discharge Machine (EDM), Processes mechanism of material removal, parameters effects EDM & application. Traveling Wire EDM. Electrochemical Machining (ECM), Processes, Mechanism of material removal, Tool design, Parameters affecting ECM, Applications. Electro-chemical Honing (ECH), Electrochemical Deburring (ECD), Chemical Machining. Ultrasonic Machining, Cutting Tool System Design, Mechanism of cutting, Parameters affect USM applications. Abrasive Jet Machining, Variables of AJM, Nozzle Design, water Jet Machining (WJM), Abrasive Water Jet Machining (AWJM). Hybrid Machining Processes: Introduction to Grinding, Electrical Discharge Grinding (EDG), Electrochemical Grinding (ECG), Electrochemical Discharge Grinding (EDG). Introduction to Micromachining: Size effect, challenges in micro-scale material removal. Non-Traditional micro- machining. Laser Beam Machining, Thermal and Non-thermal analysis, and applications. Electron Beam Machining and Ion Beam Machining: Mechanism, process parameters and applications. Plasma arc machining, applications, Plasma arc surfacing.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to non-conventional machining, classification of non-conventional machining processes. Electro-Discharge Machine (EDM), Processes mechanism of material removal, parameters effects EDM & application. Traveling Wire EDM. Electrochemical Machining (ECM), Processes, Mechanism of material removal, Tool design, Parameters affecting ECM, Applications. Electro-chemical Honing (ECH), Electrochemical Deburring (ECD), Chemical Machining. Ultrasonic Machining, Cutting Tool System Design, Mechanism of cutting, Parameters affect USM applications. Abrasive Jet Machining, Variables of AJM, Nozzle Design, water Jet Machining (WJM), Abrasive Water Jet Machining (AWJM). Hybrid Machining Processes: Introduction to Grinding, Electrical Discharge Grinding (EDG), Electrochemical Grinding (ECG), Electrochemical Discharge Grinding (EDG). Introduction to Micromachining: Size effect, challenges in micro-scale material removal. Non-Traditional micro- machining. Laser Beam Machining, Thermal and Non-thermal analysis, and applications. Electron Beam Machining and Ion Beam Machining: Mechanism, process parameters and applications. Plasma arc machining, applications, Plasma arc surfacing"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Advanced Machining Processes",
+        "score": 0.41,
+        "nptel_ids": [
+          "112103202",
+          "112104028",
+          "112104425"
+        ],
+        "professors": [
+          "Prof. Manas Das",
+          "Prof. Shantanu Bhattacharya",
+          "Prof. Vijay K. Jain"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Non-Conventional Energy Systems",
+        "score": 0.386,
+        "nptel_ids": [
+          "108108078"
+        ],
+        "professors": [
+          "Prof. L. Umanand"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112105212",
+        "title": "Non Traditional Abrasive Machining Processes- Ultrasonic, Abrasive Jet and Abrasive Water Jet Machining",
+        "professor": "Prof. Asimava Roy Choudhury",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "112103202",
+        "title": "Advanced Machining Processes",
+        "professor": "Prof. Manas Das",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112105212",
+            "nptel_title": "Non Traditional Abrasive Machining Processes- Ultrasonic, Abrasive Jet and Abrasive Water Jet Machining",
+            "professor": "Prof. Asimava Roy Choudhury",
+            "week": 4,
+            "topics": "Abrasive water jet machining (AWJM)",
+            "score": 0.288
+          },
+          {
+            "nptel_id": "112103202",
+            "nptel_title": "Advanced Machining Processes",
+            "professor": "Prof. Manas Das",
+            "week": 2,
+            "topics": "Abrasive jet machining (AJM) Water jet cutting (WJC) and Abrasive water jet machining (AWJM) Magnetic abrasive finishing (MAF) and its modelling",
+            "score": 0.242
+          },
+          {
+            "nptel_id": "112103202",
+            "nptel_title": "Advanced Machining Processes",
+            "professor": "Prof. Manas Das",
+            "week": 6,
+            "topics": "Laser beam machining (LBM) Plasma arc machining (PAM) Electron Beam Machining (EBM)",
+            "score": 0.236
+          },
+          {
+            "nptel_id": "112105212",
+            "nptel_title": "Non Traditional Abrasive Machining Processes- Ultrasonic, Abrasive Jet and Abrasive Water Jet Machining",
+            "professor": "Prof. Asimava Roy Choudhury",
+            "week": 3,
+            "topics": "Abrasive Jet Machining (AJM)",
+            "score": 0.227
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

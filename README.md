@@ -382,3 +382,12 @@ python scripts/mapSwayam.py
 - Most non-NPTEL SWAYAM courses are arts, commerce, management and education courses, so core engineering courses rarely find a match (they are usually on NPTEL instead).
 - Some matches are taught in Hindi or another language; see `instruction_language` on each match.
 - Whether a SWAYAM course can be counted for credit at IIT Bhilai is decided by the institute, not by this mapping.
+
+## Per-course files (`courses/`)
+`courses/<DEPT>/<COURSE_CODE>.json` holds one course per file, grouped by department (the first two letters of the code: CS, EC, EE, ME, ...). Each file contains the full course record from `courses.json` (syllabus modules included) plus two extra keys:
+- `nptel`: `confidence`, `is_lab`, `course_matches`, `module_coverage`, `best_nptel_courses` and `module_matches` (the NPTEL weeks for each module).
+- `swayam`: `confidence` and `matches`.
+
+Codes are written without spaces (`EVL 506` becomes `EVL506.json`). Placeholder codes that repeat (the two `LALXXX` courses) are saved as `LALXXX_<id>.json`.
+
+The `src/data/*.json` files remain the source of truth and are what the app reads, so do not edit `courses/` by hand. Regenerate it with `python scripts/splitCourses.py [out_dir]` after rerunning the mapping scripts.

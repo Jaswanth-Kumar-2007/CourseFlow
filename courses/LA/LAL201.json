@@ -1,0 +1,160 @@
+{
+  "id": 85,
+  "course_code": "LAL201",
+  "cross_listed_codes": [],
+  "course_name": "Microeconomics",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H3/L-101,L-102",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-101,L-102"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rekha Ravindran"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "LA322",
+      "percentage": 60
+    },
+    {
+      "course_code": "LA346",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to microeconomics-scarcity, choice and opportunity cost. Demand and supply analysis- basic concepts, utility, indifference curves, consumer surplus, price elasticity of demand. Production analysis-factors of production, Law of variable proportions, returns to scale. Cost analysis-types of cost, short run and long run cost, revenue function, marginal revenue. Market structure- perfect competition, monopoly, imperfect competition and oligopoly.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to microeconomics-scarcity, choice and opportunity cost. Demand and supply analysis- basic concepts, utility, indifference curves, consumer surplus, price elasticity of demand. Production analysis-factors of production, Law of variable proportions, returns to scale. Cost analysis-types of cost, short run and long run cost, revenue function, marginal revenue. Market structure- perfect competition, monopoly, imperfect competition and oligopoly"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "An Introduction to Microeconomics",
+        "score": 0.525,
+        "nptel_ids": [
+          "109104125"
+        ],
+        "professors": [
+          "Dr. Vimal Kumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Microeconomics: Theory & Applications",
+        "score": 0.439,
+        "nptel_ids": [
+          "110104093"
+        ],
+        "professors": [
+          "Prof.  Deep Mukerjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Introductory Microeconomics",
+        "score": 0.455,
+        "swayam_id": "cec26_hs135",
+        "national_coordinator": "CEC",
+        "host_institute": "University of Mysore, Mysore",
+        "instructors": "Dr. Reshma Chengappa",
+        "credits": 5,
+        "weeks": 14,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_hs135/preview"
+      }
+    ]
+  }
+}

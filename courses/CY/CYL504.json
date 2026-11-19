@@ -1,0 +1,474 @@
+{
+  "id": 172,
+  "course_code": "CYL504",
+  "cross_listed_codes": [],
+  "course_name": "Thermodynamics and Statistical Mechanics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "CY",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rukmankesh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL211"
+    },
+    {
+      "course_code": "MML201"
+    }
+  ],
+  "syllabus": {
+    "raw": "Why study statistical mechanics? Introduction to Thermodynamics; Equilibrium Thermodynamics: Thermodynamic Equilibrium state, properties of ideal gases and how they differ from real gases, laws of thermodynamics, thermodynamic potentials, concepts of state and path functions; work and heat as path functions and internal energy as state function, phase diagram, thermodynamic description of various types of processes; Maxwell’s relations; spontaneity and equilibria; Temperature and pressure dependence of thermodynamic quantities; Le Chatelier’s principle; Basic concepts and postulates of statistical mechanics; Ensembles: microcanonical, canonical and grand canonical ensembles, applications of ensembles, thermostat, Barostat, calculation of different thermodynamic quantities such as average pressure, average energy. Partition functions and distributions, canonical and grand canonical partition functions, phase space, fluctuations; Boltzmann, Fermi-Dirac and Bose-Einstein distributions. Canonical partition function in terms of molecular partition function of non-interacting particles, Translational, rotational and vibrational partition functions; Temperature dependence of the second virial coefficient. Thermodynamics of solids - Einstein and Debye models. T3 dependence of heat capacity of solids at low temperatures Fermi function, Fermi energy, free electron model and density of states, chemical potential of conduction electrons; Introduction to computer simulation methods in statistical mechanics. ergodicity, random numbers, Monte Carlo methods, Molecular Dynamics, constant temperature MD.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Why study statistical mechanics? Introduction to Thermodynamics"
+      },
+      {
+        "index": 2,
+        "title": "Equilibrium Thermodynamics",
+        "topics": "Thermodynamic Equilibrium state, properties of ideal gases and how they differ from real gases, laws of thermodynamics, thermodynamic potentials, concepts of state and path functions"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "work and heat as path functions and internal energy as state function, phase diagram, thermodynamic description of various types of processes"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Maxwell’s relations"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "spontaneity and equilibria"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Temperature and pressure dependence of thermodynamic quantities"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Le Chatelier’s principle"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Basic concepts and postulates of statistical mechanics"
+      },
+      {
+        "index": 9,
+        "title": "Ensembles",
+        "topics": "microcanonical, canonical and grand canonical ensembles, applications of ensembles, thermostat, Barostat, calculation of different thermodynamic quantities such as average pressure, average energy. Partition functions and distributions, canonical and grand canonical partition functions, phase space, fluctuations"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Boltzmann, Fermi-Dirac and Bose-Einstein distributions. Canonical partition function in terms of molecular partition function of non-interacting particles, Translational, rotational and vibrational partition functions"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Temperature dependence of the second virial coefficient. Thermodynamics of solids - Einstein and Debye models. T3 dependence of heat capacity of solids at low temperatures Fermi function, Fermi energy, free electron model and density of states, chemical potential of conduction electrons"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Introduction to computer simulation methods in statistical mechanics. ergodicity, random numbers, Monte Carlo methods, Molecular Dynamics, constant temperature MD"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Statistical Mechanics",
+        "score": 0.479,
+        "nptel_ids": [
+          "115106111",
+          "115106126"
+        ],
+        "professors": [
+          "Prof. Ashwin Joy",
+          "Prof. Dipanjan Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Applied Statistical Thermodynamics",
+        "score": 0.441,
+        "nptel_ids": [
+          "103103355"
+        ],
+        "professors": [
+          "Prof. Tamal Banerjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Statistical Thermodynamics for Engineers",
+        "score": 0.434,
+        "nptel_ids": [
+          "112108317"
+        ],
+        "professors": [
+          "Prof. Saptarshi Basu"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.58,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "103103355",
+        "title": "Applied Statistical Thermodynamics",
+        "professor": "Prof. Tamal Banerjee",
+        "modules_covered": [
+          1,
+          2,
+          9,
+          10
+        ]
+      },
+      {
+        "nptel_id": "104103112",
+        "title": "Thermodynamics: Classical to statistical",
+        "professor": "Prof. Sandip Paul",
+        "modules_covered": [
+          2,
+          3,
+          9,
+          10
+        ]
+      },
+      {
+        "nptel_id": "104101125",
+        "title": "Basic Statistical Mechanics",
+        "professor": "Prof. Biman Bagchi",
+        "modules_covered": [
+          1,
+          8
+        ]
+      },
+      {
+        "nptel_id": "101104063",
+        "title": "Engineering Thermodynamics",
+        "professor": "Dr. D.P. Mishra",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101125",
+            "nptel_title": "Basic Statistical Mechanics",
+            "professor": "Prof. Biman Bagchi",
+            "week": 4,
+            "topics": "Postulates of Statistical Mechanics, Microcanonical ensemble",
+            "score": 0.255
+          },
+          {
+            "nptel_id": "103103355",
+            "nptel_title": "Applied Statistical Thermodynamics",
+            "professor": "Prof. Tamal Banerjee",
+            "week": 1,
+            "topics": "Introduction to Statistical Thermodynamics",
+            "score": 0.252
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Equilibrium Thermodynamics",
+        "matches": [
+          {
+            "nptel_id": "104103112",
+            "nptel_title": "Thermodynamics: Classical to statistical",
+            "professor": "Prof. Sandip Paul",
+            "week": 1,
+            "topics": "Properties of ideal gases and how they differ from real gases, first law of thermodynamics",
+            "score": 0.513
+          },
+          {
+            "nptel_id": "104103112",
+            "nptel_title": "Thermodynamics: Classical to statistical",
+            "professor": "Prof. Sandip Paul",
+            "week": 2,
+            "topics": "Concepts of state and path functions (with examples); Proof of work and heat as path functions and internal energy as state function",
+            "score": 0.258
+          },
+          {
+            "nptel_id": "103103355",
+            "nptel_title": "Applied Statistical Thermodynamics",
+            "professor": "Prof. Tamal Banerjee",
+            "week": 5,
+            "topics": "Thermodynamic Properties of Ideal Monoatomic Gases",
+            "score": 0.241
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104103112",
+            "nptel_title": "Thermodynamics: Classical to statistical",
+            "professor": "Prof. Sandip Paul",
+            "week": 2,
+            "topics": "Concepts of state and path functions (with examples); Proof of work and heat as path functions and internal energy as state function",
+            "score": 0.571
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "101104063",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Dr. D.P. Mishra",
+            "week": 9,
+            "topics": "Thermodynamic Potentials: Maxwell relations: Available energy, Availability; Second law efficiency. Thermodynamic relations, Jacobian methods, Clapeyron and Kirchoff equations, Phase rule.",
+            "score": 0.306
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101125",
+            "nptel_title": "Basic Statistical Mechanics",
+            "professor": "Prof. Biman Bagchi",
+            "week": 4,
+            "topics": "Postulates of Statistical Mechanics, Microcanonical ensemble",
+            "score": 0.536
+          },
+          {
+            "nptel_id": "112106320",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Prof. V. Raghavan",
+            "week": 1,
+            "topics": "Basic concepts",
+            "score": 0.446
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": "Ensembles",
+        "matches": [
+          {
+            "nptel_id": "104103112",
+            "nptel_title": "Thermodynamics: Classical to statistical",
+            "professor": "Prof. Sandip Paul",
+            "week": 6,
+            "topics": "Canonical ensemble and calculation of different thermodynamical quantities such as average pressure, average energy.",
+            "score": 0.373
+          },
+          {
+            "nptel_id": "103103355",
+            "nptel_title": "Applied Statistical Thermodynamics",
+            "professor": "Prof. Tamal Banerjee",
+            "week": 6,
+            "topics": "Other Partition Functions",
+            "score": 0.313
+          },
+          {
+            "nptel_id": "103103355",
+            "nptel_title": "Applied Statistical Thermodynamics",
+            "professor": "Prof. Tamal Banerjee",
+            "week": 5,
+            "topics": "Other Partition Functions",
+            "score": 0.313
+          },
+          {
+            "nptel_id": "115106111",
+            "nptel_title": "Statistical Mechanics",
+            "professor": "Prof. Ashwin Joy",
+            "week": 8,
+            "topics": "Grand Canonical Ensemble",
+            "score": 0.291
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104103112",
+            "nptel_title": "Thermodynamics: Classical to statistical",
+            "professor": "Prof. Sandip Paul",
+            "week": 8,
+            "topics": "Rotational and vibrational partition function",
+            "score": 0.487
+          },
+          {
+            "nptel_id": "103103355",
+            "nptel_title": "Applied Statistical Thermodynamics",
+            "professor": "Prof. Tamal Banerjee",
+            "week": 9,
+            "topics": "Vibrational Partition Function",
+            "score": 0.443
+          },
+          {
+            "nptel_id": "103103355",
+            "nptel_title": "Applied Statistical Thermodynamics",
+            "professor": "Prof. Tamal Banerjee",
+            "week": 2,
+            "topics": "Canonical Partition Function",
+            "score": 0.435
+          },
+          {
+            "nptel_id": "104103112",
+            "nptel_title": "Thermodynamics: Classical to statistical",
+            "professor": "Prof. Sandip Paul",
+            "week": 7,
+            "topics": "Translational partition function",
+            "score": 0.346
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Thermodynamics & its Application",
+        "score": 0.35,
+        "swayam_id": "nou26_me07",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Shweta Tripathi",
+        "credits": 2,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_me07/preview"
+      }
+    ]
+  }
+}

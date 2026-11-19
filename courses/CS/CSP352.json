@@ -1,0 +1,203 @@
+{
+  "id": 13,
+  "course_code": "CSP352",
+  "cross_listed_codes": [],
+  "course_name": "AI-AUGMENTED SOFTWARE DEVELOPMENT",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-4",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 4
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE",
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D1/ED-1 203/204",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 203/204"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "P23 & T23/DEPT",
+        "slots": [
+          {
+            "id": "T",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Dhiman saha"
+      ]
+    },
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "X",
+        "slots": [
+          {
+            "id": "X",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "T12 & R23",
+        "slots": [
+          {
+            "id": "T",
+            "occurrences": [
+              1,
+              2
+            ]
+          },
+          {
+            "id": "R",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Dhiman Saha",
+        "Dr. Amit Kumar Dhar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "IC100",
+    "expression": {
+      "course_code": "IC100"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to LLM-based software engineering: Role of LLMs in the software development lifecycle – coding assistants – testing and debugging support – documentation and review – limitations of LLM outputs – academic integrity and responsible use. Prompting as interface design: Role and task specification – constraints and acceptance criteria – input/output formatting – structured prompting – prompt refinement for software tasks – prompt reuse as configuration artifact. LLMs as software components: LLM APIs – request/response patterns – context handling – conversation state – output parsing – schema-based validation – error handling and retries. Structured outputs and integration: JSON outputs – lightweight schemas – deterministic wrappers – validation before execution – integration into software pipelines. From assistants to agents: Chatbots versus agents – perceive-think- act-observe loop – tool use – simple state handling – single-agent task execution. Tools and tool registries: Function/tool calling – tool abstraction – file, search, and execution tools – schemas for tools – permissions and scope control. Agent harness engineering: Harness definition – bounded execution – step limits – runtime policies – trace logging – human-in-the-loop approvals – failure handling and recovery. Agentic workflow patterns: ReAct-style loops – planner-executor pattern – retrieval-assisted workflows – choosing the simplest effective orchestration pattern. Evaluation harnesses: Task suites – success criteria – regression testing – step count, latency, and error metrics – qualitative evaluation – LLM-as-judge and rubric-based assessment. Observability and debugging: Trajectories and traces – prompt/tool/output inspection – episode logging – failure attribution – improving prompts, tools, and harness settings from evidence. Safety and governance: Prompt injection overview – unsafe tool use – privacy and data leakage risks – permission design – sandboxing – human review for high-impact actions. Capstone development and review: Team project planning – design of an LLM-integrated or agentic system – implementation with runtime harness and evaluation harness – demo and technical reflection.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to LLM-based software engineering",
+        "topics": "Role of LLMs in the software development lifecycle – coding assistants – testing and debugging support – documentation and review – limitations of LLM outputs – academic integrity and responsible use. Prompting as interface design: Role and task specification – constraints and acceptance criteria – input/output formatting – structured prompting – prompt refinement for software tasks – prompt reuse as configuration artifact. LLMs as software components: LLM APIs – request/response patterns – context handling – conversation state – output parsing – schema-based validation – error handling and retries. Structured outputs and integration: JSON outputs – lightweight schemas – deterministic wrappers – validation before execution – integration into software pipelines. From assistants to agents: Chatbots versus agents – perceive-think- act-observe loop – tool use – simple state handling – single-agent task execution. Tools and tool registries: Function/tool calling – tool abstraction – file, search, and execution tools – schemas for tools – permissions and scope control. Agent harness engineering: Harness definition – bounded execution – step limits – runtime policies – trace logging – human-in-the-loop approvals – failure handling and recovery. Agentic workflow patterns: ReAct-style loops – planner-executor pattern – retrieval-assisted workflows – choosing the simplest effective orchestration pattern. Evaluation harnesses: Task suites – success criteria – regression testing – step count, latency, and error metrics – qualitative evaluation – LLM-as-judge and rubric-based assessment. Observability and debugging: Trajectories and traces – prompt/tool/output inspection – episode logging – failure attribution – improving prompts, tools, and harness settings from evidence. Safety and governance: Prompt injection overview – unsafe tool use – privacy and data leakage risks – permission design – sandboxing – human review for high-impact actions. Capstone development and review: Team project planning – design of an LLM-integrated or agentic system – implementation with runtime harness and evaluation harness – demo and technical reflection"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf",
+      "List of courses V.1.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to LLM-based software engineering",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Agile Software Development",
+        "score": 0.416,
+        "swayam_id": "imb26_mg193",
+        "national_coordinator": "IIMB",
+        "host_institute": "IIM Bangalore",
+        "instructors": "Prof. Saideep Ratnam",
+        "credits": 2,
+        "weeks": 6,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg193/preview"
+      }
+    ]
+  }
+}

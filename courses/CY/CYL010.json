@@ -1,0 +1,182 @@
+{
+  "id": 34,
+  "course_code": "CYL010",
+  "cross_listed_codes": [],
+  "course_name": "Chemistry-1",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "K/SD-1 110/111",
+        "slots": [
+          {
+            "id": "K",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "SD-1 110/111"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "X/SD-1 110/111",
+        "slots": [
+          {
+            "id": "X",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "SD-1 110/111"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Suchetan Pal",
+        "Dr. Hemanta Kumar Kisan (IC)"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Chemistry - I",
+        "score": 0.621,
+        "nptel_ids": [
+          "104106072"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Chemistry - II",
+        "score": 0.552,
+        "nptel_ids": [
+          "104106074"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Co-ordination chemistry (chemistry of transition elements)",
+        "score": 0.55,
+        "nptel_ids": [
+          "104105033",
+          "104105085"
+        ],
+        "professors": [
+          "Prof. D. Ray"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Basic Organic Chemistry",
+        "score": 0.432,
+        "swayam_id": "cec26_cy10",
+        "national_coordinator": "CEC",
+        "host_institute": "Jawaharlal Nehru University",
+        "instructors": "Prof. B. S. Balaji",
+        "credits": 4,
+        "weeks": 15,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_cy10/preview"
+      },
+      {
+        "title": "Chemistry of d – Block Elements, Quantum Chemistry and Spectroscopy",
+        "score": 0.4,
+        "swayam_id": "cec26_cy09",
+        "national_coordinator": "CEC",
+        "host_institute": "Dr. Harisingh Gaur Vishwavidyalaya, Sagar",
+        "instructors": "Dr. Niraj Upadhyay",
+        "credits": 4,
+        "weeks": 16,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_cy09/preview"
+      }
+    ]
+  }
+}

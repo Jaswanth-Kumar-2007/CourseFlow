@@ -1,0 +1,112 @@
+{
+  "id": 384,
+  "course_code": "CSL515",
+  "cross_listed_codes": [],
+  "course_name": "Randomized Algorithms",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL252",
+    "expression": {
+      "course_code": "CSL252"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL252",
+      "percentage": 10
+    },
+    {
+      "course_code": "CS515",
+      "percentage": 90
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction and basic tools: random sequence. Generating uniform random numbers: the linear congruential method and others. Statistical tests for random numbers: Chi-square test, Kolmogorov- Smirnov test, empirical I theoretical I spectral tests. Non-uniform random sequences. Tools and techniques of randomized algorithms: game theoretic techniques, moments and deviations, tail inequalities. The probabilistic method: Lovasz Local Lemma, Markov chains and random walks, algebraic techniques.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction and basic tools",
+        "topics": "random sequence. Generating uniform random numbers: the linear congruential method and others. Statistical tests for random numbers: Chi-square test, Kolmogorov- Smirnov test, empirical I theoretical I spectral tests. Non-uniform random sequences. Tools and techniques of randomized algorithms: game theoretic techniques, moments and deviations, tail inequalities. The probabilistic method: Lovasz Local Lemma, Markov chains and random walks, algebraic techniques"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Randomized Algorithms",
+        "score": 0.633,
+        "nptel_ids": [
+          "106103187"
+        ],
+        "professors": [
+          "Prof. Benny George K"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction and basic tools",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

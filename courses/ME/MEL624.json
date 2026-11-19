@@ -1,0 +1,128 @@
+{
+  "id": 470,
+  "course_code": "MEL624",
+  "cross_listed_codes": [],
+  "course_name": "Energy Conservation and Management",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL211, MEL313.",
+    "expression": {
+      "text": "MEL211, MEL313",
+      "course_codes": [
+        "MEL211",
+        "MEL313"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: National and international status of energy and power, environmental aspects associated with energy utilization; Energy audits and surveys-concept, significance, types, methodology, Energy conservation acts and policies. Energy Economics: Investment appraisal indexes, cost benefit analysis, fixed and variable costs, interest charges, payback period, net present value, internal rate of return, life cycle costing. Energy conservation in Stream generator and distribution network: Efficiency testing, control mechanism, steam traps, condensate recovery, use of insulation and refractories. Energy conservation in pumping system: Pumps, fans, blowers, compressor, and associated supply system. Waste heat recovery: Recuperative and regenerative heat exchangers, Cogeneration/Combined heat and power unit (CHP), economics of CHP. Energy conservation in building heating/cooling: Building envelope, human thermal comfort, HVAC systems, problems with traditions design and alternate approaches, Passive heating/cooling, thermal energy storage.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "National and international status of energy and power, environmental aspects associated with energy utilization"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Energy audits and surveys-concept, significance, types, methodology, Energy conservation acts and policies. Energy Economics: Investment appraisal indexes, cost benefit analysis, fixed and variable costs, interest charges, payback period, net present value, internal rate of return, life cycle costing. Energy conservation in Stream generator and distribution network: Efficiency testing, control mechanism, steam traps, condensate recovery, use of insulation and refractories. Energy conservation in pumping system: Pumps, fans, blowers, compressor, and associated supply system. Waste heat recovery: Recuperative and regenerative heat exchangers, Cogeneration/Combined heat and power unit (CHP), economics of CHP. Energy conservation in building heating/cooling: Building envelope, human thermal comfort, HVAC systems, problems with traditions design and alternate approaches, Passive heating/cooling, thermal energy storage"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Energy conservation and waste heat recovery",
+        "score": 0.397,
+        "nptel_ids": [
+          "112105221"
+        ],
+        "professors": [],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Conservation Economics",
+        "score": 0.351,
+        "nptel_ids": [
+          "102104086"
+        ],
+        "professors": [
+          "Dr. Ankur Awadhiya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "id": 302,
+  "course_code": "MEP102",
+  "cross_listed_codes": [],
+  "course_name": "Digital fabrication",
+  "level": 1,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0.5-3",
+    "lecture": 1,
+    "tutorial": 0.5,
+    "practical": 3
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G3",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "H3",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "OWQSU",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Purnendu Das"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Theory of projections; Orthographic projection; Isometric projection and perspective projection; Familiarization with 3D solid modelling (CAD) for the creation of engineering and freeform geometries; 3D Scanning using CMM and laser scanners and their applications and Preparatory activities for 3D Printing: Conversion of CAD model into a real part, stl format ant its importance, slicing, effect of part orientation; 3D printing of the part: Introduction to additive manufacturing process; conventional machining processes: turning, centering, drilling, and milling; CNC programming, Familiarization with machining processes using tabletop reconfigurable CNC machines; Familiarization with Casting, Welding, and molding and its inspection; Laser-based manufacturing processes (Demonstration of Laser cutting machine); Introduction to the concept of Digital manufacturing and industry 4.0",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Theory of projections"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Orthographic projection"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Isometric projection and perspective projection"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Familiarization with 3D solid modelling (CAD) for the creation of engineering and freeform geometries"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "3D Scanning using CMM and laser scanners and their applications and Preparatory activities for 3D Printing: Conversion of CAD model into a real part, stl format ant its importance, slicing, effect of part orientation"
+      },
+      {
+        "index": 6,
+        "title": "3D printing of the part",
+        "topics": "Introduction to additive manufacturing process"
+      },
+      {
+        "index": 7,
+        "title": "conventional machining processes",
+        "topics": "turning, centering, drilling, and milling"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "CNC programming, Familiarization with machining processes using tabletop reconfigurable CNC machines"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Familiarization with Casting, Welding, and molding and its inspection"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Laser-based manufacturing processes (Demonstration of Laser cutting machine)"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Introduction to the concept of Digital manufacturing and industry 4.0"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "3D printing of the part",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "conventional machining processes",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

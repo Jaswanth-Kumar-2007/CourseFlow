@@ -1,0 +1,246 @@
+{
+  "id": 322,
+  "course_code": "MMP401",
+  "cross_listed_codes": [],
+  "course_name": "Thin Film Fabrication and Characterization Lab",
+  "level": 4,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "Q",
+        "slots": [
+          {
+            "id": "Q",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arvind Singh",
+        "Dr. Amit Kumar Mishra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Fabrication of Thin films: Metal oxide thin films using e-beam, sputtering; polymer thin film using spin- coating techniques; Metal thin films using thermal deposition and sputtering techniques; Characterization of thin films; Thickness measurement using profilometer; Morphology and elemental information using SEM/EDAX; Conductivity measurement using probe method; Surface roughness measurement using AFM; Structural properties using XRD.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Fabrication of Thin films",
+        "topics": "Metal oxide thin films using e-beam, sputtering"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "polymer thin film using spin- coating techniques"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Metal thin films using thermal deposition and sputtering techniques"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Characterization of thin films"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Thickness measurement using profilometer"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Morphology and elemental information using SEM/EDAX"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Conductivity measurement using probe method"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Surface roughness measurement using AFM"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Structural properties using XRD"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.33,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113105100",
+        "title": "Scanning Electron / Ion / Probe Microscopy in Materials Characterization",
+        "professor": "Prof. Debabrata Pradhan",
+        "modules_covered": [
+          7,
+          8
+        ]
+      },
+      {
+        "nptel_id": "127105531",
+        "title": "Thin Film Technology",
+        "professor": "Prof. Samit K Ray",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Fabrication of Thin films",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "127105531",
+            "nptel_title": "Thin Film Technology",
+            "professor": "Prof. Samit K Ray",
+            "week": 8,
+            "topics": "Mechanical, structural and optical characterization of thin films",
+            "score": 0.547
+          },
+          {
+            "nptel_id": "127105531",
+            "nptel_title": "Thin Film Technology",
+            "professor": "Prof. Samit K Ray",
+            "week": 9,
+            "topics": "Surface and interface characterization of films and heterostructures",
+            "score": 0.529
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113105100",
+            "nptel_title": "Scanning Electron / Ion / Probe Microscopy in Materials Characterization",
+            "professor": "Prof. Debabrata Pradhan",
+            "week": 8,
+            "topics": "Mechanical, chemical, and electric properties measurement using probe microscope, Manipulation of atoms and molecules using AFM and STM, Industrial applications.",
+            "score": 0.274
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113105100",
+            "nptel_title": "Scanning Electron / Ion / Probe Microscopy in Materials Characterization",
+            "professor": "Prof. Debabrata Pradhan",
+            "week": 8,
+            "topics": "Mechanical, chemical, and electric properties measurement using probe microscope, Manipulation of atoms and molecules using AFM and STM, Industrial applications.",
+            "score": 0.277
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

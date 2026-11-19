@@ -1,0 +1,421 @@
+{
+  "id": 25,
+  "course_code": "CSL606",
+  "cross_listed_codes": [],
+  "course_name": "Advance Data Structure and Algorithms",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "CSE",
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "MTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D/L-101",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-101"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. I Vinod Kumar Reddy"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL202",
+      "percentage": 10
+    },
+    {
+      "course_code": "CSL252",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Review of basic Data structure: stack Queue linked list, balanced binary search trees, graph data structure; Review of basic algorithms: sorting and searching, greedy algorithms and dynamic programming, graph algorithms; Advanced topics: Amortised analysis; Disjoint sets / union-find; Mergeable heaps; Linear programming; Max flow in networks; String matching; NP completeness, Approximation algorithms; Randomized Algorithm, Stable matching.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Review of basic Data structure",
+        "topics": "stack Queue linked list, balanced binary search trees, graph data structure"
+      },
+      {
+        "index": 2,
+        "title": "Review of basic algorithms",
+        "topics": "sorting and searching, greedy algorithms and dynamic programming, graph algorithms"
+      },
+      {
+        "index": 3,
+        "title": "Advanced topics",
+        "topics": "Amortised analysis"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Disjoint sets / union-find"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Mergeable heaps"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Linear programming"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Max flow in networks"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "String matching"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "NP completeness, Approximation algorithms"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Randomized Algorithm, Stable matching"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Data Structure and algorithms using Java",
+        "score": 0.493,
+        "nptel_ids": [
+          "106105225"
+        ],
+        "professors": [
+          "Prof. Debasis Samanta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Data Structures And Algorithms",
+        "score": 0.483,
+        "nptel_ids": [
+          "106102064"
+        ],
+        "professors": [
+          "Prof. Naveen Garg"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Programming, Data Structures and Algorithms",
+        "score": 0.405,
+        "nptel_ids": [
+          "106106127"
+        ],
+        "professors": [
+          "Prof. Hema A Murthy, Dr. N S. Narayanaswamy, Prof. Shankar Balachandran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.7,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105242",
+        "title": "Selected Topics in Algorithms",
+        "professor": "Prof. Palash Dey",
+        "modules_covered": [
+          6,
+          7,
+          9,
+          10
+        ]
+      },
+      {
+        "nptel_id": "106106131",
+        "title": "Design and Analysis of Algorithms",
+        "professor": "Prof. Madhavan Mukund",
+        "modules_covered": [
+          1,
+          5,
+          9
+        ]
+      },
+      {
+        "nptel_id": "106105225",
+        "title": "Data Structure and algorithms using Java",
+        "professor": "Prof. Debasis Samanta",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "106106145",
+        "title": "Programming, Data Structures and Algorithms using Python",
+        "professor": "Prof. Madhavan Mukund",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Review of basic Data structure",
+        "matches": [
+          {
+            "nptel_id": "106106145",
+            "nptel_title": "Programming, Data Structures and Algorithms using Python",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 7,
+            "topics": "Abstract datatypes Classes and objects in Python \"Linked\" lists: find, insert, delete Binary search trees: find, insert, delete Height-balanced binary search trees",
+            "score": 0.271
+          },
+          {
+            "nptel_id": "106105225",
+            "nptel_title": "Data Structure and algorithms using Java",
+            "professor": "Prof. Debasis Samanta",
+            "week": 3,
+            "topics": "Linked lists and its various operations, stack and queue",
+            "score": 0.24
+          },
+          {
+            "nptel_id": "106105225",
+            "nptel_title": "Data Structure and algorithms using Java",
+            "professor": "Prof. Debasis Samanta",
+            "week": 4,
+            "topics": "Java implementation of linked lists, stack and queue",
+            "score": 0.237
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 1,
+            "topics": "Searching in list: binary search",
+            "score": 0.227
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Review of basic algorithms",
+        "matches": [
+          {
+            "nptel_id": "106103187",
+            "nptel_title": "Randomized Algorithms",
+            "professor": "Prof. Benny George K",
+            "week": 8,
+            "topics": "Graph Algorithms",
+            "score": 0.412
+          },
+          {
+            "nptel_id": "106105225",
+            "nptel_title": "Data Structure and algorithms using Java",
+            "professor": "Prof. Debasis Samanta",
+            "week": 9,
+            "topics": "Algorithms (Part-I): Searching and sorting algorithms",
+            "score": 0.291
+          },
+          {
+            "nptel_id": "106105225",
+            "nptel_title": "Data Structure and algorithms using Java",
+            "professor": "Prof. Debasis Samanta",
+            "week": 11,
+            "topics": "Algorithms (Part-II): Greedy algorithms, shortest path algorithms",
+            "score": 0.276
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Advanced topics",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 3,
+            "topics": "Priority queues, heaps",
+            "score": 0.225
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 4,
+            "topics": "Priority queues, heaps",
+            "score": 0.225
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105242",
+            "nptel_title": "Selected Topics in Algorithms",
+            "professor": "Prof. Palash Dey",
+            "week": 9,
+            "topics": "FPTAS for Knapsack, Linear Programming Basics",
+            "score": 0.42
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105242",
+            "nptel_title": "Selected Topics in Algorithms",
+            "professor": "Prof. Palash Dey",
+            "week": 2,
+            "topics": "Max-Flow Min-Cut Theorem, Application of Network Flows, Edmond's Matching Algorithm",
+            "score": 0.257
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105242",
+            "nptel_title": "Selected Topics in Algorithms",
+            "professor": "Prof. Palash Dey",
+            "week": 7,
+            "topics": "NP-Completeness",
+            "score": 0.646
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 1,
+            "topics": "Intractability: NP completeness",
+            "score": 0.458
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105242",
+            "nptel_title": "Selected Topics in Algorithms",
+            "professor": "Prof. Palash Dey",
+            "week": 3,
+            "topics": "Randomization as Algorithm Design Technique, Karger's Min Cut Algorithm, Randomized Algorithm for 2-SAT",
+            "score": 0.235
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

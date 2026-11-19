@@ -1,0 +1,453 @@
+{
+  "id": 400,
+  "course_code": "DSL506",
+  "cross_listed_codes": [],
+  "course_name": "Deep Learning for Computer Vision",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction and Overview: Course Overview and Motivation; Introduction to Image Formation, Capture and Representation; Linear Filtering, Correlation, Convolution. Visual Features and Representations: Edge, Blobs, Corner Detection; Scale Space and Scale Selection; SIFT, SURF; HoG, LBP, etc. Visual Matching: Bag-of-words, VLAD; RANSAC, Hough transform; Pyramid Matching; Optical Flow. Convolutional Neural Networks (CNNs): Introduction to CNNs; Evolution of CNN Architectures: AlexNet, ZFNet, VGG, InceptionNets, ResNets, DenseNets. CNNs for Recognition, Verification, Detection, Segmentation: CNNs for Recognition and Verification (Siamese Networks, Triplet Loss, Ranking Loss); CNNs for Detection: R-CNN, Fast R-CNN, YOLO; CNNs for Segmentation: FCN, SegNet, U-Net, Mask-RCNN. Recurrent Neural Networks (RNNs): Review of RNNs; CNN+ RNN Models for Video Understanding: Spatio-temporal Models, Action/Activity Recognition. Attention Models: Introduction to Attention Models in Vision; Vision and Language: Image Captioning, Visual QA, Visual Dialog; Spatial Transformers; Transformer Networks Deep Generative Models: Review of (Popular) Deep Generative Models: GANs, VAEs; Other Generative Models: PixelRNNs, NADE, Normalizing Flows, etc. Variants and Applications of Generative Models in Vision: Applications: Image Editing, lnpainting, Superresolution, Variants: CycleGANs, Progressive GANs, StackGANs, Pix2Pix, etc. Recent Trends: Zero-shot, One-shot, Few-shot Learning; Self-supervised Learning; Reinforcement Learning in Vision.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction and Overview",
+        "topics": "Course Overview and Motivation"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Introduction to Image Formation, Capture and Representation"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Linear Filtering, Correlation, Convolution. Visual Features and Representations: Edge, Blobs, Corner Detection"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Scale Space and Scale Selection"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "SIFT, SURF"
+      },
+      {
+        "index": 6,
+        "title": "HoG, LBP, etc. Visual Matching",
+        "topics": "Bag-of-words, VLAD"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "RANSAC, Hough transform"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Pyramid Matching"
+      },
+      {
+        "index": 9,
+        "title": "Optical Flow. Convolutional Neural Networks (CNNs)",
+        "topics": "Introduction to CNNs"
+      },
+      {
+        "index": 10,
+        "title": "Evolution of CNN Architectures",
+        "topics": "AlexNet, ZFNet, VGG, InceptionNets, ResNets, DenseNets. CNNs for Recognition, Verification, Detection, Segmentation: CNNs for Recognition and Verification (Siamese Networks, Triplet Loss, Ranking Loss)"
+      },
+      {
+        "index": 11,
+        "title": "CNNs for Detection",
+        "topics": "R-CNN, Fast R-CNN, YOLO"
+      },
+      {
+        "index": 12,
+        "title": "CNNs for Segmentation",
+        "topics": "FCN, SegNet, U-Net, Mask-RCNN. Recurrent Neural Networks (RNNs): Review of RNNs"
+      },
+      {
+        "index": 13,
+        "title": "CNN+ RNN Models for Video Understanding",
+        "topics": "Spatio-temporal Models, Action/Activity Recognition. Attention Models: Introduction to Attention Models in Vision"
+      },
+      {
+        "index": 14,
+        "title": "Vision and Language",
+        "topics": "Image Captioning, Visual QA, Visual Dialog"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "Spatial Transformers"
+      },
+      {
+        "index": 16,
+        "title": "Transformer Networks Deep Generative Models",
+        "topics": "Review of (Popular) Deep Generative Models: GANs, VAEs"
+      },
+      {
+        "index": 17,
+        "title": "Other Generative Models",
+        "topics": "PixelRNNs, NADE, Normalizing Flows, etc. Variants and Applications of Generative Models in Vision: Applications: Image Editing, lnpainting, Superresolution, Variants: CycleGANs, Progressive GANs, StackGANs, Pix2Pix, etc. Recent Trends: Zero-shot, One-shot, Few-shot Learning"
+      },
+      {
+        "index": 18,
+        "title": null,
+        "topics": "Self-supervised Learning"
+      },
+      {
+        "index": 19,
+        "title": null,
+        "topics": "Reinforcement Learning in Vision"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Deep Learning for Computer Vision",
+        "score": 0.667,
+        "nptel_ids": [
+          "106106224"
+        ],
+        "professors": [
+          "Prof. Vineeth N Balasubramanian"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.47,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106106224",
+        "title": "Deep Learning for Computer Vision",
+        "professor": "Prof. Vineeth N Balasubramanian",
+        "modules_covered": [
+          1,
+          3,
+          9,
+          12,
+          13,
+          15,
+          16
+        ]
+      },
+      {
+        "nptel_id": "108103174",
+        "title": "Computer Vision and Image Processing - Fundamentals and Applications",
+        "professor": "Prof. M. K. Bhuyan",
+        "modules_covered": [
+          2,
+          9
+        ]
+      },
+      {
+        "nptel_id": "108105103",
+        "title": "Deep Learning For Visual Computing",
+        "professor": "Prof. Debdoot Sheet",
+        "modules_covered": [
+          9,
+          16
+        ]
+      },
+      {
+        "nptel_id": "108106189",
+        "title": "Modern Computer Vision",
+        "professor": "Prof. A. N. Rajagopalan",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction and Overview",
+        "matches": [
+          {
+            "nptel_id": "106106224",
+            "nptel_title": "Deep Learning for Computer Vision",
+            "professor": "Prof. Vineeth N Balasubramanian",
+            "week": 1,
+            "topics": "Introduction and Overview Course Introduction and Overview History (Optional) Image Formation (Optional) Image Representation Linear Filtering, Correlation, Convolution Code Walkthroughs",
+            "score": 0.306
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108103174",
+            "nptel_title": "Computer Vision and Image Processing - Fundamentals and Applications",
+            "professor": "Prof. M. K. Bhuyan",
+            "week": 1,
+            "topics": "Introduction to Computer Vision and Basic Concepts of Image Formation: Introduction and Goals of Computer Vision and Image Processing, Image Formation Concepts.",
+            "score": 0.259
+          },
+          {
+            "nptel_id": "108103174",
+            "nptel_title": "Computer Vision and Image Processing - Fundamentals and Applications",
+            "professor": "Prof. M. K. Bhuyan",
+            "week": 3,
+            "topics": "Fundamental Concepts of Image Formation: Camera Calibration, Image Formation in a Stereo Vision Setup, Image Reconstruction from a Series of Projections.",
+            "score": 0.237
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106224",
+            "nptel_title": "Deep Learning for Computer Vision",
+            "professor": "Prof. Vineeth N Balasubramanian",
+            "week": 2,
+            "topics": "Visual Features and Representations Edge Detection From Edges to Blobs and Corners Scale Space, Image Pyramids and Filter Banks SIFT and Variants Human Visual System (Optional) Code Walkthroughs",
+            "score": 0.291
+          },
+          {
+            "nptel_id": "106106224",
+            "nptel_title": "Deep Learning for Computer Vision",
+            "professor": "Prof. Vineeth N Balasubramanian",
+            "week": 1,
+            "topics": "Introduction and Overview Course Introduction and Overview History (Optional) Image Formation (Optional) Image Representation Linear Filtering, Correlation, Convolution Code Walkthroughs",
+            "score": 0.221
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108106189",
+            "nptel_title": "Modern Computer Vision",
+            "professor": "Prof. A. N. Rajagopalan",
+            "week": 7,
+            "topics": "Blob detection, SIFT, Feature descriptors, SURF",
+            "score": 0.347
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "HoG, LBP, etc. Visual Matching",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": "Optical Flow. Convolutional Neural Networks (CNNs)",
+        "matches": [
+          {
+            "nptel_id": "106106224",
+            "nptel_title": "Deep Learning for Computer Vision",
+            "professor": "Prof. Vineeth N Balasubramanian",
+            "week": 4,
+            "topics": "Convolutional Neural Networks for Image Classification Convolutional Neural Networks: An Introduction Backpropagation in CNNs CNN Architecture for Image Classification Code Walkthroughs",
+            "score": 0.358
+          },
+          {
+            "nptel_id": "108105103",
+            "nptel_title": "Deep Learning For Visual Computing",
+            "professor": "Prof. Debdoot Sheet",
+            "week": 6,
+            "topics": "Introduction to Convolutional Neural Networks (CNN) and LeNet",
+            "score": 0.319
+          },
+          {
+            "nptel_id": "106106184",
+            "nptel_title": "Deep Learning",
+            "professor": "Prof. Sudarshan Iyengar,Dr. Padmavati",
+            "week": 10,
+            "topics": "Convolutional Neural Networks, LeNet, AlexNet, ZF-Net, VGGNet, GoogLeNet, ResNet, Visualizing Convolutional Neural Networks, Guided Backpropagation, Deep Dream, Deep Art, Fooling Convolutional Neural Networks",
+            "score": 0.262
+          },
+          {
+            "nptel_id": "108103174",
+            "nptel_title": "Computer Vision and Image Processing - Fundamentals and Applications",
+            "professor": "Prof. M. K. Bhuyan",
+            "week": 11,
+            "topics": "Applications of Computer Vision: Artificial Neural Network for Pattern Classification, Convolutional Neural Networks, Autoencoders.",
+            "score": 0.227
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": "Evolution of CNN Architectures",
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": "CNNs for Detection",
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": "CNNs for Segmentation",
+        "matches": [
+          {
+            "nptel_id": "106106224",
+            "nptel_title": "Deep Learning for Computer Vision",
+            "professor": "Prof. Vineeth N Balasubramanian",
+            "week": 7,
+            "topics": "Recurrent Neural Networks and their use in Vision Recurrent Neural Networks: Introduction Backpropagation in RNNs LSTMs and GRUs Video Understanding using CNNs and RNNs Code Walkthroughs",
+            "score": 0.298
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "title": "CNN+ RNN Models for Video Understanding",
+        "matches": [
+          {
+            "nptel_id": "106106224",
+            "nptel_title": "Deep Learning for Computer Vision",
+            "professor": "Prof. Vineeth N Balasubramanian",
+            "week": 8,
+            "topics": "Attention Models and Transformers Attention in Vision Models: An Introduction Soft and Hard Attention: Image Captioning Self-Attention and Transformers Code Walkthroughs",
+            "score": 0.261
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "title": "Vision and Language",
+        "matches": []
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106224",
+            "nptel_title": "Deep Learning for Computer Vision",
+            "professor": "Prof. Vineeth N Balasubramanian",
+            "week": 9,
+            "topics": "Vision Transformers and Applications From Transformers to Vision Transformers Transformers for Detection Transformers for Segmentation Code Walkthroughs",
+            "score": 0.237
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "title": "Transformer Networks Deep Generative Models",
+        "matches": [
+          {
+            "nptel_id": "106106224",
+            "nptel_title": "Deep Learning for Computer Vision",
+            "professor": "Prof. Vineeth N Balasubramanian",
+            "week": 10,
+            "topics": "Deep Generative Models: GANs and VAEs Deep Generative Models: An Introduction Generative Adversarial Networks GAN Hacks and Improvements Variational Autoencoders and Disentanglement Code Walkthroughs",
+            "score": 0.514
+          },
+          {
+            "nptel_id": "108105103",
+            "nptel_title": "Deep Learning For Visual Computing",
+            "professor": "Prof. Debdoot Sheet",
+            "week": 11,
+            "topics": "Generative Models with Adversarial Learning",
+            "score": 0.29
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "title": "Other Generative Models",
+        "matches": []
+      },
+      {
+        "index": 18,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 19,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

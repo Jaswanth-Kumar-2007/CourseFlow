@@ -1,0 +1,295 @@
+{
+  "id": 11,
+  "course_code": "CSL301",
+  "cross_listed_codes": [],
+  "course_name": "Operating Systems",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E/L-101",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-101"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "O23/DEPT",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. SK Subidh Ali"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL202 and CSL251",
+    "expression": {
+      "all_of": [
+        {
+          "course_code": "CSL202"
+        },
+        {
+          "course_code": "CSL251"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Introduction to OS, Virtualization, Concurrency, Persistence; CPU Virtualization: Process, Process API, PCB, Mechanism, CPU Scheduling, Multilevel feedback queue; Memory Virtualization: Address space, Memory API, Mechanism, address translation, segmentation, paging, TLBs, policies, swapping; Concurrency: concurrency and threads, Thread API, locks, condition variables, semaphore, concurrency bugs; Persistence: I/O devices, Hard disk drives, Redundant Arrays of Independent Disks (RAID), file and directories, file system implementation; Security: Introduction to Operating System Security, Authentication, Access Control, Protecting Information With Cryptography, Distributed System Security; Tools: xv6.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Introduction to OS, Virtualization, Concurrency, Persistence"
+      },
+      {
+        "index": 2,
+        "title": "CPU Virtualization",
+        "topics": "Process, Process API, PCB, Mechanism, CPU Scheduling, Multilevel feedback queue"
+      },
+      {
+        "index": 3,
+        "title": "Memory Virtualization",
+        "topics": "Address space, Memory API, Mechanism, address translation, segmentation, paging, TLBs, policies, swapping"
+      },
+      {
+        "index": 4,
+        "title": "Concurrency",
+        "topics": "concurrency and threads, Thread API, locks, condition variables, semaphore, concurrency bugs"
+      },
+      {
+        "index": 5,
+        "title": "Persistence",
+        "topics": "I/O devices, Hard disk drives, Redundant Arrays of Independent Disks (RAID), file and directories, file system implementation"
+      },
+      {
+        "index": 6,
+        "title": "Security",
+        "topics": "Introduction to Operating System Security, Authentication, Access Control, Protecting Information With Cryptography, Distributed System Security"
+      },
+      {
+        "index": 7,
+        "title": "Tools",
+        "topics": "xv6"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Operating Systems",
+        "score": 0.624,
+        "nptel_ids": [
+          "106102132",
+          "106108101"
+        ],
+        "professors": [
+          "Prof. P.C.P. Bhatt",
+          "Prof. Sorav Bansal"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Introduction to Operating Systems",
+        "score": 0.535,
+        "nptel_ids": [
+          "106106144"
+        ],
+        "professors": [
+          "Prof. Chester Rebeiro"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.71,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106102132",
+        "title": "Operating Systems",
+        "professor": "Prof. Sorav Bansal",
+        "modules_covered": [
+          1,
+          3
+        ]
+      },
+      {
+        "nptel_id": "106105214",
+        "title": "Operating System Fundamentals",
+        "professor": "Prof. Santanu Chattopadhyay",
+        "modules_covered": [
+          2,
+          4
+        ]
+      },
+      {
+        "nptel_id": "106106144",
+        "title": "Introduction to Operating Systems",
+        "professor": "Prof. Chester Rebeiro",
+        "modules_covered": [
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "106102132",
+            "nptel_title": "Operating Systems",
+            "professor": "Prof. Sorav Bansal",
+            "week": 1,
+            "topics": "Introduction to OS Abstractions, Systems Calls and Threads",
+            "score": 0.226
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "CPU Virtualization",
+        "matches": [
+          {
+            "nptel_id": "106105214",
+            "nptel_title": "Operating System Fundamentals",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 8,
+            "topics": "CPU Scheduling",
+            "score": 0.43
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Memory Virtualization",
+        "matches": [
+          {
+            "nptel_id": "106102132",
+            "nptel_title": "Operating Systems",
+            "professor": "Prof. Sorav Bansal",
+            "week": 3,
+            "topics": "Address Translation (Virtual Memory)",
+            "score": 0.321
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Concurrency",
+        "matches": [
+          {
+            "nptel_id": "106105214",
+            "nptel_title": "Operating System Fundamentals",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 5,
+            "topics": "Concurrency and Synchronization - Part I",
+            "score": 0.244
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Persistence",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Security",
+        "matches": [
+          {
+            "nptel_id": "106106144",
+            "nptel_title": "Introduction to Operating Systems",
+            "professor": "Prof. Chester Rebeiro",
+            "week": 8,
+            "topics": "Operating System Security",
+            "score": 0.408
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Tools",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

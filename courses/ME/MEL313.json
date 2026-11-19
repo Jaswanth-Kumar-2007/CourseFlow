@@ -1,0 +1,419 @@
+{
+  "id": 107,
+  "course_code": "MEL313",
+  "cross_listed_codes": [
+    {
+      "code": "ME213",
+      "credits": {
+        "min": 3.5,
+        "max": 3.5
+      },
+      "for_program": "BTech"
+    }
+  ],
+  "course_name": "Heat and Mass Transfer",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0.5-0",
+    "lecture": 3,
+    "tutorial": 0.5,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3.5,
+    "max": 3.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C/L-101",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-101"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "X/L-101",
+        "slots": [
+          {
+            "id": "X",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-101"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Udayraj"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Rate equation and conservation of energy equations, modes of heat transfer; Conduction: 1D steady heat conduction with and without heat generation, Unsteady state heat conduction (lumped capacitance method and Heisler chart), heat transfer from extended surfaces; Convection: Governing equations, dimensional analysis, boundary layers, Forced convection - external and internal flows, Natural and mixed convection; Heat Exchanger: Design and types of heat exchangers: Analysis of heat exchanger: LMTD and effectiveness-NTU methods; Radiation: Processes and properties, Black and real body radiation, view factor and radiation exchanges between surfaces in an enclosure; Mass Transfer: Concept of mass transfer.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Rate equation and conservation of energy equations, modes of heat transfer"
+      },
+      {
+        "index": 2,
+        "title": "Conduction",
+        "topics": "1D steady heat conduction with and without heat generation, Unsteady state heat conduction (lumped capacitance method and Heisler chart), heat transfer from extended surfaces"
+      },
+      {
+        "index": 3,
+        "title": "Convection",
+        "topics": "Governing equations, dimensional analysis, boundary layers, Forced convection - external and internal flows, Natural and mixed convection"
+      },
+      {
+        "index": 4,
+        "title": "Heat Exchanger",
+        "topics": "Design and types of heat exchangers: Analysis of heat exchanger: LMTD and effectiveness-NTU methods"
+      },
+      {
+        "index": 5,
+        "title": "Radiation",
+        "topics": "Processes and properties, Black and real body radiation, view factor and radiation exchanges between surfaces in an enclosure"
+      },
+      {
+        "index": 6,
+        "title": "Mass Transfer",
+        "topics": "Concept of mass transfer"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Heat and Mass Transfer",
+        "score": 0.673,
+        "nptel_ids": [
+          "112101097",
+          "112108149"
+        ],
+        "professors": [
+          "Prof. Pradip Dutta",
+          "Prof. S.P. Sukhatme, Prof. U.N. Gaitonde"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Advanced Heat and Mass Transfer",
+        "score": 0.576,
+        "nptel_ids": [
+          "103105052"
+        ],
+        "professors": [
+          "Dr. Saikat Chakraborty"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Heat transfer",
+        "score": 0.546,
+        "nptel_ids": [
+          "103101137",
+          "103103031",
+          "103103032",
+          "103105140",
+          "112106315"
+        ],
+        "professors": [
+          "Dr. Anil Verma",
+          "Prof .Dr.C. Balaji",
+          "Prof. A.K. Ghoshal",
+          "Prof. Ganesh A. Viswanathan",
+          "Prof. Sunando Dasgupta"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.83,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "103105140",
+        "title": "Heat Transfer",
+        "professor": "Prof. Sunando Dasgupta",
+        "modules_covered": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112105271",
+        "title": "Conduction and Convection Heat Transfer",
+        "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+        "modules_covered": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "nptel_id": "103101137",
+        "title": "Heat transfer",
+        "professor": "Prof. Ganesh A. Viswanathan",
+        "modules_covered": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112106315",
+        "title": "Heat Transfer",
+        "professor": "Prof .Dr.C. Balaji",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Conduction",
+        "matches": [
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 5,
+            "topics": "2-D Steady State Heat Conduction; Transient Heat Conduction - Lumped Analysis",
+            "score": 0.444
+          },
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 2,
+            "topics": "1-D Steady State Heat Conduction",
+            "score": 0.443
+          },
+          {
+            "nptel_id": "112106315",
+            "nptel_title": "Heat Transfer",
+            "professor": "Prof .Dr.C. Balaji",
+            "week": 7,
+            "topics": "Unsteady heat Conduction Lumped capacitance Method Method of Separation of variables",
+            "score": 0.442
+          },
+          {
+            "nptel_id": "103105140",
+            "nptel_title": "Heat Transfer",
+            "professor": "Prof. Sunando Dasgupta",
+            "week": 3,
+            "topics": "Conduction with Thermal Energy Generation, Heat Transfer from Extended Surfaces, Introduction to Two-Dimensional, Steady-State Conduction",
+            "score": 0.341
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Convection",
+        "matches": [
+          {
+            "nptel_id": "103108123",
+            "nptel_title": "Transport Processes I: Heat and Mass Transfer",
+            "professor": "Prof. V. Kumaran",
+            "week": 9,
+            "topics": "Forced convection.",
+            "score": 0.372
+          },
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 9,
+            "topics": "Internal Forced Convection",
+            "score": 0.327
+          },
+          {
+            "nptel_id": "103105140",
+            "nptel_title": "Heat Transfer",
+            "professor": "Prof. Sunando Dasgupta",
+            "week": 8,
+            "topics": "Free Convection, The Governing Equations for Laminar Boundary Layers, Laminar Free Convection on a Vertical Surface, The Effects of Turbulence, Empirical Correlations for External Free Convection Flows and Within Parallel Plate Channels, Combined Free and Forced Convection",
+            "score": 0.297
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 25,
+            "topics": "Forced Convection : Introduction",
+            "score": 0.281
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Heat Exchanger",
+        "matches": [
+          {
+            "nptel_id": "103105140",
+            "nptel_title": "Heat Transfer",
+            "professor": "Prof. Sunando Dasgupta",
+            "week": 10,
+            "topics": "Heat Exchangers, The Overall Heat Transfer Coefficient, Heat Exchanger Analysis: Use of the Log Mean Temperature Difference, Heat Exchanger Analysis: The Effectiveness-NTU Method, Heat Exchanger Design and Performance Calculations",
+            "score": 0.466
+          },
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 12,
+            "topics": "Heat Exchangers",
+            "score": 0.349
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 57,
+            "topics": "Parallel Flow Heat Exchangers",
+            "score": 0.224
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Radiation",
+        "matches": [
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 49,
+            "topics": "Radiation Exchange - View Factor",
+            "score": 0.295
+          },
+          {
+            "nptel_id": "103105140",
+            "nptel_title": "Heat Transfer",
+            "professor": "Prof. Sunando Dasgupta",
+            "week": 12,
+            "topics": "Radiation Exchange Between Surfaces - The View Factor, Blackbody Radiation Exchange, Radiation Exchange Between Opaque, Diffuse, Gray Surfaces in an Enclosure, Radiation Exchange with Participating Media",
+            "score": 0.273
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 50,
+            "topics": "View Factor Examples",
+            "score": 0.242
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Mass Transfer",
+        "matches": [
+          {
+            "nptel_id": "103103145",
+            "nptel_title": "Mass Transfer Operations -I",
+            "professor": "Dr. B. Mandal",
+            "week": 3,
+            "topics": "Mass transfer coefficient concept and classifications, Dimensionless groups and correlations for convective mass transfer coefficients, Mass transfer coefficient in laminar flow, Boundary Layer Theory and mass transfer coefficients in turbulent flow",
+            "score": 0.401
+          },
+          {
+            "nptel_id": "103103145",
+            "nptel_title": "Mass Transfer Operations -I",
+            "professor": "Dr. B. Mandal",
+            "week": 4,
+            "topics": "Mass transfer theories, Interphase mass transfer, Interphase mass transfer and material balance for operating line, Number of ideal stages in counter current operation: graphical and algebraic methods",
+            "score": 0.347
+          },
+          {
+            "nptel_id": "112107211",
+            "nptel_title": "Convective Heat Transfer",
+            "professor": "Dr. Arup Kumar Das",
+            "week": 4,
+            "topics": "Tutorials on Convection inside duct, Rayleigh Benard Convection, Heat Transfer with Phase Change, Mass Transfer, Tutorials on Phase change and mass transfer",
+            "score": 0.322
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

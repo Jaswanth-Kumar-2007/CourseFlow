@@ -1,0 +1,142 @@
+{
+  "id": 130,
+  "course_code": "MML502",
+  "cross_listed_codes": [],
+  "course_name": "Thermodynamics and Phase Equilibria",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H/ED-2 212/213",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-2 212/213"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ashutosh Kumar and Dr. Shobhit Pratap Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CYL504",
+      "percentage": 10
+    },
+    {
+      "course_code": "MEL211",
+      "percentage": 5
+    },
+    {
+      "course_code": "MML201"
+    }
+  ],
+  "syllabus": {
+    "raw": "Thermodynamic fundamentals: First, second and third law of thermodynamics, Principles and equations for closed and open systems, Principle of irreversible thermodynamics, Statistical interpretation of entropy, Types of entropy, Free energy functions and criteria for equilibrium (unary system), Stable, metastable, and unstable equilibria, stability function for binary and multicomponent phases. applications to materials and metallurgical systems. Driving force and fluxes for diffusion, laws of diffusion and their application. Kinetics: Absolute reaction rate theory and its applications to simple metallurgical reactions. Solutions: Thermodynamic formalisms for binary and multicomponent metallic solutions, compounds and ordered phases, Gibbs energy-composition/Temperature diagrams. Regular solution model, Chemical potential. Binary Phase Equilibria and their Computation: Thermodynamics of phase equilibria, Binary Phase Diagrams and their Computation: Gibbs Phase rule, Lever rule, Computation of phase diagrams binary Isomorphous systems (Cu-Ni system), Congruent minima and maxima, iso-Gibbs energy curves, miscibility gaps and spinodal decomposition, Eutectic and peritectic type phase diagrams, Evolution of microstructures during equilibrium cooling of alloys in different types of phase diagrams. Introduction to Iron-Carbon phase diagram, Eutectoid transformation, hypo- eutectoid steels and pearlite transformation and their microstructure during cooling, Ternary Phase Equilibria and Their Computation - Ternary phase diagrams: Representation, lever rule, two-, three-, and four-phase equilibria, Isomorphous systems, congruent minima and maxima, miscibility gaps, Eutectic, peritectic and quasi peritectic phase diagrams, Interpretation of ternary phase diagrams. Scheil' s scheme of representing reactions taking place in ternary alloys during equilibrium cooling.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Thermodynamic fundamentals",
+        "topics": "First, second and third law of thermodynamics, Principles and equations for closed and open systems, Principle of irreversible thermodynamics, Statistical interpretation of entropy, Types of entropy, Free energy functions and criteria for equilibrium (unary system), Stable, metastable, and unstable equilibria, stability function for binary and multicomponent phases. applications to materials and metallurgical systems. Driving force and fluxes for diffusion, laws of diffusion and their application. Kinetics: Absolute reaction rate theory and its applications to simple metallurgical reactions. Solutions: Thermodynamic formalisms for binary and multicomponent metallic solutions, compounds and ordered phases, Gibbs energy-composition/Temperature diagrams. Regular solution model, Chemical potential. Binary Phase Equilibria and their Computation: Thermodynamics of phase equilibria, Binary Phase Diagrams and their Computation: Gibbs Phase rule, Lever rule, Computation of phase diagrams binary Isomorphous systems (Cu-Ni system), Congruent minima and maxima, iso-Gibbs energy curves, miscibility gaps and spinodal decomposition, Eutectic and peritectic type phase diagrams, Evolution of microstructures during equilibrium cooling of alloys in different types of phase diagrams. Introduction to Iron-Carbon phase diagram, Eutectoid transformation, hypo- eutectoid steels and pearlite transformation and their microstructure during cooling, Ternary Phase Equilibria and Their Computation - Ternary phase diagrams: Representation, lever rule, two-, three-, and four-phase equilibria, Isomorphous systems, congruent minima and maxima, miscibility gaps, Eutectic, peritectic and quasi peritectic phase diagrams, Interpretation of ternary phase diagrams. Scheil' s scheme of representing reactions taking place in ternary alloys during equilibrium cooling"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Thermodynamics Of Fluid Phase Equilibria",
+        "score": 0.583,
+        "nptel_ids": [
+          "103104129"
+        ],
+        "professors": [
+          "Dr. Jayant K. Singh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Thermodynamic fundamentals",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

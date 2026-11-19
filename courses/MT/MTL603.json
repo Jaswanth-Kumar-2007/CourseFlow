@@ -1,0 +1,212 @@
+{
+  "id": 479,
+  "course_code": "MTL603",
+  "cross_listed_codes": [],
+  "course_name": "Digital Manufacturing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to manufacturing techniques: casting, welding, forming, machining etc; Introduction to CAD/CAM: Computer graphics, CNC, CNC coding etc; Introduction to DM- History, development, applications, components; Theory System of Digital manufacturing Science: Operation reference mode and architecture of the digital manufacturing system, modelling theory and method of the digital manufacturing, the macro integrity theory of the digital manufacturing system and the meta theory constructing digital manufacturing; Manufacturing Informatics in Digital Manufacturing Science: The principle and properties of manufacturing information, the measurement and materialization of manufacturing information, self-assembling and the synthesis of manufacturing information and information security. Digital twin for smart manufacturing: Background, concept etc; Cyber-Physical Fusion in Digital twin Shop-Floor: Discussion on fusion of physical elements in physical shop-floor (PS), model fusion in virtual shop-floor (VS), data fusion in shop-floor digital twin data (SDTD), and fusion of services in shop- floor service systems (SSS). Digital Twin-Driven Prognostics and Health Management: How DT is use to emulate physical equipment thoroughly with high fidelity and how it can help digital continuous monitoring; Digital Twin and Virtual Reality and Augmented Reality/Mixed Reality: How to integrate VR, AR and MR with the DT will be discussed to provide more immersive and interactive services to users.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to manufacturing techniques",
+        "topics": "casting, welding, forming, machining etc"
+      },
+      {
+        "index": 2,
+        "title": "Introduction to CAD/CAM",
+        "topics": "Computer graphics, CNC, CNC coding etc"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Introduction to DM- History, development, applications, components"
+      },
+      {
+        "index": 4,
+        "title": "Theory System of Digital manufacturing Science",
+        "topics": "Operation reference mode and architecture of the digital manufacturing system, modelling theory and method of the digital manufacturing, the macro integrity theory of the digital manufacturing system and the meta theory constructing digital manufacturing"
+      },
+      {
+        "index": 5,
+        "title": "Manufacturing Informatics in Digital Manufacturing Science",
+        "topics": "The principle and properties of manufacturing information, the measurement and materialization of manufacturing information, self-assembling and the synthesis of manufacturing information and information security. Digital twin for smart manufacturing: Background, concept etc"
+      },
+      {
+        "index": 6,
+        "title": "Cyber-Physical Fusion in Digital twin Shop-Floor",
+        "topics": "Discussion on fusion of physical elements in physical shop-floor (PS), model fusion in virtual shop-floor (VS), data fusion in shop-floor digital twin data (SDTD), and fusion of services in shop- floor service systems (SSS). Digital Twin-Driven Prognostics and Health Management: How DT is use to emulate physical equipment thoroughly with high fidelity and how it can help digital continuous monitoring"
+      },
+      {
+        "index": 7,
+        "title": "Digital Twin and Virtual Reality and Augmented Reality/Mixed Reality",
+        "topics": "How to integrate VR, AR and MR with the DT will be discussed to provide more immersive and interactive services to users"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Design For Manufacturing",
+        "score": 0.407,
+        "nptel_ids": [
+          "112101005"
+        ],
+        "professors": [
+          "Prof. A. De"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Manufacturing Processes I",
+        "score": 0.387,
+        "nptel_ids": [
+          "112107144",
+          "112107145"
+        ],
+        "professors": [
+          "Dr. D. K. Dwivedi, Dr. Inderdeep Singh , Dr. D. B. Karunakar",
+          "Prof. H.S. Shan, Prof. S.R. Gupta, Dr. Pradeep Kumar"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Manufacturing Processes II",
+        "score": 0.365,
+        "nptel_ids": [
+          "112105126",
+          "112105127"
+        ],
+        "professors": [
+          "Prof. A.B. Chattopadhyay, Prof. A.K. Chattopadhyay, Prof. S. Paul"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to manufacturing techniques",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Introduction to CAD/CAM",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Theory System of Digital manufacturing Science",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Manufacturing Informatics in Digital Manufacturing Science",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Cyber-Physical Fusion in Digital twin Shop-Floor",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Digital Twin and Virtual Reality and Augmented Reality/Mixed Reality",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "manual",
+    "matches": [
+      {
+        "title": "CAD/CAM Computer Aided Design / Computer Aided Manufacturing",
+        "score": null,
+        "swayam_id": "nou26_me10",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Prof. K.T. Mannan",
+        "credits": 2,
+        "weeks": 6,
+        "level": [
+          "DIPLOMA"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_me10/preview"
+      }
+    ]
+  }
+}

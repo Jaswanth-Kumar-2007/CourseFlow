@@ -1,0 +1,155 @@
+{
+  "id": 360,
+  "course_code": "BML615",
+  "cross_listed_codes": [],
+  "course_name": "Biomaterials Science and Engineering",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "BML512",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Biomaterials, Background history. Properties (Mechanical and Physicochemical), Resorb ability, biodegradation. Biofilm, Material characterization — Analytical instruments. Biological responses, compatibility, cytotoxicity, Proteins, Tissue and blood. Response Cell-biomaterial interaction. Animal trials (in vivo models). Metals types, classifications, applications. Polymers-types, classifications, applications. Biopolymers, Hydrogels. Drug delivery systems/encapsulation. Biomaterials for cardiovascular/ pulmonary/ ophthalmological applications. Biomaterials for cancer.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Biomaterials, Background history. Properties (Mechanical and Physicochemical), Resorb ability, biodegradation. Biofilm, Material characterization — Analytical instruments. Biological responses, compatibility, cytotoxicity, Proteins, Tissue and blood. Response Cell-biomaterial interaction. Animal trials (in vivo models). Metals types, classifications, applications. Polymers-types, classifications, applications. Biopolymers, Hydrogels. Drug delivery systems/encapsulation. Biomaterials for cardiovascular/ pulmonary/ ophthalmological applications. Biomaterials for cancer"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Material Science and Engineering",
+        "score": 0.457,
+        "nptel_ids": [
+          "113107078"
+        ],
+        "professors": [
+          "Dr. Vivek Pancholi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Materials Science and Engineering",
+        "score": 0.427,
+        "nptel_ids": [
+          "113102080",
+          "113106032"
+        ],
+        "professors": [
+          "Dr. Ranjit Bauri",
+          "Prof. Rajesh Prasad\r\n"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Introduction to Biomaterials",
+        "score": 0.41,
+        "nptel_ids": [
+          "113104009"
+        ],
+        "professors": [
+          "Dr. Birkamjit Basu, Dr. Kantesh Balani"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "102106057",
+        "title": "Medical Biomaterials",
+        "professor": "Prof. Mukesh Doble",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102106057",
+            "nptel_title": "Medical Biomaterials",
+            "professor": "Prof. Mukesh Doble",
+            "week": null,
+            "topics": "Week  1: Introduction to Biomaterials Week    Background history Week    History Week    Properties (Mechanical and Physico-chemical) Week    Properties (Mechanical and Physico-chemical) Week Week  2: Mechanical properties Week    Mechanical properties Resorbability, biodegradation Resorbability, bi",
+            "score": 0.516
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

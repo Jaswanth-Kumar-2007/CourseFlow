@@ -1,0 +1,183 @@
+{
+  "id": 456,
+  "course_code": "MAL515",
+  "cross_listed_codes": [],
+  "course_name": "Algebraic Topology",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL500 or equivalent.",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL500"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MA517",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "The Fundamental Group: Paths and homotopy - contractible spaces and homotopy type - fundamental group and its applications – simply connected spaces - Siefert-Van Kampen theorem and its applications. Covering Spaces: Lifting properties - applications of the homotopy lifting theorem - lifting of an arbitrary map - covering homomorphisms - universal covering space and its applications. Finite Simplicial Complexes: Simplicial complexes - polyhedra and triangulations - simplicial approximation - barycentric subdivision. Simplicial Homology: Orientation of simplicial complexes - simplicial chain complex and Homology - properties of integral homology groups - degree of a map and its applications - Lefschetz fixed point theorem and the Borsuk-Ulam theorem.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "The Fundamental Group",
+        "topics": "Paths and homotopy - contractible spaces and homotopy type - fundamental group and its applications – simply connected spaces - Siefert-Van Kampen theorem and its applications. Covering Spaces: Lifting properties - applications of the homotopy lifting theorem - lifting of an arbitrary map - covering homomorphisms - universal covering space and its applications. Finite Simplicial Complexes: Simplicial complexes - polyhedra and triangulations - simplicial approximation - barycentric subdivision. Simplicial Homology: Orientation of simplicial complexes - simplicial chain complex and Homology - properties of integral homology groups - degree of a map and its applications - Lefschetz fixed point theorem and the Borsuk-Ulam theorem"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Algebraic Topology",
+        "score": 0.636,
+        "nptel_ids": [
+          "111101002"
+        ],
+        "professors": [
+          "Prof. G.K. Srinivasan"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Introduction to Algebraic Topology (Part_I)",
+        "score": 0.521,
+        "nptel_ids": [
+          "111101144"
+        ],
+        "professors": [
+          "Prof. Anant R. Shastri"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Algebraic Topology (Part-II)",
+        "score": 0.501,
+        "nptel_ids": [
+          "111101152"
+        ],
+        "professors": [
+          "Prof. Anant R. Shastri"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111101152",
+        "title": "Introduction to Algebraic Topology (Part-II)",
+        "professor": "Prof. Anant R. Shastri",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "111101144",
+        "title": "Introduction to Algebraic Topology (Part_I)",
+        "professor": "Prof. Anant R. Shastri",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "The Fundamental Group",
+        "matches": [
+          {
+            "nptel_id": "111101152",
+            "nptel_title": "Introduction to Algebraic Topology (Part-II)",
+            "professor": "Prof. Anant R. Shastri",
+            "week": 6,
+            "topics": "Review of Simplicial complexes and Simplicial homoloy",
+            "score": 0.273
+          },
+          {
+            "nptel_id": "111101144",
+            "nptel_title": "Introduction to Algebraic Topology (Part_I)",
+            "professor": "Prof. Anant R. Shastri",
+            "week": 6,
+            "topics": "Subdivision and Simplicial Approximation",
+            "score": 0.252
+          },
+          {
+            "nptel_id": "111101144",
+            "nptel_title": "Introduction to Algebraic Topology (Part_I)",
+            "professor": "Prof. Anant R. Shastri",
+            "week": 8,
+            "topics": "Covering spaces: Lifting problem",
+            "score": 0.244
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

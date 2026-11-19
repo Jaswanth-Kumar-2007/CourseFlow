@@ -1,0 +1,154 @@
+{
+  "id": 475,
+  "course_code": "MEL658",
+  "cross_listed_codes": [],
+  "course_name": "Mechanical Behaviour and Testing of Materials",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML501",
+      "percentage": 15
+    },
+    {
+      "course_code": "MEL232",
+      "percentage": 5
+    },
+    {
+      "course_code": "MEL659",
+      "percentage": 5
+    },
+    {
+      "course_code": "MML204",
+      "percentage": 10
+    },
+    {
+      "course_code": "ME559",
+      "percentage": 40
+    },
+    {
+      "course_code": "ME151",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Crystals — lattice — Elastic deformation - Theoretical strength— Real strength — defects — slip mechanism— slip system. Mechanical testing: Uniaxial monotonic tensile and compression loading— stress-strain relationship — mechanisms of deformation — Role of strain-rate — strengthening factors. Creep mechanism — Effect of load and temperature— Creep mechanism maps. Cyclic loading— Low-cycle and High-cycle fatigue- S-N curve. Tribology: Introduction - wear and friction - test methods — data processing. Corrosion: Introduction — types— test methods— data processing.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Crystals — lattice — Elastic deformation - Theoretical strength— Real strength — defects — slip mechanism— slip system. Mechanical testing: Uniaxial monotonic tensile and compression loading— stress-strain relationship — mechanisms of deformation — Role of strain-rate — strengthening factors. Creep mechanism — Effect of load and temperature— Creep mechanism maps. Cyclic loading— Low-cycle and High-cycle fatigue- S-N curve. Tribology: Introduction - wear and friction - test methods — data processing. Corrosion: Introduction — types— test methods— data processing"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Mechanical Behaviour of Materials (Part – I)",
+        "score": 0.511,
+        "nptel_ids": [
+          "113104104"
+        ],
+        "professors": [
+          "Prof. Shashank Shekhar\r\nProf. Sudhanshu Shekhar Singh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Mechanical Behaviour of Materials (Part - II)",
+        "score": 0.492,
+        "nptel_ids": [
+          "113104105"
+        ],
+        "professors": [
+          "Prof. Shashank Shekhar, Prof. Sudhanshu Shekhar Singh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Mechanical Behavior of Materials",
+        "score": 0.393,
+        "nptel_ids": [
+          "113106101"
+        ],
+        "professors": [
+          "Prof. S. Sankaran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

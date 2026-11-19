@@ -1,0 +1,146 @@
+{
+  "id": 214,
+  "course_code": "ECP211",
+  "cross_listed_codes": [],
+  "course_name": "Microcontroller and Embedded Systems Lab",
+  "level": 2,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "O",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Aditya singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL201, CSL100",
+    "expression": {
+      "text": "ECL201, CSL100",
+      "course_codes": [
+        "ECL201",
+        "CSL100"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Microcontrollers and Embedded Systems: Instruction sets, C Code as Implemented in Assembly Language for ARM Architecture, Interrupts. Interfacing: General Purpose Digital Interfacing, Analog Interfacing, Timers, Serial Communication.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Microcontrollers and Embedded Systems",
+        "topics": "Instruction sets, C Code as Implemented in Assembly Language for ARM Architecture, Interrupts. Interfacing: General Purpose Digital Interfacing, Analog Interfacing, Timers, Serial Communication"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Embedded Systems",
+        "score": 0.512,
+        "nptel_ids": [
+          "108102045",
+          "108105057"
+        ],
+        "professors": [
+          "Prof. Rajib Mall, Prof. Amit Patra, Prof. A. Routray",
+          "Prof. Santanu Chaudhary"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Embedded Systems Design",
+        "score": 0.423,
+        "nptel_ids": [
+          "106105159"
+        ],
+        "professors": [
+          "Prof. Anupam Basu"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Microcontrollers and Embedded Systems",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

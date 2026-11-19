@@ -1,0 +1,205 @@
+{
+  "id": 234,
+  "course_code": "EEP210",
+  "cross_listed_codes": [],
+  "course_name": "Digital Electronics Lab",
+  "level": 2,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "S",
+        "slots": [
+          {
+            "id": "S",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Krishna Murari"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL101, EEL203",
+    "expression": {
+      "text": "ECL101, EEL203",
+      "course_codes": [
+        "ECL101",
+        "EEL203"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "To make hands-free with FPGA Board (Spartan 6) using Xilinx 14.7. When the push button is pressed, led turns ON and otherwise, it remains OFF; Write a Verilog code (Behavioural) to implement A + B. Assume that A and B are 4 Bit Binary numbers. Simulate and implement in hardware and Write a Verilog code (Behavioural) to implement A - B. Assume that A and B are 4 Bit Binary numbers and A >= B. Simulate and implement in hardware; Verilog code to implement sector blocks and control line simulation and hardware design over the FPGA board; Verilog code to implement BCD to 7 seven- segment display interface circuit; Implement up counter (0-9) display the result in 7 segment display. Use a slow clock so that manually the output can be visualized; Verilog code to implement Johnson Counter on the FPGA board; Verilog code to Switch de-bouncing and state machines.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "To make hands-free with FPGA Board (Spartan 6) using Xilinx 14.7. When the push button is pressed, led turns ON and otherwise, it remains OFF"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Write a Verilog code (Behavioural) to implement A + B. Assume that A and B are 4 Bit Binary numbers. Simulate and implement in hardware and Write a Verilog code (Behavioural) to implement A - B. Assume that A and B are 4 Bit Binary numbers and A >= B. Simulate and implement in hardware"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Verilog code to implement sector blocks and control line simulation and hardware design over the FPGA board"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Verilog code to implement BCD to 7 seven- segment display interface circuit"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Implement up counter (0-9) display the result in 7 segment display. Use a slow clock so that manually the output can be visualized"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Verilog code to implement Johnson Counter on the FPGA board"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Verilog code to Switch de-bouncing and state machines"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Basic Electronics and Lab",
+        "score": 0.411,
+        "nptel_ids": [
+          "122106025",
+          "122106026"
+        ],
+        "professors": [
+          "Prof. T.S. Natarajan"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Electronics",
+        "score": 0.407,
+        "nptel_ids": [
+          "115102014"
+        ],
+        "professors": [
+          "Prof. D.C. Dube"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

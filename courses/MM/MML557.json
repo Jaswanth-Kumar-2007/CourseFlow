@@ -1,0 +1,140 @@
+{
+  "id": 320,
+  "course_code": "MML557",
+  "cross_listed_codes": [],
+  "course_name": "Deformation Behavior of Materials",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Shobhit P. Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML254",
+      "percentage": 20
+    },
+    {
+      "course_code": "MEL658",
+      "percentage": 60
+    }
+  ],
+  "syllabus": {
+    "raw": "Module 1: Fundamentals of Material Deformation - Definitions of stress and strain (true vs. engineering), Elastic behavior and moduli in isotropic and anisotropic materials - Yielding criteria: von Mises, Tresca, and critical resolved shear stress, Plasticity basics: flow rules and strain hardening, Introduction to constitutive behavior and deformation maps. Module 2: Dislocations and Crystal Plasticity - Dislocation types, Burgers vector, and slip systems, Dislocation motion, glide, and climb, Dislocation interactions and forest hardening, Cross-slip, jogs, and dynamic recovery, Crystal plasticity models and Taylor factor. Module 3: Strengthening Mechanisms in Materials - Solid solution strengthening and lattice distortion, Precipitation and particle strengthening (Orowan looping), Grain size strengthening: Hall-Petch effect, Work hardening and strain path effects, Strengthening in polymers, ceramics, and composites. Module 4: Time-Dependent and Rate-Dependent Deformation - Viscoplastic deformation and flow laws, Strain-rate sensitivity and them-value, High-temperature deformation and transition to creep, Stress relaxation and creep recovery, Strain rate-temperature-structure maps. Module 5: Fracture Mechanics and Ductile-Brittle Transitions - Ductile fracture: void nucleation, growth, and coalescence, Brittle fracture and cleavage planes, Griffith theory and fracture toughness (K_IC, G_IC), Microstructure-fracture property correlations, DBTT in BCC metals and toughening strategies in ceramics. Module 6: Fatigue and Cyclic Deformation - S-N curves, fatigue limit, and Basquin's law, Low-cycle vs. high-cycle fatigue, Crack initiation and propagation in fatigue, Microstructural features of fatigue damage, Fatigue life prediction models: Miner's rule, Paris law. Module 7: Deformation in Non-Metallic and Emerging Materials - Plasticity in ceramics and brittle materials, Viscoelasticity and rubber elasticity in polymers, Deformation in amorphous metals and metallic glasses, Size effects and plasticity in nanomaterials, Mechanical behavior of biological materials. Module 8: Constitutive Model\\ng and Multiscale Approaches - Overview of empirical and physics-based constitutive models, J2 plasticity, kinematic/isotropic hardening, Crystal Plasticity finite element method (CPFEM), Multiscale modelling: atomistic to continuum, Case studies: forming simulations, high-strain- rate modelling.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "topics": "Fundamentals of Material Deformation - Definitions of stress and strain (true vs. engineering), Elastic behavior and moduli in isotropic and anisotropic materials - Yielding criteria: von Mises, Tresca, and critical resolved shear stress, Plasticity basics: flow rules and strain hardening, Introduction to constitutive behavior and deformation maps. Module 2: Dislocations and Crystal Plasticity - Dislocation types, Burgers vector, and slip systems, Dislocation motion, glide, and climb, Dislocation interactions and forest hardening, Cross-slip, jogs, and dynamic recovery, Crystal plasticity models and Taylor factor. Module 3: Strengthening Mechanisms in Materials - Solid solution strengthening and lattice distortion, Precipitation and particle strengthening (Orowan looping), Grain size strengthening: Hall-Petch effect, Work hardening and strain path effects, Strengthening in polymers, ceramics, and composites. Module 4: Time-Dependent and Rate-Dependent Deformation - Viscoplastic deformation and flow laws, Strain-rate sensitivity and them-value, High-temperature deformation and transition to creep, Stress relaxation and creep recovery, Strain rate-temperature-structure maps. Module 5: Fracture Mechanics and Ductile-Brittle Transitions - Ductile fracture: void nucleation, growth, and coalescence, Brittle fracture and cleavage planes, Griffith theory and fracture toughness (K_IC, G_IC), Microstructure-fracture property correlations, DBTT in BCC metals and toughening strategies in ceramics. Module 6: Fatigue and Cyclic Deformation - S-N curves, fatigue limit, and Basquin's law, Low-cycle vs. high-cycle fatigue, Crack initiation and propagation in fatigue, Microstructural features of fatigue damage, Fatigue life prediction models: Miner's rule, Paris law. Module 7: Deformation in Non-Metallic and Emerging Materials - Plasticity in ceramics and brittle materials, Viscoelasticity and rubber elasticity in polymers, Deformation in amorphous metals and metallic glasses, Size effects and plasticity in nanomaterials, Mechanical behavior of biological materials. Module 8: Constitutive Model\\ng and Multiscale Approaches - Overview of empirical and physics-based constitutive models, J2 plasticity, kinematic/isotropic hardening, Crystal Plasticity finite element method (CPFEM), Multiscale modelling: atomistic to continuum, Case studies: forming simulations, high-strain- rate modelling"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Mechanical Behavior of Materials",
+        "score": 0.423,
+        "nptel_ids": [
+          "113106101"
+        ],
+        "professors": [
+          "Prof. S. Sankaran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Creep deformation of materials",
+        "score": 0.363,
+        "nptel_ids": [
+          "113106088"
+        ],
+        "professors": [
+          "Prof. Srikant Gollapudi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

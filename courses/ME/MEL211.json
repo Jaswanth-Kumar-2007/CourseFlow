@@ -1,0 +1,496 @@
+{
+  "id": 106,
+  "course_code": "MEL211",
+  "cross_listed_codes": [],
+  "course_name": "Thermodynamics",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1-0",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A12/L-105",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "L-105"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "A3/L-105",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-105"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sampad Laha"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML201"
+    },
+    {
+      "course_code": "CYL504"
+    }
+  ],
+  "syllabus": {
+    "raw": "Introductory concepts and definitions: Macroscopic and microscopic point of view, system, surroundings, boundary, thermodynamics properties, thermodynamics state and equilibrium, steady state, work interaction, various forms of work; First law of thermodynamics: Quasi-static and reversible processes; Heat interaction; Adiabatic process; Zeroth law of thermodynamics, temperature, Celsius scale of temperature, ideal gas scales of temperature, properties of fluids, internal energy, enthalpy, Carnot cycle; First law analysis for a control volume/open system, steady-state and transient processes with engineering applications; Second law of thermodynamics: Kelvin-Planck’s statement, Clausius Statement and corollaries, Heat engines and refrigerators, absolute temperature scale, Second law analysis for a control volume/open system, steady-state and transient processes with engineering applications; Entropy and the Clausius inequality: Second law in terms of entropy, adiabatic-reversible- isentropic processes, entropy generation, the Gibbs equation, entropy for ideal gases, entropy change for reversible and irreversible processes, concepts of availability and exergy analysis for closed and open systems; Properties of Substances: Properties of pure substances – phase equilibrium diagrams p-v, p-T, T-s and h-s planes; dryness fraction, steam tables and Mollier diagram; Thermodynamics property relations: Maxwells relations, TdS relations, ratio of heat capacities.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introductory concepts and definitions",
+        "topics": "Macroscopic and microscopic point of view, system, surroundings, boundary, thermodynamics properties, thermodynamics state and equilibrium, steady state, work interaction, various forms of work"
+      },
+      {
+        "index": 2,
+        "title": "First law of thermodynamics",
+        "topics": "Quasi-static and reversible processes"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Heat interaction"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Adiabatic process"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Zeroth law of thermodynamics, temperature, Celsius scale of temperature, ideal gas scales of temperature, properties of fluids, internal energy, enthalpy, Carnot cycle"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "First law analysis for a control volume/open system, steady-state and transient processes with engineering applications"
+      },
+      {
+        "index": 7,
+        "title": "Second law of thermodynamics",
+        "topics": "Kelvin-Planck’s statement, Clausius Statement and corollaries, Heat engines and refrigerators, absolute temperature scale, Second law analysis for a control volume/open system, steady-state and transient processes with engineering applications"
+      },
+      {
+        "index": 8,
+        "title": "Entropy and the Clausius inequality",
+        "topics": "Second law in terms of entropy, adiabatic-reversible- isentropic processes, entropy generation, the Gibbs equation, entropy for ideal gases, entropy change for reversible and irreversible processes, concepts of availability and exergy analysis for closed and open systems"
+      },
+      {
+        "index": 9,
+        "title": "Properties of Substances",
+        "topics": "Properties of pure substances – phase equilibrium diagrams p-v, p-T, T-s and h-s planes"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "dryness fraction, steam tables and Mollier diagram"
+      },
+      {
+        "index": 11,
+        "title": "Thermodynamics property relations",
+        "topics": "Maxwells relations, TdS relations, ratio of heat capacities"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Thermodynamics",
+        "score": 0.589,
+        "nptel_ids": [
+          "102106026",
+          "112102255",
+          "127106135"
+        ],
+        "professors": [
+          "Prof. Anand T. N. C",
+          "Prof. G.K. Suraishkumar",
+          "Prof. S.R kale"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Basic Thermodynamics",
+        "score": 0.476,
+        "nptel_ids": [
+          "112104113",
+          "112105123",
+          "112108148"
+        ],
+        "professors": [
+          "Prof. K. Srinivasan, Prof. Pradip Dutta",
+          "Prof. Suman Chakraborty",
+          "Prof. Y.V.C. Rao, Prof. Gautam Biswas"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Engineering Thermodynamics",
+        "score": 0.47,
+        "nptel_ids": [
+          "101104063",
+          "101104067",
+          "112106310",
+          "112106320"
+        ],
+        "professors": [
+          "Dr. D.P. Mishra",
+          "Dr. Jayant K. Singh",
+          "Prof. Babu Viswanathan",
+          "Prof. V. Raghavan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.64,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112106320",
+        "title": "Engineering Thermodynamics",
+        "professor": "Prof. V. Raghavan",
+        "modules_covered": [
+          2,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "nptel_id": "112105220",
+        "title": "Laws of thermodynamics",
+        "professor": "Prof. Suman Chakraborty",
+        "modules_covered": [
+          2,
+          5,
+          7
+        ]
+      },
+      {
+        "nptel_id": "112105266",
+        "title": "Concepts of Thermodynamics",
+        "professor": "Prof. Suman Chakraborty, Prof. Aditya Bandopadhyay",
+        "modules_covered": [
+          2,
+          7,
+          9
+        ]
+      },
+      {
+        "nptel_id": "112102255",
+        "title": "Thermodynamics",
+        "professor": "Prof. S.R kale",
+        "modules_covered": [
+          5,
+          8
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introductory concepts and definitions",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "First law of thermodynamics",
+        "matches": [
+          {
+            "nptel_id": "112105220",
+            "nptel_title": "Laws of thermodynamics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 2,
+            "topics": "First Law of thermodynamics",
+            "score": 0.413
+          },
+          {
+            "nptel_id": "112106320",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Prof. V. Raghavan",
+            "week": 8,
+            "topics": "Second law of thermodynamics",
+            "score": 0.31
+          },
+          {
+            "nptel_id": "112105266",
+            "nptel_title": "Concepts of Thermodynamics",
+            "professor": "Prof. Suman Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 7,
+            "topics": "Second law of thermodynamics",
+            "score": 0.31
+          },
+          {
+            "nptel_id": "112105266",
+            "nptel_title": "Concepts of Thermodynamics",
+            "professor": "Prof. Suman Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 5,
+            "topics": "First law of thermodynamics for open systems - I",
+            "score": 0.248
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112102255",
+            "nptel_title": "Thermodynamics",
+            "professor": "Prof. S.R kale",
+            "week": 2,
+            "topics": "Conservation of mass for closed and open systems. First law of Thermodynamics.Internal energy. Enthalpy.",
+            "score": 0.247
+          },
+          {
+            "nptel_id": "112105220",
+            "nptel_title": "Laws of thermodynamics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 2,
+            "topics": "First Law of thermodynamics",
+            "score": 0.224
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "127106135",
+            "nptel_title": "Thermodynamics",
+            "professor": "Prof. Anand T. N. C",
+            "week": 7,
+            "topics": "First Law for Flow Processes - Derivation of general energy equation for a control volume; Steady state steady flow processes including throttling; Examples of steady flow devices; Unsteady processes; examples of steady and unsteadyI law applications for system and control volume.",
+            "score": 0.232
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Second law of thermodynamics",
+        "matches": [
+          {
+            "nptel_id": "112106320",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Prof. V. Raghavan",
+            "week": 8,
+            "topics": "Second law of thermodynamics",
+            "score": 0.345
+          },
+          {
+            "nptel_id": "112105266",
+            "nptel_title": "Concepts of Thermodynamics",
+            "professor": "Prof. Suman Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 7,
+            "topics": "Second law of thermodynamics",
+            "score": 0.345
+          },
+          {
+            "nptel_id": "101104067",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Dr. Jayant K. Singh",
+            "week": 5,
+            "topics": "The second law of thermodynamics and entropy",
+            "score": 0.274
+          },
+          {
+            "nptel_id": "112105220",
+            "nptel_title": "Laws of thermodynamics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 3,
+            "topics": "First Law (continued), Second law of thermodynamics",
+            "score": 0.249
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": "Entropy and the Clausius inequality",
+        "matches": [
+          {
+            "nptel_id": "112102255",
+            "nptel_title": "Thermodynamics",
+            "professor": "Prof. S.R kale",
+            "week": 4,
+            "topics": "Second Law. Clausius inequality. Entropy. 2 nd law for closed and open systems.Carnot's cycle",
+            "score": 0.282
+          },
+          {
+            "nptel_id": "112106320",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Prof. V. Raghavan",
+            "week": 10,
+            "topics": "Entropy",
+            "score": 0.269
+          },
+          {
+            "nptel_id": "103103144",
+            "nptel_title": "Chemical Engineering Thermodynamics",
+            "professor": "Prof. Sasidhar Gumma",
+            "week": 2,
+            "topics": "Entropy and the second law",
+            "score": 0.225
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": "Properties of Substances",
+        "matches": [
+          {
+            "nptel_id": "101104067",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Dr. Jayant K. Singh",
+            "week": 2,
+            "topics": "Properties of Pure Substances",
+            "score": 0.641
+          },
+          {
+            "nptel_id": "112105266",
+            "nptel_title": "Concepts of Thermodynamics",
+            "professor": "Prof. Suman Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 2,
+            "topics": "Properties of pure substances",
+            "score": 0.641
+          },
+          {
+            "nptel_id": "112106320",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Prof. V. Raghavan",
+            "week": 5,
+            "topics": "Pure substances, Tutorial - 4",
+            "score": 0.421
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "101104063",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Dr. D.P. Mishra",
+            "week": 4,
+            "topics": "First Law of Thermodynamics for Nonflow process: Application of I Law for elementary processes, I Law analysis of Non-flow processes; Use of steam tables & Mollier diagram,",
+            "score": 0.335
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": "Thermodynamics property relations",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Thermodynamics & its Application",
+        "score": 0.465,
+        "swayam_id": "nou26_me07",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Shweta Tripathi",
+        "credits": 2,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_me07/preview"
+      }
+    ]
+  }
+}

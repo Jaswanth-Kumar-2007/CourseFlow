@@ -1,0 +1,203 @@
+{
+  "id": 194,
+  "course_code": "DSL608",
+  "cross_listed_codes": [],
+  "course_name": "Reinforcement Learning",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rajesh Kumar Mundotiya"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "Either CSL304 or CS550/DSL501 and MAL403 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "text": "Either CSL304"
+        },
+        {
+          "text": "CS550/DSL501 and MAL403"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL304",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Module 1 RL Foundations & Dynamic Programming - Theory: Agent-environment-reward framework, Markov Decision Processes: returns, value functions and Bellman equations: policy evaluation, policy improvement, policy iteration and value iteration. Lab: Build a GridWorld/FrozenLake MDP; implement policy iteration and value iteration; visualise value functions and optimal policy. Module 2 Monte Carlo & Temporal Difference Methods - Theory: Monte Carlo prediction and control- on-policy vs off-policy learning (brief importance sampling): TD(O), SARSA, Q-learning. Lab: Tabular MC control, SARSA and Q-learning on FrozenLake/Taxi/CliffWalking; compare on-policy vs off-policy behaviour. Module 3 DeepRL: Value-Based & Policy-Gradient Foundations - Theory: Function approximation, neural-network value functions: Deep Q-Networks: experience replay and target networks, policy- gradient theorem - REINFORCE. Lab: DQN on CartPole to LunarLander (replay buffer + target net); REINFORCE on CartPole. Module 4 Actor-Critic & Advanced Deep RL - Theory: Advantage Actor-Critic (A2C): deterministic policy gradients and DDPG - TD3 - Soft Actor-Critic and entropy regularization, exploration strategies (ε- greedy, entropy-based). Lah: A2C on a discrete task; SAC or TD3 on Pendulum I continuous control (Stable-Baselines3). Module 5 Model-Based, Multi-Agent, Exploration & Safe RL - Theory: Environment-dynamics modeling and planning (Dyna-Q) - cooperative vs competitive MARL: MADDPG and QMIX (overview) - curiosity- driven exploration - meta-RL and transfer (brief) - safe/constrained RL. Lab: Dyna-Q planning; one multi-agent or curiosity-driven task (PettingZoo or exploration-bonus agent). Module 6 Advanced RL: PPO, DPO & RLHF - Theory: Trust regions and Proximal Policy Optimization - preference-based RL-Reinforcement Learning from Human Feedback: reward modeling and the RLHF pipeline- Direct Preference Optimization - alignment of large models. Lab: PPO (from scratch or SB3) on LunarLander/custom env; mini RLHF/DPO pipeline on a small language model using HuggingFace TRL with a tiny preference dataset. Courses offered in the Discipline of Electric Vehicle Technology",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1 RL Foundations & Dynamic Programming - Theory",
+        "topics": "Agent-environment-reward framework, Markov Decision Processes: returns, value functions and Bellman equations: policy evaluation, policy improvement, policy iteration and value iteration. Lab: Build a GridWorld/FrozenLake MDP"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "implement policy iteration and value iteration"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "visualise value functions and optimal policy. Module 2 Monte Carlo & Temporal Difference Methods - Theory: Monte Carlo prediction and control- on-policy vs off-policy learning (brief importance sampling): TD(O), SARSA, Q-learning. Lab: Tabular MC control, SARSA and Q-learning on FrozenLake/Taxi/CliffWalking"
+      },
+      {
+        "index": 4,
+        "title": "compare on-policy vs off-policy behaviour. Module 3 DeepRL",
+        "topics": "Value-Based & Policy-Gradient Foundations - Theory: Function approximation, neural-network value functions: Deep Q-Networks: experience replay and target networks, policy- gradient theorem - REINFORCE. Lab: DQN on CartPole to LunarLander (replay buffer + target net)"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "REINFORCE on CartPole. Module 4 Actor-Critic & Advanced Deep RL - Theory: Advantage Actor-Critic (A2C): deterministic policy gradients and DDPG - TD3 - Soft Actor-Critic and entropy regularization, exploration strategies (ε- greedy, entropy-based). Lah: A2C on a discrete task"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "SAC or TD3 on Pendulum I continuous control (Stable-Baselines3). Module 5 Model-Based, Multi-Agent, Exploration & Safe RL - Theory: Environment-dynamics modeling and planning (Dyna-Q) - cooperative vs competitive MARL: MADDPG and QMIX (overview) - curiosity- driven exploration - meta-RL and transfer (brief) - safe/constrained RL. Lab: Dyna-Q planning"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "one multi-agent or curiosity-driven task (PettingZoo or exploration-bonus agent). Module 6 Advanced RL: PPO, DPO & RLHF - Theory: Trust regions and Proximal Policy Optimization - preference-based RL-Reinforcement Learning from Human Feedback: reward modeling and the RLHF pipeline- Direct Preference Optimization - alignment of large models. Lab: PPO (from scratch or SB3) on LunarLander/custom env"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "mini RLHF/DPO pipeline on a small language model using HuggingFace TRL with a tiny preference dataset. Courses offered in the Discipline of Electric Vehicle Technology"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Reinforcement Learning",
+        "score": 0.602,
+        "nptel_ids": [
+          "106106143"
+        ],
+        "professors": [
+          "Dr. B. Ravindran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1 RL Foundations & Dynamic Programming - Theory",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "compare on-policy vs off-policy behaviour. Module 3 DeepRL",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

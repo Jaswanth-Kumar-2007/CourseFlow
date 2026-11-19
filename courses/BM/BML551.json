@@ -1,0 +1,122 @@
+{
+  "id": 153,
+  "course_code": "BML551",
+  "cross_listed_codes": [],
+  "course_name": "Instrumentation in Biomedical Engineering",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "BSBM",
+      "BMD"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "BSBM",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "MTech",
+      "discipline": "BMD",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "DPGC_BSBME/Dr. Ashish K Tripathi"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "BML511",
+    "expression": {
+      "course_code": "BML511"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to Biomedical Engineering and Instrumentation, Biomedical Sensors and Transducers, Bioelectric Signals and Electrodes, Biomedical Imaging Techniques, Biomedical Optics and Photonics, Biomechanics, Biomedical Signal Processing, Biofeedback and Neurofeedback, Bioinstrumentation for Therapeutics, Wearable Biomedical Sensors, Instrumentation for Gait Analysis and Motion Capture, Biomedical Instrumentation in Cardiology, Neurology, Respiratory Care, Anesthesia, Intensive Care, Radiology, Radiation Therapy, Surgical Applications, Rehabilitation, Medical robotics, Lasers in Medicine, Mechanical ventilators, Point-of-Care Devices, Nanotechnology, Regulations, Biocompatibility and Safety.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Biomedical Engineering and Instrumentation, Biomedical Sensors and Transducers, Bioelectric Signals and Electrodes, Biomedical Imaging Techniques, Biomedical Optics and Photonics, Biomechanics, Biomedical Signal Processing, Biofeedback and Neurofeedback, Bioinstrumentation for Therapeutics, Wearable Biomedical Sensors, Instrumentation for Gait Analysis and Motion Capture, Biomedical Instrumentation in Cardiology, Neurology, Respiratory Care, Anesthesia, Intensive Care, Radiology, Radiation Therapy, Surgical Applications, Rehabilitation, Medical robotics, Lasers in Medicine, Mechanical ventilators, Point-of-Care Devices, Nanotechnology, Regulations, Biocompatibility and Safety"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

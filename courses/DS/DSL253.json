@@ -1,0 +1,225 @@
+{
+  "id": 188,
+  "course_code": "DSL253",
+  "cross_listed_codes": [],
+  "course_name": "Statistical Programming",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-2",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "X",
+        "slots": [
+          {
+            "id": "X",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "P23",
+        "slots": [
+          {
+            "id": "P",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Shivam Gupta"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL403",
+    "expression": {
+      "course_code": "MAL403"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Probability and statistics review: distributions; Sampling and Descriptive Statistics, Statistical measures; Estimation and Hypothesis Testing; Resampling Techniques, and Bootstrapping.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Probability and statistics review",
+        "topics": "distributions"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Sampling and Descriptive Statistics, Statistical measures"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Estimation and Hypothesis Testing"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Resampling Techniques, and Bootstrapping"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Programming in C++",
+        "score": 0.409,
+        "nptel_ids": [
+          "106105151"
+        ],
+        "professors": [
+          "Prof. Partha Pratim Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104101125",
+        "title": "Basic Statistical Mechanics",
+        "professor": "Prof. Biman Bagchi",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "115106111",
+        "title": "Statistical Mechanics",
+        "professor": "Prof. Ashwin Joy",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "111102112",
+        "title": "Statistical Inference",
+        "professor": "Prof. Nilladri Chaterjee",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Probability and statistics review",
+        "matches": [
+          {
+            "nptel_id": "104101125",
+            "nptel_title": "Basic Statistical Mechanics",
+            "professor": "Prof. Biman Bagchi",
+            "week": 2,
+            "topics": "Probability and Statistics, Fundamental concepts of SM",
+            "score": 0.354
+          },
+          {
+            "nptel_id": "104101125",
+            "nptel_title": "Basic Statistical Mechanics",
+            "professor": "Prof. Biman Bagchi",
+            "week": 1,
+            "topics": "Preliminaries: Objectives of Statistical Mechanics (SM), probability and statistics",
+            "score": 0.287
+          },
+          {
+            "nptel_id": "115106111",
+            "nptel_title": "Statistical Mechanics",
+            "professor": "Prof. Ashwin Joy",
+            "week": 3,
+            "topics": "Important Probability Distributions",
+            "score": 0.237
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111102112",
+            "nptel_title": "Statistical Inference",
+            "professor": "Prof. Nilladri Chaterjee",
+            "week": 6,
+            "topics": "Confidence Intervals, Concepts of hypothesis testing, Characteristics of Good Hypothesis, null and Alternative Hypotheses, Types of Errors",
+            "score": 0.24
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

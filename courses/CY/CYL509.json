@@ -1,0 +1,152 @@
+{
+  "id": 369,
+  "course_code": "CYL509",
+  "cross_listed_codes": [],
+  "course_name": "Molecular Spectroscopy and Computational Chemistry",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CYL500",
+    "expression": {
+      "course_code": "CYL500"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "PHL509",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Rotational Spectroscopy: Rigid roto model for diatomic molecules, selection rules, intensity of rotational transitions, role of nuclear spin, Isotopic substitution. Vibrational spectroscopy: Harmonic and anharmonic oscillators, Morse potential, mechanical and electrical anharmonicity, selection rules. The determination of anharmonicity constant and equilibrium vibrational frequency from fundamental and overtones. Electronic transitions: Franck-Condon principle. Vertical transitions. Selection rules, parity, symmetry and spin selection rules. Polarization of transitions. Fluorescence and phosphorescence. Raman spectroscopy: Polarizability and selection rules for rotation and vibrational Raman spectra. Perturbation theory: Time-dependent and time-independent perturbation theory with simple application Atomic term symbols for atoms. Conjugated pi-systems and Hückel theory. Group Theory: Concept of groups, symmetry operations, and symmetry elements in different molecules, matrix representations of symmetry operations, point groups, Great orthogonality theorem and Character table. Application of group theory to molecular orbital theory, molecular vibrations and vibrational spectroscopy.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Rotational Spectroscopy",
+        "topics": "Rigid roto model for diatomic molecules, selection rules, intensity of rotational transitions, role of nuclear spin, Isotopic substitution. Vibrational spectroscopy: Harmonic and anharmonic oscillators, Morse potential, mechanical and electrical anharmonicity, selection rules. The determination of anharmonicity constant and equilibrium vibrational frequency from fundamental and overtones. Electronic transitions: Franck-Condon principle. Vertical transitions. Selection rules, parity, symmetry and spin selection rules. Polarization of transitions. Fluorescence and phosphorescence. Raman spectroscopy: Polarizability and selection rules for rotation and vibrational Raman spectra. Perturbation theory: Time-dependent and time-independent perturbation theory with simple application Atomic term symbols for atoms. Conjugated pi-systems and Hückel theory. Group Theory: Concept of groups, symmetry operations, and symmetry elements in different molecules, matrix representations of symmetry operations, point groups, Great orthogonality theorem and Character table. Application of group theory to molecular orbital theory, molecular vibrations and vibrational spectroscopy"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Chemistry I:Introduction To Quantum Chemistry And Molecular Spectroscopy",
+        "score": 0.484,
+        "nptel_ids": [
+          "104106083"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Computational Chemistry",
+        "score": 0.422,
+        "nptel_ids": [
+          "104101002"
+        ],
+        "professors": [
+          "Prof. B.L. Tembe, Dr. Sanjoy Bandyopadhyay, Prof. Shachi Gosavi, Prof. Shankar Prasad Bhattacharyya, Prof. Dilip Kumar Maity"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Quantum Mechanics and Molecular Spectroscopy",
+        "score": 0.396,
+        "nptel_ids": [
+          "104101126"
+        ],
+        "professors": [
+          "Prof. Naresh Patwari"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104101126",
+        "title": "Quantum Mechanics and Molecular Spectroscopy",
+        "professor": "Prof. Naresh Patwari",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Rotational Spectroscopy",
+        "matches": [
+          {
+            "nptel_id": "104101126",
+            "nptel_title": "Quantum Mechanics and Molecular Spectroscopy",
+            "professor": "Prof. Naresh Patwari",
+            "week": 8,
+            "topics": "Selection Rules for Rotational, Vibrational and Electronic Transitions",
+            "score": 0.247
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

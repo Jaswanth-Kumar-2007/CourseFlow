@@ -1,0 +1,126 @@
+{
+  "id": 402,
+  "course_code": "DSL602",
+  "cross_listed_codes": [],
+  "course_name": "Digital Speech Processing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-2-0",
+    "lecture": 3,
+    "tutorial": 2,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DS602",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Review of digital signal processing: Discrete-time signals and systems, transform representation of signals and systems, auditory models, lossless tube models fundamentals of digital filters, sampling. Fundamentals of human hearing and speech perception, Speech production, short-time Fourier transform, acoustic phonetics, Anatomy and functions of the ear, the perception of sound, auditory models, lossless tube models. Time-domain and Frequency-domain methods for speech processing Short-time analysis (energy, magnitude, zero-crossing rate, autocorrelation), Discrete-time Fourier analysis, short-time Fourier analysis, spectrograms, Overlap-add method of synthesis, filter-bank summation method of synthesis. Cepstrum and homomorphic speech processing Homomorphic analysis, computing the short time cepstrum and the complex cepstrum, cepstrum analysis of all-pole models, cepstrum distance measures. Linear predictive analysis of speech Basic ideas, gain computation, frequency-domain interpretation, solving LPC equations, the prediction error signal. representations of LP. Algorithms for estimating speech parameters Median smoothing, speech-background discrimination, pitch period estimation, formant estimation. Applications: speech recognition, speech enhancement, speaker recognition, Hidden Markov models for speech recognition, statistical methods for speech enhancement, factor analysis for speaker recognition.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Review of digital signal processing",
+        "topics": "Discrete-time signals and systems, transform representation of signals and systems, auditory models, lossless tube models fundamentals of digital filters, sampling. Fundamentals of human hearing and speech perception, Speech production, short-time Fourier transform, acoustic phonetics, Anatomy and functions of the ear, the perception of sound, auditory models, lossless tube models. Time-domain and Frequency-domain methods for speech processing Short-time analysis (energy, magnitude, zero-crossing rate, autocorrelation), Discrete-time Fourier analysis, short-time Fourier analysis, spectrograms, Overlap-add method of synthesis, filter-bank summation method of synthesis. Cepstrum and homomorphic speech processing Homomorphic analysis, computing the short time cepstrum and the complex cepstrum, cepstrum analysis of all-pole models, cepstrum distance measures. Linear predictive analysis of speech Basic ideas, gain computation, frequency-domain interpretation, solving LPC equations, the prediction error signal. representations of LP. Algorithms for estimating speech parameters Median smoothing, speech-background discrimination, pitch period estimation, formant estimation. Applications: speech recognition, speech enhancement, speaker recognition, Hidden Markov models for speech recognition, statistical methods for speech enhancement, factor analysis for speaker recognition"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital speech processing",
+        "score": 0.669,
+        "nptel_ids": [
+          "117105145"
+        ],
+        "professors": [
+          "Prof. Shyamal Kumar Das Mandal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117105145",
+        "title": "Digital speech processing",
+        "professor": "Prof. Shyamal Kumar Das Mandal",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Review of digital signal processing",
+        "matches": [
+          {
+            "nptel_id": "117105145",
+            "nptel_title": "Digital speech processing",
+            "professor": "Prof. Shyamal Kumar Das Mandal",
+            "week": 4,
+            "topics": "Time Domain Methods in Speech Processing, Analysis and Synthesis of Pole-Zero Speech Models",
+            "score": 0.229
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

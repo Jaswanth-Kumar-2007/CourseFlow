@@ -1,0 +1,254 @@
+{
+  "id": 113,
+  "course_code": "MEL501",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Engineering Mathematics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ME - DM",
+      "TF"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C/ED-2 206/207",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-2 206/207"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Balkrishna Mehta",
+        "Dr. Ganesh Kolappan Geetha"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL304",
+      "percentage": 30
+    }
+  ],
+  "syllabus": {
+    "raw": "Ordinary Differential equations: Review of 2nd and Higher order ODEs, Systems of ODEs, Series solutions of ODEs; Numerical differentiation and integration techniques, Few numerical methods for solution of ODEs; Partial Differential equations: Basic concepts, Variable separation method, Solution of wave equation, Solutions by Fourier series; Linear algebra: Review of Matrices, Numerical linear algebra, Eigen value problems, QR and Singular value decomposition; Vector Calculus: Review of vector algebra, Vector transformations, Vector integral calculus and theorems; Optimization: One- dimensional constrained and unconstrained optimization, Multidimensional constrained and unconstrained optimization, Linear and quadratic programming; Regression analysis: Least-square regression, Newton's divided difference interpolation, Lagrange interpolation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Ordinary Differential equations",
+        "topics": "Review of 2nd and Higher order ODEs, Systems of ODEs, Series solutions of ODEs"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Numerical differentiation and integration techniques, Few numerical methods for solution of ODEs"
+      },
+      {
+        "index": 3,
+        "title": "Partial Differential equations",
+        "topics": "Basic concepts, Variable separation method, Solution of wave equation, Solutions by Fourier series"
+      },
+      {
+        "index": 4,
+        "title": "Linear algebra",
+        "topics": "Review of Matrices, Numerical linear algebra, Eigen value problems, QR and Singular value decomposition"
+      },
+      {
+        "index": 5,
+        "title": "Vector Calculus",
+        "topics": "Review of vector algebra, Vector transformations, Vector integral calculus and theorems"
+      },
+      {
+        "index": 6,
+        "title": "Optimization",
+        "topics": "One- dimensional constrained and unconstrained optimization, Multidimensional constrained and unconstrained optimization, Linear and quadratic programming"
+      },
+      {
+        "index": 7,
+        "title": "Regression analysis",
+        "topics": "Least-square regression, Newton's divided difference interpolation, Lagrange interpolation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Advanced Engineering Mathematics",
+        "score": 0.651,
+        "nptel_ids": [
+          "111105035",
+          "111105167",
+          "111107119"
+        ],
+        "professors": [
+          "Prof. H S Mahato",
+          "Prof. P.D. Srivastava, Dr. P. Panigrahi, Prof. Somesh Kumar, Prof. J. Kumar",
+          "Prof. P.N. Agarwal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Engineering Mathematics - I",
+        "score": 0.511,
+        "nptel_ids": [
+          "111105121"
+        ],
+        "professors": [
+          "Prof. Jitendra Kumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.14,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111105167",
+        "title": "Advanced Engineering Mathematics",
+        "professor": "Prof. H S Mahato",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "111105121",
+        "title": "Engineering Mathematics - I",
+        "professor": "Prof. Jitendra Kumar",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Ordinary Differential equations",
+        "matches": [
+          {
+            "nptel_id": "111105167",
+            "nptel_title": "Advanced Engineering Mathematics",
+            "professor": "Prof. H S Mahato",
+            "week": 3,
+            "topics": "Differential Equations - first order, solution of first order ODEs, Integrating factor, exact forms, second order ODEs, auxiliary solutions",
+            "score": 0.285
+          },
+          {
+            "nptel_id": "111105121",
+            "nptel_title": "Engineering Mathematics - I",
+            "professor": "Prof. Jitendra Kumar",
+            "week": 12,
+            "topics": "Higher Order Differential Equations with Constant Coefficients",
+            "score": 0.244
+          },
+          {
+            "nptel_id": "111105121",
+            "nptel_title": "Engineering Mathematics - I",
+            "professor": "Prof. Jitendra Kumar",
+            "week": 11,
+            "topics": "First Order Differential Equations",
+            "score": 0.23
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Partial Differential equations",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Linear algebra",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Vector Calculus",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Optimization",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Regression analysis",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

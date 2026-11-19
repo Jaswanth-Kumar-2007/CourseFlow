@@ -1,0 +1,157 @@
+{
+  "id": 58,
+  "course_code": "ECL551",
+  "cross_listed_codes": [],
+  "course_name": "CMOS Analog IC Design",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ECE - VLSI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H/ED-1 201/202",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 201/202"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nitanshu Chauhan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL202 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "EEL202"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EE521",
+      "percentage": 8
+    }
+  ],
+  "syllabus": {
+    "raw": "I-V characteristic of MOS transistor and extraction of critical circuit design parameters, MOSFET capacitances, MOSFET SPICE Models and second order effects, Biasing techniques, Design methodology of single stage MOS-load amplifiers and their non idealities, Design methodology for Current Mirror circuits, Cascode amplifier, Gilbert Cell, Frequency response of amplifiers, Analysis of sense and return mechanism in feedback amplifiers and their non idealities, 2 Stage Opamp design, analog layout design, nanometer design studies for amplifiers.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "I-V characteristic of MOS transistor and extraction of critical circuit design parameters, MOSFET capacitances, MOSFET SPICE Models and second order effects, Biasing techniques, Design methodology of single stage MOS-load amplifiers and their non idealities, Design methodology for Current Mirror circuits, Cascode amplifier, Gilbert Cell, Frequency response of amplifiers, Analysis of sense and return mechanism in feedback amplifiers and their non idealities, 2 Stage Opamp design, analog layout design, nanometer design studies for amplifiers"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Analog IC Design",
+        "score": 0.553,
+        "nptel_ids": [
+          "117106030",
+          "108106105"
+        ],
+        "professors": [
+          "Dr. Nagendra Krishnapura",
+          "Prof. S. Aniruddhan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "CMOS Analog VLSI Design",
+        "score": 0.533,
+        "nptel_ids": [
+          "117101105"
+        ],
+        "professors": [
+          "Prof. A.N. Chandorkar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "id": 204,
+  "course_code": "ECL213",
+  "cross_listed_codes": [],
+  "course_name": "Communication Systems",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arzad Alam Kherani"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL202",
+    "expression": {
+      "course_code": "ECL202"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Basic tools for communication, Fourier Series/Transform, Properties, Autocorrelation, Energy Spectral Density, Parseval's Relation, Amplitude Modulation (AM), Spectrum of AM, Envelope Detection, Power Efficiency, Modulation Index, Double Sideband Suppressed Carrier (DSB- SC) Modulation, Quadrature Carrier Multiplexing (QCM), Demodulation, Costas Receiver, Single Sideband Modulation (SSB), Hilbert Transform, Complex Pre-envelope/ Envelope, Demodulation of SSB, Vestigial Sideband Modulation (VSB), Angle Modulation, Frequency Modulation (FM), Phase Modulation (PM), Modulation Index, Instantaneous Frequency, Spectrum of FM Signals, Carson's Rule for FM Bandwidth, Narrowband FM Generation, Wideband FM Generation via Indirect Method, FM Demodulation, Introduction to Sampling, Spectrum of Sampled Signal, Aliasing, Nyquist Criterion, Signal, Reconstruction from Sampled Signal, Pulse Amplitude Modulation, Quantization, Uniform Quantizers, Quantization noise, Lloyd Max Quantization Algorithm, Non uniform Quantizers, Delta Modulation, Differential Pulse Code Modulation (DPCM), Basics of Probability, Conditional Probability, MAP Principle, Random Variables, Probability Density Functions, Applications in Wireless Channels, Basics of Random Processes, Wireless Fading Channel Modeling, Gaussian Random. Process, Noise, Bit- Error and Impact on Wireless Systems, Noise in receivers; Noise figures; Radio link design, Performance of analog modulation schemes in AWGN : AM, FM, FMFB.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Basic tools for communication, Fourier Series/Transform, Properties, Autocorrelation, Energy Spectral Density, Parseval's Relation, Amplitude Modulation (AM), Spectrum of AM, Envelope Detection, Power Efficiency, Modulation Index, Double Sideband Suppressed Carrier (DSB- SC) Modulation, Quadrature Carrier Multiplexing (QCM), Demodulation, Costas Receiver, Single Sideband Modulation (SSB), Hilbert Transform, Complex Pre-envelope/ Envelope, Demodulation of SSB, Vestigial Sideband Modulation (VSB), Angle Modulation, Frequency Modulation (FM), Phase Modulation (PM), Modulation Index, Instantaneous Frequency, Spectrum of FM Signals, Carson's Rule for FM Bandwidth, Narrowband FM Generation, Wideband FM Generation via Indirect Method, FM Demodulation, Introduction to Sampling, Spectrum of Sampled Signal, Aliasing, Nyquist Criterion, Signal, Reconstruction from Sampled Signal, Pulse Amplitude Modulation, Quantization, Uniform Quantizers, Quantization noise, Lloyd Max Quantization Algorithm, Non uniform Quantizers, Delta Modulation, Differential Pulse Code Modulation (DPCM), Basics of Probability, Conditional Probability, MAP Principle, Random Variables, Probability Density Functions, Applications in Wireless Channels, Basics of Random Processes, Wireless Fading Channel Modeling, Gaussian Random. Process, Noise, Bit- Error and Impact on Wireless Systems, Noise in receivers"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Noise figures"
+      },
+      {
+        "index": 3,
+        "title": "Radio link design, Performance of analog modulation schemes in AWGN",
+        "topics": "AM, FM, FMFB"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Principles of Communication Systems - I",
+        "score": 0.443,
+        "nptel_ids": [
+          "108104091"
+        ],
+        "professors": [
+          "Prof. Aditya K. Jagannatham"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Principles of Communication Systems: Part - II",
+        "score": 0.402,
+        "nptel_ids": [
+          "108104098"
+        ],
+        "professors": [
+          "Prof. Aditya K. Jagannatham"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Satellite Communication Systems",
+        "score": 0.395,
+        "nptel_ids": [
+          "117105131"
+        ],
+        "professors": [
+          "Prof. Kalyankumar Bandyopadhyay"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108104091",
+        "title": "Principles of Communication Systems - I",
+        "professor": "Prof. Aditya K. Jagannatham",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "117105143",
+        "title": "Analog communication",
+        "professor": "Prof. Goutam Das",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108104091",
+            "nptel_title": "Principles of Communication Systems - I",
+            "professor": "Prof. Aditya K. Jagannatham",
+            "week": 4,
+            "topics": "Single Sideband Modulation (SSB), Hilbert Transform, Complex Pre-envelope/ Envelope, Demodulation of SSB, Vestigial Sideband Modulation (VSB)",
+            "score": 0.394
+          },
+          {
+            "nptel_id": "108104091",
+            "nptel_title": "Principles of Communication Systems - I",
+            "professor": "Prof. Aditya K. Jagannatham",
+            "week": 8,
+            "topics": "Quantization, Uniform Quantizers - Midrise and Midtread, Quantization noise, Lloyd Max Quantization Algorithm, Non uniform Quantizers, Delta Modulation, Differential Pulse Code Modulation (DPCM)",
+            "score": 0.355
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105143",
+            "nptel_title": "Analog communication",
+            "professor": "Prof. Goutam Das",
+            "week": 11,
+            "topics": "noise",
+            "score": 0.449
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Radio link design, Performance of analog modulation schemes in AWGN",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "id": 483,
+  "course_code": "PHL502",
+  "cross_listed_codes": [],
+  "course_name": "Quantum Mechanics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "raw": "PHL101 - Physics for Engineers (5%)",
+      "percentage_raw": "5%"
+    }
+  ],
+  "syllabus": {
+    "raw": "Origins of quantum theory, Schrödinger equation, wave mechanics, one and three-dimensional problems, Harmonic and other potentials; hydrogen atom, general treatment of angular momentum; spin. Time Independent Perturbation Theory, Variational Methods, WKB Approximation Method, Time Dependent Perturbation Theory, Fermi’s Golden Rule. Scattering Theory: Scattering Amplitude and Cross Section. Born Approximation, Partial Wave Analysis, Optical Theorem, Hard-Sphere Scattering, Resonance Scattering from a Square Well Potential.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Origins of quantum theory, Schrödinger equation, wave mechanics, one and three-dimensional problems, Harmonic and other potentials"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "hydrogen atom, general treatment of angular momentum"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "spin. Time Independent Perturbation Theory, Variational Methods, WKB Approximation Method, Time Dependent Perturbation Theory, Fermi’s Golden Rule. Scattering Theory: Scattering Amplitude and Cross Section. Born Approximation, Partial Wave Analysis, Optical Theorem, Hard-Sphere Scattering, Resonance Scattering from a Square Well Potential"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Quantum Mechanics I",
+        "score": 0.618,
+        "nptel_ids": [
+          "115101010",
+          "115101107",
+          "115106066"
+        ],
+        "professors": [
+          "Prof. Ramadevi",
+          "Prof. S. Lakshmi Bala",
+          "Prof. S.H. Patil"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Quantum Mechanics and Applications",
+        "score": 0.49,
+        "nptel_ids": [
+          "115102023"
+        ],
+        "professors": [
+          "Prof. Ajoy Ghatak"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "115103104",
+        "title": "Advanced Quantum Mechanics with Applications",
+        "professor": "Dr. Saurabh Basu",
+        "modules_covered": [
+          2,
+          3
+        ]
+      },
+      {
+        "nptel_id": "115101107",
+        "title": "Quantum Mechanics I",
+        "professor": "Prof. Ramadevi",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "115104096",
+        "title": "Introductory Quantum Mechanics",
+        "professor": "Prof. Manoj K Harbola",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "104101126",
+        "title": "Quantum Mechanics and Molecular Spectroscopy",
+        "professor": "Prof. Naresh Patwari",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "115101107",
+            "nptel_title": "Quantum Mechanics I",
+            "professor": "Prof. Ramadevi",
+            "week": 7,
+            "topics": "Hydrogen Atom Wave Functions, Angular Momentum Operators, Identical Particles-I, Hydrogen Atom Wave Functions, Angular Momentum Operators, Identical Particles-II, Identical Particles,Quantum Computer-I, Identical Particles, Quantum Computer-II",
+            "score": 0.287
+          },
+          {
+            "nptel_id": "115104096",
+            "nptel_title": "Introductory Quantum Mechanics",
+            "professor": "Prof. Manoj K Harbola",
+            "week": 1,
+            "topics": "Spectrum of hydrogen atom and Bohr model",
+            "score": 0.262
+          },
+          {
+            "nptel_id": "115101107",
+            "nptel_title": "Quantum Mechanics I",
+            "professor": "Prof. Ramadevi",
+            "week": 10,
+            "topics": "Angular Momentum-1 -I,Angular Momentum-1 -II, Rotations Groups -I, Rotations Groups -II",
+            "score": 0.253
+          },
+          {
+            "nptel_id": "115103104",
+            "nptel_title": "Advanced Quantum Mechanics with Applications",
+            "professor": "Dr. Saurabh Basu",
+            "week": 3,
+            "topics": "Spin angular momentum, Nuclear magnetic resonance",
+            "score": 0.228
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101126",
+            "nptel_title": "Quantum Mechanics and Molecular Spectroscopy",
+            "professor": "Prof. Naresh Patwari",
+            "week": 2,
+            "topics": "Time Dependent Perturbation Theory",
+            "score": 0.344
+          },
+          {
+            "nptel_id": "115103104",
+            "nptel_title": "Advanced Quantum Mechanics with Applications",
+            "professor": "Dr. Saurabh Basu",
+            "week": 7,
+            "topics": "Approximation methods, perturbation theory, Variational and WKB approximation.",
+            "score": 0.325
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

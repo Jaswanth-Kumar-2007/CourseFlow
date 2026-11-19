@@ -1,0 +1,375 @@
+{
+  "id": 310,
+  "course_code": "MML203",
+  "cross_listed_codes": [],
+  "course_name": "Chemical synthesis of Materials",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Amit Kumar Mishra",
+        "Dr. Sanjib Banerjee"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CYL100",
+    "expression": {
+      "course_code": "CYL100"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Definition of synthesis; historical examples of key synthetic discoveries; prospects; Review of thermodynamics and kinetics in synthesis; Basics of nucleation and growth processes, ceramic synthesis, Scale-up of synthetic processes; Self-Assembly: Supramolecular self-assembly; Gels; 3D self-assembly; Self-assembling monolayers; Sol-Gel Reactions for Ceramic Synthesis: Synthesis of metal alkoxides; Gelation and calcination; Polymerization: Polycondensations, Addition chain growth, Copolymerization, Living polymerizations, Hyperbranching; Synthesis of Nanomaterials: Solid-liquid interface interactions Influence of reaction conditions on morphological properties of materials; Quantum dots; Nanowires; Carbon nanotubes; combustion methods, Supramolecular Nanostructures; intercalation, and mild methods; Dendrimers; Colloids; Vapor Phase Synthesis: Gas phase reactions; solid substrate-vapor interactions in CVD, PVD. Effect of vapor deposition conditions on growth and morphology thin films; molecular beam epitaxy; Composite Synthesis: Classification of composite materials; Metal matrix systems; Ceramic matrix systems; Polymer matrix systems.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Definition of synthesis"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "historical examples of key synthetic discoveries"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "prospects"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Review of thermodynamics and kinetics in synthesis"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Basics of nucleation and growth processes, ceramic synthesis, Scale-up of synthetic processes"
+      },
+      {
+        "index": 6,
+        "title": "Self-Assembly",
+        "topics": "Supramolecular self-assembly"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Gels"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "3D self-assembly"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Self-assembling monolayers"
+      },
+      {
+        "index": 10,
+        "title": "Sol-Gel Reactions for Ceramic Synthesis",
+        "topics": "Synthesis of metal alkoxides"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Gelation and calcination"
+      },
+      {
+        "index": 12,
+        "title": "Polymerization",
+        "topics": "Polycondensations, Addition chain growth, Copolymerization, Living polymerizations, Hyperbranching"
+      },
+      {
+        "index": 13,
+        "title": "Synthesis of Nanomaterials",
+        "topics": "Solid-liquid interface interactions Influence of reaction conditions on morphological properties of materials"
+      },
+      {
+        "index": 14,
+        "title": null,
+        "topics": "Quantum dots"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "Nanowires"
+      },
+      {
+        "index": 16,
+        "title": null,
+        "topics": "Carbon nanotubes"
+      },
+      {
+        "index": 17,
+        "title": null,
+        "topics": "combustion methods, Supramolecular Nanostructures"
+      },
+      {
+        "index": 18,
+        "title": null,
+        "topics": "intercalation, and mild methods"
+      },
+      {
+        "index": 19,
+        "title": null,
+        "topics": "Dendrimers"
+      },
+      {
+        "index": 20,
+        "title": null,
+        "topics": "Colloids"
+      },
+      {
+        "index": 21,
+        "title": "Vapor Phase Synthesis",
+        "topics": "Gas phase reactions"
+      },
+      {
+        "index": 22,
+        "title": null,
+        "topics": "solid substrate-vapor interactions in CVD, PVD. Effect of vapor deposition conditions on growth and morphology thin films"
+      },
+      {
+        "index": 23,
+        "title": null,
+        "topics": "molecular beam epitaxy"
+      },
+      {
+        "index": 24,
+        "title": "Composite Synthesis",
+        "topics": "Classification of composite materials"
+      },
+      {
+        "index": 25,
+        "title": null,
+        "topics": "Metal matrix systems"
+      },
+      {
+        "index": 26,
+        "title": null,
+        "topics": "Ceramic matrix systems"
+      },
+      {
+        "index": 27,
+        "title": null,
+        "topics": "Polymer matrix systems"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Self-Assembly",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": "Sol-Gel Reactions for Ceramic Synthesis",
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": "Polymerization",
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": "Synthesis of Nanomaterials",
+        "matches": []
+      },
+      {
+        "index": 14,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 16,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 17,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 18,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 19,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 20,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 21,
+        "title": "Vapor Phase Synthesis",
+        "matches": []
+      },
+      {
+        "index": 22,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 23,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 24,
+        "title": "Composite Synthesis",
+        "matches": []
+      },
+      {
+        "index": 25,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 26,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 27,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

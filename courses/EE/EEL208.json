@@ -1,0 +1,205 @@
+{
+  "id": 243,
+  "course_code": "EEL208",
+  "cross_listed_codes": [],
+  "course_name": "Sensors and Instrumentation",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE",
+      "ME",
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Avishek Adhikari"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL101",
+    "expression": {
+      "course_code": "EEL101"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL603",
+      "percentage": 25
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Sensors and Transducers – Basic Block Diagrams – Sensor Parameters (Range, Accuracy, Precision, Nonlinearity, Sensitivity) – Statistical Components – Errors – Noise and Signals; Thermal Sensors: RTD – Thermistor – Thermocouple – PTC Semiconductor sensors – Resistance Bridges – Linearizing Circuit – Amplifiers – Cold Junction Compensation – Numericals; Motion Sensors: LVDT – Induction Bridges – Level Sensors – Capacitance Bridges – Push-Pull Arrangements – Diaphram – Tachogen – Wein Bridge – Accelerometer – Hall Effect Sensors; Force Sensors: Strain Gauge – Bridge Circuits and Gauge Position – Cantilever and Load Cell – Piezoelectric – Charge Amplifier – Bourdon Gauge; Flow Sensors: Flow Types – Reynold’s Number – Bernoulli Theorem and Continuity Theorem – Pitot Tube – Orifice Plate– Permanent Pressure loss – Venturimeter – Ultrasonic Flowmeter – Optical Flowmeter – Vortex Flowmeter – Turbine Flowmeter; Chemical Sensors: Moisture Sensors – Gas Chromatography – Voltametry (CV and DPV) – Dopanin Sensor – pH Sensor; Signal Conditioning Circuit : Filters and Instrumentation Amplifiers – CMRR – GBP – ADC– Resolution of a meter – LoD; Data Analysis – Regression Model – Calibration and Standards – Inverse Function – Python Programming – LCD Display – Online Data Transmission.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Sensors and Transducers – Basic Block Diagrams – Sensor Parameters (Range, Accuracy, Precision, Nonlinearity, Sensitivity) – Statistical Components – Errors – Noise and Signals"
+      },
+      {
+        "index": 2,
+        "title": "Thermal Sensors",
+        "topics": "RTD – Thermistor – Thermocouple – PTC Semiconductor sensors – Resistance Bridges – Linearizing Circuit – Amplifiers – Cold Junction Compensation – Numericals"
+      },
+      {
+        "index": 3,
+        "title": "Motion Sensors",
+        "topics": "LVDT – Induction Bridges – Level Sensors – Capacitance Bridges – Push-Pull Arrangements – Diaphram – Tachogen – Wein Bridge – Accelerometer – Hall Effect Sensors"
+      },
+      {
+        "index": 4,
+        "title": "Force Sensors",
+        "topics": "Strain Gauge – Bridge Circuits and Gauge Position – Cantilever and Load Cell – Piezoelectric – Charge Amplifier – Bourdon Gauge"
+      },
+      {
+        "index": 5,
+        "title": "Flow Sensors",
+        "topics": "Flow Types – Reynold’s Number – Bernoulli Theorem and Continuity Theorem – Pitot Tube – Orifice Plate– Permanent Pressure loss – Venturimeter – Ultrasonic Flowmeter – Optical Flowmeter – Vortex Flowmeter – Turbine Flowmeter"
+      },
+      {
+        "index": 6,
+        "title": "Chemical Sensors",
+        "topics": "Moisture Sensors – Gas Chromatography – Voltametry (CV and DPV) – Dopanin Sensor – pH Sensor"
+      },
+      {
+        "index": 7,
+        "title": "Signal Conditioning Circuit",
+        "topics": "Filters and Instrumentation Amplifiers – CMRR – GBP – ADC– Resolution of a meter – LoD"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Data Analysis – Regression Model – Calibration and Standards – Inverse Function – Python Programming – LCD Display – Online Data Transmission"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Thermal Sensors",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Motion Sensors",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Force Sensors",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Flow Sensors",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Chemical Sensors",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Signal Conditioning Circuit",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

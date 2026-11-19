@@ -1,0 +1,135 @@
+{
+  "id": 192,
+  "course_code": "DSL601",
+  "cross_listed_codes": [],
+  "course_name": "Information Retrieval",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "M",
+        "slots": [
+          {
+            "id": "M",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "U23",
+        "slots": [
+          {
+            "id": "U",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rajesh Kumar Mundotiya"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DS501",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Document Indexing: Indexing schemes, Storage and Index Compression. Retrieval Models: Boolean Retrieval, Tolerant Retrieval, Vector Space Retrieval. Performance Evaluation: MAP, F1score, AUC-ROC, NDCG. Probabilistic IR and Language Modelling: Probabilistic Ranking Principle, Binary Independence Model, BM25, Language Model based IR. Relevance Feedback & Query Expansion: Rocchio relevance feedback, Pseudo Relevance Feedback, Wordnet based Query Expansion, Co-occurrence based query expansion. Text Classification & Clustering: Naive Bayes, Rocchio Classification, KNN, K means clustering, Agglomerative Clustering. Web Information Retrieval: PageRank, HITS, Web crawling. Neural IR: Neural Retrieval Models, Learning to rank. Advanced Topics: Question answering, Recommender Systems, Explainability in IR, Bias in IR, Multilingual IR.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Document Indexing",
+        "topics": "Indexing schemes, Storage and Index Compression. Retrieval Models: Boolean Retrieval, Tolerant Retrieval, Vector Space Retrieval. Performance Evaluation: MAP, F1score, AUC-ROC, NDCG. Probabilistic IR and Language Modelling: Probabilistic Ranking Principle, Binary Independence Model, BM25, Language Model based IR. Relevance Feedback & Query Expansion: Rocchio relevance feedback, Pseudo Relevance Feedback, Wordnet based Query Expansion, Co-occurrence based query expansion. Text Classification & Clustering: Naive Bayes, Rocchio Classification, KNN, K means clustering, Agglomerative Clustering. Web Information Retrieval: PageRank, HITS, Web crawling. Neural IR: Neural Retrieval Models, Learning to rank. Advanced Topics: Question answering, Recommender Systems, Explainability in IR, Bias in IR, Multilingual IR"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Document Indexing",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Information Processing and Retrieval",
+        "score": 0.503,
+        "swayam_id": "ini26_lb04",
+        "national_coordinator": "INI",
+        "host_institute": "Aligarh Muslim University, Aligarh",
+        "instructors": "Dr. Mohammad Nazim Dr. Muzamil Mushtaq",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-27",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_lb04/preview"
+      }
+    ]
+  }
+}

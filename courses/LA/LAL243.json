@@ -1,0 +1,169 @@
+{
+  "id": 433,
+  "course_code": "LAL243",
+  "cross_listed_codes": [],
+  "course_name": "Psychology of Memory",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Cognition - Understanding memory. Theories of memory -Atkinson and Shiffrin model, the neural networks model. Types of memory- sensory memory, the working memory and long term memory semantic, episodic and autobiographical memory. Forgetting - as a result of interference - as a result of retrieval inhibition - distortion and influence of schemas, repression. Mnemonic techniques - for improving memory and remembering better. Applications of memory- in Law, clinical psychology, education.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Cognition - Understanding memory. Theories of memory -Atkinson and Shiffrin model, the neural networks model. Types of memory- sensory memory, the working memory and long term memory semantic, episodic and autobiographical memory. Forgetting - as a result of interference - as a result of retrieval inhibition - distortion and influence of schemas, repression. Mnemonic techniques - for improving memory and remembering better. Applications of memory- in Law, clinical psychology, education"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Memory",
+        "score": 0.418,
+        "nptel_ids": [
+          "109107541"
+        ],
+        "professors": [
+          "Prof. M. K. Asthana"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "109105204",
+        "title": "Psychology Of Learning",
+        "professor": "Dr. Atasi Mohanty",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "109103134",
+        "title": "Introduction to Cognitive Psychology",
+        "professor": "Prof. Naveen Kashyap",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "109104093",
+        "title": "Brief introduction to Psychology",
+        "professor": "Braj Bhushan",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "109104105",
+        "title": "Introduction to Psychology",
+        "professor": "Braj Bhushan",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "109105204",
+            "nptel_title": "Psychology Of Learning",
+            "professor": "Dr. Atasi Mohanty",
+            "week": 4,
+            "topics": "Unit-II: Memory & Cognition Information Processing Model of Memory- a)Sensory Memory, Working Memory, Long-term Memory b)Cognitive load & Meta-cognition",
+            "score": 0.297
+          },
+          {
+            "nptel_id": "109103134",
+            "nptel_title": "Introduction to Cognitive Psychology",
+            "professor": "Prof. Naveen Kashyap",
+            "week": 5,
+            "topics": "Long Term Memory",
+            "score": 0.257
+          },
+          {
+            "nptel_id": "109104093",
+            "nptel_title": "Brief introduction to Psychology",
+            "professor": "Braj Bhushan",
+            "week": 3,
+            "topics": "Memory",
+            "score": 0.23
+          },
+          {
+            "nptel_id": "109104105",
+            "nptel_title": "Introduction to Psychology",
+            "professor": "Braj Bhushan",
+            "week": 4,
+            "topics": "Memory",
+            "score": 0.23
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

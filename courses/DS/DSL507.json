@@ -1,0 +1,122 @@
+{
+  "id": 191,
+  "course_code": "DSL507",
+  "cross_listed_codes": [],
+  "course_name": "Data Science for Brain Connectivity",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "J",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "Q12",
+        "slots": [
+          {
+            "id": "Q",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anil Kumar Sao"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "DSL502 or equivalent, DSL201 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "DSL502"
+        },
+        {
+          "text": "equivalent, DSL201"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Module 1: Introduction to Brain Connectivity : Brain structure vs. function, Types of connectivity: Structural, functional, and effective Relevance in neuropsychiatric disorders (e.g., MDD, ADHD, etc.). Module 2: Neuroimaging Fundamentals : Overview of Neuroimaging modalities such fMRI, EEG, MEG, fNIRS, PET etc. Vascular System of the brain, Coupling of Blood flow and Neuronal activity, BOLD fMRI signal and its correlation with Neuronal signal, Linearity of Hemodynamic response. Module 3: Preprocessing of fMRI: Preprocessing pipeline (motion correction, registration, filtering), Atlases: AAL, Schaefer, Brainnetome, Experimental Design. Module 4: Experimental designs : Block design, Event-related design, Mixed designs (hybrid of block and event-related), Stimulus and Task Design, Experimental Conditions, Data Acquisition Considerations. Module 5: Regression Analysis: Use of general linear model, Modeling of Neuronal activity. Intersubject analyses. Data exploration approaches such as PCA, ICA and Partial least squares. Module 6: Functional connectivity FC matrices: construction and interpretation, Static vs. dynamic connectivity, Time-varying connectivity, Clustering and state-based analysis. Module 7: Network Science for Connectomics: Graph theory fundamentals (nodes, edges, centrality, modularity), Brain network metrics (small-worldness, efficiency, hubs), Community detection (Louvain, Infomap). Module 8: Advanced Topics: Deep learning for FC, Individual fingerprinting & functional gradients, Dynamic Mode Decomposition (DMD), Brain Stimulation and neurofeedback and its effect in Brain Functional Connectivity.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "topics": "Introduction to Brain Connectivity : Brain structure vs. function, Types of connectivity: Structural, functional, and effective Relevance in neuropsychiatric disorders (e.g., MDD, ADHD, etc.). Module 2: Neuroimaging Fundamentals : Overview of Neuroimaging modalities such fMRI, EEG, MEG, fNIRS, PET etc. Vascular System of the brain, Coupling of Blood flow and Neuronal activity, BOLD fMRI signal and its correlation with Neuronal signal, Linearity of Hemodynamic response. Module 3: Preprocessing of fMRI: Preprocessing pipeline (motion correction, registration, filtering), Atlases: AAL, Schaefer, Brainnetome, Experimental Design. Module 4: Experimental designs : Block design, Event-related design, Mixed designs (hybrid of block and event-related), Stimulus and Task Design, Experimental Conditions, Data Acquisition Considerations. Module 5: Regression Analysis: Use of general linear model, Modeling of Neuronal activity. Intersubject analyses. Data exploration approaches such as PCA, ICA and Partial least squares. Module 6: Functional connectivity FC matrices: construction and interpretation, Static vs. dynamic connectivity, Time-varying connectivity, Clustering and state-based analysis. Module 7: Network Science for Connectomics: Graph theory fundamentals (nodes, edges, centrality, modularity), Brain network metrics (small-worldness, efficiency, hubs), Community detection (Louvain, Infomap). Module 8: Advanced Topics: Deep learning for FC, Individual fingerprinting & functional gradients, Dynamic Mode Decomposition (DMD), Brain Stimulation and neurofeedback and its effect in Brain Functional Connectivity"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

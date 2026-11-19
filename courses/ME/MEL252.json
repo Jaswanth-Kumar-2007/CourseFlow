@@ -1,0 +1,191 @@
+{
+  "id": 290,
+  "course_code": "MEL252",
+  "cross_listed_codes": [],
+  "course_name": "Fundamentals of Industrial Engineering",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Purnendu Das",
+        "Dr. Kaushik Bandhopadhyay"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Production Planning and Control: Forecasting models, aggregate production planning, scheduling, Lean manufacturing, Concurrent engineering, materials requirement planning and inventory management; Operations Research: Linear programming, simplex method etc., Transportation and Assignment Problems, network flow models, simple queuing models, PERT and CPM; TQM: Introduction, Historical Review, TQM Principles: six sigma, Kaizen etc., Quality Function Deployment (QFD), Total Productive Maintenance (TPM), FMEA, Quality Systems: Need for ISO 9000 and ISO 14000 - Concept, Requirements and Benefits, Case Studies.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Production Planning and Control",
+        "topics": "Forecasting models, aggregate production planning, scheduling, Lean manufacturing, Concurrent engineering, materials requirement planning and inventory management"
+      },
+      {
+        "index": 2,
+        "title": "Operations Research",
+        "topics": "Linear programming, simplex method etc., Transportation and Assignment Problems, network flow models, simple queuing models, PERT and CPM"
+      },
+      {
+        "index": 3,
+        "title": "TQM",
+        "topics": "Introduction, Historical Review, TQM Principles: six sigma, Kaizen etc., Quality Function Deployment (QFD), Total Productive Maintenance (TPM), FMEA, Quality Systems: Need for ISO 9000 and ISO 14000 - Concept, Requirements and Benefits, Case Studies"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Industrial Engineering",
+        "score": 0.508,
+        "nptel_ids": [
+          "112107142",
+          "112107143"
+        ],
+        "professors": [
+          "Dr. D. K. Dwivedi, Dr. Inderdeep Singh , Dr. Pradeep Kumar, Prof. P.K. Jain",
+          "Prof. H.S. Shan, Dr. Pradeep Kumar, Prof. P.K. Jain"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Principles of Industrial Engineering",
+        "score": 0.399,
+        "nptel_ids": [
+          "112107292"
+        ],
+        "professors": [
+          "Prof. D K Dwivedi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.33,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112107292",
+        "title": "Principles of Industrial Engineering",
+        "professor": "Prof. D K Dwivedi",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Production Planning and Control",
+        "matches": [
+          {
+            "nptel_id": "112107292",
+            "nptel_title": "Principles of Industrial Engineering",
+            "professor": "Prof. D K Dwivedi",
+            "week": 6,
+            "topics": "26. Material Handling 27. Production Planning and Control: Scope 28. Production Planning and Control: Scope II 29. Production Planning and Control: Capacity Planning 30. Production Planning and Control: Capacity Planning & Scheduling",
+            "score": 0.337
+          },
+          {
+            "nptel_id": "112107292",
+            "nptel_title": "Principles of Industrial Engineering",
+            "professor": "Prof. D K Dwivedi",
+            "week": 7,
+            "topics": "31. Production Planning and Control: MRP, Routing, Scheduling 32. Production Planning and Control: Scheduling 33. Production Planning and Control: Priority Sequencing 34. Production Planning and Control: Priority Sequencing II 35. Production Planning and Control: Relative Performance of Priority Seq",
+            "score": 0.293
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Operations Research",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "TQM",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

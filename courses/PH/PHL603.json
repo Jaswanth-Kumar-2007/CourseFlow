@@ -1,0 +1,182 @@
+{
+  "id": 488,
+  "course_code": "PHL603",
+  "cross_listed_codes": [],
+  "course_name": "Quantum Field Theory",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "PHL501-Classical Mechanics, PHL502-Quantum Mechanics, PHL505- Electrodynamics or equivalent",
+    "expression": {
+      "text": "PHL501-Classical Mechanics, PHL502-Quantum Mechanics, PHL505- Electrodynamics or equivalent",
+      "course_codes": [
+        "PHL501",
+        "PHL502",
+        "PHL505"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Relativistic quantum mechanics, Klein-Gordon equation, Dirac equation; Solutions of Lagrangian formulation of Klein-Gordon, Dirac and Maxwell equations; Symmetries (Noethers theorem), Gauge field, Canonical quantization of scalar and Dirac fields, nteracting fields – Heisenberg picture; Wick’s theorem, Feynman diagram, Cross-section and S-matrix. Quantization of guage filed, guae fixing, QED and QED processes, self-energy and vacuum polarization. Vertex correction, optical theorem, Introduction to renormalization.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Relativistic quantum mechanics, Klein-Gordon equation, Dirac equation"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Solutions of Lagrangian formulation of Klein-Gordon, Dirac and Maxwell equations"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Symmetries (Noethers theorem), Gauge field, Canonical quantization of scalar and Dirac fields, nteracting fields – Heisenberg picture"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Wick’s theorem, Feynman diagram, Cross-section and S-matrix. Quantization of guage filed, guae fixing, QED and QED processes, self-energy and vacuum polarization. Vertex correction, optical theorem, Introduction to renormalization"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Quantum Field Theory",
+        "score": 0.661,
+        "nptel_ids": [
+          "115106065"
+        ],
+        "professors": [
+          "Dr. Prasanta Tripathy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "115106128",
+        "title": "Introduction to Quantum Field Theory(Theory of Scalar Fields)",
+        "professor": "Prof. Anurag Tripathi",
+        "modules_covered": [
+          1,
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "115106128",
+            "nptel_title": "Introduction to Quantum Field Theory(Theory of Scalar Fields)",
+            "professor": "Prof. Anurag Tripathi",
+            "week": 3,
+            "topics": "Quantization of Klein Gordon Theory",
+            "score": 0.328
+          },
+          {
+            "nptel_id": "115106128",
+            "nptel_title": "Introduction to Quantum Field Theory(Theory of Scalar Fields)",
+            "professor": "Prof. Anurag Tripathi",
+            "week": 4,
+            "topics": "Quantization of Klein Gordon Theory continued",
+            "score": 0.291
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "115106128",
+            "nptel_title": "Introduction to Quantum Field Theory(Theory of Scalar Fields)",
+            "professor": "Prof. Anurag Tripathi",
+            "week": 3,
+            "topics": "Quantization of Klein Gordon Theory",
+            "score": 0.323
+          },
+          {
+            "nptel_id": "115106128",
+            "nptel_title": "Introduction to Quantum Field Theory(Theory of Scalar Fields)",
+            "professor": "Prof. Anurag Tripathi",
+            "week": 4,
+            "topics": "Quantization of Klein Gordon Theory continued",
+            "score": 0.287
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": 355,
+  "course_code": "BML601",
+  "cross_listed_codes": [],
+  "course_name": "Advances in Cancer Biology",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "BML101",
+      "percentage": 5
+    },
+    {
+      "course_code": "BML616",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Chemical Biology of Cancer: Definition, classification and stages of cancer; Hallmarks of cancer; cell cycle dysregulation. Cancer epidemiology- risk factors, laboratory investigations; classical and emerging biomarkers; Carcinogenic factors- chemical and biological. Staging and prognosis of cancer; current therapeutic options - radiation, chemotherapy, hormonal therapy, precision medicine, CRISPER-Cas9, etc. Cancer genetics, epigenetic alterations; development and growth mechanisms; malignancies, and drug resistance mechanisms. Cancer immunology, tumor microenvironment, reprogramming pathways; Redox imbalance, redox buffers, Overexpression of NO, ROS and Zn2+, etc., immune modulation, and immune evasion. Research methodologies and imaging techniques to understand tumor progression using CT, MRI, and PET imaging.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Chemical Biology of Cancer",
+        "topics": "Definition, classification and stages of cancer"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Hallmarks of cancer"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "cell cycle dysregulation. Cancer epidemiology- risk factors, laboratory investigations"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "classical and emerging biomarkers"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Carcinogenic factors- chemical and biological. Staging and prognosis of cancer"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "current therapeutic options - radiation, chemotherapy, hormonal therapy, precision medicine, CRISPER-Cas9, etc. Cancer genetics, epigenetic alterations"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "development and growth mechanisms"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "malignancies, and drug resistance mechanisms. Cancer immunology, tumor microenvironment, reprogramming pathways"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Redox imbalance, redox buffers, Overexpression of NO, ROS and Zn2+, etc., immune modulation, and immune evasion. Research methodologies and imaging techniques to understand tumor progression using CT, MRI, and PET imaging"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Chemical Biology of Cancer",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

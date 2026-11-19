@@ -1,0 +1,139 @@
+{
+  "id": 435,
+  "course_code": "LAL246",
+  "cross_listed_codes": [],
+  "course_name": "Positive Psychology",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction and brief overview: Shift from the traditional deficit approach to the strengths approach, History of well-being research; Overlaps among well-being concepts. Theories - hedonism- eudaimonism, authentic happiness- pleasant, engaged, and meaningful life, PERMA, broaden-and- build, structure of psychological wellbeing. Contributors to well-being - Genetics, circumstances, actions. VIA Classification: Character strengths and virtues (any one strength in detail). Assessment of well-being: Tools, methodological constraints, accepted indicators. Applications of positive psychology techniques- positive psychology interventions exercises, and practice. Criticism and future of positive psychology and The positive side of negative emotions and defensive pessimism.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction and brief overview",
+        "topics": "Shift from the traditional deficit approach to the strengths approach, History of well-being research"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Overlaps among well-being concepts. Theories - hedonism- eudaimonism, authentic happiness- pleasant, engaged, and meaningful life, PERMA, broaden-and- build, structure of psychological wellbeing. Contributors to well-being - Genetics, circumstances, actions. VIA Classification: Character strengths and virtues (any one strength in detail). Assessment of well-being: Tools, methodological constraints, accepted indicators. Applications of positive psychology techniques- positive psychology interventions exercises, and practice. Criticism and future of positive psychology and The positive side of negative emotions and defensive pessimism"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Positive Psychology",
+        "score": 0.631,
+        "nptel_ids": [
+          "109102157"
+        ],
+        "professors": [
+          "Prof. Kamlesh Singh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "109102157",
+        "title": "Positive Psychology",
+        "professor": "Prof. Kamlesh Singh",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction and brief overview",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "109102157",
+            "nptel_title": "Positive Psychology",
+            "professor": "Prof. Kamlesh Singh",
+            "week": 1,
+            "topics": "Introduction to Positive Psychology",
+            "score": 0.243
+          },
+          {
+            "nptel_id": "109102157",
+            "nptel_title": "Positive Psychology",
+            "professor": "Prof. Kamlesh Singh",
+            "week": 3,
+            "topics": "Character Strengths and Virtues",
+            "score": 0.221
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

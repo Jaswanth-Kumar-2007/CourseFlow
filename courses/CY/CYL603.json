@@ -1,0 +1,118 @@
+{
+  "id": 179,
+  "course_code": "CYL603",
+  "cross_listed_codes": [],
+  "course_name": "Chemistry of Heterocyclic Compounds and Natural Products",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ganapathy D"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CYL501",
+    "expression": {
+      "course_code": "CYL501"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Heterocyclic Compounds: Introduction to heterocyclic compounds, importance of heterocycles in medicine and materials, systematic nomenclature of heterocyclic compounds. Preparation, reactions and chemical properties of three membered heterocyclic compounds with one and two hetero atom, four membered heterocyclic compounds with one hetero atom. Structure, synthesis and reactivity of five and six membered heterocyclic compounds. Aromatic heterocyclic compounds: Pyrrole, furan, thiophene, pyridine, quinoline, isoquinoline, indole, etc. Named reactions of heterocyclic compound synthesis such as Fiest Benary furan synthesis, Knorr and Paal-Knorr pyrrole synthesis, Barton-Zard reaction, Robinson-Gabriel synthesis, Hofmann-Loffler- Freytag reaction, Hantzsch pyridine synthesis, Biginelli and Chichibabin reations. Natural Products: Role of natural products in drug discovery, structure and chemical properties of alkaloids, terpinoids, and steroids. Physio-chemical properties of amino acids, chemical synthesis of peptides, properties of mono-and di-saccharides.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Heterocyclic Compounds",
+        "topics": "Introduction to heterocyclic compounds, importance of heterocycles in medicine and materials, systematic nomenclature of heterocyclic compounds. Preparation, reactions and chemical properties of three membered heterocyclic compounds with one and two hetero atom, four membered heterocyclic compounds with one hetero atom. Structure, synthesis and reactivity of five and six membered heterocyclic compounds. Aromatic heterocyclic compounds: Pyrrole, furan, thiophene, pyridine, quinoline, isoquinoline, indole, etc. Named reactions of heterocyclic compound synthesis such as Fiest Benary furan synthesis, Knorr and Paal-Knorr pyrrole synthesis, Barton-Zard reaction, Robinson-Gabriel synthesis, Hofmann-Loffler- Freytag reaction, Hantzsch pyridine synthesis, Biginelli and Chichibabin reations. Natural Products: Role of natural products in drug discovery, structure and chemical properties of alkaloids, terpinoids, and steroids. Physio-chemical properties of amino acids, chemical synthesis of peptides, properties of mono-and di-saccharides"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Heterocyclic Chemistry",
+        "score": 0.469,
+        "nptel_ids": [
+          "104105034"
+        ],
+        "professors": [
+          "Prof. D.R. Mal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Heterocyclic Compounds",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

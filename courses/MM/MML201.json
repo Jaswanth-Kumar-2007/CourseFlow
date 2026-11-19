@@ -1,0 +1,364 @@
+{
+  "id": 119,
+  "course_code": "MML201",
+  "cross_listed_codes": [],
+  "course_name": "Thermodynamics of Materials",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A/ED-2 201/202",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-2 201/202"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ashutosh Kumar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL211"
+    },
+    {
+      "course_code": "CYL504"
+    }
+  ],
+  "syllabus": {
+    "raw": "Importance of thermodynamics, definition of thermodynamic terms, concept of states, simple equilibrium; Equation of states, extensive and intensive properties, homogeneous and heterogeneous systems. Phase diagram of a single component system; Internal energy, First law of thermodynamics, heat capacity, enthalpy, isothermal, and adiabatic processes; Second law of thermodynamics, entropy, degree of reversibility and irreversibility, criteria of equilibrium, auxiliary functions, combined statements, Maxwells relations, transformation formula, Gibbs-Helmoltz equation; Concept of Third law, temperature dependence of entropy, statistical interpretation of entropy; Debye and Einstein concept of heat capacity, relation between Cp and Cv, consequences of third law, Fugacity, activity, equilibrium constant, use of S - functions, controlled atmospheres, homogeneous and heterogeneous equilibria. Ellingham Richardson diagrams; Solutions, partial molal quantities, ideal and non-ideal solutions, Raoults law, Henrys law, Gibbs - Duhem equation, regular solution, quasi-chemical approach to solution, statistical treatment. Alternative standard states, interaction coefficients, chemical potential; Phase relations and phase rule-its applications. Free energy-composition diagrams for binary alloy systems, determination of liquidus, solidus and solvus lines. Effect of pressure on phase transformation and phase equilibria. Phase stability diagrams. Thermodynamics of electrochemical cells, solid electrolytes. Thermodynamics of point defects in solids; Introduction to metallurgical kinetics, Effect of concentration and temperature on the reaction rate, heterogeneous reaction kinetics-gas-solid, solid- liquid, liquid-liquid and solid-solid systems. Empirical and semi-empirical kinetics, concept of Johnson Mehl equation, thermal analysis.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Importance of thermodynamics, definition of thermodynamic terms, concept of states, simple equilibrium"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Equation of states, extensive and intensive properties, homogeneous and heterogeneous systems. Phase diagram of a single component system"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Internal energy, First law of thermodynamics, heat capacity, enthalpy, isothermal, and adiabatic processes"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Second law of thermodynamics, entropy, degree of reversibility and irreversibility, criteria of equilibrium, auxiliary functions, combined statements, Maxwells relations, transformation formula, Gibbs-Helmoltz equation"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Concept of Third law, temperature dependence of entropy, statistical interpretation of entropy"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Debye and Einstein concept of heat capacity, relation between Cp and Cv, consequences of third law, Fugacity, activity, equilibrium constant, use of S - functions, controlled atmospheres, homogeneous and heterogeneous equilibria. Ellingham Richardson diagrams"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Solutions, partial molal quantities, ideal and non-ideal solutions, Raoults law, Henrys law, Gibbs - Duhem equation, regular solution, quasi-chemical approach to solution, statistical treatment. Alternative standard states, interaction coefficients, chemical potential"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Phase relations and phase rule-its applications. Free energy-composition diagrams for binary alloy systems, determination of liquidus, solidus and solvus lines. Effect of pressure on phase transformation and phase equilibria. Phase stability diagrams. Thermodynamics of electrochemical cells, solid electrolytes. Thermodynamics of point defects in solids"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Introduction to metallurgical kinetics, Effect of concentration and temperature on the reaction rate, heterogeneous reaction kinetics-gas-solid, solid- liquid, liquid-liquid and solid-solid systems. Empirical and semi-empirical kinetics, concept of Johnson Mehl equation, thermal analysis"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Thermodynamics of Materials",
+        "score": 0.64,
+        "nptel_ids": [
+          "128106015"
+        ],
+        "professors": [
+          "Prof. Sir H. K. D. H. Bhadeshia"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Thermodynamics",
+        "score": 0.493,
+        "nptel_ids": [
+          "102106026",
+          "112102255",
+          "127106135"
+        ],
+        "professors": [
+          "Prof. Anand T. N. C",
+          "Prof. G.K. Suraishkumar",
+          "Prof. S.R kale"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.44,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112106320",
+        "title": "Engineering Thermodynamics",
+        "professor": "Prof. V. Raghavan",
+        "modules_covered": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112105266",
+        "title": "Concepts of Thermodynamics",
+        "professor": "Prof. Suman Chakraborty, Prof. Aditya Bandopadhyay",
+        "modules_covered": [
+          3,
+          4
+        ]
+      },
+      {
+        "nptel_id": "112105220",
+        "title": "Laws of thermodynamics",
+        "professor": "Prof. Suman Chakraborty",
+        "modules_covered": [
+          3
+        ]
+      },
+      {
+        "nptel_id": "112102255",
+        "title": "Thermodynamics",
+        "professor": "Prof. S.R kale",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112105220",
+            "nptel_title": "Laws of thermodynamics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 2,
+            "topics": "First Law of thermodynamics",
+            "score": 0.312
+          },
+          {
+            "nptel_id": "112102255",
+            "nptel_title": "Thermodynamics",
+            "professor": "Prof. S.R kale",
+            "week": 2,
+            "topics": "Conservation of mass for closed and open systems. First law of Thermodynamics.Internal energy. Enthalpy.",
+            "score": 0.273
+          },
+          {
+            "nptel_id": "112105266",
+            "nptel_title": "Concepts of Thermodynamics",
+            "professor": "Prof. Suman Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 7,
+            "topics": "Second law of thermodynamics",
+            "score": 0.234
+          },
+          {
+            "nptel_id": "112106320",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Prof. V. Raghavan",
+            "week": 8,
+            "topics": "Second law of thermodynamics",
+            "score": 0.234
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "101104067",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Dr. Jayant K. Singh",
+            "week": 5,
+            "topics": "The second law of thermodynamics and entropy",
+            "score": 0.343
+          },
+          {
+            "nptel_id": "112106320",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Prof. V. Raghavan",
+            "week": 8,
+            "topics": "Second law of thermodynamics",
+            "score": 0.272
+          },
+          {
+            "nptel_id": "112105266",
+            "nptel_title": "Concepts of Thermodynamics",
+            "professor": "Prof. Suman Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 7,
+            "topics": "Second law of thermodynamics",
+            "score": 0.272
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112106320",
+            "nptel_title": "Engineering Thermodynamics",
+            "professor": "Prof. V. Raghavan",
+            "week": 10,
+            "topics": "Entropy",
+            "score": 0.356
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113106109",
+            "nptel_title": "Thermodynamics And Kinetics Of Materials",
+            "professor": "Prof. Saswata Bhattacharya",
+            "week": 2,
+            "topics": "(4 weeks): Thermodynamic equilibrium and stability, Gibbs phase rule, Clausius-Clapeyron equation; Thermodynamics of solutions: partial molar quantities, Gibbs-Duhem relation, boiling and freezing points, ideal and non-ideal solutions, activity, quasichemical solution models, applications in cluster",
+            "score": 0.22
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Thermodynamics & its Application",
+        "score": 0.401,
+        "swayam_id": "nou26_me07",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Shweta Tripathi",
+        "credits": 2,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_me07/preview"
+      }
+    ]
+  }
+}

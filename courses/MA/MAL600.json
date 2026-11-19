@@ -1,0 +1,148 @@
+{
+  "id": 100,
+  "course_code": "MAL600",
+  "cross_listed_codes": [],
+  "course_name": "Introduction to Spectral Theory",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "K/SD-2 206/207",
+        "slots": [
+          {
+            "id": "K",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "SD-2 206/207"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arnab Patra"
+      ]
+    },
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "M",
+        "slots": [
+          {
+            "id": "M",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arnab Patra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL502 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL502"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Origin – spectrum and invertibility. Banach Algebra: Ideals & quotients – spectrum of an element of Banach algebra – spectral radius – Reisz functional calculus – dependence of the spectrum on the algebra. Spectral Representation: Spectrum and resolvent – various sub-divisions of spectrum – spectral projection – spectral measure – spectral representation theorem of compact operators and self-adjoint operators. Compact Perturbation & Fredholm theory: Calkin algebra – Fredholm operators – Fredholm index – Reisz theory of compact operators – Fredholm alternative – essential spectrum – further analysis of spectrum. Spectral Properties of unbounded linear operators: Unbounded linear operators and Hilbert adjoint – symmetric and self-adjoint linear operators – multiplication operator – differentiation operator.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Origin – spectrum and invertibility. Banach Algebra: Ideals & quotients – spectrum of an element of Banach algebra – spectral radius – Reisz functional calculus – dependence of the spectrum on the algebra. Spectral Representation: Spectrum and resolvent – various sub-divisions of spectrum – spectral projection – spectral measure – spectral representation theorem of compact operators and self-adjoint operators. Compact Perturbation & Fredholm theory: Calkin algebra – Fredholm operators – Fredholm index – Reisz theory of compact operators – Fredholm alternative – essential spectrum – further analysis of spectrum. Spectral Properties of unbounded linear operators: Unbounded linear operators and Hilbert adjoint – symmetric and self-adjoint linear operators – multiplication operator – differentiation operator"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf",
+      "List of courses V.1.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

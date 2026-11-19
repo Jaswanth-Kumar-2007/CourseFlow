@@ -1,0 +1,130 @@
+{
+  "id": 330,
+  "course_code": "MTL564",
+  "cross_listed_codes": [],
+  "course_name": "Optimization Techniques for Engineering Systems",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MT"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "K",
+        "slots": [
+          {
+            "id": "K",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Saikat Sahoo"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Optimization Techniques for Digital VLSI Design",
+        "score": 0.49,
+        "nptel_ids": [
+          "108103108"
+        ],
+        "professors": [
+          "Dr. Santosh Biswas, Prof. Chandan Karfa"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Optimization",
+        "score": 0.464,
+        "nptel_ids": [
+          "111105039"
+        ],
+        "professors": [
+          "Prof. A. Goswami, Dr. Debjani Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Optimization in Chemical Engineering",
+        "score": 0.394,
+        "nptel_ids": [
+          "103105139"
+        ],
+        "professors": [
+          "Prof. Debasis Sarkar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

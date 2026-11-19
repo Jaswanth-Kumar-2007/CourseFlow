@@ -1,0 +1,494 @@
+{
+  "id": 481,
+  "course_code": "PHL404",
+  "cross_listed_codes": [],
+  "course_name": "Electronics",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Network theorems and related theories of electronic circuits/devices; application to simple circuits; p-n junction devices, diode, transistors; biasing schemes; small signal amplifiers; feedback; oscillators. Power supply; wave shaping circuits; Bipolar junction transistor: configurations, small signal amplifier, oscillators; JFET and MOSFET: characteristics, small signal amplifier. OP-AMP: Differential amplifiers; Op-Amp (741) circuits (amplifiers; scalar; adder; subtractors; comparator; logarithmic amplifiers; etc.); Number systems and their inter-conversion; Boolean algebra; Logic gates; De-Morgan's theorem. Logic Families: TTL, MOS and CMOS; Combinational Circuits: Adders, subtractors, Encoder, etc.; Sequential Circuits: Flip-flops, Registers, Counters, Memories; A/D and D/A conversion Microprocessor and microcontroller basics.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Network theorems and related theories of electronic circuits/devices"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "application to simple circuits"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "p-n junction devices, diode, transistors"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "biasing schemes"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "small signal amplifiers"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "feedback"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "oscillators. Power supply"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "wave shaping circuits"
+      },
+      {
+        "index": 9,
+        "title": "Bipolar junction transistor",
+        "topics": "configurations, small signal amplifier, oscillators"
+      },
+      {
+        "index": 10,
+        "title": "JFET and MOSFET",
+        "topics": "characteristics, small signal amplifier. OP-AMP: Differential amplifiers"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Op-Amp (741) circuits (amplifiers"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "scalar"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "adder"
+      },
+      {
+        "index": 14,
+        "title": null,
+        "topics": "subtractors"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "comparator"
+      },
+      {
+        "index": 16,
+        "title": null,
+        "topics": "logarithmic amplifiers"
+      },
+      {
+        "index": 17,
+        "title": null,
+        "topics": "etc.)"
+      },
+      {
+        "index": 18,
+        "title": null,
+        "topics": "Number systems and their inter-conversion"
+      },
+      {
+        "index": 19,
+        "title": null,
+        "topics": "Boolean algebra"
+      },
+      {
+        "index": 20,
+        "title": null,
+        "topics": "Logic gates"
+      },
+      {
+        "index": 21,
+        "title": "De-Morgan's theorem. Logic Families",
+        "topics": "TTL, MOS and CMOS"
+      },
+      {
+        "index": 22,
+        "title": "Combinational Circuits",
+        "topics": "Adders, subtractors, Encoder, etc"
+      },
+      {
+        "index": 23,
+        "title": "Sequential Circuits",
+        "topics": "Flip-flops, Registers, Counters, Memories"
+      },
+      {
+        "index": 24,
+        "title": null,
+        "topics": "A/D and D/A conversion Microprocessor and microcontroller basics"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Electronics",
+        "score": 0.564,
+        "nptel_ids": [
+          "115102014"
+        ],
+        "professors": [
+          "Prof. D.C. Dube"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Power Electronics",
+        "score": 0.45,
+        "nptel_ids": [
+          "108101038",
+          "108102145",
+          "108105066"
+        ],
+        "professors": [
+          "Prof. B.G. Fernandes, Prof. Kishore Chatterjee",
+          "Prof. D.Prasad, Prof. N.K. De, Dr. D.Kastha, Prof. Sabyasachi Sengupta",
+          "Prof. G.Bhuvaneshwari"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Basic Electronics",
+        "score": 0.438,
+        "nptel_ids": [
+          "108101091",
+          "117103063",
+          "117107095",
+          "122104013"
+        ],
+        "professors": [
+          "Dr. Pramod Agarwal",
+          "Prof. Chitralekha Mahanta",
+          "Prof. Mahesh B. Patil",
+          "Prof. Yatindra N Singh, Prof. Joseph John"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.25,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108102112",
+        "title": "Analog Electronic Circuits",
+        "professor": "Dr. Shouribrata Chatterjee",
+        "modules_covered": [
+          5,
+          6,
+          11
+        ]
+      },
+      {
+        "nptel_id": "108101091",
+        "title": "Basic Electronics",
+        "professor": "Prof. Mahesh B. Patil",
+        "modules_covered": [
+          9,
+          11,
+          19
+        ]
+      },
+      {
+        "nptel_id": "108105158",
+        "title": "Analog Electronic Circuits",
+        "professor": "Prof. Pradip Mandal",
+        "modules_covered": [
+          6
+        ]
+      },
+      {
+        "nptel_id": "108105132",
+        "title": "Digital Electronic Circuits",
+        "professor": "Prof. Goutam Saha",
+        "modules_covered": [
+          20
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108102112",
+            "nptel_title": "Analog Electronic Circuits",
+            "professor": "Dr. Shouribrata Chatterjee",
+            "week": 2,
+            "topics": "DC operating point, biasing the MOSFET, small signal model of the MOSFET, small signal analysis",
+            "score": 0.33
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105158",
+            "nptel_title": "Analog Electronic Circuits",
+            "professor": "Prof. Pradip Mandal",
+            "week": 10,
+            "topics": "Feedback system: Basic feedback theory; Four different feedback configurations and their characteristics. Effects of feedback on frequency response of an amplifier. Application of feedback in practical circuits.",
+            "score": 0.359
+          },
+          {
+            "nptel_id": "108105158",
+            "nptel_title": "Analog Electronic Circuits",
+            "professor": "Prof. Pradip Mandal",
+            "week": 11,
+            "topics": "Oscillation in feedback system and oscillation criterion, Stability analysis of a feedback system, Two- stage differential amplifier and its stability analysis in feedback configuration.",
+            "score": 0.298
+          },
+          {
+            "nptel_id": "108102112",
+            "nptel_title": "Analog Electronic Circuits",
+            "professor": "Dr. Shouribrata Chatterjee",
+            "week": 8,
+            "topics": "Feedback: examples of feedback amplifiers, current and voltage sensing, current and voltage feedback; op-amps and op-amp circuits",
+            "score": 0.295
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": "Bipolar junction transistor",
+        "matches": [
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 22,
+            "topics": "Bipolar Junction Transistor-1  Lecture 23 : Bipolar Junction Transistor-2  Lecture 24 : Bipolar Junction Transistor-3",
+            "score": 0.436
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": "JFET and MOSFET",
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 34,
+            "topics": "Op-amp circuits-2  Lecture 35 : Op-amp circuits-3  Lecture 36 : Difference amplifier",
+            "score": 0.305
+          },
+          {
+            "nptel_id": "108102112",
+            "nptel_title": "Analog Electronic Circuits",
+            "professor": "Dr. Shouribrata Chatterjee",
+            "week": 8,
+            "topics": "Feedback: examples of feedback amplifiers, current and voltage sensing, current and voltage feedback; op-amps and op-amp circuits",
+            "score": 0.236
+          },
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 8,
+            "topics": "Lecture 43 : Bode plots-3  Lecture 44 : Op-amp filters  Lecture 45 : Simulation of op-amp filter",
+            "score": 0.23
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 14,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 16,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 17,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 18,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 19,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 10,
+            "topics": "Lecture 55 : Introduction to digital circuits  Lecture 56 : Boolean algebra  Lecture 57 : Karnaugh maps",
+            "score": 0.306
+          }
+        ]
+      },
+      {
+        "index": 20,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105132",
+            "nptel_title": "Digital Electronic Circuits",
+            "professor": "Prof. Goutam Saha",
+            "week": 2,
+            "topics": "Basic logic gates, Universality of NAND, NOR gates, AND-OR-Invert gates, Positive and Negative Logic; Boolean Algebra axioms and basic theorems; Standard and canonical representations of logic functions, Conversion between SOP and POS; Simplification of logic functions, Karnaugh Map, Don't Care Cond",
+            "score": 0.316
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "title": "De-Morgan's theorem. Logic Families",
+        "matches": []
+      },
+      {
+        "index": 22,
+        "title": "Combinational Circuits",
+        "matches": []
+      },
+      {
+        "index": 23,
+        "title": "Sequential Circuits",
+        "matches": []
+      },
+      {
+        "index": 24,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

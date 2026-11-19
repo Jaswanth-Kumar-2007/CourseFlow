@@ -1,0 +1,381 @@
+{
+  "id": 93,
+  "course_code": "MAL100",
+  "cross_listed_codes": [],
+  "course_name": "Mathematics-I",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B/L-209(LH300)",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-209(LH300)"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "E1/Batch-1 L-201,Batch-2 L-202,Batch -3 L-\n205,Batch -4 L-206,Batch -5 L-207, Batch-\n6 L-208",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Swati Yadav"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Real number system: Sequences: Convergence of a sequence-Sandwich theorem- Cauchy sequences- subsequence-monotone sequences-monotone convergence theorem; Series: Convergence of infinite series-comparison test-Cauchy condensation test-ratio test-root test-Leibnitz test; Functions of one variable: Limits and continuity of functions- intermediate value property- differentiability of a function-local maxima and minima-Rolle's theorem-mean value theorem and applications; Integration: Definite integrals as a limit of sums-fundamental theorems of calculus- applications of definite integrals to area, volume, surface area-improper integrals; Functions of two variables: Limit-Continuity-partial derivatives- directional derivatives-gradient-differentiability-chain rule- tangent planes and normal – maxima and minima-Lagrange multiplier method; Multiple integrals: Double and triple integrals with applications to volume - surface area-change of variables-vector fields- line integrals-Green's theorem and its applications-path independence- surface integrals evaluation- Gauss's divergence theorem and its applications-Stokes Theorem.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Real number system",
+        "topics": "Sequences: Convergence of a sequence-Sandwich theorem- Cauchy sequences- subsequence-monotone sequences-monotone convergence theorem"
+      },
+      {
+        "index": 2,
+        "title": "Series",
+        "topics": "Convergence of infinite series-comparison test-Cauchy condensation test-ratio test-root test-Leibnitz test"
+      },
+      {
+        "index": 3,
+        "title": "Functions of one variable",
+        "topics": "Limits and continuity of functions- intermediate value property- differentiability of a function-local maxima and minima-Rolle's theorem-mean value theorem and applications"
+      },
+      {
+        "index": 4,
+        "title": "Integration",
+        "topics": "Definite integrals as a limit of sums-fundamental theorems of calculus- applications of definite integrals to area, volume, surface area-improper integrals"
+      },
+      {
+        "index": 5,
+        "title": "Functions of two variables",
+        "topics": "Limit-Continuity-partial derivatives- directional derivatives-gradient-differentiability-chain rule- tangent planes and normal – maxima and minima-Lagrange multiplier method"
+      },
+      {
+        "index": 6,
+        "title": "Multiple integrals",
+        "topics": "Double and triple integrals with applications to volume - surface area-change of variables-vector fields- line integrals-Green's theorem and its applications-path independence- surface integrals evaluation- Gauss's divergence theorem and its applications-Stokes Theorem"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Mathematics I",
+        "score": 0.564,
+        "nptel_ids": [
+          "122101003",
+          "122104017"
+        ],
+        "professors": [
+          "Prof. Inder K Rana",
+          "Prof. Swagato K. Ray, Prof. Shobha Madan, Dr. P. Shunmugaraj"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Mathematics II",
+        "score": 0.499,
+        "nptel_ids": [
+          "122104018",
+          "122107036"
+        ],
+        "professors": [
+          "Dr. Tanuja Srivastava, Prof. H.G. Sharma, Dr. Sunita Gakkhar",
+          "Prof. P. Chandra, Prof. A.K. Lal, Prof. V. Raghavendra, Prof. G. Santhanam"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Mathematics III",
+        "score": 0.442,
+        "nptel_ids": [
+          "122103012",
+          "122107037"
+        ],
+        "professors": [
+          "Dr. M. Guru Prem Prasad, Prof. Durga C Dalal",
+          "Dr. Tanuja Srivastava, Prof. P.N. Agrawal"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.83,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111105167",
+        "title": "Advanced Engineering Mathematics",
+        "professor": "Prof. H S Mahato",
+        "modules_covered": [
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "111105121",
+        "title": "Engineering Mathematics - I",
+        "professor": "Prof. Jitendra Kumar",
+        "modules_covered": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "111105134",
+        "title": "Engineering Mathematics II",
+        "professor": "Prof. Jitendra Kumar",
+        "modules_covered": [
+          2,
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Real number system",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Series",
+        "matches": [
+          {
+            "nptel_id": "111105134",
+            "nptel_title": "Engineering Mathematics II",
+            "professor": "Prof. Jitendra Kumar",
+            "week": 9,
+            "topics": "Fourier series and its convergence.",
+            "score": 0.25
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Functions of one variable",
+        "matches": [
+          {
+            "nptel_id": "111105167",
+            "nptel_title": "Advanced Engineering Mathematics",
+            "professor": "Prof. H S Mahato",
+            "week": 1,
+            "topics": "Differentiability, Lagrange's mean value theorem, Cauchy's mean value theorem, Taylor's and Maclaurin's theorem. Functions of several variables: Limit, continuity, partial derivatives and their geometrical interpretation, total differential and differentiability, Derivatives of composite and implici",
+            "score": 0.269
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Integration",
+        "matches": [
+          {
+            "nptel_id": "111105121",
+            "nptel_title": "Engineering Mathematics - I",
+            "professor": "Prof. Jitendra Kumar",
+            "week": 5,
+            "topics": "Improper Integrals",
+            "score": 0.356
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Functions of two variables",
+        "matches": [
+          {
+            "nptel_id": "111105167",
+            "nptel_title": "Advanced Engineering Mathematics",
+            "professor": "Prof. H S Mahato",
+            "week": 1,
+            "topics": "Differentiability, Lagrange's mean value theorem, Cauchy's mean value theorem, Taylor's and Maclaurin's theorem. Functions of several variables: Limit, continuity, partial derivatives and their geometrical interpretation, total differential and differentiability, Derivatives of composite and implici",
+            "score": 0.306
+          },
+          {
+            "nptel_id": "111105121",
+            "nptel_title": "Engineering Mathematics - I",
+            "professor": "Prof. Jitendra Kumar",
+            "week": 2,
+            "topics": "Partial Derivatives",
+            "score": 0.3
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Multiple integrals",
+        "matches": [
+          {
+            "nptel_id": "111105134",
+            "nptel_title": "Engineering Mathematics II",
+            "professor": "Prof. Jitendra Kumar",
+            "week": 2,
+            "topics": "Line and surface integrals, Green, Gauss and Stokes theorem.",
+            "score": 0.37
+          },
+          {
+            "nptel_id": "111105121",
+            "nptel_title": "Engineering Mathematics - I",
+            "professor": "Prof. Jitendra Kumar",
+            "week": 7,
+            "topics": "Multiple Integrals & their Applications",
+            "score": 0.358
+          },
+          {
+            "nptel_id": "111105167",
+            "nptel_title": "Advanced Engineering Mathematics",
+            "professor": "Prof. H S Mahato",
+            "week": 11,
+            "topics": "Line integral, parametric representations, surface integral, volume integral, Gauss divergence theorem, Stokes theorem, Green's theorem.",
+            "score": 0.28
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "BCS-012 : Basic Mathematics",
+        "score": 0.47,
+        "swayam_id": "nou26_ma08",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Sudhansh Sharma",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_ma08/preview"
+      }
+    ]
+  }
+}

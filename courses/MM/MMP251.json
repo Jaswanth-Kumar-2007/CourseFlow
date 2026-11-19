@@ -1,0 +1,210 @@
+{
+  "id": 321,
+  "course_code": "MMP251",
+  "cross_listed_codes": [],
+  "course_name": "Chemical synthesis and characterization Lab",
+  "level": 2,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "U",
+        "slots": [
+          {
+            "id": "U",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ashutosh Kumar",
+        "Dr. Arvind Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Metal/Metal oxide Nanomaterials: Synthesis of Metal/Metal oxide Nanomaterials; Physicochemical characterization of Metal/Metal oxide Nanomaterials; Ceramic: Synthesis of ceramic materials; Physicochemical characterization of ceramic materials; Polymeric materials: Synthesis of polymeric materials; Physicochemical characterization of polymeric materials; Nanocomposite materials: Synthesis of nanocomposite materials; Physicochemical characterization of nanocomposite materials .",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Metal/Metal oxide Nanomaterials",
+        "topics": "Synthesis of Metal/Metal oxide Nanomaterials"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Physicochemical characterization of Metal/Metal oxide Nanomaterials"
+      },
+      {
+        "index": 3,
+        "title": "Ceramic",
+        "topics": "Synthesis of ceramic materials"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Physicochemical characterization of ceramic materials"
+      },
+      {
+        "index": 5,
+        "title": "Polymeric materials",
+        "topics": "Synthesis of polymeric materials"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Physicochemical characterization of polymeric materials"
+      },
+      {
+        "index": 7,
+        "title": "Nanocomposite materials",
+        "topics": "Synthesis of nanocomposite materials"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Physicochemical characterization of nanocomposite materials"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Characterization of Materials",
+        "score": 0.384,
+        "nptel_ids": [
+          "115103030"
+        ],
+        "professors": [
+          "Dr. A. Perumal"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Material Characterization",
+        "score": 0.352,
+        "nptel_ids": [
+          "113106034"
+        ],
+        "professors": [
+          "Dr. S. Sankaran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Metal/Metal oxide Nanomaterials",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Ceramic",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Polymeric materials",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Nanocomposite materials",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

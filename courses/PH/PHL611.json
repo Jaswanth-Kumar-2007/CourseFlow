@@ -1,0 +1,103 @@
+{
+  "id": 495,
+  "course_code": "PHL611",
+  "cross_listed_codes": [],
+  "course_name": "Applied Optics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Brief history and basics of light: wave motion, electromagnetic waves, photons. Geometrical optics: Reflection, Refraction, Total internal reflection, lenses, prism. Physical optics: waves and wavefront, Coherence, Interference, Diffraction, Polarization, Scattering. Fourier optics: Fourier Transformation, Diffraction Theory, Propagation of light waves. Optical systems: Human Eye, Microscopes, Telescope, Laser, Light Emitting Diodes, Camera, Spectrometers, Spatial light modulators. Applications of optical techniques: Interferometers, Laser in industry, Optical imaging, Singular optics, Optical information processing, Fiber optics communication.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Brief history and basics of light",
+        "topics": "wave motion, electromagnetic waves, photons. Geometrical optics: Reflection, Refraction, Total internal reflection, lenses, prism. Physical optics: waves and wavefront, Coherence, Interference, Diffraction, Polarization, Scattering. Fourier optics: Fourier Transformation, Diffraction Theory, Propagation of light waves. Optical systems: Human Eye, Microscopes, Telescope, Laser, Light Emitting Diodes, Camera, Spectrometers, Spatial light modulators. Applications of optical techniques: Interferometers, Laser in industry, Optical imaging, Singular optics, Optical information processing, Fiber optics communication"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Applied Optics",
+        "score": 0.628,
+        "nptel_ids": [
+          "115107131"
+        ],
+        "professors": [
+          "Prof. Akhilesh Kumar Mishra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Brief history and basics of light",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

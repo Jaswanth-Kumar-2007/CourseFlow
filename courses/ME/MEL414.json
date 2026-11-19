@@ -1,0 +1,128 @@
+{
+  "id": 462,
+  "course_code": "MEL414",
+  "cross_listed_codes": [],
+  "course_name": "Internal Combustion Engines",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2.5-0.5-0",
+    "lecture": 2.5,
+    "tutorial": 0.5,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL111 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MEL111"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL111",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Engine Configurations and components, Engine types and classification, Reciprocating and rotary engines, Valve timing, Thermochemistry of fuel-air mixtures, Engine operative parameters, Torque and power, Efficiencies, Mean effective pressure. Combustion in Spark-ignition Engines: Premixed charge combustion, SI Engine combustion conceptual models, Combustion rate characterization, Thermodynamics analysis of combustion, Flame propagation Phenomenon, Cycle to cycle variation, knocking combustion, Factors affecting Knock. Combustion in Compression-ignition Engines: Fuel injection and spray structure, CI Engine combustion conceptual model, Diesel combustion process characterization, Thermodynamics analysis, Premixed and mixing controlled combustion, Fuel injection parameters. Engine cooling, lubrication and other systems: Air-cooled Systems- Colling fins, Baffles, Liquid cooling systems – Direct, Thermosyphon, Forced circulation, Evaporative and pressure cooling, Function and mechanism of lubrication, Lubrication systems, Exhaust gas recirculation, Variable valve timing. Formation of Engine emissions: Sources of engine emissions, Formation of carbon monoxide, NOx Formation, Unburned hydrocarbon emissions, Soot and particulate formation, Emission Measurement, NDIR technique, Flame ionization detector, Chemiluminescence technique for NOx measurement, Smoke opacity. Exhaust Aftertreatment devices: Basics of catalytic exhaust treatment, Three-way catalytic converter, Diesel oxidation catalyst, Diesel Particulate filter, Regeneration, Gasoline particulate filter, NOx absorber, Selective catalytic converter.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Engine Configurations and components, Engine types and classification, Reciprocating and rotary engines, Valve timing, Thermochemistry of fuel-air mixtures, Engine operative parameters, Torque and power, Efficiencies, Mean effective pressure. Combustion in Spark-ignition Engines: Premixed charge combustion, SI Engine combustion conceptual models, Combustion rate characterization, Thermodynamics analysis of combustion, Flame propagation Phenomenon, Cycle to cycle variation, knocking combustion, Factors affecting Knock. Combustion in Compression-ignition Engines: Fuel injection and spray structure, CI Engine combustion conceptual model, Diesel combustion process characterization, Thermodynamics analysis, Premixed and mixing controlled combustion, Fuel injection parameters. Engine cooling, lubrication and other systems: Air-cooled Systems- Colling fins, Baffles, Liquid cooling systems – Direct, Thermosyphon, Forced circulation, Evaporative and pressure cooling, Function and mechanism of lubrication, Lubrication systems, Exhaust gas recirculation, Variable valve timing. Formation of Engine emissions: Sources of engine emissions, Formation of carbon monoxide, NOx Formation, Unburned hydrocarbon emissions, Soot and particulate formation, Emission Measurement, NDIR technique, Flame ionization detector, Chemiluminescence technique for NOx measurement, Smoke opacity. Exhaust Aftertreatment devices: Basics of catalytic exhaust treatment, Three-way catalytic converter, Diesel oxidation catalyst, Diesel Particulate filter, Regeneration, Gasoline particulate filter, NOx absorber, Selective catalytic converter"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Engine Combustion",
+        "score": 0.484,
+        "nptel_ids": [
+          "112104033"
+        ],
+        "professors": [
+          "Prof. B.P. Pundir"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Combustion",
+        "score": 0.451,
+        "nptel_ids": [
+          "101106037"
+        ],
+        "professors": [
+          "Prof. S.R. Chakravarthy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

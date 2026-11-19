@@ -1,0 +1,190 @@
+{
+  "id": 203,
+  "course_code": "ECL212",
+  "cross_listed_codes": [],
+  "course_name": "Digital Signal Processing",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Karthikeyan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL202",
+    "expression": {
+      "course_code": "ECL202"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to signal space, orthogonal basis and signal representation using unitary transforms, Discrete Fourier Transform (DFT), Properties of DFT, circular convolution, linear convolution using DFT, overlap add and save methods, Fast Fourier Transform (FFT), Digital Filters, lowpass, bandpass, allpass, etc, Filter structures for IIR and FIR filters, linear phase FIR filters. Digital filter design techniques, FIR and IIR filter design, transformation of digital filters, Introduction to multirate DSP, decimation and interpolation, polyphase decomposition.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to signal space, orthogonal basis and signal representation using unitary transforms, Discrete Fourier Transform (DFT), Properties of DFT, circular convolution, linear convolution using DFT, overlap add and save methods, Fast Fourier Transform (FFT), Digital Filters, lowpass, bandpass, allpass, etc, Filter structures for IIR and FIR filters, linear phase FIR filters. Digital filter design techniques, FIR and IIR filter design, transformation of digital filters, Introduction to multirate DSP, decimation and interpolation, polyphase decomposition"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital Signal Processing",
+        "score": 0.648,
+        "nptel_ids": [
+          "108105055",
+          "108106151",
+          "117102060",
+          "117104070"
+        ],
+        "professors": [
+          "C. S. Ramalingam",
+          "Prof. Govind Sharma",
+          "Prof. S.C. Dutta Roy",
+          "Prof. T.K. Basu"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Digital Signal Processing and its Applications",
+        "score": 0.503,
+        "nptel_ids": [
+          "108101174"
+        ],
+        "professors": [
+          "Prof. V. M. Gadre"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117105134",
+        "title": "Discrete Time Signal Processing",
+        "professor": "Prof. Mrityunjoy Chakraborty",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "108101174",
+        "title": "Digital Signal Processing and its Applications",
+        "professor": "Prof. V. M. Gadre",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105134",
+            "nptel_title": "Discrete Time Signal Processing",
+            "professor": "Prof. Mrityunjoy Chakraborty",
+            "week": 4,
+            "topics": "IIR Filter Design",
+            "score": 0.257
+          },
+          {
+            "nptel_id": "117105134",
+            "nptel_title": "Discrete Time Signal Processing",
+            "professor": "Prof. Mrityunjoy Chakraborty",
+            "week": 7,
+            "topics": "Discrete Fourier Transform, Circular Convolution",
+            "score": 0.242
+          },
+          {
+            "nptel_id": "108101174",
+            "nptel_title": "Digital Signal Processing and its Applications",
+            "professor": "Prof. V. M. Gadre",
+            "week": 30,
+            "topics": "B: Comparison of FIR And IIR Filter's",
+            "score": 0.221
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

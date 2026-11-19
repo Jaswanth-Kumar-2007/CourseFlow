@@ -1,0 +1,282 @@
+{
+  "id": 341,
+  "course_code": "PHL508",
+  "cross_listed_codes": [],
+  "course_name": "Solid State Physics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "PH"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "PH",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sesha Vempati"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Crystal structure: Miller indices and reciprocal lattice, Bragg and von Laue diffraction, structure factor; Lattice vibration and thermal properties: harmonic approximation, monatomic and diatomic lattices, Brillouin zone, density of states, acoustic and optical modes, phonons, crystal momentum, Debye model of specific heat, thermal expansion, thermal conductivity. Free electron theory: Fermi gas, specific heat, Ohm’s law, magnetoresistance, thermal conductivity; Band theory: Bloch theorem, nearly free electron model, motion of electron in energy bands, effective mass; Semiconductor: Intrinsic and extrinsic semiconductors, mobility and electrical conductivity, Fermi level, Hall effect. Magnetism: Diamagnetism, Hund’s rules, Lande g-factor, quantum theory of paramagnetism, Pauli paramagnetism, exchange interaction, ferromagnetism, hysteresis; Superconductivity: Meissner effect, London equations, type-I and type-II superconductors; Ginzburg-Landau theory, outlines of BCS theory.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Crystal structure",
+        "topics": "Miller indices and reciprocal lattice, Bragg and von Laue diffraction, structure factor"
+      },
+      {
+        "index": 2,
+        "title": "Lattice vibration and thermal properties",
+        "topics": "harmonic approximation, monatomic and diatomic lattices, Brillouin zone, density of states, acoustic and optical modes, phonons, crystal momentum, Debye model of specific heat, thermal expansion, thermal conductivity. Free electron theory: Fermi gas, specific heat, Ohm’s law, magnetoresistance, thermal conductivity"
+      },
+      {
+        "index": 3,
+        "title": "Band theory",
+        "topics": "Bloch theorem, nearly free electron model, motion of electron in energy bands, effective mass"
+      },
+      {
+        "index": 4,
+        "title": "Semiconductor",
+        "topics": "Intrinsic and extrinsic semiconductors, mobility and electrical conductivity, Fermi level, Hall effect. Magnetism: Diamagnetism, Hund’s rules, Lande g-factor, quantum theory of paramagnetism, Pauli paramagnetism, exchange interaction, ferromagnetism, hysteresis"
+      },
+      {
+        "index": 5,
+        "title": "Superconductivity",
+        "topics": "Meissner effect, London equations, type-I and type-II superconductors"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Ginzburg-Landau theory, outlines of BCS theory"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Solid state physics",
+        "score": 0.621,
+        "nptel_ids": [
+          "115105099",
+          "115106127"
+        ],
+        "professors": [
+          "Prof. Amal Kumar Das",
+          "Prof. Nirmal Ganguli"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Solid State Physics",
+        "score": 0.539,
+        "nptel_ids": [
+          "115104109"
+        ],
+        "professors": [
+          "Prof. Manoj K Harbola, Prof. Satyajit Banerjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "115104109",
+        "title": "Introduction to Solid State Physics",
+        "professor": "Prof. Manoj K Harbola, Prof. Satyajit Banerjee",
+        "modules_covered": [
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "nptel_id": "115105099",
+        "title": "Solid state physics",
+        "professor": "Prof. Amal Kumar Das",
+        "modules_covered": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "115106127",
+        "title": "Solid State Physics",
+        "professor": "Prof. Nirmal Ganguli",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Crystal structure",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Lattice vibration and thermal properties",
+        "matches": [
+          {
+            "nptel_id": "115106127",
+            "nptel_title": "Solid State Physics",
+            "professor": "Prof. Nirmal Ganguli",
+            "week": null,
+            "topics": "Week-1:Structure of solids, Symmetry, Bravais lattices, Unit cell, Miller indices, Simple crystal structure, Reciprocal lattice, Laue equations and Bragg's law, Brillouin Zones, Diffraction of x-rays, Atomic scattering and structure factors. Week-2:Bonding in solids, van der Waals and Repulsive inte",
+            "score": 0.243
+          },
+          {
+            "nptel_id": "115104109",
+            "nptel_title": "Introduction to Solid State Physics",
+            "professor": "Prof. Manoj K Harbola, Prof. Satyajit Banerjee",
+            "week": 3,
+            "topics": "Specific heat of an electron gas and the behaviour of thermal conductivity of a solid and relationship with electrical conductivity",
+            "score": 0.241
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Band theory",
+        "matches": [
+          {
+            "nptel_id": "115104109",
+            "nptel_title": "Introduction to Solid State Physics",
+            "professor": "Prof. Manoj K Harbola, Prof. Satyajit Banerjee",
+            "week": 9,
+            "topics": "Bloch Functions, Nearly Free Electron Model, Kronig-Penney Model",
+            "score": 0.371
+          },
+          {
+            "nptel_id": "115105099",
+            "nptel_title": "Solid state physics",
+            "professor": "Prof. Amal Kumar Das",
+            "week": 6,
+            "topics": "Free electron theory of solids",
+            "score": 0.231
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Semiconductor",
+        "matches": [
+          {
+            "nptel_id": "115105099",
+            "nptel_title": "Solid state physics",
+            "professor": "Prof. Amal Kumar Das",
+            "week": 10,
+            "topics": "Diamagnetism and paramagnetism",
+            "score": 0.223
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Superconductivity",
+        "matches": [
+          {
+            "nptel_id": "115105099",
+            "nptel_title": "Solid state physics",
+            "professor": "Prof. Amal Kumar Das",
+            "week": 9,
+            "topics": "Superconductivity",
+            "score": 0.25
+          },
+          {
+            "nptel_id": "115104109",
+            "nptel_title": "Introduction to Solid State Physics",
+            "professor": "Prof. Manoj K Harbola, Prof. Satyajit Banerjee",
+            "week": 12,
+            "topics": "Superconductivity",
+            "score": 0.25
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

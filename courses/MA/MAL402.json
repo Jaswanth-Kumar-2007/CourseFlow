@@ -1,0 +1,342 @@
+{
+  "id": 95,
+  "course_code": "MAL402",
+  "cross_listed_codes": [],
+  "course_name": "Real Analysis",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0.5-0",
+    "lecture": 3,
+    "tutorial": 0.5,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3.5,
+    "max": 3.5
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "MA",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F/L-203",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-203"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "X/L-203",
+        "slots": [
+          {
+            "id": "X",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-203"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Asrifa Sultana"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL100 or Equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL100"
+        },
+        {
+          "text": "Equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MAL100",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Overview of Real Number system: Completeness property-Density property-Countable and Uncountable; Metric Spaces: Metric spaces-Open sets-Closed sets-sequence-series-Limit-Continuity; Completeness: Complete metric space-Nested set theorem-Baire category theorem-Applications; Compactness: Basic properties of compact set-Totally bounded-Finite intersection property- Continuous functions on compact sets-Uniform continuity; Connectedness: Basic properties of connected set-Continuous functions on connected sets-Path connected; Riemann integration: Definition and existence of integral-Fundamental theorem of calculus; Convergence of sequence and series of functions: Pointwise and uniform convergence of functions-Series of functions-Power series- Dini's theorem-Ascoli's theorem-Continuous function which is nowhere differentiable-Weierstrass approximation theorem.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Overview of Real Number system",
+        "topics": "Completeness property-Density property-Countable and Uncountable"
+      },
+      {
+        "index": 2,
+        "title": "Metric Spaces",
+        "topics": "Metric spaces-Open sets-Closed sets-sequence-series-Limit-Continuity"
+      },
+      {
+        "index": 3,
+        "title": "Completeness",
+        "topics": "Complete metric space-Nested set theorem-Baire category theorem-Applications"
+      },
+      {
+        "index": 4,
+        "title": "Compactness",
+        "topics": "Basic properties of compact set-Totally bounded-Finite intersection property- Continuous functions on compact sets-Uniform continuity"
+      },
+      {
+        "index": 5,
+        "title": "Connectedness",
+        "topics": "Basic properties of connected set-Continuous functions on connected sets-Path connected"
+      },
+      {
+        "index": 6,
+        "title": "Riemann integration",
+        "topics": "Definition and existence of integral-Fundamental theorem of calculus"
+      },
+      {
+        "index": 7,
+        "title": "Convergence of sequence and series of functions",
+        "topics": "Pointwise and uniform convergence of functions-Series of functions-Power series- Dini's theorem-Ascoli's theorem-Continuous function which is nowhere differentiable-Weierstrass approximation theorem"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Real Analysis",
+        "score": 0.615,
+        "nptel_ids": [
+          "111106053"
+        ],
+        "professors": [
+          "Prof. S.H. Kulkarni"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Real Analysis I",
+        "score": 0.577,
+        "nptel_ids": [
+          "111106142"
+        ],
+        "professors": [
+          "Prof. Jaikrishnan J"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Real Analysis II",
+        "score": 0.544,
+        "nptel_ids": [
+          "111106153"
+        ],
+        "professors": [
+          "Prof. Jaikrishnan J"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.57,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111101134",
+        "title": "Basic Real Analysis",
+        "professor": "Prof. I. K. Rana",
+        "modules_covered": [
+          4,
+          7
+        ]
+      },
+      {
+        "nptel_id": "111106142",
+        "title": "Real Analysis I",
+        "professor": "Prof. Jaikrishnan J",
+        "modules_covered": [
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "111106153",
+        "title": "Real Analysis II",
+        "professor": "Prof. Jaikrishnan J",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "111106141",
+        "title": "Complex Analysis",
+        "professor": "Prof. Pranav Haridas",
+        "modules_covered": [
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Overview of Real Number system",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Metric Spaces",
+        "matches": [
+          {
+            "nptel_id": "111106153",
+            "nptel_title": "Real Analysis II",
+            "professor": "Prof. Jaikrishnan J",
+            "week": 1,
+            "topics": "Metric spaces and normed linear spaces",
+            "score": 0.319
+          },
+          {
+            "nptel_id": "111106153",
+            "nptel_title": "Real Analysis II",
+            "professor": "Prof. Jaikrishnan J",
+            "week": 2,
+            "topics": "Compactness and completeness in metric spaces",
+            "score": 0.307
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Completeness",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Compactness",
+        "matches": [
+          {
+            "nptel_id": "111101134",
+            "nptel_title": "Basic Real Analysis",
+            "professor": "Prof. I. K. Rana",
+            "week": 5,
+            "topics": "Continuity and Uniform continuity.",
+            "score": 0.248
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Connectedness",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Riemann integration",
+        "matches": [
+          {
+            "nptel_id": "111106142",
+            "nptel_title": "Real Analysis I",
+            "professor": "Prof. Jaikrishnan J",
+            "week": 9,
+            "topics": "Riemann Integral and the Fundamental Theorem of Calculus",
+            "score": 0.661
+          },
+          {
+            "nptel_id": "111106141",
+            "nptel_title": "Complex Analysis",
+            "professor": "Prof. Pranav Haridas",
+            "week": 5,
+            "topics": "Integration along a contour, The fundamental theorem of calculus",
+            "score": 0.428
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Convergence of sequence and series of functions",
+        "matches": [
+          {
+            "nptel_id": "111101134",
+            "nptel_title": "Basic Real Analysis",
+            "professor": "Prof. I. K. Rana",
+            "week": 9,
+            "topics": "Sequences and series of functions. Uniform convergence.",
+            "score": 0.365
+          },
+          {
+            "nptel_id": "111106142",
+            "nptel_title": "Real Analysis I",
+            "professor": "Prof. Jaikrishnan J",
+            "week": 10,
+            "topics": "Uniform Convergence and Power Series",
+            "score": 0.328
+          },
+          {
+            "nptel_id": "111106142",
+            "nptel_title": "Real Analysis I",
+            "professor": "Prof. Jaikrishnan J",
+            "week": 12,
+            "topics": "Improper Integrals and the Weierstrass Approximation Theorem",
+            "score": 0.25
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

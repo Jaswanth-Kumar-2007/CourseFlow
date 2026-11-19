@@ -1,0 +1,158 @@
+{
+  "id": 316,
+  "course_code": "MML401",
+  "cross_listed_codes": [],
+  "course_name": "Enviornmental Degradation of Materials",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arvind Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Corrosion principle – electrochemical and environmental aspects; Forms of corrosion: Mechanisms – characteristics – examples; Testing: Types of evaluation methods – sample preparation – results interpretation; Prevention techniques: Materials – design modification – cathodic-anodic protection – coating.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Corrosion principle – electrochemical and environmental aspects"
+      },
+      {
+        "index": 2,
+        "title": "Forms of corrosion",
+        "topics": "Mechanisms – characteristics – examples"
+      },
+      {
+        "index": 3,
+        "title": "Testing",
+        "topics": "Types of evaluation methods – sample preparation – results interpretation"
+      },
+      {
+        "index": 4,
+        "title": "Prevention techniques",
+        "topics": "Materials – design modification – cathodic-anodic protection – coating"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Environmental Degradation of Materials",
+        "score": 0.52,
+        "nptel_ids": [
+          "113104061"
+        ],
+        "professors": [
+          "Dr. Kallol Mondal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Forms of corrosion",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Testing",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Prevention techniques",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "id": 126,
+  "course_code": "MMP301",
+  "cross_listed_codes": [],
+  "course_name": "Computational Materials Science and Engineering Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-2",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "W12/DEPT",
+        "slots": [
+          {
+            "id": "W",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Milan Kumar Jena"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MML252",
+    "expression": {
+      "course_code": "MML252"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to Linux operating system; Bash scripting; Introduction to some open source and some commercially available computational tools for Material science; Introduction to LAMMPS software; Modelling simple systems; Introduction to Gaussian and Gauss view; Modelling kinetics of simple chemical reactions, Modelling spectroscopic properties; Introduction to VASP software, Modelling various Solid-State properties; Project, developing own code for genetic algorithm for atomic clusters; Developing own code for simple Monte Carlo simulation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Linux operating system"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Bash scripting"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Introduction to some open source and some commercially available computational tools for Material science"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Introduction to LAMMPS software"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Modelling simple systems"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Introduction to Gaussian and Gauss view"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Modelling kinetics of simple chemical reactions, Modelling spectroscopic properties"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Introduction to VASP software, Modelling various Solid-State properties"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Project, developing own code for genetic algorithm for atomic clusters"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Developing own code for simple Monte Carlo simulation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Computational Approach to Materials Science and Engineering",
+        "score": 0.511,
+        "nptel_ids": [
+          "113101002"
+        ],
+        "professors": [
+          "Dr. Prita Pant, Dr. M.P. Gururajan"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Computational Science in Engineering",
+        "score": 0.502,
+        "nptel_ids": [
+          "101104086"
+        ],
+        "professors": [
+          "Prof. Ashoke De"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Materials Science and Engineering",
+        "score": 0.468,
+        "nptel_ids": [
+          "113102080",
+          "113106032"
+        ],
+        "professors": [
+          "Dr. Ranjit Bauri",
+          "Prof. Rajesh Prasad\r\n"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.1,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112106289",
+        "title": "Foundations of Computational Materials Modelling",
+        "professor": "Dr.Narasimhan Swaminathan",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112106289",
+            "nptel_title": "Foundations of Computational Materials Modelling",
+            "professor": "Dr.Narasimhan Swaminathan",
+            "week": 11,
+            "topics": "Molecular dynamics using LAMMPS -2",
+            "score": 0.226
+          },
+          {
+            "nptel_id": "112106289",
+            "nptel_title": "Foundations of Computational Materials Modelling",
+            "professor": "Dr.Narasimhan Swaminathan",
+            "week": 10,
+            "topics": "Molecular dynamics using LAMMPS - 1",
+            "score": 0.226
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Material Science",
+        "score": 0.351,
+        "swayam_id": "nou26_mm03",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Shashank Shrivastava",
+        "credits": 3,
+        "weeks": 16,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_mm03/preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "id": 454,
+  "course_code": "MML562",
+  "cross_listed_codes": [],
+  "course_name": "Energy Materials & Devices",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MML251 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MML251"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EVL500",
+      "percentage": 10
+    },
+    {
+      "course_code": "EVL501",
+      "percentage": 5
+    },
+    {
+      "course_code": "EVL504",
+      "percentage": 10
+    },
+    {
+      "course_code": "EVL600",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Energy Materials: Scope of energy materials, opportunities, importance, and technology overview. Selection of materials, nanomaterials with relevance to applications in energy storage/conversion devices. Electrochemical fundamental for energy devices: Basics of electrochemical cells, electrode potential, Nernst equations, Gibbs free energy and cell voltage; electrochemical thermodynamics and kinetics. Charge-transfer reaction, Ion transport, mass transport and diffusion, ionic- electronic and mixed conductivity, Equivalent Circuit concepts. Battery Materials & Devices: Primary and secondary batteries, working principles and components of batteries, Li-ion, Na- ion, K-ion, Zn-ion, Solid-state, and redox flow batteries. Intercalation, conversion and alloying mechanism, Solid-electrolyte interphase, Selection of battery components. Battery Fabrication, performance parameters (including capacity, voltage, energy density, power density, C-rate, Coulombic efficiency, rate capability, cycle life, etc.). Degradation, thermal runaway, safety, recycling and battery- management concepts. Supercapacitors: Capacitor vs battery vs supercapacitor, electrical double- layer capacitor, pseudocapacitor and hybrid supercapacitor. Electrode/electrolyte interface; charge storage mechanism in different materials, Symmetric, asymmetric, flexible and hybrid devices. Performance evaluation-specific capacitance, energy density, power density, Ragone plot, rate capability and cycling stability. Fuel cells and Electrolyzers: Fuel-cell principles; thermodynamics and efficiency, electrode reactions and cell voltage. Types of Fuel cells {proton-exchange membrane fuel cells, solid-oxide fuel cells, etc), Fabrication of electrolyte-supported anode, cathode membrane, Challenges & Applications. Hydrogen energy: Status of hydrogen energy carrier-World and India, Types of hydrogen, Materials used for hydrogen energy generation. Methods to produce hydrogen energy (Stearn methane reforming, water electrolysis, Photoelectrochemical water splitting, Photocatalytic hydrogen generation, biomass and biological hydrogen production, HER and OER etc). Role of materials science in hydrogen generation, Key challenges, safety, and future outlook. Solar cells: Fundamental Principles and operation, Conversion efficiency and power output, Materials for solar cells.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Energy Materials",
+        "topics": "Scope of energy materials, opportunities, importance, and technology overview. Selection of materials, nanomaterials with relevance to applications in energy storage/conversion devices. Electrochemical fundamental for energy devices: Basics of electrochemical cells, electrode potential, Nernst equations, Gibbs free energy and cell voltage"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "electrochemical thermodynamics and kinetics. Charge-transfer reaction, Ion transport, mass transport and diffusion, ionic- electronic and mixed conductivity, Equivalent Circuit concepts. Battery Materials & Devices: Primary and secondary batteries, working principles and components of batteries, Li-ion, Na- ion, K-ion, Zn-ion, Solid-state, and redox flow batteries. Intercalation, conversion and alloying mechanism, Solid-electrolyte interphase, Selection of battery components. Battery Fabrication, performance parameters (including capacity, voltage, energy density, power density, C-rate, Coulombic efficiency, rate capability, cycle life, etc.). Degradation, thermal runaway, safety, recycling and battery- management concepts. Supercapacitors: Capacitor vs battery vs supercapacitor, electrical double- layer capacitor, pseudocapacitor and hybrid supercapacitor. Electrode/electrolyte interface"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "charge storage mechanism in different materials, Symmetric, asymmetric, flexible and hybrid devices. Performance evaluation-specific capacitance, energy density, power density, Ragone plot, rate capability and cycling stability. Fuel cells and Electrolyzers: Fuel-cell principles"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "thermodynamics and efficiency, electrode reactions and cell voltage. Types of Fuel cells {proton-exchange membrane fuel cells, solid-oxide fuel cells, etc), Fabrication of electrolyte-supported anode, cathode membrane, Challenges & Applications. Hydrogen energy: Status of hydrogen energy carrier-World and India, Types of hydrogen, Materials used for hydrogen energy generation. Methods to produce hydrogen energy (Stearn methane reforming, water electrolysis, Photoelectrochemical water splitting, Photocatalytic hydrogen generation, biomass and biological hydrogen production, HER and OER etc). Role of materials science in hydrogen generation, Key challenges, safety, and future outlook. Solar cells: Fundamental Principles and operation, Conversion efficiency and power output, Materials for solar cells"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Fundamentals of electronic materials and devices",
+        "score": 0.366,
+        "nptel_ids": [
+          "113106065"
+        ],
+        "professors": [
+          "Prof. Parasuraman Swaminathan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Physics Of Functional Materials & Devices",
+        "score": 0.358,
+        "nptel_ids": [
+          "115105134"
+        ],
+        "professors": [
+          "Prof. Amreesh Chandra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Optoelectronic Materials and Devices",
+        "score": 0.357,
+        "nptel_ids": [
+          "113104012"
+        ],
+        "professors": [
+          "Prof. Monica Katiyar, Prof. Deepak Gupta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113105102",
+        "title": "Electrochemical Energy Storage",
+        "professor": "Prof. Subhasish Basu Majumder",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "112107283",
+        "title": "Selection Of Nanomaterials For Energy Harvesting And Storage Application",
+        "professor": "Prof. Kaushik Pal",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Energy Materials",
+        "matches": [
+          {
+            "nptel_id": "113105102",
+            "nptel_title": "Electrochemical Energy Storage",
+            "professor": "Prof. Subhasish Basu Majumder",
+            "week": 1,
+            "topics": "Introduction to electrochemical energy storage and conversion",
+            "score": 0.255
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112107283",
+            "nptel_title": "Selection Of Nanomaterials For Energy Harvesting And Storage Application",
+            "professor": "Prof. Kaushik Pal",
+            "week": 2,
+            "topics": "Hydrogen energy: Introduction, Nanomaterials used for hydrogen energy generation, Methods to produce hydrogen energy,Hydrogen production from fossil fuels and biomass, thermo-chemical process, electrolysis, solar and biological, Key Challenges for hydrogen energy generation.",
+            "score": 0.32
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

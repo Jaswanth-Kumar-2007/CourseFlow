@@ -1,0 +1,143 @@
+{
+  "id": 296,
+  "course_code": "MEL625",
+  "cross_listed_codes": [],
+  "course_name": "Vascular Fluid Mechanics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "NA",
+    "lecture": "NA",
+    "tutorial": "NA",
+    "practical": "NA"
+  },
+  "credits": {
+    "min": "NA",
+    "max": "NA"
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sampad Laha"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Fluid Mechanics",
+        "score": 0.596,
+        "nptel_ids": [
+          "103104043",
+          "103104044",
+          "105101082",
+          "105103095",
+          "105103192",
+          "112104118",
+          "112105171"
+        ],
+        "professors": [
+          "Dr. N. Sahoo, Dr. Subhashisa Dutta",
+          "Dr. T.I. Eldho",
+          "Dr. V. Shankar",
+          "Prof. Gautam Biswas, Prof. Suman Chakraborty",
+          "Prof. Nishith Verma",
+          "Prof. Subashisa Dutta",
+          "Prof. Suman Chakraborty"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "An Introduction to Cardiovascular Fluid Mechanics",
+        "score": 0.467,
+        "nptel_ids": [
+          "103103133"
+        ],
+        "professors": [
+          "Dr. Raghvendra Gupta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Fluid Mechanics",
+        "score": 0.447,
+        "nptel_ids": [
+          "112105269"
+        ],
+        "professors": [
+          "Prof. Suman Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

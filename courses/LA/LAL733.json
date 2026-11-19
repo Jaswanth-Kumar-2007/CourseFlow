@@ -1,0 +1,309 @@
+{
+  "id": 442,
+  "course_code": "LAL733",
+  "cross_listed_codes": [],
+  "course_name": "Statistical Analysis",
+  "level": 7,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MA509",
+      "percentage": 15
+    },
+    {
+      "course_code": "MA513",
+      "percentage": 30
+    }
+  ],
+  "syllabus": {
+    "raw": "Unit1: Descriptive statistics Concept of Statistics, Types: Descriptive and Inferential Statistics, Parametric and nonparametric Statistics, Level of measurement: nominal, ordinal, interval and ratio, Frequency distribution, Measures of Central tendency, Measures of Variability, Normal Distribution. Unit 2: Inferential statistics Correlation and Regression: basic aS5umptions; Correlation methods: Karl Pearson's product moment correlation, bi-serial, point-bi-serial, partial, canonical, and multiple correlation Spearman‘s rank correlation; Regression tests: simple linear regression, multiple line regression, non-linear regression, and logistic regression, mediation and moderation analysis; t-test: Independent, paired & one sample test; Analysis of Variance: one-way, two-way, and repeated measures ANOVA, ANCOVA, MANOVA MANCOVA; simple effects, main effect, and interaction effect; Post-hoc testing: LSD, Tuke HSD, Scheffe, Neuman—Keuls test, Protected ‘t-test: Some non-parametric tests: chi-square test, Mann- Whitney U test, Kruskal Wallis H and median test, Wilcoxon sign test, Friedman. Other: Cluster analysis, principal components analysis, path analysis; structural equation modelling; Meta-analysis; Statistical power of a test; Estimation of effect size; Analysis skills of SPSS, AMOS & jamovi (open source software). Unit-3: Test construction Scaling methods: Theories- Classical test theory, item response theory; Steps in test construction, Standard error of measurement Reliability& Validity: Test-retest-alternate forms-split half, Cronbach's alpha-KR 20-inter scorer reliabilities, content-criterion (predictive and concurrent)-construct (convergent and discriminant) validities, factors affecting reliability and validity. Item writing: General guidelines, types of items; Item analysis: Item difficulty (method of judgment, empirical method), Item discrimination (test of significance, correlational technique), Item characteristic curve, Item validity (factor analysis- exploratory, confirmatory, discriminant analysis); Norms development.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Unit1",
+        "topics": "Descriptive statistics Concept of Statistics, Types: Descriptive and Inferential Statistics, Parametric and nonparametric Statistics, Level of measurement: nominal, ordinal, interval and ratio, Frequency distribution, Measures of Central tendency, Measures of Variability, Normal Distribution. Unit 2: Inferential statistics Correlation and Regression: basic aS5umptions"
+      },
+      {
+        "index": 2,
+        "title": "Correlation methods",
+        "topics": "Karl Pearson's product moment correlation, bi-serial, point-bi-serial, partial, canonical, and multiple correlation Spearman‘s rank correlation"
+      },
+      {
+        "index": 3,
+        "title": "Regression tests",
+        "topics": "simple linear regression, multiple line regression, non-linear regression, and logistic regression, mediation and moderation analysis"
+      },
+      {
+        "index": 4,
+        "title": "t-test",
+        "topics": "Independent, paired & one sample test"
+      },
+      {
+        "index": 5,
+        "title": "Analysis of Variance",
+        "topics": "one-way, two-way, and repeated measures ANOVA, ANCOVA, MANOVA MANCOVA"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "simple effects, main effect, and interaction effect"
+      },
+      {
+        "index": 7,
+        "title": "Post-hoc testing",
+        "topics": "LSD, Tuke HSD, Scheffe, Neuman—Keuls test, Protected ‘t-test: Some non-parametric tests: chi-square test, Mann- Whitney U test, Kruskal Wallis H and median test, Wilcoxon sign test, Friedman. Other: Cluster analysis, principal components analysis, path analysis"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "structural equation modelling"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Meta-analysis"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Statistical power of a test"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Estimation of effect size"
+      },
+      {
+        "index": 12,
+        "title": "Analysis skills of SPSS, AMOS & jamovi (open source software). Unit-3",
+        "topics": "Test construction Scaling methods: Theories- Classical test theory, item response theory"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "Steps in test construction, Standard error of measurement Reliability& Validity: Test-retest-alternate forms-split half, Cronbach's alpha-KR 20-inter scorer reliabilities, content-criterion (predictive and concurrent)-construct (convergent and discriminant) validities, factors affecting reliability and validity. Item writing: General guidelines, types of items"
+      },
+      {
+        "index": 14,
+        "title": "Item analysis",
+        "topics": "Item difficulty (method of judgment, empirical method), Item discrimination (test of significance, correlational technique), Item characteristic curve, Item validity (factor analysis- exploratory, confirmatory, discriminant analysis)"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "Norms development"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.07,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "110107114",
+        "title": "Business Statistics",
+        "professor": "Prof. Mukesh Kumar Barua",
+        "modules_covered": [
+          3
+        ]
+      },
+      {
+        "nptel_id": "127101233",
+        "title": "Engineering Statistics",
+        "professor": "Prof. Manjesh Kumar Hanawal",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Unit1",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Correlation methods",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Regression tests",
+        "matches": [
+          {
+            "nptel_id": "110107114",
+            "nptel_title": "Business Statistics",
+            "professor": "Prof. Mukesh Kumar Barua",
+            "week": 11,
+            "topics": "Simple linear regression",
+            "score": 0.492
+          },
+          {
+            "nptel_id": "127101233",
+            "nptel_title": "Engineering Statistics",
+            "professor": "Prof. Manjesh Kumar Hanawal",
+            "week": 11,
+            "topics": "Interval Estimators, Confidence intervals, Simple Linear regression, multivariate regression, logistic regression, Goodness of fit,",
+            "score": 0.34
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "t-test",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Analysis of Variance",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Post-hoc testing",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": "Analysis skills of SPSS, AMOS & jamovi (open source software). Unit-3",
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 14,
+        "title": "Item analysis",
+        "matches": []
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "MCO-03: Research Methodology and Statistical Analysis",
+        "score": 0.397,
+        "swayam_id": "nou26_cm14",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Prof. Subodh Kesharwani",
+        "credits": 6,
+        "weeks": 16,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_cm14/preview"
+      },
+      {
+        "title": "Statistical Analysis using SPSS for Beginners",
+        "score": 0.358,
+        "swayam_id": "imb26_mg249",
+        "national_coordinator": "IIMB",
+        "host_institute": "JAIN ( Deemed-to-be University) ,Bengaluru",
+        "instructors": "Prof. Raja Sankaran",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg249/preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": 374,
+  "course_code": "CYL607",
+  "cross_listed_codes": [],
+  "course_name": "Battery Technology and Manufacturing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "EVL506 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "EVL506"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EVL506",
+      "percentage": 10
+    },
+    {
+      "course_code": "EVL500",
+      "percentage": 10
+    },
+    {
+      "course_code": "EVL600",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to various battery technologies, battery chemistry and components, Basic principles of electrochemistry relevant to batteries. History of batteries, Types of batteries and applications, Lead- acid, Nickel-Cadmium, Lithium-ion etc. charge-discharge mechanism. State of the art cathode and anode electrode materials, Limits and demerits of the electrode materials, Synthetic methodologies of electrode materials. Battery components and their functions: electrodes, electrolytes, separators, Selection criteria for various components of the battery. Solid Electrolyte lnterphase & Redox shuttle, Safety and Environmental aspects of battery technology. Battery manufacturing process, Cell design and engineering, Overview on battery form factors, Cell casing, Vent disk, PTC devices, Gasket seals. State of the art for electrode manufacturing technologies, Advanced electrode coating methods, dry electrode technology, Key electrode processing steps, KPls, Challenges, Cell assembly stages, Coin cell, Pouch cell, Prismatic cell, cylindrical cell assembly. Battery manufacturing constraints, Formation, Battery Safety and Abuse Testing, Case Studies on role of manufacturing. Performance metrics of batteries, Cell voltage, Cell capacity, DoD, SOH, SOC, SoH, SoF, CE, SOE, C-rate, Memory effect, BMS, CMS, TMS etc. Ragone plots, Energy-Power ratio, Cycle fife; Coulombic Effi. & Internal resistance, SEI, Li plating, Calendar aging, Self discharge rate, Voltage hysteresis and Usable capacity. Battery testing and characterization, ESR and Abuse tolerance, Aging and Degradation mechanisms. Emerging battery technologies, Solid-state batteries, Sodium ion batteries, Zn - based batteries, Tab-less batteries. Blade batteries, hexagonal prism batteries, Lithium-Air, Li ~ S, etc. Fast charging technologies, Gigafactories and supply chain challenges, Ultra-capacitors and hybrid energy storage system. Innovations in battery design and materials, Flexible and wearable battery technologies, Battery recycling, Cell, Module and Pack construction and integration.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to various battery technologies, battery chemistry and components, Basic principles of electrochemistry relevant to batteries. History of batteries, Types of batteries and applications, Lead- acid, Nickel-Cadmium, Lithium-ion etc. charge-discharge mechanism. State of the art cathode and anode electrode materials, Limits and demerits of the electrode materials, Synthetic methodologies of electrode materials. Battery components and their functions: electrodes, electrolytes, separators, Selection criteria for various components of the battery. Solid Electrolyte lnterphase & Redox shuttle, Safety and Environmental aspects of battery technology. Battery manufacturing process, Cell design and engineering, Overview on battery form factors, Cell casing, Vent disk, PTC devices, Gasket seals. State of the art for electrode manufacturing technologies, Advanced electrode coating methods, dry electrode technology, Key electrode processing steps, KPls, Challenges, Cell assembly stages, Coin cell, Pouch cell, Prismatic cell, cylindrical cell assembly. Battery manufacturing constraints, Formation, Battery Safety and Abuse Testing, Case Studies on role of manufacturing. Performance metrics of batteries, Cell voltage, Cell capacity, DoD, SOH, SOC, SoH, SoF, CE, SOE, C-rate, Memory effect, BMS, CMS, TMS etc. Ragone plots, Energy-Power ratio, Cycle fife"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Coulombic Effi. & Internal resistance, SEI, Li plating, Calendar aging, Self discharge rate, Voltage hysteresis and Usable capacity. Battery testing and characterization, ESR and Abuse tolerance, Aging and Degradation mechanisms. Emerging battery technologies, Solid-state batteries, Sodium ion batteries, Zn - based batteries, Tab-less batteries. Blade batteries, hexagonal prism batteries, Lithium-Air, Li ~ S, etc. Fast charging technologies, Gigafactories and supply chain challenges, Ultra-capacitors and hybrid energy storage system. Innovations in battery design and materials, Flexible and wearable battery technologies, Battery recycling, Cell, Module and Pack construction and integration"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Manufacturing Systems Technology I & II",
+        "score": 0.368,
+        "nptel_ids": [
+          "112104197"
+        ],
+        "professors": [],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Manufacturing Process Technology - II",
+        "score": 0.364,
+        "nptel_ids": [
+          "112104204"
+        ],
+        "professors": [
+          "Dr. Shantanu Bhattacharya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Manufacturing Systems Technology Part I",
+        "score": 0.353,
+        "nptel_ids": [
+          "112104188"
+        ],
+        "professors": [
+          "Dr. Shantanu Bhattacharya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "id": 300,
+  "course_code": "MEL651",
+  "cross_listed_codes": [],
+  "course_name": "Additive Manufacturing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rahul Jain"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "(MEP102 and MEL251) or Equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "text": "MEP102 and MEL251"
+        },
+        {
+          "text": "Equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "ME251",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Additive and subtractive manufacturing, History of additive manufacturing, Introduction and additive manufacturing process chain: CAD model preparation, slicing, build file preparation; Additive manufacturing mechanism: sheet lamination, Material Extrusion, Direct energy deposition, powder bed fusion; Arc based additive manufacturing; Solid state additive manufacturing etc.; Post-processing; Numerical modeling; Economic analysis, and application in various industries.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Additive and subtractive manufacturing, History of additive manufacturing, Introduction and additive manufacturing process chain: CAD model preparation, slicing, build file preparation"
+      },
+      {
+        "index": 2,
+        "title": "Additive manufacturing mechanism",
+        "topics": "sheet lamination, Material Extrusion, Direct energy deposition, powder bed fusion"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Arc based additive manufacturing"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Solid state additive manufacturing etc"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Post-processing"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Numerical modeling"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Economic analysis, and application in various industries"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Metal Additive Manufacturing",
+        "score": 0.62,
+        "nptel_ids": [
+          "112104312"
+        ],
+        "professors": [
+          "Prof. Janakranjan Ramkumar, Prof. Amandeep Singh Oberoi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Fundamentals of Additive Manufacturing Technologies",
+        "score": 0.515,
+        "nptel_ids": [
+          "112103306"
+        ],
+        "professors": [
+          "Prof. Sajan Kapil"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.71,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112104312",
+        "title": "Metal Additive Manufacturing",
+        "professor": "Prof. Janakranjan Ramkumar, Prof. Amandeep Singh Oberoi",
+        "modules_covered": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112103312",
+        "title": "Laser Based Manufacturing",
+        "professor": "Prof. Shrikrishna N. Joshi",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "nptel_id": "112103306",
+        "title": "Fundamentals of Additive Manufacturing Technologies",
+        "professor": "Prof. Sajan Kapil",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "nptel_id": "112104265",
+        "title": "Rapid Manufacturing",
+        "professor": "Prof. J. Ramkumar, Dr. Amandeep Singh",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112104312",
+            "nptel_title": "Metal Additive Manufacturing",
+            "professor": "Prof. Janakranjan Ramkumar, Prof. Amandeep Singh Oberoi",
+            "week": 1,
+            "topics": "Introduction to Additive Manufacturing (AM)",
+            "score": 0.464
+          },
+          {
+            "nptel_id": "112103312",
+            "nptel_title": "Laser Based Manufacturing",
+            "professor": "Prof. Shrikrishna N. Joshi",
+            "week": 6,
+            "topics": "Additive manufacturing",
+            "score": 0.446
+          },
+          {
+            "nptel_id": "112103306",
+            "nptel_title": "Fundamentals of Additive Manufacturing Technologies",
+            "professor": "Prof. Sajan Kapil",
+            "week": 1,
+            "topics": "Introduction to Additive Manufacturing  Additive  Manufacturing",
+            "score": 0.439
+          },
+          {
+            "nptel_id": "112103306",
+            "nptel_title": "Fundamentals of Additive Manufacturing Technologies",
+            "professor": "Prof. Sajan Kapil",
+            "week": 4,
+            "topics": "Liquid Additive Manufacturing",
+            "score": 0.317
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Additive manufacturing mechanism",
+        "matches": [
+          {
+            "nptel_id": "112103312",
+            "nptel_title": "Laser Based Manufacturing",
+            "professor": "Prof. Shrikrishna N. Joshi",
+            "week": 6,
+            "topics": "Additive manufacturing",
+            "score": 0.283
+          },
+          {
+            "nptel_id": "112103306",
+            "nptel_title": "Fundamentals of Additive Manufacturing Technologies",
+            "professor": "Prof. Sajan Kapil",
+            "week": 12,
+            "topics": "Powder Additive Manufacturing",
+            "score": 0.281
+          },
+          {
+            "nptel_id": "112103306",
+            "nptel_title": "Fundamentals of Additive Manufacturing Technologies",
+            "professor": "Prof. Sajan Kapil",
+            "week": 11,
+            "topics": "Powder Additive Manufacturing",
+            "score": 0.281
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103312",
+            "nptel_title": "Laser Based Manufacturing",
+            "professor": "Prof. Shrikrishna N. Joshi",
+            "week": 6,
+            "topics": "Additive manufacturing",
+            "score": 0.57
+          },
+          {
+            "nptel_id": "112103306",
+            "nptel_title": "Fundamentals of Additive Manufacturing Technologies",
+            "professor": "Prof. Sajan Kapil",
+            "week": 1,
+            "topics": "Introduction to Additive Manufacturing  Additive  Manufacturing",
+            "score": 0.467
+          },
+          {
+            "nptel_id": "112104312",
+            "nptel_title": "Metal Additive Manufacturing",
+            "professor": "Prof. Janakranjan Ramkumar, Prof. Amandeep Singh Oberoi",
+            "week": 1,
+            "topics": "Introduction to Additive Manufacturing (AM)",
+            "score": 0.442
+          },
+          {
+            "nptel_id": "112103306",
+            "nptel_title": "Fundamentals of Additive Manufacturing Technologies",
+            "professor": "Prof. Sajan Kapil",
+            "week": 4,
+            "topics": "Liquid Additive Manufacturing",
+            "score": 0.405
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103312",
+            "nptel_title": "Laser Based Manufacturing",
+            "professor": "Prof. Shrikrishna N. Joshi",
+            "week": 6,
+            "topics": "Additive manufacturing",
+            "score": 0.625
+          },
+          {
+            "nptel_id": "112103306",
+            "nptel_title": "Fundamentals of Additive Manufacturing Technologies",
+            "professor": "Prof. Sajan Kapil",
+            "week": 1,
+            "topics": "Introduction to Additive Manufacturing  Additive  Manufacturing",
+            "score": 0.512
+          },
+          {
+            "nptel_id": "112104312",
+            "nptel_title": "Metal Additive Manufacturing",
+            "professor": "Prof. Janakranjan Ramkumar, Prof. Amandeep Singh Oberoi",
+            "week": 1,
+            "topics": "Introduction to Additive Manufacturing (AM)",
+            "score": 0.485
+          },
+          {
+            "nptel_id": "112103306",
+            "nptel_title": "Fundamentals of Additive Manufacturing Technologies",
+            "professor": "Prof. Sajan Kapil",
+            "week": 4,
+            "topics": "Liquid Additive Manufacturing",
+            "score": 0.444
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112104312",
+            "nptel_title": "Metal Additive Manufacturing",
+            "professor": "Prof. Janakranjan Ramkumar, Prof. Amandeep Singh Oberoi",
+            "week": 9,
+            "topics": "Post processing and testing",
+            "score": 0.717
+          },
+          {
+            "nptel_id": "112104265",
+            "nptel_title": "Rapid Manufacturing",
+            "professor": "Prof. J. Ramkumar, Dr. Amandeep Singh",
+            "week": 10,
+            "topics": "Post-processing and costing in RM",
+            "score": 0.537
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 411,
+  "course_code": "EEL523",
+  "cross_listed_codes": [],
+  "course_name": "EV Charging Technology and Infrastructure",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL303",
+    "expression": {
+      "course_code": "EEL303"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EVL501",
+      "percentage": 10
+    },
+    {
+      "course_code": "EEL303",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Module 1: Basics of EV charging Technology-An Introduction: Overview of Electric Vehicles and Charging Basics, Types of EV Chargers: Level 1, Level 2, and DC Fast Charging, Electrical Fundamentals Relevant to EV Charging, Standards and Protocols for EV Charging, Safety Considerations in EV Charging, User Interface and Experience in EV Charging Stations. Module 2: Power Converters for EV Charging: Introduction of AC-DC Converters and their types. Operation principles, modelling and control of single-phase boost and bridgeless topologies and three phase AC- DC converter. Isolated DC-DC converters, Phase shift and dual active bridge converters, principle and their control. Module 3: Renewable Energy Based smart charging and V2G Technology: Solar- Powered EV Charging Stations, Wind Energy and Other Renewable Sources for EV, Charging, Future Trends in Renewable Energy Integration, Communication Protocols and Network Connectivity Energy Management and Storage in EV Charging, Concept of Smart Charging and V2G (Vehicle-to-Grid), Impact of V2G on Grid Stability and Energy Efficiency. Module 4: Innovations and Future Trends in EV Charging - Wireless EV Charging Technology, Ultra-Fast Charging Developments, Battery Swapping and Alternative Charging Technologies, Use of Al and ML in EV Charging, Impact of Autonomous Vehicles on EV Charging Infrastructure, Future Scenarios and Potential Developments in EV charging.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "topics": "Basics of EV charging Technology-An Introduction: Overview of Electric Vehicles and Charging Basics, Types of EV Chargers: Level 1, Level 2, and DC Fast Charging, Electrical Fundamentals Relevant to EV Charging, Standards and Protocols for EV Charging, Safety Considerations in EV Charging, User Interface and Experience in EV Charging Stations. Module 2: Power Converters for EV Charging: Introduction of AC-DC Converters and their types. Operation principles, modelling and control of single-phase boost and bridgeless topologies and three phase AC- DC converter. Isolated DC-DC converters, Phase shift and dual active bridge converters, principle and their control. Module 3: Renewable Energy Based smart charging and V2G Technology: Solar- Powered EV Charging Stations, Wind Energy and Other Renewable Sources for EV, Charging, Future Trends in Renewable Energy Integration, Communication Protocols and Network Connectivity Energy Management and Storage in EV Charging, Concept of Smart Charging and V2G (Vehicle-to-Grid), Impact of V2G on Grid Stability and Energy Efficiency. Module 4: Innovations and Future Trends in EV Charging - Wireless EV Charging Technology, Ultra-Fast Charging Developments, Battery Swapping and Alternative Charging Technologies, Use of Al and ML in EV Charging, Impact of Autonomous Vehicles on EV Charging Infrastructure, Future Scenarios and Potential Developments in EV charging"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

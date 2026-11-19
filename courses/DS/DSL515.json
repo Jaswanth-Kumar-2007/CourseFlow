@@ -1,0 +1,237 @@
+{
+  "id": 401,
+  "course_code": "DSL515",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Programming for Data Science and Artificial Intelligence",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DSP505",
+      "percentage": 60
+    }
+  ],
+  "syllabus": {
+    "raw": "Python Basics - Operators, Logic, Lists, Functions; Python File Handling – File Handling, Intermediate Python – Dictionary, Tuples, Sets, Comprehensions, Recursion; Coding Environment and Software Management – Package Management, IDE, Git. Object Oriented Python – Classes and Objects, Containers, Inheritance; Programming for Data Storage and Retrieval: SQL, MongoDB, ElasticSearch; Data Scrapping – Crawling using API, Scraping HTML/CSS, Legality; Data Visualization and Dimensionality Reduction – Histograms, Plots (matplotlib, seaborn, and plotly), Dimensionality Reduction and T-SNE; Programming for Graph Analysis – NetworkX, Gephi and Neo4J; LLMs and Co- pilots for Coding; Big Data handling – Map-Reduce, Hadoop.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Python Basics - Operators, Logic, Lists, Functions"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Python File Handling – File Handling, Intermediate Python – Dictionary, Tuples, Sets, Comprehensions, Recursion"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Coding Environment and Software Management – Package Management, IDE, Git. Object Oriented Python – Classes and Objects, Containers, Inheritance"
+      },
+      {
+        "index": 4,
+        "title": "Programming for Data Storage and Retrieval",
+        "topics": "SQL, MongoDB, ElasticSearch"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Data Scrapping – Crawling using API, Scraping HTML/CSS, Legality"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Data Visualization and Dimensionality Reduction – Histograms, Plots (matplotlib, seaborn, and plotly), Dimensionality Reduction and T-SNE"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Programming for Graph Analysis – NetworkX, Gephi and Neo4J"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "LLMs and Co- pilots for Coding"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Big Data handling – Map-Reduce, Hadoop"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Artificial Intelligence",
+        "score": 0.477,
+        "nptel_ids": [
+          "106105077",
+          "106105078"
+        ],
+        "professors": [
+          "Prof. Anupam Basu, Prof. S. Sarkar",
+          "Prof. S. Sarkar, Prof. P. Mitra"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "An Introduction to Artificial Intelligence",
+        "score": 0.409,
+        "nptel_ids": [
+          "106102220"
+        ],
+        "professors": [
+          "Prof. Mausam"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Artificial Intelligence for Economics",
+        "score": 0.401,
+        "nptel_ids": [
+          "106105470"
+        ],
+        "professors": [
+          "Prof. Dripto Bakshi, Prof. Adway Mitra,  Prof. Palash Dey"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Programming for Data Storage and Retrieval",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Artificial Intelligence and Engineering Economics for Managers",
+        "score": 0.35,
+        "swayam_id": "imb26_mg297",
+        "national_coordinator": "IIMB",
+        "host_institute": "CMR Institute of Technology",
+        "instructors": "Prof. V ILANGO",
+        "credits": 3,
+        "weeks": 10,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg297/preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": 492,
+  "course_code": "PHL608",
+  "cross_listed_codes": [],
+  "course_name": "Quantum Theory of Solids",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Quasi particles-Acoustic Phonons, Plasmons, Optical Phonons, and polarization waves, magnons, polarons, Fermion Fields and the Hartree-Forck approximation. Correlated quasi particles-Many-Body Techniques and the Electron Gas, electron-phonon Interaction, superconductivity, Bloch Functions- General Properties, Brillouin Zones and Crystal Symmetry, Dynamics of Electrons in a Magnetic Field: de Hass-van Alphen Effect and Cyclotron Resonance. Magnetoresistance, Calculation of Energy Bands and Fermi Surfaces, Semiconductor Crystals-Energy Bands, Cyclotron Resonance and Impurity States, Optical Absorption and Excitons, Green's Functions--Application to Solid State Physics.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Quasi particles-Acoustic Phonons, Plasmons, Optical Phonons, and polarization waves, magnons, polarons, Fermion Fields and the Hartree-Forck approximation. Correlated quasi particles-Many-Body Techniques and the Electron Gas, electron-phonon Interaction, superconductivity, Bloch Functions- General Properties, Brillouin Zones and Crystal Symmetry, Dynamics of Electrons in a Magnetic Field: de Hass-van Alphen Effect and Cyclotron Resonance. Magnetoresistance, Calculation of Energy Bands and Fermi Surfaces, Semiconductor Crystals-Energy Bands, Cyclotron Resonance and Impurity States, Optical Absorption and Excitons, Green's Functions--Application to Solid State Physics"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Electronic Theory of Solids",
+        "score": 0.377,
+        "nptel_ids": [
+          "115105122"
+        ],
+        "professors": [
+          "Prof. Arghya Taraphder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

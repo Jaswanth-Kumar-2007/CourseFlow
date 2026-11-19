@@ -1,0 +1,161 @@
+{
+  "id": 76,
+  "course_code": "EVL501",
+  "cross_listed_codes": [],
+  "course_name": "Introduction to EV and HEV",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EE - EVT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C/ED-1 212/213",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 212/213"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Lalit Kumar Sahu"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL101 (or equivalent), EEL201 (or equivalent)",
+    "expression": {
+      "text": "EEL101 (or equivalent), EEL201 (or equivalent)",
+      "course_codes": [
+        "EEL101",
+        "EEL201"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EE621"
+    },
+    {
+      "course_code": "EVL503"
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Need for electrification and challenges, Past present and future of EV, Dynamics of automobile, forces on an automobile, EV architecture and placement, Energy and power computation; Architecture of Hybrid and Electric Vehicles: Types of xEV: BEV, PHEV, FCEV, strong and mild hybrid, IC engines for HEV, Piston Engine: spark and compression ignition, wenkel engine, gas turbine, Series, parallel and series parallel hybrid, plug in hybrid, Transmission in a hybrid vehicle. Electric Machines and Power electronics for EVs: Machines used in EVs and HEV: operation region of machines in automobiles, DC, BLDC, PMSM, Induction machines, Converters used in EVs and HEVs, Basics of power electronics: switches and circuits, passive elements, DC/DC converters: Buck, boost, full bridge, flyback, DAB, resonant converter, Voltage source inverters – topology, control and PWM techniques. Energy storage systems: Li Ion batteries: basic working and characteristics, model, degradation, structure of battery packs, Battery management systems: functions and architecture, Supercapacitors and fuel cells. EV policies and regulations: Guidelines and Standards for EV adoption; Charging Infrastructure and protocols: connectors and power levels, Battery Charging/Swapping Stations, Incentives for EV: Demand side and Supply-side, Development of Manufacturing EV Manufacturing Ecosystem.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Need for electrification and challenges, Past present and future of EV, Dynamics of automobile, forces on an automobile, EV architecture and placement, Energy and power computation"
+      },
+      {
+        "index": 2,
+        "title": "Architecture of Hybrid and Electric Vehicles",
+        "topics": "Types of xEV: BEV, PHEV, FCEV, strong and mild hybrid, IC engines for HEV, Piston Engine: spark and compression ignition, wenkel engine, gas turbine, Series, parallel and series parallel hybrid, plug in hybrid, Transmission in a hybrid vehicle. Electric Machines and Power electronics for EVs: Machines used in EVs and HEV: operation region of machines in automobiles, DC, BLDC, PMSM, Induction machines, Converters used in EVs and HEVs, Basics of power electronics: switches and circuits, passive elements, DC/DC converters: Buck, boost, full bridge, flyback, DAB, resonant converter, Voltage source inverters – topology, control and PWM techniques. Energy storage systems: Li Ion batteries: basic working and characteristics, model, degradation, structure of battery packs, Battery management systems: functions and architecture, Supercapacitors and fuel cells. EV policies and regulations: Guidelines and Standards for EV adoption"
+      },
+      {
+        "index": 3,
+        "title": "Charging Infrastructure and protocols",
+        "topics": "connectors and power levels, Battery Charging/Swapping Stations, Incentives for EV: Demand side and Supply-side, Development of Manufacturing EV Manufacturing Ecosystem"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Hybrid and Electric Vehicles",
+        "score": null,
+        "nptel_ids": [
+          "108103009"
+        ],
+        "professors": [
+          "Prof. S. Majhi, Dr. Praveen Kumar"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Architecture of Hybrid and Electric Vehicles",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Charging Infrastructure and protocols",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

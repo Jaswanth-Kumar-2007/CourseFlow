@@ -1,0 +1,156 @@
+{
+  "id": 388,
+  "course_code": "CSL559",
+  "cross_listed_codes": [],
+  "course_name": "Computer Systems Design",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL301",
+      "percentage": 10
+    },
+    {
+      "course_code": "CS559",
+      "percentage": 90
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to systems: Example Systems- Operating Systems-Distributed File Systems-Databases- Web Frameworks-Networks. Systems design intro: Setting goals for your system-Principles of good design. Modeling Fundamental: Quantitative Systems Design-Queuing Systems-Fundamental Laws and Applications-Asymptotic Bounds. Naming Schemes: Unix File System-Git-Network Naming. Caching: CPU Caching-CDN Caching. Resource Management: Scheduling-Load Balancing-TCP throughput Model. Other Topics: Virtualization-Security and Access Control-Reliability Models.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to systems",
+        "topics": "Example Systems- Operating Systems-Distributed File Systems-Databases- Web Frameworks-Networks. Systems design intro: Setting goals for your system-Principles of good design. Modeling Fundamental: Quantitative Systems Design-Queuing Systems-Fundamental Laws and Applications-Asymptotic Bounds. Naming Schemes: Unix File System-Git-Network Naming. Caching: CPU Caching-CDN Caching. Resource Management: Scheduling-Load Balancing-TCP throughput Model. Other Topics: Virtualization-Security and Access Control-Reliability Models"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Foundations to Computer Systems Design",
+        "score": 0.495,
+        "nptel_ids": [
+          "106106197"
+        ],
+        "professors": [
+          "Prof. V. Kamakoti"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Design and Engineering of Computer Systems",
+        "score": 0.493,
+        "nptel_ids": [
+          "106101234"
+        ],
+        "professors": [
+          "Prof. Mythili Vutukuru"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Digital Systems Design",
+        "score": 0.38,
+        "nptel_ids": [
+          "117105080"
+        ],
+        "professors": [
+          "Prof. D. Roychoudhury"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to systems",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "CIT-001: Fundamentals of Computer Systems",
+        "score": 0.407,
+        "swayam_id": "nou26_cs19",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Mangala Prasad Mishra",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_cs19/preview"
+      }
+    ]
+  }
+}

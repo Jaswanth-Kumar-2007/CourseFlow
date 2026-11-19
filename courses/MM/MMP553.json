@@ -1,0 +1,139 @@
+{
+  "id": 450,
+  "course_code": "MMP553",
+  "cross_listed_codes": [],
+  "course_name": "Material Fabrication Laboratory",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "0-0-4",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 4
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Developing non-ferrous alloys: a) Sample preparation optical microscopy up to polishing b) Etching the sample and optical microscopy; Polymer synthesis using Chemical route and determination of molecular weight; Synthesis of Ceramic material (BaTiO3); Elemental analysis using spectroscopy and phase analysis using diffraction; Analysis of hardness, strength, and ductility; Study of Grain and grain boundary on above-prepared alloys, polymers, and ceramic materials.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Developing non-ferrous alloys",
+        "topics": "a) Sample preparation optical microscopy up to polishing b) Etching the sample and optical microscopy"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Polymer synthesis using Chemical route and determination of molecular weight"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Synthesis of Ceramic material (BaTiO3)"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Elemental analysis using spectroscopy and phase analysis using diffraction"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Analysis of hardness, strength, and ductility"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Study of Grain and grain boundary on above-prepared alloys, polymers, and ceramic materials"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Developing non-ferrous alloys",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

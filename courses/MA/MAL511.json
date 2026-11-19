@@ -1,0 +1,122 @@
+{
+  "id": 97,
+  "course_code": "MAL511",
+  "cross_listed_codes": [],
+  "course_name": "Additive Nunber Theory",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I/SD-2 206/207",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "SD-2 206/207"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Raj Kumar Mistri"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL404 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL404"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "ME212",
+      "percentage": 20
+    },
+    {
+      "course_code": "ME111",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Sumsets: Introduction to sumsets – Direct and inverse problems for sumsets. Sumsets in torsion-free abelian groups: Freiman homomorphisms and Freiman isomorphisms, basic lower bounds and inverse theorems for sumsets. Sizes of Sumsets: Doubling constant – Ruzsa distance – additive energy – Ruzsa’s covering lemma, Green-Ruzsa covering lemma – Sidon sets – Frieman’s 3k-4 theorem – sum-product problems. Sumsets in groups: Cauchy-Davenport theorem – Pollard’s theorem – Erdӧs-Ginzburg-Ziv theorem – Chevalley-Warning theorem – Vosper’s theorem – Freiman-Vosper theorem – Kemperman’s theorem – Kneser’s addition theorem and its applications – Rectification principles. The Polynomial method: Alon’s combinatorial Nullstellensatz – restricted sumsets and the Erdӧs- Heilbronn conjecture – Dias da Silva-Hamidoune theorem – Snevily’s conjecture – Kemnitz’s conjecture. Sumsets in higher dimensional Euclidean space. Geometry of nimbers: Lattices and determinants – Minkowski’s first theorem and Minkowski’s second theorem. Structure of sets with small sumsets: Plϋnnecke-Ruzsa theorem – review of Fourier analysis on groups – Bohr sets in sumsets – Bogolyubov’s Lemma – generalized arithmetic progression in Bohr sets – Freiman-Ruzsa Theorem.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Sumsets",
+        "topics": "Introduction to sumsets – Direct and inverse problems for sumsets. Sumsets in torsion-free abelian groups: Freiman homomorphisms and Freiman isomorphisms, basic lower bounds and inverse theorems for sumsets. Sizes of Sumsets: Doubling constant – Ruzsa distance – additive energy – Ruzsa’s covering lemma, Green-Ruzsa covering lemma – Sidon sets – Frieman’s 3k-4 theorem – sum-product problems. Sumsets in groups: Cauchy-Davenport theorem – Pollard’s theorem – Erdӧs-Ginzburg-Ziv theorem – Chevalley-Warning theorem – Vosper’s theorem – Freiman-Vosper theorem – Kemperman’s theorem – Kneser’s addition theorem and its applications – Rectification principles. The Polynomial method: Alon’s combinatorial Nullstellensatz – restricted sumsets and the Erdӧs- Heilbronn conjecture – Dias da Silva-Hamidoune theorem – Snevily’s conjecture – Kemnitz’s conjecture. Sumsets in higher dimensional Euclidean space. Geometry of nimbers: Lattices and determinants – Minkowski’s first theorem and Minkowski’s second theorem. Structure of sets with small sumsets: Plϋnnecke-Ruzsa theorem – review of Fourier analysis on groups – Bohr sets in sumsets – Bogolyubov’s Lemma – generalized arithmetic progression in Bohr sets – Freiman-Ruzsa Theorem"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Sumsets",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

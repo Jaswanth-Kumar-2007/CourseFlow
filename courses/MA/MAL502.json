@@ -1,0 +1,210 @@
+{
+  "id": 282,
+  "course_code": "MAL502",
+  "cross_listed_codes": [],
+  "course_name": "Functional Analysis",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "MA",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "H1",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Avijit Pal"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL402 or Equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL402"
+        },
+        {
+          "text": "Equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Normed spaces: Normed space-Banach spaces-linear maps-boundedness-non-compactness of the unit ball in infinite dimensional normed linear spaces-Banach-Steinhaus theorem-open mapping theorem- closed graph theorem- Hahn-Banach Theorem-Introduction to compact linear maps; Hilbert Spaces: Bessel's inequality-complete systems-Gram-Schmidt orthogonalization- Parseval's identity- projections-orthogonal decomposition-Bounded Operators and Adjoints-Normal, Unitary and Self- Adjoint Operators; Dual spaces-Riesz representation theorem-reflexivity-weak topologies-weak convergence-weak compactness-Banach-Alaoglu theorem.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Normed spaces",
+        "topics": "Normed space-Banach spaces-linear maps-boundedness-non-compactness of the unit ball in infinite dimensional normed linear spaces-Banach-Steinhaus theorem-open mapping theorem- closed graph theorem- Hahn-Banach Theorem-Introduction to compact linear maps"
+      },
+      {
+        "index": 2,
+        "title": "Hilbert Spaces",
+        "topics": "Bessel's inequality-complete systems-Gram-Schmidt orthogonalization- Parseval's identity- projections-orthogonal decomposition-Bounded Operators and Adjoints-Normal, Unitary and Self- Adjoint Operators"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Dual spaces-Riesz representation theorem-reflexivity-weak topologies-weak convergence-weak compactness-Banach-Alaoglu theorem"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Functional Analysis",
+        "score": 0.612,
+        "nptel_ids": [
+          "111105037",
+          "111106047",
+          "111106147"
+        ],
+        "professors": [
+          "Prof. Kesavan",
+          "Prof. M.T. Nair",
+          "Prof. P.D. Srivastava"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111106153",
+        "title": "Real Analysis II",
+        "professor": "Prof. Jaikrishnan J",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "111106147",
+        "title": "Functional Analysis",
+        "professor": "Prof. Kesavan",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Normed spaces",
+        "matches": [
+          {
+            "nptel_id": "111106153",
+            "nptel_title": "Real Analysis II",
+            "professor": "Prof. Jaikrishnan J",
+            "week": 1,
+            "topics": "Metric spaces and normed linear spaces",
+            "score": 0.341
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Hilbert Spaces",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111106147",
+            "nptel_title": "Functional Analysis",
+            "professor": "Prof. Kesavan",
+            "week": 6,
+            "topics": "Weak topology. Weak-* topology. Banach-Alaoglu theorem. Reflexive spaces.",
+            "score": 0.327
+          },
+          {
+            "nptel_id": "111106147",
+            "nptel_title": "Functional Analysis",
+            "professor": "Prof. Kesavan",
+            "week": 8,
+            "topics": "L^p spaces. Duality, Riesz representation theorem.",
+            "score": 0.297
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

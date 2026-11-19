@@ -1,0 +1,303 @@
+{
+  "id": 294,
+  "course_code": "MEL614",
+  "cross_listed_codes": [],
+  "course_name": "Computational Fluid Dynamics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "NA",
+    "lecture": "NA",
+    "tutorial": "NA",
+    "practical": "NA"
+  },
+  "credits": {
+    "min": "NA",
+    "max": "NA"
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Vijay S. Duryodhan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL212 (or equivalent); MEL313 (or equivalent)",
+    "expression": {
+      "text": "MEL212 (or equivalent); MEL313 (or equivalent)",
+      "course_codes": [
+        "MEL212",
+        "MEL313"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL212",
+      "percentage": 2
+    },
+    {
+      "course_code": "MEL313",
+      "percentage": 2
+    },
+    {
+      "course_code": "ME615",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Computational Fluid Dynamics and Principles of Conservation: Continuity Equation, Navier Stokes Equation, Energy Equation and General Structure of Conservation Equations, Differential vs integral forms of general transport equations. Classification of physical behaviours, classification method for simple PDEs; Fundamentals of Discretization: Finite Element Method, Finite Difference and Finite Volume Method. Finite volume method for diffusion problems. Finite volume method for convection-diffusion problems: differencing schemes; Solution of discretized equations: TDMA, Iterative methods; Solution algorithms for pressure-velocity coupling in steady flow: SIMPLE and SIMPLER algorithm. The finite volume method for unsteady flows: Explicit scheme, Crank-Nicolson scheme, fully implicit scheme; Stability, Feasibility Criterion and Error Analysis of a Solution. Unstructured grid formulation, Application of CFD to analyze advanced engineering problems.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Computational Fluid Dynamics and Principles of Conservation: Continuity Equation, Navier Stokes Equation, Energy Equation and General Structure of Conservation Equations, Differential vs integral forms of general transport equations. Classification of physical behaviours, classification method for simple PDEs"
+      },
+      {
+        "index": 2,
+        "title": "Fundamentals of Discretization",
+        "topics": "Finite Element Method, Finite Difference and Finite Volume Method. Finite volume method for diffusion problems. Finite volume method for convection-diffusion problems: differencing schemes"
+      },
+      {
+        "index": 3,
+        "title": "Solution of discretized equations",
+        "topics": "TDMA, Iterative methods"
+      },
+      {
+        "index": 4,
+        "title": "Solution algorithms for pressure-velocity coupling in steady flow",
+        "topics": "SIMPLE and SIMPLER algorithm. The finite volume method for unsteady flows: Explicit scheme, Crank-Nicolson scheme, fully implicit scheme"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Stability, Feasibility Criterion and Error Analysis of a Solution. Unstructured grid formulation, Application of CFD to analyze advanced engineering problems"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Computational Fluid Dynamics",
+        "score": 0.666,
+        "nptel_ids": [
+          "103106073",
+          "112105045",
+          "112107079",
+          "112107080"
+        ],
+        "professors": [
+          "Dr. K. M. Singh",
+          "Prof. S. Chakraborty",
+          "Prof. Sreenivas Jayanti"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Computational Fluid Dynamics",
+        "score": 0.646,
+        "nptel_ids": [
+          "103106119"
+        ],
+        "professors": [
+          "Prof. Sreenivas Jayanti"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Computational Fluid Dynamics",
+        "score": 0.646,
+        "nptel_ids": [
+          "112105254"
+        ],
+        "professors": [
+          "Prof. S. Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.6,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112103289",
+        "title": "Computational Fluid Dynamics for Incompressible Flows",
+        "professor": "Prof. Amaresh Dalal",
+        "modules_covered": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "nptel_id": "112105254",
+        "title": "Computational Fluid Dynamics",
+        "professor": "Prof. S. Chakraborty",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "101104450",
+        "title": "Applied Computational Fluid Dynamics",
+        "professor": "Prof. Rajesh Ranjan",
+        "modules_covered": [
+          2,
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103289",
+            "nptel_title": "Computational Fluid Dynamics for Incompressible Flows",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 1,
+            "topics": "Introduction to Computational Fluid Dynamics",
+            "score": 0.302
+          },
+          {
+            "nptel_id": "112105254",
+            "nptel_title": "Computational Fluid Dynamics",
+            "professor": "Prof. S. Chakraborty",
+            "week": 1,
+            "topics": "Introduction to Computational Fluid Dynamics, classification of partial differential equations their physical behavior",
+            "score": 0.251
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Fundamentals of Discretization",
+        "matches": [
+          {
+            "nptel_id": "112103289",
+            "nptel_title": "Computational Fluid Dynamics for Incompressible Flows",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 10,
+            "topics": "Finite volume method",
+            "score": 0.593
+          },
+          {
+            "nptel_id": "101104450",
+            "nptel_title": "Applied Computational Fluid Dynamics",
+            "professor": "Prof. Rajesh Ranjan",
+            "week": 9,
+            "topics": "Introduction to Finite Volume Method",
+            "score": 0.502
+          },
+          {
+            "nptel_id": "112103289",
+            "nptel_title": "Computational Fluid Dynamics for Incompressible Flows",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 11,
+            "topics": "Finite volume method,cont'd",
+            "score": 0.469
+          },
+          {
+            "nptel_id": "112105254",
+            "nptel_title": "Computational Fluid Dynamics",
+            "professor": "Prof. S. Chakraborty",
+            "week": 10,
+            "topics": "A finite volume discretization of convection-diffusion equations (Part II)",
+            "score": 0.357
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Solution of discretized equations",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Solution algorithms for pressure-velocity coupling in steady flow",
+        "matches": [
+          {
+            "nptel_id": "112103289",
+            "nptel_title": "Computational Fluid Dynamics for Incompressible Flows",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 10,
+            "topics": "Finite volume method",
+            "score": 0.269
+          },
+          {
+            "nptel_id": "101104450",
+            "nptel_title": "Applied Computational Fluid Dynamics",
+            "professor": "Prof. Rajesh Ranjan",
+            "week": 9,
+            "topics": "Introduction to Finite Volume Method",
+            "score": 0.228
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

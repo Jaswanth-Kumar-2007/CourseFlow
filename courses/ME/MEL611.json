@@ -1,0 +1,315 @@
+{
+  "id": 114,
+  "course_code": "MEL611",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Fluid Mechanics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ME - TF"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E/ED-2 212/213",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-2 212/213"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Balkrishna Mehta"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL212 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MEL212"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "ME212",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Fluid Properties, Definition of Continuum, Examples of Viscous Flow Phenomena, Laminar and Turbulent Flow, Vector and Tensor notation, Lagrangian/Eulerian Methods, Streamline, Path line, Streak line, Material Derivative and acceleration, Strain Rate, Translation, Rotation and Distortion of Fluid Element, Vorticity and Circulation; Fundamental Equations of Viscous Flow: Conservation of Mass, Momentum and Energy, Control Volume Approach, Derivation of Continuity Equation: conservative and non-conservative form, Derivation of Navier-Stokes (N-S) equations for Compressible Flow, Stokes Hypothesis. Incompressible form of N-S equations; Exact Solutions: Parallel Flow in a Straight Channel, Couette Flow, Lubrication Theory, Hagen-Poiseuille Flow, Unsteady Parallel Flow, Stokes Problems, Similarity Solution and Creeping Flow; Potential flows: Stream function, velocity potentials, Kelvin’s circulation theorem, Complex variable and Potential flow, principle of superposition, Magnus effect, lift and drag on two-dimensional shapes; Boundary Layer Theory: Derivation of 2-D Boundary Layer Equations, Displacement, Momentum and Energy Thickness, Order of Magnitude Analysis, Shape Factor, Momentum-Integral Approach, Boundary Layer Separation, Effect of Pressure Gradient, Boundary Layer Control by Suction and Blowing, Blassius Solution of Boundary Layer Equation, Falkner-Skan equation, Kármán-Pohlhausen Method for Non-Zero Pressure Gradient, Holsten and Bohlen Method (Modified Pohlhausen Method), Waltz’s- Quadrature Formula and Example Problems; Flow Instability: Instability, Concept of Small- Perturbations, Linearized Stability of Parallel Viscous Flows, Orr-Sommerfeld Equation, Neutral Stability Curve, Boundary Layer Transition over a Flat Plate; Turbulent Boundary Layers: Introduction to Turbulent Flows, Features of Turbulence, Energy Cascade, Mean and Fluctuating Components, Derivations of Reynolds Averaged Navier-Stokes Equations, Reynolds Stress Tensor, Turbulent Boundary Layer Equations, Eddy Viscosity and Mixing Length Hypothesis, Universal Law of Wall, Laminar Sublayer, Power Law for Turbulent Boundary Layer, Skin Friction Coefficient, Turbulent Boundary Layer with Pressure Gradient, Quadrature Formula and Example Problems, Fully Developed Turbulent Flow through a Pipe and Channel, Use of Log Law and Power Law, Derivation of Coefficient of Friction for Turbulent Pipe Flow.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Fluid Properties, Definition of Continuum, Examples of Viscous Flow Phenomena, Laminar and Turbulent Flow, Vector and Tensor notation, Lagrangian/Eulerian Methods, Streamline, Path line, Streak line, Material Derivative and acceleration, Strain Rate, Translation, Rotation and Distortion of Fluid Element, Vorticity and Circulation"
+      },
+      {
+        "index": 2,
+        "title": "Fundamental Equations of Viscous Flow",
+        "topics": "Conservation of Mass, Momentum and Energy, Control Volume Approach, Derivation of Continuity Equation: conservative and non-conservative form, Derivation of Navier-Stokes (N-S) equations for Compressible Flow, Stokes Hypothesis. Incompressible form of N-S equations"
+      },
+      {
+        "index": 3,
+        "title": "Exact Solutions",
+        "topics": "Parallel Flow in a Straight Channel, Couette Flow, Lubrication Theory, Hagen-Poiseuille Flow, Unsteady Parallel Flow, Stokes Problems, Similarity Solution and Creeping Flow"
+      },
+      {
+        "index": 4,
+        "title": "Potential flows",
+        "topics": "Stream function, velocity potentials, Kelvin’s circulation theorem, Complex variable and Potential flow, principle of superposition, Magnus effect, lift and drag on two-dimensional shapes"
+      },
+      {
+        "index": 5,
+        "title": "Boundary Layer Theory",
+        "topics": "Derivation of 2-D Boundary Layer Equations, Displacement, Momentum and Energy Thickness, Order of Magnitude Analysis, Shape Factor, Momentum-Integral Approach, Boundary Layer Separation, Effect of Pressure Gradient, Boundary Layer Control by Suction and Blowing, Blassius Solution of Boundary Layer Equation, Falkner-Skan equation, Kármán-Pohlhausen Method for Non-Zero Pressure Gradient, Holsten and Bohlen Method (Modified Pohlhausen Method), Waltz’s- Quadrature Formula and Example Problems"
+      },
+      {
+        "index": 6,
+        "title": "Flow Instability",
+        "topics": "Instability, Concept of Small- Perturbations, Linearized Stability of Parallel Viscous Flows, Orr-Sommerfeld Equation, Neutral Stability Curve, Boundary Layer Transition over a Flat Plate"
+      },
+      {
+        "index": 7,
+        "title": "Turbulent Boundary Layers",
+        "topics": "Introduction to Turbulent Flows, Features of Turbulence, Energy Cascade, Mean and Fluctuating Components, Derivations of Reynolds Averaged Navier-Stokes Equations, Reynolds Stress Tensor, Turbulent Boundary Layer Equations, Eddy Viscosity and Mixing Length Hypothesis, Universal Law of Wall, Laminar Sublayer, Power Law for Turbulent Boundary Layer, Skin Friction Coefficient, Turbulent Boundary Layer with Pressure Gradient, Quadrature Formula and Example Problems, Fully Developed Turbulent Flow through a Pipe and Channel, Use of Log Law and Power Law, Derivation of Coefficient of Friction for Turbulent Pipe Flow"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Advanced Fluid Mechanics",
+        "score": 0.64,
+        "nptel_ids": [
+          "112105218"
+        ],
+        "professors": [
+          "Prof. Suman Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Fluid Mechanics",
+        "score": 0.519,
+        "nptel_ids": [
+          "103104043",
+          "103104044",
+          "105101082",
+          "105103095",
+          "105103192",
+          "112104118",
+          "112105171"
+        ],
+        "professors": [
+          "Dr. N. Sahoo, Dr. Subhashisa Dutta",
+          "Dr. T.I. Eldho",
+          "Dr. V. Shankar",
+          "Prof. Gautam Biswas, Prof. Suman Chakraborty",
+          "Prof. Nishith Verma",
+          "Prof. Subashisa Dutta",
+          "Prof. Suman Chakraborty"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.57,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112105218",
+        "title": "Advanced Fluid Mechanics",
+        "professor": "Prof. Suman Chakraborty",
+        "modules_covered": [
+          2,
+          5
+        ]
+      },
+      {
+        "nptel_id": "112105287",
+        "title": "Advanced Concepts in Fluid Mechanics",
+        "professor": "Prof. S. Chakraborty, Prof. Aditya Bandopadhyay",
+        "modules_covered": [
+          2,
+          4
+        ]
+      },
+      {
+        "nptel_id": "103102211",
+        "title": "Fluid Mechanics and Its Applications",
+        "professor": "Prof. Vijay Gupta",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "103106158",
+        "title": "Fluid and Particle Mechanics",
+        "professor": "Prof. Sumesh, Prof. Basavaraj Madivala Gurappa",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "103102211",
+            "nptel_title": "Fluid Mechanics and Its Applications",
+            "professor": "Prof. Vijay Gupta",
+            "week": 1,
+            "topics": "Introduction to Fluid Flow; Fluid-Flow Phenomena",
+            "score": 0.222
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Fundamental Equations of Viscous Flow",
+        "matches": [
+          {
+            "nptel_id": "112105218",
+            "nptel_title": "Advanced Fluid Mechanics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 3,
+            "topics": "Dynamics of viscous flows - Derivation of Navier-Stokes equation",
+            "score": 0.249
+          },
+          {
+            "nptel_id": "112105287",
+            "nptel_title": "Advanced Concepts in Fluid Mechanics",
+            "professor": "Prof. S. Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 6,
+            "topics": "Dynamics of Viscous Flows: Derivation of Navier-Stokes Equation",
+            "score": 0.249
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Exact Solutions",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Potential flows",
+        "matches": [
+          {
+            "nptel_id": "112105287",
+            "nptel_title": "Advanced Concepts in Fluid Mechanics",
+            "professor": "Prof. S. Chakraborty, Prof. Aditya Bandopadhyay",
+            "week": 4,
+            "topics": "Potential Flows",
+            "score": 0.274
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Boundary Layer Theory",
+        "matches": [
+          {
+            "nptel_id": "103106158",
+            "nptel_title": "Fluid and Particle Mechanics",
+            "professor": "Prof. Sumesh, Prof. Basavaraj Madivala Gurappa",
+            "week": 6,
+            "topics": "Boundary layer theory",
+            "score": 0.317
+          },
+          {
+            "nptel_id": "112105218",
+            "nptel_title": "Advanced Fluid Mechanics",
+            "professor": "Prof. Suman Chakraborty",
+            "week": 8,
+            "topics": "Boundary Layer theory (contd.)",
+            "score": 0.262
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Flow Instability",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Turbulent Boundary Layers",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

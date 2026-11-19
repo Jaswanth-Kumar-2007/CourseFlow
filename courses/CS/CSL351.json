@@ -1,0 +1,344 @@
+{
+  "id": 158,
+  "course_code": "CSL351",
+  "cross_listed_codes": [],
+  "course_name": "Computer Networks",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "V23",
+        "slots": [
+          {
+            "id": "V",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anand M. Baswade"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Layer approach, Packet switching techniques, Performance metrics; Applications: Application layer services, HTTP & Web, DNS, SMTP, CDNs, P2P; Transport Layer: Transport layer services, Connection oriented-TCP, flow control, error control, congestion control, TCP variants, UDP, QUIC; Socket Programming: TCP and UDP Socket programming; Network Layer: Network layer services, IP header, Fragmentation, IP addressing, NAT, Routing and the related protocols, ICMP, ARP, RARP, DHCP, IPv6, RIP, OSPF; Data link layer: Data link layer services, framing, medium access mechanism, CSMA/CD, CSMA/CA, Ethernet, Wi-Fi; Network security: Public key and private key cryptography, digital signature, firewalls; Advanced topics: SDN and Open flow Architectures; The tool-set: NS-3, Wireshark, Mininet, RYU/ONOS Controller.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Layer approach, Packet switching techniques, Performance metrics"
+      },
+      {
+        "index": 2,
+        "title": "Applications",
+        "topics": "Application layer services, HTTP & Web, DNS, SMTP, CDNs, P2P"
+      },
+      {
+        "index": 3,
+        "title": "Transport Layer",
+        "topics": "Transport layer services, Connection oriented-TCP, flow control, error control, congestion control, TCP variants, UDP, QUIC"
+      },
+      {
+        "index": 4,
+        "title": "Socket Programming",
+        "topics": "TCP and UDP Socket programming"
+      },
+      {
+        "index": 5,
+        "title": "Network Layer",
+        "topics": "Network layer services, IP header, Fragmentation, IP addressing, NAT, Routing and the related protocols, ICMP, ARP, RARP, DHCP, IPv6, RIP, OSPF"
+      },
+      {
+        "index": 6,
+        "title": "Data link layer",
+        "topics": "Data link layer services, framing, medium access mechanism, CSMA/CD, CSMA/CA, Ethernet, Wi-Fi"
+      },
+      {
+        "index": 7,
+        "title": "Network security",
+        "topics": "Public key and private key cryptography, digital signature, firewalls"
+      },
+      {
+        "index": 8,
+        "title": "Advanced topics",
+        "topics": "SDN and Open flow Architectures"
+      },
+      {
+        "index": 9,
+        "title": "The tool-set",
+        "topics": "NS-3, Wireshark, Mininet, RYU/ONOS Controller"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Computer Networks",
+        "score": 0.602,
+        "nptel_ids": [
+          "106105080",
+          "106105081",
+          "106106091"
+        ],
+        "professors": [
+          "Prof. Ajit Pal",
+          "Prof. Hema A Murthy",
+          "Prof. Sujoy Ghosh"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Advanced Computer Networks",
+        "score": 0.5,
+        "nptel_ids": [
+          "106106243"
+        ],
+        "professors": [
+          "Prof. Neminath Hubballi, Prof. Sameer Kulkarni"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105183",
+        "title": "Computer Networks and Internet Protocol",
+        "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "117105148",
+        "title": "Communication Networks",
+        "professor": "Prof. Goutam Das",
+        "modules_covered": [
+          3,
+          5,
+          6,
+          8
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 1,
+            "topics": "Introduction to Computer Networks History, Circuit Switching and Packet Switching",
+            "score": 0.28
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Applications",
+        "matches": [
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 3,
+            "topics": "Application Layer Services (HTTP, FTP, Email, DNS)",
+            "score": 0.453
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Transport Layer",
+        "matches": [
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 5,
+            "topics": "Flow Control and Congestion Control at the Transport Layer",
+            "score": 0.523
+          },
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 8,
+            "topics": "Transport Layer",
+            "score": 0.411
+          },
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 10,
+            "topics": "Data Link Layer Service Primitives - Forwarding, Flow Control, Error Control",
+            "score": 0.247
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Socket Programming",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Network Layer",
+        "matches": [
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 6,
+            "topics": "Network Layer - IP",
+            "score": 0.356
+          },
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 7,
+            "topics": "Network Layer Primitives - IP Addressing",
+            "score": 0.354
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Data link layer",
+        "matches": [
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 11,
+            "topics": "Performance analysis of CSMA CD, CSMA CA",
+            "score": 0.406
+          },
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 10,
+            "topics": "Data Link Layer Service Primitives - Forwarding, Flow Control, Error Control",
+            "score": 0.258
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Network security",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": "Advanced topics",
+        "matches": [
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 12,
+            "topics": "Advanced Networking Concepts: Open Flow switching, SDN and NFV, Network slicing, cognitive Networks",
+            "score": 0.262
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": "The tool-set",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

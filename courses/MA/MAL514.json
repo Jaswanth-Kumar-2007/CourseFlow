@@ -1,0 +1,122 @@
+{
+  "id": 455,
+  "course_code": "MAL514",
+  "cross_listed_codes": [],
+  "course_name": "Statistical Inference",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL403 or equivalent.",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL403"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MAL403",
+      "percentage": 20
+    },
+    {
+      "course_code": "MA509",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Statistical inference problem: Parametric inference-Data collection- Statistics- Estimator-Sampling distribution. Order Statistics: Distribution of r-th order statistics-distribution of r-th and s-th order statistics, sample median- sample range-mid-range. Sufficiency and Completeness: Sufficiency and minimal sufficient statistics-Neyman Fisher factorization theorem-Ancillary statistics- completeness-Basu’s Theorem and its application- Exponential family. Method of estimation: Maximum likelihood estimator (MLE)-properties of MLE’s-Method of moments- Least Square Estimator. Unbiased Estimation and Lower bound for variance: Unbiased estimation-uniformly minimum variance unbiased estimator (UMVUE)-Fisher information-Cramer-Rao lower bound (CRLB)- Bhattacharyya bound- Rao-Blackwell theorem-Lehman-Scheffe theorem. Statistical Hypotheses: Simple and composite-statistical tests-critical regions-Type I and Type II errors- size and power of a test-Neyman Pearson lemma and its different applications-Most powerful test- uniformly most powerful test-unbiased test and uniformly most powerful unbiased test-Likelihood ratio test-Application to normal distribution, p-value. Interval estimation: Confidence intervals-construction of confidence intervals-shortest expected length confidence interval-most accurate one sided confidence interval and its relation to UMP test.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Statistical inference problem",
+        "topics": "Parametric inference-Data collection- Statistics- Estimator-Sampling distribution. Order Statistics: Distribution of r-th order statistics-distribution of r-th and s-th order statistics, sample median- sample range-mid-range. Sufficiency and Completeness: Sufficiency and minimal sufficient statistics-Neyman Fisher factorization theorem-Ancillary statistics- completeness-Basu’s Theorem and its application- Exponential family. Method of estimation: Maximum likelihood estimator (MLE)-properties of MLE’s-Method of moments- Least Square Estimator. Unbiased Estimation and Lower bound for variance: Unbiased estimation-uniformly minimum variance unbiased estimator (UMVUE)-Fisher information-Cramer-Rao lower bound (CRLB)- Bhattacharyya bound- Rao-Blackwell theorem-Lehman-Scheffe theorem. Statistical Hypotheses: Simple and composite-statistical tests-critical regions-Type I and Type II errors- size and power of a test-Neyman Pearson lemma and its different applications-Most powerful test- uniformly most powerful test-unbiased test and uniformly most powerful unbiased test-Likelihood ratio test-Application to normal distribution, p-value. Interval estimation: Confidence intervals-construction of confidence intervals-shortest expected length confidence interval-most accurate one sided confidence interval and its relation to UMP test"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Statistical Inference",
+        "score": 0.647,
+        "nptel_ids": [
+          "111102112",
+          "111105043",
+          "111105124"
+        ],
+        "professors": [
+          "Prof. Nilladri Chaterjee",
+          "Prof. Somesh Kumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Statistical inference problem",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

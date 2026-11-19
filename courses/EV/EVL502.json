@@ -1,0 +1,129 @@
+{
+  "id": 406,
+  "course_code": "EVL502",
+  "cross_listed_codes": [],
+  "course_name": "EV Policies and Regulations",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Guidelines and Standards; Battery Electric Vehicles; Charging Infrastructure; Battery Charging/Swapping Stations; Demand-side Incentives for EV, Supply-side Incentives for EV, Development of Manufacturing EV Manufacturing Ecosystem, Recycling ecosystem - Battery and EVs.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Guidelines and Standards"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Battery Electric Vehicles"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Charging Infrastructure"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Battery Charging/Swapping Stations"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Demand-side Incentives for EV, Supply-side Incentives for EV, Development of Manufacturing EV Manufacturing Ecosystem, Recycling ecosystem - Battery and EVs"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

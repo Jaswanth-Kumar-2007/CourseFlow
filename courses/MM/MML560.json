@@ -1,0 +1,221 @@
+{
+  "id": 453,
+  "course_code": "MML560",
+  "cross_listed_codes": [],
+  "course_name": "Nanomaterials: Characterization and Applications",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MML203 or MML252 or MML301 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MML203"
+        },
+        {
+          "course_code": "MML252"
+        },
+        {
+          "course_code": "MML301"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "PHL607",
+      "percentage": 15
+    },
+    {
+      "course_code": "PHL612",
+      "percentage": 30
+    },
+    {
+      "course_code": "MML203",
+      "percentage": 5
+    },
+    {
+      "course_code": "MML556",
+      "percentage": 5
+    },
+    {
+      "course_code": "MML502",
+      "percentage": 10
+    },
+    {
+      "course_code": "MML501",
+      "percentage": 15
+    },
+    {
+      "course_code": "PHL511",
+      "percentage": 5
+    },
+    {
+      "course_code": "MML504",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Module I: Introduction to Nanomaterials - Introduction to nanomaterials and their significance in modern technology. Size-dependent properties in nanomaterials such· as quantum confinement and high surface-to-volume ratio. Classification of nanomaterials, carbon-based nanostructures (carbon nanotubes, and nanowires); metal and metal oxide nanoparticles. Quantum dots and nanocomposites; Interfacial and surface effects in nanomaterials. 2D materials and their unique properties. Classes of 2D materials: Graphene, fullerenes, Xenes, MXenes, complex 2D materials. Hybrid and heterostructures of 2D materials. Module II: Synthesis and Characterization of Nanomaterials - Nanomaterials Synthesis: top-down methods, bottom-up methods. Morphology investigation and compositional analysis. Size and surface charge analysis: DLS, zeta potential. Thermal analysis: DSC, TGA. Electronic property analysis: Scanning Tunnelling Microscopy, AFM (C-AFM), KPFM. Electrostatic force microscopy (EFM). Ultraviolet photoelectron spectroscopy (UPS). Module III: Nanomaterials in Energy Technology - Importance of nanoscale features in energy related applications. Nanomaterials for energy technology: Green energy systems, Thermal energy storage and Management, Hydrogen Energy Storage, Nanofluids and Solar energy storage, Photothermal and photovoltaic systems, Thermoelectric, photo-thermoelectric systems, Fuel cells and photocatalytic systems, Nanogenerators.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module I",
+        "topics": "Introduction to Nanomaterials - Introduction to nanomaterials and their significance in modern technology. Size-dependent properties in nanomaterials such· as quantum confinement and high surface-to-volume ratio. Classification of nanomaterials, carbon-based nanostructures (carbon nanotubes, and nanowires)"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "metal and metal oxide nanoparticles. Quantum dots and nanocomposites"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Interfacial and surface effects in nanomaterials. 2D materials and their unique properties. Classes of 2D materials: Graphene, fullerenes, Xenes, MXenes, complex 2D materials. Hybrid and heterostructures of 2D materials. Module II: Synthesis and Characterization of Nanomaterials - Nanomaterials Synthesis: top-down methods, bottom-up methods. Morphology investigation and compositional analysis. Size and surface charge analysis: DLS, zeta potential. Thermal analysis: DSC, TGA. Electronic property analysis: Scanning Tunnelling Microscopy, AFM (C-AFM), KPFM. Electrostatic force microscopy (EFM). Ultraviolet photoelectron spectroscopy (UPS). Module III: Nanomaterials in Energy Technology - Importance of nanoscale features in energy related applications. Nanomaterials for energy technology: Green energy systems, Thermal energy storage and Management, Hydrogen Energy Storage, Nanofluids and Solar energy storage, Photothermal and photovoltaic systems, Thermoelectric, photo-thermoelectric systems, Fuel cells and photocatalytic systems, Nanogenerators"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Nanostructures and Nanomaterials: Characterization and Properties",
+        "score": 0.469,
+        "nptel_ids": [
+          "118104008"
+        ],
+        "professors": [
+          "Dr. Kantesh Balani, Dr. Anandh Subramaniam"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Characterization of Materials",
+        "score": 0.43,
+        "nptel_ids": [
+          "115103030"
+        ],
+        "professors": [
+          "Dr. A. Perumal"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Material Characterization",
+        "score": 0.387,
+        "nptel_ids": [
+          "113106034"
+        ],
+        "professors": [
+          "Dr. S. Sankaran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.33,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113104102",
+        "title": "Nanomaterials and their Properties",
+        "professor": "Prof. Krishanu Biswas",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module I",
+        "matches": [
+          {
+            "nptel_id": "113104102",
+            "nptel_title": "Nanomaterials and their Properties",
+            "professor": "Prof. Krishanu Biswas",
+            "week": 9,
+            "topics": "Properties of nanomaterials",
+            "score": 0.292
+          },
+          {
+            "nptel_id": "113104102",
+            "nptel_title": "Nanomaterials and their Properties",
+            "professor": "Prof. Krishanu Biswas",
+            "week": 10,
+            "topics": "Properties of nanomaterials",
+            "score": 0.292
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

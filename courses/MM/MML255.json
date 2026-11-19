@@ -1,0 +1,130 @@
+{
+  "id": 445,
+  "course_code": "MML255",
+  "cross_listed_codes": [],
+  "course_name": "Non-Equilibrium Processing of Materials",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML204",
+      "percentage": 10
+    },
+    {
+      "course_code": "MML501",
+      "percentage": 5
+    },
+    {
+      "course_code": "MEL251",
+      "percentage": 20
+    },
+    {
+      "course_code": "MEL656",
+      "percentage": 5
+    },
+    {
+      "course_code": "MEL659",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to non-equilibrium processing: Overview, historical perspective, and timeline of engineering materials. Role of non-equilibrium processing (Liquid-phase vs solid-state processing); Thermodynamic criteria for meta-stable processing. Solidification Processing: Homogeneous and heterogeneous nucleation and growth processes. Solidification under various conditions of diffusion in the solid and liquid phases. Growth of single crystals, cellular and dendritic solidification. Thermal and constitutional supercooling; Directional solidification of binary alloys. Micro and macro-segregation in castings, microstructural evolution. Macrostructures of castings, factors affecting columnar-to-equiaxed zone transition. Control of cast structures, grain refinement and modification. Rapid solidification: Splat quenching, melt spinning and planar flow casting techniques. Atomization and spray forming: Undercooling techniques of materials synthesis. Introduction to advancement in modem techniques for atomization. Stability of metastable microstructures. Industrial applications of atomization and spray formed components. Powder metallurgical processing. Mechanical alloying and mechanical milling, Cryomilling. Mechanism of refinement in milling vs cryomilling. Alloying behaviour, thermal stability and indentation behaviour of milled powders. Special consolidation processes: Hot pressing and hot isostatic pressing, Spark plasma sintering, Microwave sintering, mechanisms of sintering, Structural and microstructural evolution, Properties, Industrial applications for fabrication of components. Recent advancement in non-equilibrium processing: Brief introduction to additive manufacturing. Brief introduction of non-equilibrium processing for sustainable manufacturing practices used in industries. Exploitation of sustainable manufacturing for waste utilization and circular economy.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to non-equilibrium processing",
+        "topics": "Overview, historical perspective, and timeline of engineering materials. Role of non-equilibrium processing (Liquid-phase vs solid-state processing)"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Thermodynamic criteria for meta-stable processing. Solidification Processing: Homogeneous and heterogeneous nucleation and growth processes. Solidification under various conditions of diffusion in the solid and liquid phases. Growth of single crystals, cellular and dendritic solidification. Thermal and constitutional supercooling"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Directional solidification of binary alloys. Micro and macro-segregation in castings, microstructural evolution. Macrostructures of castings, factors affecting columnar-to-equiaxed zone transition. Control of cast structures, grain refinement and modification. Rapid solidification: Splat quenching, melt spinning and planar flow casting techniques. Atomization and spray forming: Undercooling techniques of materials synthesis. Introduction to advancement in modem techniques for atomization. Stability of metastable microstructures. Industrial applications of atomization and spray formed components. Powder metallurgical processing. Mechanical alloying and mechanical milling, Cryomilling. Mechanism of refinement in milling vs cryomilling. Alloying behaviour, thermal stability and indentation behaviour of milled powders. Special consolidation processes: Hot pressing and hot isostatic pressing, Spark plasma sintering, Microwave sintering, mechanisms of sintering, Structural and microstructural evolution, Properties, Industrial applications for fabrication of components. Recent advancement in non-equilibrium processing: Brief introduction to additive manufacturing. Brief introduction of non-equilibrium processing for sustainable manufacturing practices used in industries. Exploitation of sustainable manufacturing for waste utilization and circular economy"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to non-equilibrium processing",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

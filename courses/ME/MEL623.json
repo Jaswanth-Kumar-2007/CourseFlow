@@ -1,0 +1,101 @@
+{
+  "id": 469,
+  "course_code": "MEL623",
+  "cross_listed_codes": [],
+  "course_name": "Engine Management System and Alternative Fuels",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL414 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MEL414"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL414",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: History, Charge preparation in gasoline engines, Fuel-air mixture in diesel engine, Power- torque characteristic curve. Gasoline engine management: Cylinder charge control systems, Manifold fuel injection, Gasoline direct injection, Operation of gasoline engine on natural gas, Ignition system. Inductive ignition systems, Ignition Coils, Spark Plugs, Sensors for IC Engines- temperature sensors, Engine speed sensors, Hot film air mass sensors, Piezoelectric knock sensor, high-pressure fuel sensor, Lambda sensor, Electronic control unit, Electronic management of catalytic devices. Diesel engine management: Cylinder charge control systems, Principles of diesel fuel injection, Mixture distribution, Diesel fuel injection systems, Single plunger fuel injection pumps. Unit injector systems and Unit pump systems, Common rail systems, Injection nozzles, Minimizing emissions inside the engine, Micromechanical pressure sensors, Hall-effect sensors, accelerator pedal sensor, Hot-film air- mass meter, Electronic diesel control (EDC), Electronic control unit (ECU). Alternative fuels: Liquid Alternative Fuels, Straight vegetable oils, Biodiesels. Emulsified Fuels, Hydrotreated vegetable oil, Methanol, Ethanol and higher versions of alcohols, Second generation liquid alternative fuels, Gaseous alternative fuels, Hydrogen, Liquefied petroleum gas, Di-methyl ether, Hythane. Emission characteristics of alternative fuels, dilution and measurement.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "History, Charge preparation in gasoline engines, Fuel-air mixture in diesel engine, Power- torque characteristic curve. Gasoline engine management: Cylinder charge control systems, Manifold fuel injection, Gasoline direct injection, Operation of gasoline engine on natural gas, Ignition system. Inductive ignition systems, Ignition Coils, Spark Plugs, Sensors for IC Engines- temperature sensors, Engine speed sensors, Hot film air mass sensors, Piezoelectric knock sensor, high-pressure fuel sensor, Lambda sensor, Electronic control unit, Electronic management of catalytic devices. Diesel engine management: Cylinder charge control systems, Principles of diesel fuel injection, Mixture distribution, Diesel fuel injection systems, Single plunger fuel injection pumps. Unit injector systems and Unit pump systems, Common rail systems, Injection nozzles, Minimizing emissions inside the engine, Micromechanical pressure sensors, Hall-effect sensors, accelerator pedal sensor, Hot-film air- mass meter, Electronic diesel control (EDC), Electronic control unit (ECU). Alternative fuels: Liquid Alternative Fuels, Straight vegetable oils, Biodiesels. Emulsified Fuels, Hydrotreated vegetable oil, Methanol, Ethanol and higher versions of alcohols, Second generation liquid alternative fuels, Gaseous alternative fuels, Hydrogen, Liquefied petroleum gas, Di-methyl ether, Hythane. Emission characteristics of alternative fuels, dilution and measurement"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

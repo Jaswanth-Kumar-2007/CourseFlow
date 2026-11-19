@@ -1,0 +1,119 @@
+{
+  "id": 496,
+  "course_code": "PHL612",
+  "cross_listed_codes": [],
+  "course_name": "Fundamentals of Nanoscience and Nanotechnology",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "PHL508 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "PHL508"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "PHL508",
+      "percentage": 15
+    },
+    {
+      "course_code": "MML556",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Nanotechnology: History of Nanomaterials, Scientific Revolutions, Nanotechnology and Nanomachines, Chemical bonding & theories, atomic structure- energy, atomic size and related properties. Solid State Physics: Amorphous, crystalline, polycrystals, Unit Cells, Crystal Structures (Bravais Lattices), Crystallographic Planes, Miller Indices, Brillouin zones, Electronic Properties, Classification of materials: Metal, Semiconductor, Insulator, Band structure. Physical and chemical properties of Nanomaterials: Density of States, 3D, 2D, 1D, 0D, Quantum size effects and confinement, large surface to volume ratio, surface functionalization, tunability of properties: Physical Chemistry of solid surfaces, crystal structures, surface energy and chemical potential (3 lectures) Confinement and transport in nanostructure. Nanoscale Phenomenon: Nanoparticles, nano-clusters, nanotubes, nanowires and nanodots. Electronic structure: Quantum Dots (QDs), quantum wires and quantum wells, confinement of electrons energy quantization semiconductor nanocrystals, QD heterostructures (Type-I, Type-II etc.), metal nanostructures, nanofluids. Some specific applications of nanomaterials in optoelectronics. (photovoltaic s, LEDs, photodetectors etc.) Magnetism in Nanoparticles: Basics of Magnetism, Superparamagnetism, Exchange Bias in nanomaterials, Magnetic quantum dots and their applications.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Nanotechnology",
+        "topics": "History of Nanomaterials, Scientific Revolutions, Nanotechnology and Nanomachines, Chemical bonding & theories, atomic structure- energy, atomic size and related properties. Solid State Physics: Amorphous, crystalline, polycrystals, Unit Cells, Crystal Structures (Bravais Lattices), Crystallographic Planes, Miller Indices, Brillouin zones, Electronic Properties, Classification of materials: Metal, Semiconductor, Insulator, Band structure. Physical and chemical properties of Nanomaterials: Density of States, 3D, 2D, 1D, 0D, Quantum size effects and confinement, large surface to volume ratio, surface functionalization, tunability of properties: Physical Chemistry of solid surfaces, crystal structures, surface energy and chemical potential (3 lectures) Confinement and transport in nanostructure. Nanoscale Phenomenon: Nanoparticles, nano-clusters, nanotubes, nanowires and nanodots. Electronic structure: Quantum Dots (QDs), quantum wires and quantum wells, confinement of electrons energy quantization semiconductor nanocrystals, QD heterostructures (Type-I, Type-II etc.), metal nanostructures, nanofluids. Some specific applications of nanomaterials in optoelectronics. (photovoltaic s, LEDs, photodetectors etc.) Magnetism in Nanoparticles: Basics of Magnetism, Superparamagnetism, Exchange Bias in nanomaterials, Magnetic quantum dots and their applications"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Nanotechnology, Science and Applications",
+        "score": 0.358,
+        "nptel_ids": [
+          "113106093"
+        ],
+        "professors": [
+          "Dr. Prathap Haridoss"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Nanotechnology",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

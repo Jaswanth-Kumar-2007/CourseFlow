@@ -1,0 +1,139 @@
+{
+  "id": 493,
+  "course_code": "PHL609",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Quantum Mechanics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "PH600",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Unit-I: Klein-Gordon equation and its drawbacks, Dirac equation, Properties of Dirac matrices, non- relativistic reduction of Dirac equation, magnetic moment, Darwins term, Spin-Orbit coupling, Poincare transformation, Lorentz group, Covariant form of Dirac equation, Bilinear covariants, Gordon decomposition. Unit-II: Free particle solution of Dirac equation, Projection operators for energy and spin, Physical interpretation of free particle solution, Zitter bewegung, Hole theory, Charge conjugation, space reflection and time reversal symmetries of Dirac equation. Continuous systems and fields. Transition from discrete to continuous systems, Lagrangian and Hamiltonian Formulations, Noether's theorem. Unit-III: Second quantization, Equal Time Commutators, Normal Ordering, covariant quantization of electromagnetic field, Quantization of scalar, electromagnetic, and Dirac fields, Propagators for scalar, spinor and vector fields.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Unit-I",
+        "topics": "Klein-Gordon equation and its drawbacks, Dirac equation, Properties of Dirac matrices, non- relativistic reduction of Dirac equation, magnetic moment, Darwins term, Spin-Orbit coupling, Poincare transformation, Lorentz group, Covariant form of Dirac equation, Bilinear covariants, Gordon decomposition. Unit-II: Free particle solution of Dirac equation, Projection operators for energy and spin, Physical interpretation of free particle solution, Zitter bewegung, Hole theory, Charge conjugation, space reflection and time reversal symmetries of Dirac equation. Continuous systems and fields. Transition from discrete to continuous systems, Lagrangian and Hamiltonian Formulations, Noether's theorem. Unit-III: Second quantization, Equal Time Commutators, Normal Ordering, covariant quantization of electromagnetic field, Quantization of scalar, electromagnetic, and Dirac fields, Propagators for scalar, spinor and vector fields"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Quantum Mechanics I",
+        "score": 0.517,
+        "nptel_ids": [
+          "115101010",
+          "115101107",
+          "115106066"
+        ],
+        "professors": [
+          "Prof. Ramadevi",
+          "Prof. S. Lakshmi Bala",
+          "Prof. S.H. Patil"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Advanced Quantum Mechanics with Applications",
+        "score": 0.504,
+        "nptel_ids": [
+          "115103104"
+        ],
+        "professors": [
+          "Dr. Saurabh Basu"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Quantum Mechanics and Applications",
+        "score": 0.41,
+        "nptel_ids": [
+          "115102023"
+        ],
+        "professors": [
+          "Prof. Ajoy Ghatak"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Unit-I",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

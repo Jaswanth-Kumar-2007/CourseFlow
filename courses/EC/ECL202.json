@@ -1,0 +1,197 @@
+{
+  "id": 40,
+  "course_code": "ECL202",
+  "cross_listed_codes": [],
+  "course_name": "Signals and Systems",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B/ED-1 201/202",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 201/202"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Hathiram Nenavath"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "Nill",
+    "expression": {
+      "text": "Nill"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL201"
+    }
+  ],
+  "syllabus": {
+    "raw": "Representation of continuous and discrete time signals, operation on signals, classification of systems, linear time-invariant (LTI) systems, properties of LTI systems, convolution and correlation, Fourier series representation of continuous and discrete time periodic signals, Fourier Transform for continuous and discrete-time signals, Hilbert Transform, Laplace Transform, Z transform, Sampling theorem, Python/ MATLAB programming for signal and system analysis. Advanced/Applied topics: Application of Vector spaces concepts to signal analysis.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Representation of continuous and discrete time signals, operation on signals, classification of systems, linear time-invariant (LTI) systems, properties of LTI systems, convolution and correlation, Fourier series representation of continuous and discrete time periodic signals, Fourier Transform for continuous and discrete-time signals, Hilbert Transform, Laplace Transform, Z transform, Sampling theorem, Python/ MATLAB programming for signal and system analysis. Advanced/Applied topics: Application of Vector spaces concepts to signal analysis"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Signals and Systems",
+        "score": 0.653,
+        "nptel_ids": [
+          "108106163",
+          "117101055",
+          "117104074"
+        ],
+        "professors": [
+          "Prof. K.S. Venkatesh",
+          "Prof. Kushal K. Shah",
+          "Prof. V.M. Gadre"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108106163",
+        "title": "Signals and Systems",
+        "professor": "Prof. Kushal K. Shah",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "108104100",
+        "title": "Principles of Signals and Systems",
+        "professor": "Prof. Aditya K. Jagannatham",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "117105134",
+        "title": "Discrete Time Signal Processing",
+        "professor": "Prof. Mrityunjoy Chakraborty",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108106163",
+            "nptel_title": "Signals and Systems",
+            "professor": "Prof. Kushal K. Shah",
+            "week": 3,
+            "topics": "Fourier Transform of Continuous-Time Signals",
+            "score": 0.363
+          },
+          {
+            "nptel_id": "108104100",
+            "nptel_title": "Principles of Signals and Systems",
+            "professor": "Prof. Aditya K. Jagannatham",
+            "week": 2,
+            "topics": "Definition and Classification of Systems, Linear Time Invariant (LTI) Systems",
+            "score": 0.347
+          },
+          {
+            "nptel_id": "108104100",
+            "nptel_title": "Principles of Signals and Systems",
+            "professor": "Prof. Aditya K. Jagannatham",
+            "week": 1,
+            "topics": "Introduction to Signals, Signal Classification, Continuous/ Discrete Time Signals",
+            "score": 0.346
+          },
+          {
+            "nptel_id": "117105134",
+            "nptel_title": "Discrete Time Signal Processing",
+            "professor": "Prof. Mrityunjoy Chakraborty",
+            "week": 1,
+            "topics": "Discrete Time Signals and Systems",
+            "score": 0.335
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

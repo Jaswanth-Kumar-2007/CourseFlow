@@ -1,0 +1,368 @@
+{
+  "id": 59,
+  "course_code": "ECL503",
+  "cross_listed_codes": [],
+  "course_name": "Digital Integrated Circuit Design",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ECE - VLSI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A/L-104",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-104"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Vivek Raghuwanshi"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction, MOS Transistor Basics and Theory; Threshold voltage, MOSFET I-V and C-V characteristics, characterization of resistive, capacitive elements of MOS devices; Logic implementation by CMOS; Static CMOS inverter and its Transfer characteristics. Transistor sizing, Technology scaling, Gate delay and power models; Static and Dynamic characteristics, Noise margins, Interconnect basics and crosstalk; Logical effort, Electrical effort, intrinsic/extrinsic delay; Circuit topologies and transistor sizing for optimal delay and power; Circuit Styles: Static CMOS circuits, Pass transistor logic, Transmission gate, Dynamic CMOS, Dual-rail-domino logic, Pseudo MOS logic and other families; Combination circuit design with various architectures; Sequential circuit design, Basic understanding, design and timing analysis of sequential circuits like Flip- Flops and Latches; Time borrowing and pipelining; Circuit pitfalls, Clocking techniques, and Layout design basics; Memory design, EEPROM, DRAM, SRAM and sense amplifiers; IOs, Low Power Techniques, Design methods and tools, CMOS testing, System Design Examples; Conclusion.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction, MOS Transistor Basics and Theory"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Threshold voltage, MOSFET I-V and C-V characteristics, characterization of resistive, capacitive elements of MOS devices"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Logic implementation by CMOS"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Static CMOS inverter and its Transfer characteristics. Transistor sizing, Technology scaling, Gate delay and power models"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Static and Dynamic characteristics, Noise margins, Interconnect basics and crosstalk"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Logical effort, Electrical effort, intrinsic/extrinsic delay"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Circuit topologies and transistor sizing for optimal delay and power"
+      },
+      {
+        "index": 8,
+        "title": "Circuit Styles",
+        "topics": "Static CMOS circuits, Pass transistor logic, Transmission gate, Dynamic CMOS, Dual-rail-domino logic, Pseudo MOS logic and other families"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Combination circuit design with various architectures"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Sequential circuit design, Basic understanding, design and timing analysis of sequential circuits like Flip- Flops and Latches"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Time borrowing and pipelining"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Circuit pitfalls, Clocking techniques, and Layout design basics"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "Memory design, EEPROM, DRAM, SRAM and sense amplifiers"
+      },
+      {
+        "index": 14,
+        "title": null,
+        "topics": "IOs, Low Power Techniques, Design methods and tools, CMOS testing, System Design Examples"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "Conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital Integrated Circuits",
+        "score": 0.531,
+        "nptel_ids": [
+          "108106069"
+        ],
+        "professors": [
+          "Prof. Amitava Dasgupta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Architectural Design of Digital Integrated Circuits",
+        "score": 0.476,
+        "nptel_ids": [
+          "108105118"
+        ],
+        "professors": [
+          "Prof. Indranil Hatai"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Photonic integrated circuit",
+        "score": 0.406,
+        "nptel_ids": [
+          "108108174"
+        ],
+        "professors": [
+          "Prof. Shankar Kumar Selvaraja"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.33,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108106158",
+        "title": "Digital IC Design",
+        "professor": "Prof. Janakiraman",
+        "modules_covered": [
+          4,
+          6,
+          9
+        ]
+      },
+      {
+        "nptel_id": "108107129",
+        "title": "CMOS Digital VLSI Design",
+        "professor": "Prof. Sudeb Dasgupta",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "108105113",
+        "title": "Digital Circuits",
+        "professor": "Prof. Santanu Chattopadhyay",
+        "modules_covered": [
+          10
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108107129",
+            "nptel_title": "CMOS Digital VLSI Design",
+            "professor": "Prof. Sudeb Dasgupta",
+            "week": 1,
+            "topics": "MOS Transistor Basic-I; L2: MOS Transistor Basic-I; L3: MOS Transistor Basic-II; L4: MOS Parasitic & SPICE Model; L5: CMOS Inverter Basics-I",
+            "score": 0.328
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108106158",
+            "nptel_title": "Digital IC Design",
+            "professor": "Prof. Janakiraman",
+            "week": 1,
+            "topics": "The CMOS Inverter construction and Voltage Transfer Characteristics",
+            "score": 0.305
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108106158",
+            "nptel_title": "Digital IC Design",
+            "professor": "Prof. Janakiraman",
+            "week": 5,
+            "topics": "Parasitic Delay, Logical Effort and Electrical Effort",
+            "score": 0.668
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": "Circuit Styles",
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108106158",
+            "nptel_title": "Digital IC Design",
+            "professor": "Prof. Janakiraman",
+            "week": 4,
+            "topics": "Combinational Circuit Design and capacitance",
+            "score": 0.249
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105113",
+            "nptel_title": "Digital Circuits",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 7,
+            "topics": "Sequential Circuits - Latches and Flip-flops",
+            "score": 0.445
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 14,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

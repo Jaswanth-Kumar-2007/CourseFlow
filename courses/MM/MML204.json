@@ -1,0 +1,331 @@
+{
+  "id": 121,
+  "course_code": "MML204",
+  "cross_listed_codes": [
+    {
+      "code": "ME151",
+      "credits": {
+        "min": 3,
+        "max": 3
+      },
+      "for_program": "BTech"
+    }
+  ],
+  "course_name": "Properties and Phase transformation of Materials",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F/L-205",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-205"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nithin B"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to crystal structures, planes and lattice, Defects and dislocations in materials; Principles of solidifications, evolution of microstructures in pure metals and alloys, concepts of grain and grain boundary; Introduction and classification of phase transformations. Diffusion in solids: laws and mechanism of diffusion, phenomenological approach and atomistic approach towards understanding diffusion; Nucleation and growth theories of vapour to liquid, liquid to solid, and solid to solid transformations; homogeneous and heterogeneous nucleation; interface-controlled growth and diffusion controlled growth; transformation kinetics; Iron-carbon alloy system: iron-carbon phase diagram, nucleation and growth of pearlite, cooling of hypo-eutectoid, eutectoid, and hyper-eutectoid steels, development of microstructures in cast irons; Introduction to physical and mechanical properties of materials, Heat treatment of steels: TTT and CCT diagrams, bainitic transformation, martensitic transformation, hardenability, role of alloying elements in steels, conventional heat treatment of steels; Massive transformation. Order-disorder transformation. Phase transformations and heat treatment of some common non-ferrous metals and alloys; Precipitation from solid solution: types of precipitation reactions, crystallographic description of precipitates, precipitation sequence and age hardening, spinoidal decomposition.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to crystal structures, planes and lattice, Defects and dislocations in materials"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Principles of solidifications, evolution of microstructures in pure metals and alloys, concepts of grain and grain boundary"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Introduction and classification of phase transformations. Diffusion in solids: laws and mechanism of diffusion, phenomenological approach and atomistic approach towards understanding diffusion"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Nucleation and growth theories of vapour to liquid, liquid to solid, and solid to solid transformations"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "homogeneous and heterogeneous nucleation"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "interface-controlled growth and diffusion controlled growth"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "transformation kinetics"
+      },
+      {
+        "index": 8,
+        "title": "Iron-carbon alloy system",
+        "topics": "iron-carbon phase diagram, nucleation and growth of pearlite, cooling of hypo-eutectoid, eutectoid, and hyper-eutectoid steels, development of microstructures in cast irons"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Introduction to physical and mechanical properties of materials, Heat treatment of steels: TTT and CCT diagrams, bainitic transformation, martensitic transformation, hardenability, role of alloying elements in steels, conventional heat treatment of steels"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Massive transformation. Order-disorder transformation. Phase transformations and heat treatment of some common non-ferrous metals and alloys"
+      },
+      {
+        "index": 11,
+        "title": "Precipitation from solid solution",
+        "topics": "types of precipitation reactions, crystallographic description of precipitates, precipitation sequence and age hardening, spinoidal decomposition"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Phase Transformation in Materials",
+        "score": 0.558,
+        "nptel_ids": [
+          "112104220"
+        ],
+        "professors": [
+          "Dr. Krishanu Biswas"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.64,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112104220",
+        "title": "Phase Transformation in Materials",
+        "professor": "Dr. Krishanu Biswas",
+        "modules_covered": [
+          5,
+          6,
+          7,
+          9,
+          11
+        ]
+      },
+      {
+        "nptel_id": "113104076",
+        "title": "Nature And Properties Of Materials-An Introductory Course",
+        "professor": "Dr. Ashish Garg",
+        "modules_covered": [
+          2,
+          10
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113104076",
+            "nptel_title": "Nature And Properties Of Materials-An Introductory Course",
+            "professor": "Dr. Ashish Garg",
+            "week": 4,
+            "topics": "Structure of Metals and Alloys",
+            "score": 0.25
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112104220",
+            "nptel_title": "Phase Transformation in Materials",
+            "professor": "Dr. Krishanu Biswas",
+            "week": 4,
+            "topics": "Nucleation",
+            "score": 0.426
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112104220",
+            "nptel_title": "Phase Transformation in Materials",
+            "professor": "Dr. Krishanu Biswas",
+            "week": 6,
+            "topics": "Growth",
+            "score": 0.342
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112104220",
+            "nptel_title": "Phase Transformation in Materials",
+            "professor": "Dr. Krishanu Biswas",
+            "week": 7,
+            "topics": "Transformation kinetics",
+            "score": 1.0
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": "Iron-carbon alloy system",
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112104220",
+            "nptel_title": "Phase Transformation in Materials",
+            "professor": "Dr. Krishanu Biswas",
+            "week": 10,
+            "topics": "Martensitic Transformation",
+            "score": 0.266
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113104076",
+            "nptel_title": "Nature And Properties Of Materials-An Introductory Course",
+            "professor": "Dr. Ashish Garg",
+            "week": 4,
+            "topics": "Structure of Metals and Alloys",
+            "score": 0.229
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": "Precipitation from solid solution",
+        "matches": [
+          {
+            "nptel_id": "112104220",
+            "nptel_title": "Phase Transformation in Materials",
+            "professor": "Dr. Krishanu Biswas",
+            "week": 8,
+            "topics": "Precipitation",
+            "score": 0.35
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

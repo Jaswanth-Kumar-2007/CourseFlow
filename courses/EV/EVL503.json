@@ -1,0 +1,255 @@
+{
+  "id": 77,
+  "course_code": "EVL503",
+  "cross_listed_codes": [],
+  "course_name": "Motor Drives",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EE - EVT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I/L-104",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-104"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Shashank Kurm",
+        "Dr. Shailendra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL101",
+    "expression": {
+      "course_code": "EEL101"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Motors Drives- An Introduction; Introduction of motor Drives, Choice of machine Drives for EV, Dynamics of Electrical Drives, Concept of Multi-quadrant and multi-Motor operation, Selection of motor power rating. DC Motor Drives for EV; DC motors and their performance, starting, braking, Transient analysis of various DC motor drives and speed control; Induction Motor Drives- for EV; Scalar control schemes for IM, Analysis, design and simulation of scalar control with slip compensation scheme, Principle of vector control of IM, Direct and Indirect vector control schemes, Principle of direct torque control, its analysis and simulation. BLDC and PMSM Drives for EV; Principle of operation of BLDC and PMSM, Flux weakening operation Torque-speed characteristics, Open loop control and close loop control for BLDC and PMSM motor drives.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Motors Drives- An Introduction"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Introduction of motor Drives, Choice of machine Drives for EV, Dynamics of Electrical Drives, Concept of Multi-quadrant and multi-Motor operation, Selection of motor power rating. DC Motor Drives for EV"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "DC motors and their performance, starting, braking, Transient analysis of various DC motor drives and speed control"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Induction Motor Drives- for EV"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Scalar control schemes for IM, Analysis, design and simulation of scalar control with slip compensation scheme, Principle of vector control of IM, Direct and Indirect vector control schemes, Principle of direct torque control, its analysis and simulation. BLDC and PMSM Drives for EV"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Principle of operation of BLDC and PMSM, Flux weakening operation Torque-speed characteristics, Open loop control and close loop control for BLDC and PMSM motor drives"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108104140",
+        "title": "Fundamentals of Electric Drives",
+        "professor": "Prof. Shyama Prasad Das",
+        "modules_covered": [
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "nptel_id": "108108191",
+        "title": "Design Of Electric Motors",
+        "professor": "Dr. Prathap Reddy",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108104140",
+            "nptel_title": "Fundamentals of Electric Drives",
+            "professor": "Prof. Shyama Prasad Das",
+            "week": 1,
+            "topics": "Introduction to Electrical Drives Dynamics of Electrical Drives Review of Torque-Speed Characteristics of DC Motor Drives",
+            "score": 0.369
+          },
+          {
+            "nptel_id": "108104140",
+            "nptel_title": "Fundamentals of Electric Drives",
+            "professor": "Prof. Shyama Prasad Das",
+            "week": 6,
+            "topics": "Synchronous and Brushless DC Motor Drives",
+            "score": 0.302
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108104140",
+            "nptel_title": "Fundamentals of Electric Drives",
+            "professor": "Prof. Shyama Prasad Das",
+            "week": 6,
+            "topics": "Synchronous and Brushless DC Motor Drives",
+            "score": 0.29
+          },
+          {
+            "nptel_id": "108104140",
+            "nptel_title": "Fundamentals of Electric Drives",
+            "professor": "Prof. Shyama Prasad Das",
+            "week": 2,
+            "topics": "Solid-state Control of DC Motor Drives Controlled Rectifier-fed DC Drives",
+            "score": 0.255
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108104140",
+            "nptel_title": "Fundamentals of Electric Drives",
+            "professor": "Prof. Shyama Prasad Das",
+            "week": 4,
+            "topics": "Induction Motor Drives Operation of Induction Motor with Unbalanced Source Voltages Analysis of Induction Motor from Non- sinusoidal Voltage Supply Starting and Braking of Induction Motor",
+            "score": 0.428
+          },
+          {
+            "nptel_id": "108104140",
+            "nptel_title": "Fundamentals of Electric Drives",
+            "professor": "Prof. Shyama Prasad Das",
+            "week": 8,
+            "topics": "Stepper Motor and Switched Reluctance Motor Drives",
+            "score": 0.333
+          },
+          {
+            "nptel_id": "108108191",
+            "nptel_title": "Design Of Electric Motors",
+            "professor": "Dr. Prathap Reddy",
+            "week": 7,
+            "topics": "Induction Motor Design-I Design Procedure of an Electric Machine, Name Plate Details and Datasheets of Induction Motor, Stator Core Design of IM.",
+            "score": 0.253
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108104140",
+            "nptel_title": "Fundamentals of Electric Drives",
+            "professor": "Prof. Shyama Prasad Das",
+            "week": 1,
+            "topics": "Introduction to Electrical Drives Dynamics of Electrical Drives Review of Torque-Speed Characteristics of DC Motor Drives",
+            "score": 0.222
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": 42,
+  "course_code": "ECP304",
+  "cross_listed_codes": [],
+  "course_name": "Analog Electronics Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "O/DEPT",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Nikhil Chander"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL203, ECL214",
+    "expression": {
+      "text": "ECL203, ECL214",
+      "course_codes": [
+        "ECL203",
+        "ECL214"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to op-amp and familiarization with Oscilloscope and Function Generator, NMOS and PMOS characteristics and application, Linear and nonlinear applications of op- amp (e.g. differentiator, integrator), Active filters, IC555 and its applications (e.g. Astable and monostable multivibrator), Op- amp applications using Multisim or T-spice, DAC and ADC, Oscillators, Mini project",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to op-amp and familiarization with Oscilloscope and Function Generator, NMOS and PMOS characteristics and application, Linear and nonlinear applications of op- amp (e.g. differentiator, integrator), Active filters, IC555 and its applications (e.g. Astable and monostable multivibrator), Op- amp applications using Multisim or T-spice, DAC and ADC, Oscillators, Mini project"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Basic Electronics and Lab",
+        "score": 0.446,
+        "nptel_ids": [
+          "122106025",
+          "122106026"
+        ],
+        "professors": [
+          "Prof. T.S. Natarajan"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Electronics",
+        "score": 0.43,
+        "nptel_ids": [
+          "115102014"
+        ],
+        "professors": [
+          "Prof. D.C. Dube"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Electronics for Analog Signal Processing - I",
+        "score": 0.383,
+        "nptel_ids": [
+          "117106087"
+        ],
+        "professors": [
+          "Prof. K. Radhakrishna Rao"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

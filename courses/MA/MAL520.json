@@ -1,0 +1,96 @@
+{
+  "id": 459,
+  "course_code": "MAL520",
+  "cross_listed_codes": [],
+  "course_name": "Large Sample Statistical Methods",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL403 or equivalent.",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL403"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Mode of convergence: Convergence in probability and convergence in mean, Convergence distribution and Convergence almost surely, Slutsky’s theorem and its application-Weak and Strong law of large numbers. Central limit theorem: Characteristics function and its properties, Classical Central Theorem- The Lindeberg and Lyapounov Theorem, Lindeberg-Feller Theorem. Asymptotic Estimation: Consistency of Maximum Likelihood Estimator-Asymptotic Normality- asymptotic efficiency, The Delta Method-Multiparameter Models – moment estimators-variance stabilizing transformation and their statistical applications. Kernel density estimation: Introduction to Kernel density estimation-Consistency and asymptotic normality – Mean squared error of kernel estimators – Bandwidth choice- Normal reference rule – least- squares cross-validation. Nonparametric Regression: Local Polynomial regression-Nadaraya Watson estimator-Local linear estimator-Locally polynomial regression (general p)-Bandwidth selection. Hypotheses testing: Likelihood ratio test. Asymptotic tests based on the likelihood-The Rao score test- Wald test-Pearsons theorem and Chi-square good ness of fit test. Testing for independence and contingency table. Empirical distribution function- Glivenko-Cantelli Theorem- The Kolmogorov- Smirnov goodness-of-fit test- The Kolmogorov-Smirnov test for two samples- Wilcoxon rank-sum test – U-Statistics – Spearman’s Rank Correlation Coefficient- Kendall’s Tau correlation coefficient. Bootstrap: Basic parametric and non-parametric bootstrap – Bootstrap confidence interval – Testing hypotheses and bootstrap.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Mode of convergence",
+        "topics": "Convergence in probability and convergence in mean, Convergence distribution and Convergence almost surely, Slutsky’s theorem and its application-Weak and Strong law of large numbers. Central limit theorem: Characteristics function and its properties, Classical Central Theorem- The Lindeberg and Lyapounov Theorem, Lindeberg-Feller Theorem. Asymptotic Estimation: Consistency of Maximum Likelihood Estimator-Asymptotic Normality- asymptotic efficiency, The Delta Method-Multiparameter Models – moment estimators-variance stabilizing transformation and their statistical applications. Kernel density estimation: Introduction to Kernel density estimation-Consistency and asymptotic normality – Mean squared error of kernel estimators – Bandwidth choice- Normal reference rule – least- squares cross-validation. Nonparametric Regression: Local Polynomial regression-Nadaraya Watson estimator-Local linear estimator-Locally polynomial regression (general p)-Bandwidth selection. Hypotheses testing: Likelihood ratio test. Asymptotic tests based on the likelihood-The Rao score test- Wald test-Pearsons theorem and Chi-square good ness of fit test. Testing for independence and contingency table. Empirical distribution function- Glivenko-Cantelli Theorem- The Kolmogorov- Smirnov goodness-of-fit test- The Kolmogorov-Smirnov test for two samples- Wilcoxon rank-sum test – U-Statistics – Spearman’s Rank Correlation Coefficient- Kendall’s Tau correlation coefficient. Bootstrap: Basic parametric and non-parametric bootstrap – Bootstrap confidence interval – Testing hypotheses and bootstrap"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Mode of convergence",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

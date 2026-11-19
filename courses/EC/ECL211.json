@@ -1,0 +1,166 @@
+{
+  "id": 202,
+  "course_code": "ECL211",
+  "cross_listed_codes": [],
+  "course_name": "Microcontroller and Embedded Systems",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Aditya Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL201, CSL100",
+    "expression": {
+      "text": "ECL201, CSL100",
+      "course_codes": [
+        "ECL201",
+        "CSL100"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Microcontrollers: Introduction to the general structure of advanced microcontrollers. Architectures, instruction sets, memory hierarchies, pipelining, and RISC principles. Embedded Systems: Introduction to Embedded Systems Design, C Code as Implemented in Assembly Language for ARM Architecture, Interrupts. Interfacing: General Purpose Digital Interfacing, Analog Interfacing, Timers, Serial Communication.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Microcontrollers",
+        "topics": "Introduction to the general structure of advanced microcontrollers. Architectures, instruction sets, memory hierarchies, pipelining, and RISC principles. Embedded Systems: Introduction to Embedded Systems Design, C Code as Implemented in Assembly Language for ARM Architecture, Interrupts. Interfacing: General Purpose Digital Interfacing, Analog Interfacing, Timers, Serial Communication"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Embedded Systems",
+        "score": 0.512,
+        "nptel_ids": [
+          "108102045",
+          "108105057"
+        ],
+        "professors": [
+          "Prof. Rajib Mall, Prof. Amit Patra, Prof. A. Routray",
+          "Prof. Santanu Chaudhary"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Embedded Systems Design",
+        "score": 0.453,
+        "nptel_ids": [
+          "106105159"
+        ],
+        "professors": [
+          "Prof. Anupam Basu"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105193",
+        "title": "Embedded System Design with ARM",
+        "professor": "Prof. Indranil Sengupta, Prof. Kamalika Datta",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Microcontrollers",
+        "matches": [
+          {
+            "nptel_id": "106105193",
+            "nptel_title": "Embedded System Design with ARM",
+            "professor": "Prof. Indranil Sengupta, Prof. Kamalika Datta",
+            "week": 1,
+            "topics": "Introduction to embedded systems and microcontrollers",
+            "score": 0.319
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

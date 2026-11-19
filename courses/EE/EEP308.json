@@ -1,0 +1,237 @@
+{
+  "id": 237,
+  "course_code": "EEP308",
+  "cross_listed_codes": [],
+  "course_name": "Control Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "R",
+        "slots": [
+          {
+            "id": "R",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sandeep Kumar Soni"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL205",
+    "expression": {
+      "course_code": "EEL205"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEP501",
+      "percentage": 35
+    }
+  ],
+  "syllabus": {
+    "raw": "Time response and Frequency Response: Transients – Parameters – Stability Margins; Control of DC motor: Motor Model – Control Algorithm – Speed Control – Position Control; Electronic Compensator: Analogous System – Transient Study – Compensator Design; PLC: Basic Instruction – Sequencing – Case Studies; Dynamic stability control of cart pendulum system and Maglev; Digital Control: State Feedback – State Observer; Evaluation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Time response and Frequency Response",
+        "topics": "Transients – Parameters – Stability Margins"
+      },
+      {
+        "index": 2,
+        "title": "Control of DC motor",
+        "topics": "Motor Model – Control Algorithm – Speed Control – Position Control"
+      },
+      {
+        "index": 3,
+        "title": "Electronic Compensator",
+        "topics": "Analogous System – Transient Study – Compensator Design"
+      },
+      {
+        "index": 4,
+        "title": "PLC",
+        "topics": "Basic Instruction – Sequencing – Case Studies"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Dynamic stability control of cart pendulum system and Maglev"
+      },
+      {
+        "index": 6,
+        "title": "Digital Control",
+        "topics": "State Feedback – State Observer"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Evaluation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.43,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108106098",
+        "title": "Control engineering",
+        "professor": "Prof. Ramkrishna.P",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "107106081",
+        "title": "Control systems",
+        "professor": "Prof. C.S.Shankar Ram",
+        "modules_covered": [
+          4
+        ]
+      },
+      {
+        "nptel_id": "111107118",
+        "title": "Dynamical System and Control",
+        "professor": "Dr. N. Sukavanam,  Prof.D. N Pandey",
+        "modules_covered": [
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Time response and Frequency Response",
+        "matches": [
+          {
+            "nptel_id": "108106098",
+            "nptel_title": "Control engineering",
+            "professor": "Prof. Ramkrishna.P",
+            "week": 6,
+            "topics": "Frequency response analysis: Nyquist stability criterion, Bode plots and stability margins in frequency domain.",
+            "score": 0.329
+          },
+          {
+            "nptel_id": "108106098",
+            "nptel_title": "Control engineering",
+            "professor": "Prof. Ramkrishna.P",
+            "week": 5,
+            "topics": "Root locus plots, stability margins.",
+            "score": 0.256
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Control of DC motor",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Electronic Compensator",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "PLC",
+        "matches": [
+          {
+            "nptel_id": "107106081",
+            "nptel_title": "Control systems",
+            "professor": "Prof. C.S.Shankar Ram",
+            "week": 12,
+            "topics": "Case Studies. 372",
+            "score": 0.22
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Digital Control",
+        "matches": [
+          {
+            "nptel_id": "111107118",
+            "nptel_title": "Dynamical System and Control",
+            "professor": "Dr. N. Sukavanam,  Prof.D. N Pandey",
+            "week": 9,
+            "topics": "Feedback Control-III, Feedback Control-IV, State Observer, Stabilizability, Introduction to Discrete Systems-I",
+            "score": 0.293
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

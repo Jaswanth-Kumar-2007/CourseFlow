@@ -1,0 +1,215 @@
+{
+  "id": 315,
+  "course_code": "MML351",
+  "cross_listed_codes": [],
+  "course_name": "Technologies of Thin-film Fabrication",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Amit Kumar Mishra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL253",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Brief introduction to thin films. Introduction to vacuum science and Technology, pumping systems, and pressure measurement equipment; Physics of thin film deposition, adsorption, surface deposition, nucleation, growth and structure development, surface structure, role of surfaces, epitaxial growth, lattice mismatch, strain, and growth modes; Physical techniques for thin film deposition: Thermal evaporation, Knudsen cell, Sputtering, E-beam evaporation, spin-coating. Electrospinning; Chemical techniques for thin film deposition: Atomic layer deposition, Chemical vapor deposition (CVD); Other techniques: dry and wet etching, sol-gel, Electrodeposition, Spray pyrolysis, and Langmuir-Blodgett technique, etc.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Brief introduction to thin films. Introduction to vacuum science and Technology, pumping systems, and pressure measurement equipment"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Physics of thin film deposition, adsorption, surface deposition, nucleation, growth and structure development, surface structure, role of surfaces, epitaxial growth, lattice mismatch, strain, and growth modes"
+      },
+      {
+        "index": 3,
+        "title": "Physical techniques for thin film deposition",
+        "topics": "Thermal evaporation, Knudsen cell, Sputtering, E-beam evaporation, spin-coating. Electrospinning"
+      },
+      {
+        "index": 4,
+        "title": "Chemical techniques for thin film deposition",
+        "topics": "Atomic layer deposition, Chemical vapor deposition (CVD)"
+      },
+      {
+        "index": 5,
+        "title": "Other techniques",
+        "topics": "dry and wet etching, sol-gel, Electrodeposition, Spray pyrolysis, and Langmuir-Blodgett technique, etc"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Thin Film Technology",
+        "score": 0.388,
+        "nptel_ids": [
+          "127105531"
+        ],
+        "professors": [
+          "Prof. Samit K Ray"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.2,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "127105531",
+        "title": "Thin Film Technology",
+        "professor": "Prof. Samit K Ray",
+        "modules_covered": [
+          4
+        ]
+      },
+      {
+        "nptel_id": "108106193",
+        "title": "Sensor Technologies: Physics, Fabrication, And Circuits",
+        "professor": "Prof.Mitradip Bhattacharjee",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Physical techniques for thin film deposition",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Chemical techniques for thin film deposition",
+        "matches": [
+          {
+            "nptel_id": "127105531",
+            "nptel_title": "Thin Film Technology",
+            "professor": "Prof. Samit K Ray",
+            "week": 5,
+            "topics": "Chemical vapor deposition of thin films",
+            "score": 0.47
+          },
+          {
+            "nptel_id": "108106193",
+            "nptel_title": "Sensor Technologies: Physics, Fabrication, And Circuits",
+            "professor": "Prof.Mitradip Bhattacharjee",
+            "week": 6,
+            "topics": "Sensor Fabrication and Characterization Techniques [1] Microfabrication Technologies [2] Deposition Techniques [3] Physical Vapor Deposition [4] Chemical Vapor Deposition [5] Patterning Techniques",
+            "score": 0.394
+          },
+          {
+            "nptel_id": "127105531",
+            "nptel_title": "Thin Film Technology",
+            "professor": "Prof. Samit K Ray",
+            "week": 2,
+            "topics": "Physical vapor deposition of thin films-I : Thermal and electron beam assisted deposition",
+            "score": 0.242
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Other techniques",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": 438,
+  "course_code": "LAL249",
+  "cross_listed_codes": [],
+  "course_name": "Introduction to Understanding Psychological Disorder",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Concepts of Abnormality and Psychological Disorders, Classification of Psychological Disorders, Causal factors in Abnormal Behaviour, Neurosis and Psychosis: Concept and Difference, Personnel in mental health, Risk of self-diagnosis, Importance of approaching mental health professional and seeking help for mental health. Anxiety Disorder: Generalised Anxiety Disorder, Phobia, Obsessive Compulsive Disorders, Panic Disorder Post Traumatic Stress Disorder. Module 3: Mood Disorder: (Symptoms and Etiology), Depression and Biploar Disorder, Suicide. Module 4: Other Psychological Disorders: (Symptoms and Etiology). Substance Use Disorder, Sleep Disorder, Eating Disorder.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Concepts of Abnormality and Psychological Disorders, Classification of Psychological Disorders, Causal factors in Abnormal Behaviour, Neurosis and Psychosis: Concept and Difference, Personnel in mental health, Risk of self-diagnosis, Importance of approaching mental health professional and seeking help for mental health. Anxiety Disorder: Generalised Anxiety Disorder, Phobia, Obsessive Compulsive Disorders, Panic Disorder Post Traumatic Stress Disorder. Module 3: Mood Disorder: (Symptoms and Etiology), Depression and Biploar Disorder, Suicide. Module 4: Other Psychological Disorders: (Symptoms and Etiology). Substance Use Disorder, Sleep Disorder, Eating Disorder"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Understanding and Dealing with Psychological Disorders",
+        "score": 0.471,
+        "swayam_id": "cec26_hs151",
+        "national_coordinator": "CEC",
+        "host_institute": "Savitribai Phule Pune University",
+        "instructors": "NA",
+        "credits": 5,
+        "weeks": 14,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "NA",
+        "start_date": "NA",
+        "end_date": "NA",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_hs151/preview"
+      }
+    ]
+  }
+}

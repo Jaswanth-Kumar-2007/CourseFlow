@@ -1,0 +1,149 @@
+{
+  "id": 45,
+  "course_code": "ECL302",
+  "cross_listed_codes": [],
+  "course_name": "Electromagnetic Theory",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F/L-102",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-102"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Aditya Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "Nill",
+    "expression": {
+      "text": "Nill"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL204"
+    }
+  ],
+  "syllabus": {
+    "raw": "Electrostatics and Magnetostatics, Faraday’s law of electromagnetic induction, Maxwell’s Equations: differential and integral forms and their interpretation, boundary conditions, Finite-difference time- domain method, Time-harmonic fields, wave equation and plane waves, Poynting vector. Plane Waves and Properties: reflection and refraction, polarization, phase and group velocity, propagation through various media, skin depth. Transmission Lines: equations, characteristic impedance, impedance matching, impedance transformation, S-parameters, Smith chart. Rectangular and circular waveguides, light propagation in optical fiber, dipole and monopole antennas, and linear antenna arrays. Advanced/Applied Topics: HFSS/CST Modeling, Dipole and array of dipoles for medium wave and short wave transmission. THz Communications: Basic THz Terminologies. Physical Principles of THz Interaction with Matter. Electromagnetic Waves in Matter. THz Radiation and Elementary Excitations. THz Imaging / Sensing / Communication, Laser Basics. Transmission lines for metamaterials.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Electrostatics and Magnetostatics, Faraday’s law of electromagnetic induction, Maxwell’s Equations: differential and integral forms and their interpretation, boundary conditions, Finite-difference time- domain method, Time-harmonic fields, wave equation and plane waves, Poynting vector. Plane Waves and Properties: reflection and refraction, polarization, phase and group velocity, propagation through various media, skin depth. Transmission Lines: equations, characteristic impedance, impedance matching, impedance transformation, S-parameters, Smith chart. Rectangular and circular waveguides, light propagation in optical fiber, dipole and monopole antennas, and linear antenna arrays. Advanced/Applied Topics: HFSS/CST Modeling, Dipole and array of dipoles for medium wave and short wave transmission. THz Communications: Basic THz Terminologies. Physical Principles of THz Interaction with Matter. Electromagnetic Waves in Matter. THz Radiation and Elementary Excitations. THz Imaging / Sensing / Communication, Laser Basics. Transmission lines for metamaterials"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Electromagnetic theory",
+        "score": 0.631,
+        "nptel_ids": [
+          "108104087",
+          "115101005"
+        ],
+        "professors": [
+          "Dr. Pradeep Kumar K",
+          "Prof. D.K. Ghosh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Electromagnetic Theory",
+        "score": 0.537,
+        "nptel_ids": [
+          "115104088"
+        ],
+        "professors": [
+          "Prof. Manoj K Harbola"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

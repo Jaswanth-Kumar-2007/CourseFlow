@@ -1,0 +1,145 @@
+{
+  "id": 87,
+  "course_code": "LAL252",
+  "cross_listed_codes": [
+    {
+      "code": "LA252",
+      "credits": {
+        "min": 2,
+        "max": 4
+      },
+      "for_program": "BTech"
+    }
+  ],
+  "course_name": "Introduction to Stress and Coping",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H12/L-201,L-202",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "L-201,L-202"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Eslavath Rajkumar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Stress: Meaning and nature of stress, types of stress: Stress, Distress, eustress. Physiological response to stress, Hans Seyle’s General Adaptation Syndrome, Transactional theory of stress. Source of Stress: Internal factors, External factors, Systemic factors. Impact of Stress: Physical, Emotional and Behavioural level. Coping: Meaning and definition. Types of coping: A) Adaptive coping styles- Confrontive coping, Planful problem solving, seeking social support, accepting responsibility, positive reappraisal; B) Maladaptive coping styles: Distancing, Escape-Avoidance, Denial, Mental Disengagement. Stress Management techniques: Managing stress through physical skills: Simple Breathing Exercise: Deep Breathing, Exhalation Breathing, Restful Sleep, Pranayama and Yoga, Meditation, Progressive Relaxation. Managing stress through mental skills: Guided Imagery, ventilate your Feelings, Irrational Thought Control, Reaching the Point of Satiation, The Method of Thought Substitution. Stress Management at the Behavioural Level: SMART Goals, Develop Positive Disposition, Re-orientation to Work, Countering the Stress of Indecisiveness, Identification and Monitoring of Stress.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Stress",
+        "topics": "Meaning and nature of stress, types of stress: Stress, Distress, eustress. Physiological response to stress, Hans Seyle’s General Adaptation Syndrome, Transactional theory of stress. Source of Stress: Internal factors, External factors, Systemic factors. Impact of Stress: Physical, Emotional and Behavioural level. Coping: Meaning and definition. Types of coping: A) Adaptive coping styles- Confrontive coping, Planful problem solving, seeking social support, accepting responsibility, positive reappraisal"
+      },
+      {
+        "index": 2,
+        "title": "B) Maladaptive coping styles",
+        "topics": "Distancing, Escape-Avoidance, Denial, Mental Disengagement. Stress Management techniques: Managing stress through physical skills: Simple Breathing Exercise: Deep Breathing, Exhalation Breathing, Restful Sleep, Pranayama and Yoga, Meditation, Progressive Relaxation. Managing stress through mental skills: Guided Imagery, ventilate your Feelings, Irrational Thought Control, Reaching the Point of Satiation, The Method of Thought Substitution. Stress Management at the Behavioural Level: SMART Goals, Develop Positive Disposition, Re-orientation to Work, Countering the Stress of Indecisiveness, Identification and Monitoring of Stress"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Stress",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "B) Maladaptive coping styles",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "manual",
+    "matches": [
+      {
+        "title": "Stress Management",
+        "score": null,
+        "swayam_id": "ini26_hs56",
+        "national_coordinator": "INI",
+        "host_institute": "Banaras Hindu University, Banaras",
+        "instructors": "Dr. Shubhra Sinha",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-27",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_hs56/preview"
+      }
+    ]
+  }
+}

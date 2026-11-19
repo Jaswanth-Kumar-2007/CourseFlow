@@ -1,0 +1,130 @@
+{
+  "id": 250,
+  "course_code": "EVL 506",
+  "cross_listed_codes": [
+    {
+      "code": "EV508",
+      "credits": {
+        "min": 3,
+        "max": 3
+      },
+      "for_program": "MTech"
+    }
+  ],
+  "course_name": "Energy Storage Technologies",
+  "level": 5,
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EVT",
+      "EE",
+      "CY"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Katchala Nanaji"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Electrochemical Energy Storage",
+        "score": 0.508,
+        "nptel_ids": [
+          "113105102"
+        ],
+        "professors": [
+          "Prof. Subhasish Basu Majumder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Storage Systems",
+        "score": 0.381,
+        "nptel_ids": [
+          "106108058"
+        ],
+        "professors": [
+          "Dr. K. Gopinath"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

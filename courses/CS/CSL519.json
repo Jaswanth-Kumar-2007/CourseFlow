@@ -1,0 +1,142 @@
+{
+  "id": 387,
+  "course_code": "CSL519",
+  "cross_listed_codes": [],
+  "course_name": "High Performance Computer Architecture",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS519",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction and overview of processor architectures. Single core processor architectures: Pipelining and memory hierarchy. Shared memory processor architectures: Organization – programming – Cache coherence protocols – Memory consistency models. Data parallel architectures: GPUs – architectural optimizations. Distributed memory architectures: Organization – programming paradigms – MPI – interconnect.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction and overview of processor architectures. Single core processor architectures: Pipelining and memory hierarchy. Shared memory processor architectures: Organization – programming – Cache coherence protocols – Memory consistency models. Data parallel architectures: GPUs – architectural optimizations. Distributed memory architectures: Organization – programming paradigms – MPI – interconnect"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "High Performance Computer Architecture",
+        "score": 0.721,
+        "nptel_ids": [
+          "106105033"
+        ],
+        "professors": [
+          "Prof. Ajit Pal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106103184",
+        "title": "Multi-Core Computer Architecture",
+        "professor": "Prof.  John Jose",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "106103183",
+        "title": "Multi-Core Computer Architecture-Storage and Interconnects",
+        "professor": "Prof.  John Jose",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106103184",
+            "nptel_title": "Multi-Core Computer Architecture",
+            "professor": "Prof.  John Jose",
+            "week": 8,
+            "topics": "Cache Coherence Protocols Cache coherence and memory consistency, Snoop Based and Directory Based Cache coherence Protocols.",
+            "score": 0.232
+          },
+          {
+            "nptel_id": "106103183",
+            "nptel_title": "Multi-Core Computer Architecture-Storage and Interconnects",
+            "professor": "Prof.  John Jose",
+            "week": 8,
+            "topics": "Cache Coherence Protocols Cache coherence and memory consistency, Snoop Based and Directory Based Cache coherence Protocols.",
+            "score": 0.232
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

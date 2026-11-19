@@ -1,0 +1,118 @@
+{
+  "id": 178,
+  "course_code": "CYL602",
+  "cross_listed_codes": [],
+  "course_name": "INTERPRETATIVE MOLECULAR SPECTROSCOPY",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "J",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Suchetan Pal"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Mass spectrometry: the production and analysis of positive ions, molecular ions, application of isotopic abundance measurements, fragmentation modes and rearrangement of ions. Mass spectra of certain chemical classes. Electronic spectroscopy (UV-visible, fluorescence and phosphorescence): Simple chromophoric groups, conjugated and aromatic systems. Characteristic absorption of organic and inorganic compounds. Infrared spectroscopy: Characteristic group frequencies of organic and inorganic molecules. Nuclear magnetic resonance spectroscopy of compounds containing 1H,13C,19F and 31P nuclei. Identification of organic and inorganic compounds using combination of spectral data.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Mass spectrometry",
+        "topics": "the production and analysis of positive ions, molecular ions, application of isotopic abundance measurements, fragmentation modes and rearrangement of ions. Mass spectra of certain chemical classes. Electronic spectroscopy (UV-visible, fluorescence and phosphorescence): Simple chromophoric groups, conjugated and aromatic systems. Characteristic absorption of organic and inorganic compounds. Infrared spectroscopy: Characteristic group frequencies of organic and inorganic molecules. Nuclear magnetic resonance spectroscopy of compounds containing 1H,13C,19F and 31P nuclei. Identification of organic and inorganic compounds using combination of spectral data"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Interpretative molecular spectroscopy",
+        "score": 0.664,
+        "nptel_ids": [
+          "104101362"
+        ],
+        "professors": [
+          "Prof. M. S. Balakrishna"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Mass spectrometry",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "id": 96,
+  "course_code": "MAL404",
+  "cross_listed_codes": [],
+  "course_name": "Modern Algebra",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "MA",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B/SD-2 202/203",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "SD-2 202/203"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Raj Kumar Mistri"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL101 or Equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL101"
+        },
+        {
+          "text": "Equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Groups: Basic notion of groups - subgroups - cosets of a subgroup - Lagrange's theorem- cyclic groups - permutation groups - normal subgroups - quotient groups - group homomorphisms, isomorphisms and automorphisms - group actions - Cayley’s theorem - Sylow's theorem - direct products of groups- finite abelian groups; Rings: definition and examples of rings - subrings - Ideals - maximal and prime ideals - quotient rings- ring homomorphisms and isomorphisms. Integral domains: division rings and fields - field of quotients of an integral domain - Euclidean domains - principal ideal domains, unique factorization domains - Polynomial ring- Irreducibility of polynomials; Fields: Subfields - extension fields - algebraic extensions- roots of a polynomial - splitting fields- algebraically closed field - normal and separable extensions - Ruler and compass constructions. Galois theory: Fundamental theorem of Galois theory - polynomials solvable by radicals.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Groups",
+        "topics": "Basic notion of groups - subgroups - cosets of a subgroup - Lagrange's theorem- cyclic groups - permutation groups - normal subgroups - quotient groups - group homomorphisms, isomorphisms and automorphisms - group actions - Cayley’s theorem - Sylow's theorem - direct products of groups- finite abelian groups"
+      },
+      {
+        "index": 2,
+        "title": "Rings",
+        "topics": "definition and examples of rings - subrings - Ideals - maximal and prime ideals - quotient rings- ring homomorphisms and isomorphisms. Integral domains: division rings and fields - field of quotients of an integral domain - Euclidean domains - principal ideal domains, unique factorization domains - Polynomial ring- Irreducibility of polynomials"
+      },
+      {
+        "index": 3,
+        "title": "Fields",
+        "topics": "Subfields - extension fields - algebraic extensions- roots of a polynomial - splitting fields- algebraically closed field - normal and separable extensions - Ruler and compass constructions. Galois theory: Fundamental theorem of Galois theory - polynomials solvable by radicals"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Modern Algebra",
+        "score": 0.599,
+        "nptel_ids": [
+          "106104149"
+        ],
+        "professors": [
+          "Prof. Manindra Agrawal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111106137",
+        "title": "Algebra - I",
+        "professor": "Prof. S. Viswanath, Prof. Amritanshu Prasad",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "108101371",
+        "title": "Applied Linear Algebra",
+        "professor": "Prof. Dwaipayan Mukherjee",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "111106151",
+        "title": "Algebra _ II",
+        "professor": "Prof. S. Viswanath, Prof. Amritanshu Prasad",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Groups",
+        "matches": [
+          {
+            "nptel_id": "111106137",
+            "nptel_title": "Algebra - I",
+            "professor": "Prof. S. Viswanath, Prof. Amritanshu Prasad",
+            "week": 2,
+            "topics": "Group actions, homomorphisms, isomorphisms, quotient groups, products",
+            "score": 0.346
+          },
+          {
+            "nptel_id": "108101371",
+            "nptel_title": "Applied Linear Algebra",
+            "professor": "Prof. Dwaipayan Mukherjee",
+            "week": 9,
+            "topics": "Groups and Abelian Groups",
+            "score": 0.265
+          },
+          {
+            "nptel_id": "111106137",
+            "nptel_title": "Algebra - I",
+            "professor": "Prof. S. Viswanath, Prof. Amritanshu Prasad",
+            "week": 1,
+            "topics": "Permutation groups, group axioms, order and conjugacy, subgroups",
+            "score": 0.248
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Rings",
+        "matches": [
+          {
+            "nptel_id": "111106137",
+            "nptel_title": "Algebra - I",
+            "professor": "Prof. S. Viswanath, Prof. Amritanshu Prasad",
+            "week": 6,
+            "topics": "Rings, Euclidean domains, ideals and factorization",
+            "score": 0.299
+          },
+          {
+            "nptel_id": "108101371",
+            "nptel_title": "Applied Linear Algebra",
+            "professor": "Prof. Dwaipayan Mukherjee",
+            "week": 10,
+            "topics": "Rings, integral domains, and fields",
+            "score": 0.278
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Fields",
+        "matches": [
+          {
+            "nptel_id": "111106151",
+            "nptel_title": "Algebra _ II",
+            "professor": "Prof. S. Viswanath, Prof. Amritanshu Prasad",
+            "week": 5,
+            "topics": "Galois Theory - 2",
+            "score": 0.339
+          },
+          {
+            "nptel_id": "111106151",
+            "nptel_title": "Algebra _ II",
+            "professor": "Prof. S. Viswanath, Prof. Amritanshu Prasad",
+            "week": 4,
+            "topics": "Galois Theory - 1",
+            "score": 0.339
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

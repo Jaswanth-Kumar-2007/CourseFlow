@@ -1,0 +1,354 @@
+{
+  "id": 67,
+  "course_code": "EEL303",
+  "cross_listed_codes": [],
+  "course_name": "Power Electronics",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D/ED-1 201/202",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 201/202"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Shailendra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL201 and EEL202",
+    "expression": {
+      "all_of": [
+        {
+          "course_code": "EEL201"
+        },
+        {
+          "course_code": "EEL202"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction and motivation: History of power electronics: applications in Renewable energy- Electric vehicles- industrial drives- SMPS; Power semiconductor devices: Diode- Thyristor- Triac- GTO- MOSFET- IGBT-Materials (Silicon, Silicon Carbide, Gallium Nitride); Controlled and Uncontrolled Rectifiers; 3 phase rectifiers; DC to DC conversion: Buck- Boost- Buck-Boost converters; Single phase and three phase inverters; pulse width modulation techniques.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction and motivation",
+        "topics": "History of power electronics: applications in Renewable energy- Electric vehicles- industrial drives- SMPS"
+      },
+      {
+        "index": 2,
+        "title": "Power semiconductor devices",
+        "topics": "Diode- Thyristor- Triac- GTO- MOSFET- IGBT-Materials (Silicon, Silicon Carbide, Gallium Nitride)"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Controlled and Uncontrolled Rectifiers"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "3 phase rectifiers"
+      },
+      {
+        "index": 5,
+        "title": "DC to DC conversion",
+        "topics": "Buck- Boost- Buck-Boost converters"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Single phase and three phase inverters"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "pulse width modulation techniques"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Power Electronics",
+        "score": 0.647,
+        "nptel_ids": [
+          "108101038",
+          "108102145",
+          "108105066"
+        ],
+        "professors": [
+          "Prof. B.G. Fernandes, Prof. Kishore Chatterjee",
+          "Prof. D.Prasad, Prof. N.K. De, Dr. D.Kastha, Prof. Sabyasachi Sengupta",
+          "Prof. G.Bhuvaneshwari"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.86,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108102145",
+        "title": "Power Electronics",
+        "professor": "Prof. G.Bhuvaneshwari",
+        "modules_covered": [
+          1,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "108107128",
+        "title": "Advance power electronics and Control",
+        "professor": "Prof.  Avik Bhattacharya",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "117103148",
+        "title": "Design of Power Electronic Converters",
+        "professor": "Prof. Shabari Nath",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "108101091",
+        "title": "Basic Electronics",
+        "professor": "Prof. Mahesh B. Patil",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction and motivation",
+        "matches": [
+          {
+            "nptel_id": "108102145",
+            "nptel_title": "Power Electronics",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 1,
+            "topics": "Introduction to Power Electronics",
+            "score": 0.261
+          },
+          {
+            "nptel_id": "108107128",
+            "nptel_title": "Advance power electronics and Control",
+            "professor": "Prof.  Avik Bhattacharya",
+            "week": 8,
+            "topics": "Linear Control in Power Electronics, Nonlinear Control in Power Electronics, Applications and Conclusions.",
+            "score": 0.251
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Power semiconductor devices",
+        "matches": [
+          {
+            "nptel_id": "117103148",
+            "nptel_title": "Design of Power Electronic Converters",
+            "professor": "Prof. Shabari Nath",
+            "week": 2,
+            "topics": "Power semiconductor devices",
+            "score": 0.347
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 46,
+            "topics": "Precision rectifiers-1  Lecture 47 : Precision rectifiers-2  Lecture 48 : Precision rectifiers-3",
+            "score": 0.242
+          },
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 4,
+            "topics": "Lecture 19 : Diode rectifiers-1  Lecture 20 : Diode rectifiers-2  Lecture 21 : Diode rectifiers-3",
+            "score": 0.234
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "DC to DC conversion",
+        "matches": [
+          {
+            "nptel_id": "108102145",
+            "nptel_title": "Power Electronics",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 6,
+            "topics": "Non-isolated DC-DC converters: Buck, Boost, Buck-boost & Cuk",
+            "score": 0.678
+          },
+          {
+            "nptel_id": "108101126",
+            "nptel_title": "Fundamental of Power Electronics",
+            "professor": "Prof. Vivek Agarwal, Prof. L.Umanand",
+            "week": 7,
+            "topics": "DC-DC switched mode converters : Buck, Boost and buck-boost converters, operation, waveforms, equations and simulation in ngSpice.",
+            "score": 0.619
+          },
+          {
+            "nptel_id": "108102145",
+            "nptel_title": "Power Electronics",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 7,
+            "topics": "Isolated DC-DC converters",
+            "score": 0.297
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108102145",
+            "nptel_title": "Power Electronics",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 8,
+            "topics": "DC-AC Inverters: Single-phase and three-phase, modulation techniques",
+            "score": 0.518
+          },
+          {
+            "nptel_id": "108102145",
+            "nptel_title": "Power Electronics",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 12,
+            "topics": "Assignment No. 7&8 on DC-AC inverters (single-phase and three-phase): problems and simulation",
+            "score": 0.469
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108102145",
+            "nptel_title": "Power Electronics",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 8,
+            "topics": "DC-AC Inverters: Single-phase and three-phase, modulation techniques",
+            "score": 0.229
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Application in Power Electronics Engineering",
+        "score": 0.442,
+        "swayam_id": "ntr26_ed160",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. G.A. Rathy",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed160/preview"
+      }
+    ]
+  }
+}

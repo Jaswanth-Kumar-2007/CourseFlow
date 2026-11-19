@@ -1,0 +1,195 @@
+{
+  "id": 258,
+  "course_code": "LAL244",
+  "cross_listed_codes": [
+    {
+      "code": "LA324",
+      "credits": {
+        "min": 1,
+        "max": 2
+      },
+      "for_program": "BTech"
+    }
+  ],
+  "course_name": "Leadership: An Organizational Behaviour Perspective",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G1",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anindita Ghosh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to organizational behavior. Understanding the nature of leadership- defining leadership- characteristics of leadership- difference between leaders and managers. Approaches to leadership- trait and behavioural - great person theory, the big five and meyer briggs characteristics, Blake and Mouton, Ohio and Michigan classifications. Contingency approach- Fiedler model, Situation leadership theory, Path-goal theory, Leader-participation model. Contemporary approach- Leaders and followers- leader-member exchange model, dynamics of in-group versus outgroup, charismatic, transactional and transformational leadership, Decision Theory: Vroom and Yetton's Leader Participation Model. Leadership development- online leadership, selecting leaders, training leaders – 360 degree feedback, networking, executive coaching, mentoring, job assignments, action learning. Global implications.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to organizational behavior. Understanding the nature of leadership- defining leadership- characteristics of leadership- difference between leaders and managers. Approaches to leadership- trait and behavioural - great person theory, the big five and meyer briggs characteristics, Blake and Mouton, Ohio and Michigan classifications. Contingency approach- Fiedler model, Situation leadership theory, Path-goal theory, Leader-participation model. Contemporary approach- Leaders and followers- leader-member exchange model, dynamics of in-group versus outgroup, charismatic, transactional and transformational leadership, Decision Theory: Vroom and Yetton's Leader Participation Model. Leadership development- online leadership, selecting leaders, training leaders – 360 degree feedback, networking, executive coaching, mentoring, job assignments, action learning. Global implications"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Organizational Behaviour",
+        "score": 0.465,
+        "nptel_ids": [
+          "110105033",
+          "110105034",
+          "110106145"
+        ],
+        "professors": [
+          "Dr. Susmita Mukhopadhyay",
+          "Prof. M. P. Ganesh"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Organizational Behaviour - II",
+        "score": 0.415,
+        "nptel_ids": [
+          "110105154"
+        ],
+        "professors": [
+          "Prof. Susmita Mukhopadyay, Prof. Sangeeta Sahney, Prof. S. Srinivasan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Leadership",
+        "score": 0.401,
+        "nptel_ids": [
+          "122105021"
+        ],
+        "professors": [
+          "Prof. Kalyan Chakravarti, Prof. Tuheena Mukherjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Advanced Organizational Behaviour",
+        "score": 0.399,
+        "swayam_id": "ini26_cm11",
+        "national_coordinator": "INI",
+        "host_institute": "Banaras Hindu University, Banaras",
+        "instructors": "Prof. S.C. Das",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-27",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_cm11/preview"
+      },
+      {
+        "title": "Understanding Organizational Behaviour",
+        "score": 0.389,
+        "swayam_id": "imb26_mg208",
+        "national_coordinator": "IIMB",
+        "host_institute": "IIM Sirmaur",
+        "instructors": "Prof. Sanjay Singh",
+        "credits": 2,
+        "weeks": 6,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg208/preview"
+      }
+    ]
+  }
+}

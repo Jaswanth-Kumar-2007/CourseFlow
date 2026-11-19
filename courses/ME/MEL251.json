@@ -1,0 +1,246 @@
+{
+  "id": 118,
+  "course_code": "MEL251",
+  "cross_listed_codes": [],
+  "course_name": "Casting, Forming and Welding",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME",
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B/L-105",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-105"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Kaushik Bandyopadhyay"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Basics of manufacturing, Primary and secondary manufacturing and its types, brief overview of metals; Casting: Introduction to casting, types of patterns and its allowance, types of moulding materials, gating system and its design, riser design, types of casting such as ingot/continuous and shape casting (investment casting, die casting, sand casting, centrifugal casting etc.), casting defect, casting solidification for pure metal and alloy; Welding: Fundamentals of welding and its types, Gas welding/Cutting, Arc welding (TIG, MIG, SAW etc.), Arc characteristics, modes of metal transfer, types of power source and its characteristics, Spot welding, Brazing, soldering, Solid state welding; Forming: Stress-strain curve, Yield function, Various types of bulk forming process such as rolling, extrusion, forging, wire drawing and its force analysis, sheet metal forming such as blanking, punching, deep drawing etc . Forming defects; Introduction to powder metallurgy: Basic definition, process, application.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Basics of manufacturing, Primary and secondary manufacturing and its types, brief overview of metals"
+      },
+      {
+        "index": 2,
+        "title": "Casting",
+        "topics": "Introduction to casting, types of patterns and its allowance, types of moulding materials, gating system and its design, riser design, types of casting such as ingot/continuous and shape casting (investment casting, die casting, sand casting, centrifugal casting etc.), casting defect, casting solidification for pure metal and alloy"
+      },
+      {
+        "index": 3,
+        "title": "Welding",
+        "topics": "Fundamentals of welding and its types, Gas welding/Cutting, Arc welding (TIG, MIG, SAW etc.), Arc characteristics, modes of metal transfer, types of power source and its characteristics, Spot welding, Brazing, soldering, Solid state welding"
+      },
+      {
+        "index": 4,
+        "title": "Forming",
+        "topics": "Stress-strain curve, Yield function, Various types of bulk forming process such as rolling, extrusion, forging, wire drawing and its force analysis, sheet metal forming such as blanking, punching, deep drawing etc . Forming defects"
+      },
+      {
+        "index": 5,
+        "title": "Introduction to powder metallurgy",
+        "topics": "Basic definition, process, application"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Materials Processing (Casting, Forming and Welding)",
+        "score": 0.571,
+        "nptel_ids": [
+          "112103528"
+        ],
+        "professors": [
+          "Prof. Swarup Bag"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.4,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112104301",
+        "title": "Manufacturing Processes _ Casting and Joining",
+        "professor": "Prof. Sounak Kumar Choudhury",
+        "modules_covered": [
+          2,
+          3
+        ]
+      },
+      {
+        "nptel_id": "112103263",
+        "title": "Fundamental of Welding Science and Technology",
+        "professor": "Prof. Pankaj Biswas",
+        "modules_covered": [
+          3
+        ]
+      },
+      {
+        "nptel_id": "113106087",
+        "title": "Welding Processes",
+        "professor": "Prof. Murugaiyan Amirthalingam",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Casting",
+        "matches": [
+          {
+            "nptel_id": "112104301",
+            "nptel_title": "Manufacturing Processes _ Casting and Joining",
+            "professor": "Prof. Sounak Kumar Choudhury",
+            "week": 2,
+            "topics": "Solidification of pure metal and alloy; Solidification time: Chvorinov's rule; Categories of metal casting processes; Steps in sand casting; Mould properties and characteristics; Shell moulding; Investment casting: Process characteristics, Process to show through video, Advantages and disadvantages;",
+            "score": 0.357
+          },
+          {
+            "nptel_id": "112104301",
+            "nptel_title": "Manufacturing Processes _ Casting and Joining",
+            "professor": "Prof. Sounak Kumar Choudhury",
+            "week": 1,
+            "topics": "Casting: Introduction; Classification of casting processes; Advantages and drawbacks; Historical background; Foundry practice on video; Casting of BMW car wheels on video; Patterns; Shrinkage and Mechanical allowances; Moulds; Gating system; Properties of moulding sand; Gating design; Vertical gatin",
+            "score": 0.224
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Welding",
+        "matches": [
+          {
+            "nptel_id": "112104301",
+            "nptel_title": "Manufacturing Processes _ Casting and Joining",
+            "professor": "Prof. Sounak Kumar Choudhury",
+            "week": 4,
+            "topics": "Ultrasonic welding: process characteristics and applications; Electron beam welding; Laser beam welding; Plasma arc welding; Arc welding: characteristics; Consumable and non-consumable electrodes; Power source; Shielded metal arc welding: Principles and applications; Gas metal arc welding; Gas Tungs",
+            "score": 0.313
+          },
+          {
+            "nptel_id": "112103263",
+            "nptel_title": "Fundamental of Welding Science and Technology",
+            "professor": "Prof. Pankaj Biswas",
+            "week": 3,
+            "topics": "Power source of welding",
+            "score": 0.245
+          },
+          {
+            "nptel_id": "113106087",
+            "nptel_title": "Welding Processes",
+            "professor": "Prof. Murugaiyan Amirthalingam",
+            "week": 4,
+            "topics": "Introduction to arc welding processes - Part I Principles of gas tungsten arc welding, plasma arc welding, advances in gas tungsten arc welding",
+            "score": 0.224
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Forming",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Introduction to powder metallurgy",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

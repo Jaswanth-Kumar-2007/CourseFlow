@@ -1,0 +1,212 @@
+{
+  "id": 22,
+  "course_code": "DSL502",
+  "cross_listed_codes": [],
+  "course_name": "Basic Mathematics for Data Science and Artificial Intelligence",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1-0",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "CSE - DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A12/ED-1 201/202",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 201/202"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "A3/ED-1 201/202",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 201/202"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Prof. Anil K Sao"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MAL403",
+      "percentage": 35
+    },
+    {
+      "course_code": "DSL201",
+      "percentage": 60
+    },
+    {
+      "course_code": "MAL401",
+      "percentage": 30
+    }
+  ],
+  "syllabus": {
+    "raw": "Brief overview of Linear algebra: Vector Spaces and Subspaces, Orthogonality, Systems of Linear Equations Eigen decomposition and Diagonalization, Low rank Matrix Approximation, Principal component analysis, Matrix factorisation; Optimization: Optimization of Univariate and multivariate function, Fitting model to Data, Linear programming, Gradient Descent, Stochastic Gradient Descent; Probability and Statistic: Probability and Random Variables, Discrete and Continuous Probabilities, Density function and estimation, Expected Value, Variance, Joint, Marginal, and Conditional Distributions, Bayes’ Rule, Statistical Independence, Model Given Data. Transformation of random variables. Geometry of high-dimensional space.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Brief overview of Linear algebra",
+        "topics": "Vector Spaces and Subspaces, Orthogonality, Systems of Linear Equations Eigen decomposition and Diagonalization, Low rank Matrix Approximation, Principal component analysis, Matrix factorisation"
+      },
+      {
+        "index": 2,
+        "title": "Optimization",
+        "topics": "Optimization of Univariate and multivariate function, Fitting model to Data, Linear programming, Gradient Descent, Stochastic Gradient Descent"
+      },
+      {
+        "index": 3,
+        "title": "Probability and Statistic",
+        "topics": "Probability and Random Variables, Discrete and Continuous Probabilities, Density function and estimation, Expected Value, Variance, Joint, Marginal, and Conditional Distributions, Bayes’ Rule, Statistical Independence, Model Given Data. Transformation of random variables. Geometry of high-dimensional space"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Linear Algebra",
+        "score": null,
+        "nptel_ids": [
+          "111102011",
+          "111104137",
+          "111106051",
+          "111106135",
+          "111108098"
+        ],
+        "professors": [
+          "Dr. K.C. Sivakumar",
+          "Dr. R. K. Sharma, Dr. Wagish Shukla",
+          "Prof. A.K. Lal",
+          "Prof. Dilip P. Patil",
+          "Prof. Pranav Haridas"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Probability and Statistics",
+        "score": null,
+        "nptel_ids": [
+          "111105041",
+          "111105090"
+        ],
+        "professors": [
+          "Prof. Somesh Kumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Brief overview of Linear algebra",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Optimization",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Probability and Statistic",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "BCS-012 : Basic Mathematics",
+        "score": 0.385,
+        "swayam_id": "nou26_ma08",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Sudhansh Sharma",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_ma08/preview"
+      }
+    ]
+  }
+}

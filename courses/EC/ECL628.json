@@ -1,0 +1,132 @@
+{
+  "id": 423,
+  "course_code": "ECL628",
+  "cross_listed_codes": [],
+  "course_name": "Digital Image Processing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "raw": "EEL605 & DS601 (70%)",
+      "percentage_raw": "70%"
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to image processing: Digital Image Fundamentals, Sampling and Quantization, Relationship between Pixels. Programming Basics. Image Transforms: Discrete Fourier Transform and its Properties, Hadamard Transform, Discrete Cosine Transform. Image Enhancement (Spatial Domain): Enhancement through Point Processing, Types of Point Processing, Histogram Manipulation, Linear and Non-Linear Gray Level Transformation, Median Filter, and Spatial Domain High-Pass Filtering. Image Enhancement (Frequency Domain): Low Pass (Smoothing), High Pass (Sharpening) and specialized filters (Gaussian, Laplacian, etc) in the Frequency Domain. Image Restoration: Degradation/Restoration Process, Inverse Filtering, Least Mean Square Filters, Constrained Least Squares Restoration. Image Segmentation: Detection of Discontinuities, Edge Linking and Boundary Detection, Thresholding, and Region-based Segmentation. Morphological Image Processing: Dilation and Erosion, Opening and Closing, Hit or Miss Transformation. Image Compression: Fundamentals, lossless coding, predictive coding, transform coding. Introduction to Convolutional Neural Networks (CNNs), for image processing.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to image processing",
+        "topics": "Digital Image Fundamentals, Sampling and Quantization, Relationship between Pixels. Programming Basics. Image Transforms: Discrete Fourier Transform and its Properties, Hadamard Transform, Discrete Cosine Transform. Image Enhancement (Spatial Domain): Enhancement through Point Processing, Types of Point Processing, Histogram Manipulation, Linear and Non-Linear Gray Level Transformation, Median Filter, and Spatial Domain High-Pass Filtering. Image Enhancement (Frequency Domain): Low Pass (Smoothing), High Pass (Sharpening) and specialized filters (Gaussian, Laplacian, etc) in the Frequency Domain. Image Restoration: Degradation/Restoration Process, Inverse Filtering, Least Mean Square Filters, Constrained Least Squares Restoration. Image Segmentation: Detection of Discontinuities, Edge Linking and Boundary Detection, Thresholding, and Region-based Segmentation. Morphological Image Processing: Dilation and Erosion, Opening and Closing, Hit or Miss Transformation. Image Compression: Fundamentals, lossless coding, predictive coding, transform coding. Introduction to Convolutional Neural Networks (CNNs), for image processing"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital Image Processing",
+        "score": 0.683,
+        "nptel_ids": [
+          "106105032",
+          "117104069",
+          "117105079",
+          "117105135"
+        ],
+        "professors": [
+          "Dr. G. Harit",
+          "Prof. P.K. Biswas",
+          "Prof. Sumana Gupta"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108103174",
+        "title": "Computer Vision and Image Processing - Fundamentals and Applications",
+        "professor": "Prof. M. K. Bhuyan",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to image processing",
+        "matches": [
+          {
+            "nptel_id": "108103174",
+            "nptel_title": "Computer Vision and Image Processing - Fundamentals and Applications",
+            "professor": "Prof. M. K. Bhuyan",
+            "week": 5,
+            "topics": "Image Processing Concepts: Image Transforms, Image Enhancement.",
+            "score": 0.223
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

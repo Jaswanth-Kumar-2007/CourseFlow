@@ -1,0 +1,374 @@
+{
+  "id": 381,
+  "course_code": "CSL510",
+  "cross_listed_codes": [],
+  "course_name": "Approximation Algorithms",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL252",
+    "expression": {
+      "course_code": "CSL252"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS510",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Brief Introduction to NP-completeness and approximation algorithms; Greedy algorithms; Local search; Rounding data and dynamic programming; Linear programming and relaxations; Randomized approximation algorithms; Primal dual method; Metric Rounding of LP Relaxations; Hardness of approximations; Semidefinite programing.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Brief Introduction to NP-completeness and approximation algorithms"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Greedy algorithms"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Local search"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Rounding data and dynamic programming"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Linear programming and relaxations"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Randomized approximation algorithms"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Primal dual method"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Metric Rounding of LP Relaxations"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Hardness of approximations"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Semidefinite programing"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Approximation Algorithm",
+        "score": 0.503,
+        "nptel_ids": [
+          "106105471"
+        ],
+        "professors": [
+          "Prof. Palash Dey"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.7,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105242",
+        "title": "Selected Topics in Algorithms",
+        "professor": "Prof. Palash Dey",
+        "modules_covered": [
+          1,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "106105471",
+        "title": "Approximation Algorithm",
+        "professor": "Prof. Palash Dey",
+        "modules_covered": [
+          1,
+          5,
+          7,
+          10
+        ]
+      },
+      {
+        "nptel_id": "106106131",
+        "title": "Design and Analysis of Algorithms",
+        "professor": "Prof. Madhavan Mukund",
+        "modules_covered": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "nptel_id": "106105164",
+        "title": "Introduction to algorithms and analysis",
+        "professor": "Prof. Sourav Mukhopadhyay",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105242",
+            "nptel_title": "Selected Topics in Algorithms",
+            "professor": "Prof. Palash Dey",
+            "week": 7,
+            "topics": "NP-Completeness",
+            "score": 0.524
+          },
+          {
+            "nptel_id": "106105471",
+            "nptel_title": "Approximation Algorithm",
+            "professor": "Prof. Palash Dey",
+            "week": 1,
+            "topics": "Review of NP-Completeness",
+            "score": 0.402
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 1,
+            "topics": "Intractability: NP completeness",
+            "score": 0.372
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 4,
+            "topics": "Greedy : Proof strategies",
+            "score": 0.268
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 3,
+            "topics": "Greedy : Interval scheduling",
+            "score": 0.266
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 1,
+            "topics": "Dynamic Programming: memoization",
+            "score": 0.336
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 4,
+            "topics": "Dynamic Programming: matrix multiplication",
+            "score": 0.307
+          },
+          {
+            "nptel_id": "106105164",
+            "nptel_title": "Introduction to algorithms and analysis",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 8,
+            "topics": "Dynamic Programming, Graphs, Prim's Algorithms.",
+            "score": 0.248
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105471",
+            "nptel_title": "Approximation Algorithm",
+            "professor": "Prof. Palash Dey",
+            "week": 4,
+            "topics": "Basics of linear programming",
+            "score": 0.436
+          },
+          {
+            "nptel_id": "106105242",
+            "nptel_title": "Selected Topics in Algorithms",
+            "professor": "Prof. Palash Dey",
+            "week": 9,
+            "topics": "FPTAS for Knapsack, Linear Programming Basics",
+            "score": 0.253
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106103187",
+            "nptel_title": "Randomized Algorithms",
+            "professor": "Prof. Benny George K",
+            "week": 1,
+            "topics": "Introduction to Randomized Algorithms",
+            "score": 0.294
+          },
+          {
+            "nptel_id": "106105242",
+            "nptel_title": "Selected Topics in Algorithms",
+            "professor": "Prof. Palash Dey",
+            "week": 10,
+            "topics": "Designing Approximation Algorithms using Linear Programs: Rounding, Primal-Dual Schema",
+            "score": 0.24
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105471",
+            "nptel_title": "Approximation Algorithm",
+            "professor": "Prof. Palash Dey",
+            "week": 9,
+            "topics": "Primal-dual method: set cover",
+            "score": 0.718
+          },
+          {
+            "nptel_id": "106105471",
+            "nptel_title": "Approximation Algorithm",
+            "professor": "Prof. Palash Dey",
+            "week": 10,
+            "topics": "Primal-dual method: steiner tree",
+            "score": 0.691
+          },
+          {
+            "nptel_id": "106105242",
+            "nptel_title": "Selected Topics in Algorithms",
+            "professor": "Prof. Palash Dey",
+            "week": 10,
+            "topics": "Designing Approximation Algorithms using Linear Programs: Rounding, Primal-Dual Schema",
+            "score": 0.297
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105471",
+            "nptel_title": "Approximation Algorithm",
+            "professor": "Prof. Palash Dey",
+            "week": 11,
+            "topics": "Semidefinite programming: max cut",
+            "score": 0.226
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

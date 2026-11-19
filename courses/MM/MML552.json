@@ -1,0 +1,131 @@
+{
+  "id": 448,
+  "course_code": "MML552",
+  "cross_listed_codes": [],
+  "course_name": "Fundamentals of Crystallography",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML202",
+      "percentage": 40
+    }
+  ],
+  "syllabus": {
+    "raw": "Symmetry: Introduction, molecules and crystals, elements of symmetry, Point groups, chirality, Translation, plan groups, crystal lattice, bravais lattice, elements of periodic symmetry, Space Groups; Methods: X-rays, neutrons, diffraction principles, reciprocal space, Structure factor, Fourier synthesis, phase problem, Information obtained by diffraction, Diffraction methods: single crystals and polycrystals (powders and thin-film), Resolution of structures, identification of known and unknown compounds, Refinement of crystalline structures, Presentation of modern software (APEX4, Olex2, Fullprof, Shelx).",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Symmetry",
+        "topics": "Introduction, molecules and crystals, elements of symmetry, Point groups, chirality, Translation, plan groups, crystal lattice, bravais lattice, elements of periodic symmetry, Space Groups"
+      },
+      {
+        "index": 2,
+        "title": "Methods",
+        "topics": "X-rays, neutrons, diffraction principles, reciprocal space, Structure factor, Fourier synthesis, phase problem, Information obtained by diffraction, Diffraction methods: single crystals and polycrystals (powders and thin-film), Resolution of structures, identification of known and unknown compounds, Refinement of crystalline structures, Presentation of modern software (APEX4, Olex2, Fullprof, Shelx)"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Chemical Crystallography",
+        "score": 0.429,
+        "nptel_ids": [
+          "104106093"
+        ],
+        "professors": [
+          "Prof.Angshuman Roy Choudhury"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "X-ray Crystallography & Diffraction",
+        "score": 0.373,
+        "nptel_ids": [
+          "112106227"
+        ],
+        "professors": [
+          "Prof. Ranjit Kumar Ray"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Symmetry",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Methods",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

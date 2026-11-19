@@ -1,0 +1,481 @@
+{
+  "id": 280,
+  "course_code": "MAL500",
+  "cross_listed_codes": [],
+  "course_name": "Topology",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "MA",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anurag Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL402 or Equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL402"
+        },
+        {
+          "text": "Equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Definition of topological spaces and examples-bases-subbases; Product topology-subspace topology- metric topology-quotient topology; Closed sets-limit points-continuous functions-homeomorphisms; Connectedness-connected sets in R-path connectedness-components and path components-local connectedness; Compactness-compactness in metric spaces-local compactness-limit point compactness-sequential compactness-compactification; The separation and countability axioms; Urysohn lemma-Urysohn's metrization theorem; Tietze extension theorem-Tychonoff theorem; Completely regular spaces-Stone-Čech compactification.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Definition of topological spaces and examples-bases-subbases"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Product topology-subspace topology- metric topology-quotient topology"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Closed sets-limit points-continuous functions-homeomorphisms"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Connectedness-connected sets in R-path connectedness-components and path components-local connectedness"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Compactness-compactness in metric spaces-local compactness-limit point compactness-sequential compactness-compactification"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "The separation and countability axioms"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Urysohn lemma-Urysohn's metrization theorem"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Tietze extension theorem-Tychonoff theorem"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Completely regular spaces-Stone-Čech compactification"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Topology",
+        "score": 0.603,
+        "nptel_ids": [
+          "111106054"
+        ],
+        "professors": [
+          "Prof. P. Veeramani"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.89,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111106159",
+        "title": "An invitation to Topology",
+        "professor": "Prof. Indrava Roy",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ]
+      },
+      {
+        "nptel_id": "111105169",
+        "title": "Essentials Of Topology",
+        "professor": "Prof. S. P. Tiwari",
+        "modules_covered": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ]
+      },
+      {
+        "nptel_id": "111101168",
+        "title": "Point Set Topology",
+        "professor": "Prof. Ronnie Sebastian",
+        "modules_covered": [
+          1,
+          2,
+          4,
+          7,
+          8
+        ]
+      },
+      {
+        "nptel_id": "111101160",
+        "title": "An introduction to Point-Set-Topology Part-II",
+        "professor": "Prof. Anant R Shastri",
+        "modules_covered": [
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111106159",
+            "nptel_title": "An invitation to Topology",
+            "professor": "Prof. Indrava Roy",
+            "week": 2,
+            "topics": "Topological spaces: the basic axioms of topology with examples, Bases and Subbases, Various kinds of topologies on the real line",
+            "score": 0.449
+          },
+          {
+            "nptel_id": "111101168",
+            "nptel_title": "Point Set Topology",
+            "professor": "Prof. Ronnie Sebastian",
+            "week": 1,
+            "topics": "Definition and examples of topological spaces, Examples of topological spaces, Basis for topology, Subspace Topology, Product Topology.",
+            "score": 0.351
+          },
+          {
+            "nptel_id": "111101158",
+            "nptel_title": "An introduction to Point-Set-Topology Part-I",
+            "professor": "Prof. Anant R Shastri",
+            "week": 5,
+            "topics": "Chapter II - Creating New Spaces - Bases and subbases, Subbases, Box Topology, Subspaces, Union of spaces.",
+            "score": 0.293
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111106159",
+            "nptel_title": "An invitation to Topology",
+            "professor": "Prof. Indrava Roy",
+            "week": 4,
+            "topics": "Product topology, Quotient topology and Metric topology",
+            "score": 0.881
+          },
+          {
+            "nptel_id": "111105169",
+            "nptel_title": "Essentials Of Topology",
+            "professor": "Prof. S. P. Tiwari",
+            "week": 4,
+            "topics": "Creating new topological spaces: The subspace topology, The product topology, The quotient topology.",
+            "score": 0.6
+          },
+          {
+            "nptel_id": "111101168",
+            "nptel_title": "Point Set Topology",
+            "professor": "Prof. Ronnie Sebastian",
+            "week": 1,
+            "topics": "Definition and examples of topological spaces, Examples of topological spaces, Basis for topology, Subspace Topology, Product Topology.",
+            "score": 0.425
+          },
+          {
+            "nptel_id": "111101168",
+            "nptel_title": "Point Set Topology",
+            "professor": "Prof. Ronnie Sebastian",
+            "week": 7,
+            "topics": "One point compactification, One point compactification (continued), Uniqueness of one point compatification, Quotient topology, Quotient topology on G/H.",
+            "score": 0.343
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111106159",
+            "nptel_title": "An invitation to Topology",
+            "professor": "Prof. Indrava Roy",
+            "week": 3,
+            "topics": "Limit points and closed sets, continuous functions",
+            "score": 0.621
+          },
+          {
+            "nptel_id": "111105169",
+            "nptel_title": "Essentials Of Topology",
+            "professor": "Prof. S. P. Tiwari",
+            "week": 6,
+            "topics": "Continuous functions and homeomorphisms, Non- homeomorphic spaces.",
+            "score": 0.386
+          },
+          {
+            "nptel_id": "111105169",
+            "nptel_title": "Essentials Of Topology",
+            "professor": "Prof. S. P. Tiwari",
+            "week": 3,
+            "topics": "Neighborhoods, Interior and Closure of sets, Limit points, The boundary of a set, Dense sets.",
+            "score": 0.303
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111105169",
+            "nptel_title": "Essentials Of Topology",
+            "professor": "Prof. S. P. Tiwari",
+            "week": 8,
+            "topics": "Connectedness: Components, Path connectedness, Local connectedness.",
+            "score": 0.728
+          },
+          {
+            "nptel_id": "111101168",
+            "nptel_title": "Point Set Topology",
+            "professor": "Prof. Ronnie Sebastian",
+            "week": 4,
+            "topics": "Connected components, Path connectedness.",
+            "score": 0.613
+          },
+          {
+            "nptel_id": "111105169",
+            "nptel_title": "Essentials Of Topology",
+            "professor": "Prof. S. P. Tiwari",
+            "week": 7,
+            "topics": "Connectedness: A first approach to connectedness, Distinguishing topological spaces via connectedness, Connected subspaces of the real line.",
+            "score": 0.287
+          },
+          {
+            "nptel_id": "111106159",
+            "nptel_title": "An invitation to Topology",
+            "professor": "Prof. Indrava Roy",
+            "week": 5,
+            "topics": "Connectedness: connected spaces and subspaces, Connectedness of the real line, Intermediate value theorem",
+            "score": 0.277
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111105169",
+            "nptel_title": "Essentials Of Topology",
+            "professor": "Prof. S. P. Tiwari",
+            "week": 10,
+            "topics": "Compactness: B-W compactness, Limit point compactness, Local compactness, One-point compactification",
+            "score": 0.679
+          },
+          {
+            "nptel_id": "111101160",
+            "nptel_title": "An introduction to Point-Set-Topology Part-II",
+            "professor": "Prof. Anant R Shastri",
+            "week": 3,
+            "topics": "Various notions of Compactness in metric metric spaces, Ascoli's theorem.",
+            "score": 0.318
+          },
+          {
+            "nptel_id": "111105169",
+            "nptel_title": "Essentials Of Topology",
+            "professor": "Prof. S. P. Tiwari",
+            "week": 9,
+            "topics": "Compactness: Open covering and compact spaces, Basic properties of compactness. Compactness and finite intersection property.",
+            "score": 0.26
+          },
+          {
+            "nptel_id": "111106159",
+            "nptel_title": "An invitation to Topology",
+            "professor": "Prof. Indrava Roy",
+            "week": 10,
+            "topics": "Complete metric spaces, Totally bounded metric spaces and compactness, Lebesgue number lemma",
+            "score": 0.246
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111101160",
+            "nptel_title": "An introduction to Point-Set-Topology Part-II",
+            "professor": "Prof. Anant R Shastri",
+            "week": 1,
+            "topics": "Compactness and separation axioms.",
+            "score": 0.292
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111101160",
+            "nptel_title": "An introduction to Point-Set-Topology Part-II",
+            "professor": "Prof. Anant R Shastri",
+            "week": 6,
+            "topics": "Urysohn's Metrization theorem.",
+            "score": 0.806
+          },
+          {
+            "nptel_id": "111101168",
+            "nptel_title": "Point Set Topology",
+            "professor": "Prof. Ronnie Sebastian",
+            "week": 8,
+            "topics": "Grassmannian, Normal topological spaces, Urysohn's Lemma, Tietze Extension Theorem, Regular and Second Countable spaces, Urysohn's Metrization Theorem.",
+            "score": 0.487
+          },
+          {
+            "nptel_id": "111106159",
+            "nptel_title": "An invitation to Topology",
+            "professor": "Prof. Indrava Roy",
+            "week": 9,
+            "topics": "Urysohn's Lemma and Tietze extension theorem on metric spaces",
+            "score": 0.358
+          },
+          {
+            "nptel_id": "111105169",
+            "nptel_title": "Essentials Of Topology",
+            "professor": "Prof. S. P. Tiwari",
+            "week": 11,
+            "topics": "The separation axioms T0, T1, T2, T3, T4; their characterizations and basic properties. Urysohn's lemma, Tietze extension theorem.",
+            "score": 0.221
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111106159",
+            "nptel_title": "An invitation to Topology",
+            "professor": "Prof. Indrava Roy",
+            "week": 9,
+            "topics": "Urysohn's Lemma and Tietze extension theorem on metric spaces",
+            "score": 0.439
+          },
+          {
+            "nptel_id": "111101168",
+            "nptel_title": "Point Set Topology",
+            "professor": "Prof. Ronnie Sebastian",
+            "week": 8,
+            "topics": "Grassmannian, Normal topological spaces, Urysohn's Lemma, Tietze Extension Theorem, Regular and Second Countable spaces, Urysohn's Metrization Theorem.",
+            "score": 0.28
+          },
+          {
+            "nptel_id": "111105169",
+            "nptel_title": "Essentials Of Topology",
+            "professor": "Prof. S. P. Tiwari",
+            "week": 11,
+            "topics": "The separation axioms T0, T1, T2, T3, T4; their characterizations and basic properties. Urysohn's lemma, Tietze extension theorem.",
+            "score": 0.271
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

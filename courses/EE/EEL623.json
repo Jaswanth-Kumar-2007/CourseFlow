@@ -1,0 +1,123 @@
+{
+  "id": 414,
+  "course_code": "EEL623",
+  "cross_listed_codes": [],
+  "course_name": "Multilevel Converters",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL303 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "EEL303"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL303",
+      "percentage": 5
+    },
+    {
+      "course_code": "EEL509",
+      "percentage": 5
+    },
+    {
+      "course_code": "EEL621",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Fundamentals & Classical Topologies - Fundamentals of Power Converters: Review of VSl, Limitations of two-level inverter, Need for multilevel conversion. Multilevel Conversion Principles, Voltage level synthesis, Advantages and classifications, Symmetrical vs asymmetrical structures. Diode-Clamped (NPC) Inverter: Circuit configuration, Operating modes, Neutral point balancing issues. Flying Capacitor Inverter: Topology and operation, Capacitor voltage control, Switching states. Cascaded H- Bridge Inverter: Structure and operation, Symmetric and asymmetric configurations, Voltage level generation. Comparative Analysis. Modulation Techniques - Carrier-Based PWM: Level-shifted PWM, Phase disposition (PD, POD, APOD) Implementation aspects. Phase-Shifted PWM: Principle, Application to MLC, Harmonic performance. Space Vector Modulation, Switching sequence techniques. Harmonic Analysis: Fourier analysis, THD calculation, Effect of switching frequency. Control and Advanced Topologies: Voltage Balancing Techniques: Passive balancing, Active control, Redundant switching states. Closed Loop Control: Current control, Voltage control Steady state and Dynamic response. Advanced Topologies: Modular Multilevel Converter (MMC), Packed U-cell (PUC), Hybrid converters, T Type Converters. Reduced Switch Count MLls: Topology derivation, Performance evaluation and Trade-offs. Applications & Emerging Trends - Application of MLC in Renewable Energy, Electric Vehicles and Power System. Fault Tolerant operation of MLC: Fault detection, Identification, reconfiguration and diagnosis strategies, Reliability improvement. Wide Bandgap Devices: use of S1C and GaN devices in MLC for High switching frequency and efficiency.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Fundamentals & Classical Topologies - Fundamentals of Power Converters",
+        "topics": "Review of VSl, Limitations of two-level inverter, Need for multilevel conversion. Multilevel Conversion Principles, Voltage level synthesis, Advantages and classifications, Symmetrical vs asymmetrical structures. Diode-Clamped (NPC) Inverter: Circuit configuration, Operating modes, Neutral point balancing issues. Flying Capacitor Inverter: Topology and operation, Capacitor voltage control, Switching states. Cascaded H- Bridge Inverter: Structure and operation, Symmetric and asymmetric configurations, Voltage level generation. Comparative Analysis. Modulation Techniques - Carrier-Based PWM: Level-shifted PWM, Phase disposition (PD, POD, APOD) Implementation aspects. Phase-Shifted PWM: Principle, Application to MLC, Harmonic performance. Space Vector Modulation, Switching sequence techniques. Harmonic Analysis: Fourier analysis, THD calculation, Effect of switching frequency. Control and Advanced Topologies: Voltage Balancing Techniques: Passive balancing, Active control, Redundant switching states. Closed Loop Control: Current control, Voltage control Steady state and Dynamic response. Advanced Topologies: Modular Multilevel Converter (MMC), Packed U-cell (PUC), Hybrid converters, T Type Converters. Reduced Switch Count MLls: Topology derivation, Performance evaluation and Trade-offs. Applications & Emerging Trends - Application of MLC in Renewable Energy, Electric Vehicles and Power System. Fault Tolerant operation of MLC: Fault detection, Identification, reconfiguration and diagnosis strategies, Reliability improvement. Wide Bandgap Devices: use of S1C and GaN devices in MLC for High switching frequency and efficiency"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "High Power Multilevel Converters- Analysis, design and operational issues",
+        "score": 0.429,
+        "nptel_ids": [
+          "108102157"
+        ],
+        "professors": [
+          "Prof. Anand Rup"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Fundamentals & Classical Topologies - Fundamentals of Power Converters",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

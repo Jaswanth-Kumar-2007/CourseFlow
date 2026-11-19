@@ -1,0 +1,192 @@
+{
+  "id": 452,
+  "course_code": "MML559",
+  "cross_listed_codes": [],
+  "course_name": "Structure and Properties of Materials",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML202",
+      "percentage": 10
+    },
+    {
+      "course_code": "MML204",
+      "percentage": 10
+    },
+    {
+      "course_code": "MML552",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Bonding in solids: Interactions between atoms; Ionic bond, Covalent bond, Metallic bond, Van der Waals bond, Mixed bonding; Electronic state and symmetry, Overview of bond types and materials properties. Crystal structure and symmetry: Geometrical crystallography: crystals, lattice and motif, lattice points and translation vectors, unit cells: primitive and non-primitive. Reciprocal lattice, use of reciprocal lattice in crystallographic calculations, angle between planes, angle between a plane and a direction, d- spacing of planes, volume of a crystal. Structure and metric matrices. Stereographic projection, Point groups and their representation, Space group. Rotational and translational symmetry. Euler's construction and restriction on rotational symmetry. Symmetry based classification of Lattices and Crystals. Indexing of directions and planes, Miller and Miller-Bravais indices. Insight on complex structures: CCP and HCP structures; Voids in close packed structures. Classification of structures: Strukturbericht symbols and Pearson symbols. Solid solutions and their classifications, Hume-Rothery rules. Introduction to Intermetallics Structures; Criteria for formation of Intermetallics: (i) Geometrical Principles, (ii) Electronic effects, and (iii) Electrochemical factors. Hume- Rothery phase, Frank Kasper phase, Laves phase, Heusler and HalfHeusler Phase, Zintl phase, Topologicaly close packed (TCP) and their examples. Properties of periodic intermetallics and its applications. Amorphous materials; Aperiodic intermetallics: Structurally complex phases, quasiperiodic phases, incommensurately modulated superstructures. Properties and applications of amorphous and aperiodic intermetallics. Ordered intermetallics, solid-state order-disorder transformation (e.g. B brass & B2), silicide, Carbides, borides, nitrides etc. Ceramics Structure: Rock salt, Perovskite and Spinel structures, Non-cubic close packed structures, Layered structures, high temperature ceramics etc. Properties of ceramics and their applications.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Bonding in solids",
+        "topics": "Interactions between atoms"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Ionic bond, Covalent bond, Metallic bond, Van der Waals bond, Mixed bonding"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Electronic state and symmetry, Overview of bond types and materials properties. Crystal structure and symmetry: Geometrical crystallography: crystals, lattice and motif, lattice points and translation vectors, unit cells: primitive and non-primitive. Reciprocal lattice, use of reciprocal lattice in crystallographic calculations, angle between planes, angle between a plane and a direction, d- spacing of planes, volume of a crystal. Structure and metric matrices. Stereographic projection, Point groups and their representation, Space group. Rotational and translational symmetry. Euler's construction and restriction on rotational symmetry. Symmetry based classification of Lattices and Crystals. Indexing of directions and planes, Miller and Miller-Bravais indices. Insight on complex structures: CCP and HCP structures"
+      },
+      {
+        "index": 4,
+        "title": "Voids in close packed structures. Classification of structures",
+        "topics": "Strukturbericht symbols and Pearson symbols. Solid solutions and their classifications, Hume-Rothery rules. Introduction to Intermetallics Structures"
+      },
+      {
+        "index": 5,
+        "title": "Criteria for formation of Intermetallics",
+        "topics": "(i) Geometrical Principles, (ii) Electronic effects, and (iii) Electrochemical factors. Hume- Rothery phase, Frank Kasper phase, Laves phase, Heusler and HalfHeusler Phase, Zintl phase, Topologicaly close packed (TCP) and their examples. Properties of periodic intermetallics and its applications. Amorphous materials"
+      },
+      {
+        "index": 6,
+        "title": "Aperiodic intermetallics",
+        "topics": "Structurally complex phases, quasiperiodic phases, incommensurately modulated superstructures. Properties and applications of amorphous and aperiodic intermetallics. Ordered intermetallics, solid-state order-disorder transformation (e.g. B brass & B2), silicide, Carbides, borides, nitrides etc. Ceramics Structure: Rock salt, Perovskite and Spinel structures, Non-cubic close packed structures, Layered structures, high temperature ceramics etc. Properties of ceramics and their applications"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Properties of Materials (Nature and Properties of Materials : III)",
+        "score": 0.488,
+        "nptel_ids": [
+          "113104096"
+        ],
+        "professors": [
+          "Dr. Ashish Garg"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Nature and Properties of Materials",
+        "score": 0.471,
+        "nptel_ids": [
+          "112104203"
+        ],
+        "professors": [
+          "Prof. Bishakh Bhattacharya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Structure of Materials",
+        "score": 0.404,
+        "nptel_ids": [
+          "113104014"
+        ],
+        "professors": [
+          "Dr. Anandh Subramaniam"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Bonding in solids",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Voids in close packed structures. Classification of structures",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Criteria for formation of Intermetallics",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Aperiodic intermetallics",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "id": 328,
+  "course_code": "MTL202",
+  "cross_listed_codes": [],
+  "course_name": "Industry 4.0",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ashish Kumar Sahu"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DSL250",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Sensing & actuation, Communication, Networking; Industry 4.0: Globalisation and Emerging Issues, The Fourth Revolution, LEAN Production Systems, Smart and Connected Business Perspective, Smart Factories; Basic principles and technologies of a Smart Factory: Internet of Things (IoT) & Industrial Internet of Things (IIoT), Big Data, Cyber-Physical Systems, Value chains in manufacturing companies, Customization of products, Digital Twins, Cloud Computing / Cloud Manufacturing; Industrial IoT: Big Data Analytics and Software Defined Networks, Machine Learning and Data Science, Data Management with Hadoop, Security in IIoT, Fog Computing; Industrial IoT- Application Domains: Factories and Assembly Line, Food Industry, Healthcare, Power Plants, Inventory Management & Quality Control, Plant Safety and Security (Including AR and VR safety applications), Facility Management, Oil, chemical and pharmaceutical industry, Applications of UAVs in Industries.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Sensing & actuation, Communication, Networking"
+      },
+      {
+        "index": 2,
+        "title": "Industry 4.0",
+        "topics": "Globalisation and Emerging Issues, The Fourth Revolution, LEAN Production Systems, Smart and Connected Business Perspective, Smart Factories"
+      },
+      {
+        "index": 3,
+        "title": "Basic principles and technologies of a Smart Factory",
+        "topics": "Internet of Things (IoT) & Industrial Internet of Things (IIoT), Big Data, Cyber-Physical Systems, Value chains in manufacturing companies, Customization of products, Digital Twins, Cloud Computing / Cloud Manufacturing"
+      },
+      {
+        "index": 4,
+        "title": "Industrial IoT",
+        "topics": "Big Data Analytics and Software Defined Networks, Machine Learning and Data Science, Data Management with Hadoop, Security in IIoT, Fog Computing"
+      },
+      {
+        "index": 5,
+        "title": "Industrial IoT- Application Domains",
+        "topics": "Factories and Assembly Line, Food Industry, Healthcare, Power Plants, Inventory Management & Quality Control, Plant Safety and Security (Including AR and VR safety applications), Facility Management, Oil, chemical and pharmaceutical industry, Applications of UAVs in Industries"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+        "score": 0.446,
+        "nptel_ids": [
+          "106105195"
+        ],
+        "professors": [
+          "Prof. Sudip Misra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.8,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105195",
+        "title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+        "professor": "Prof. Sudip Misra",
+        "modules_covered": [
+          1,
+          2,
+          4,
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "106105195",
+            "nptel_title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+            "professor": "Prof. Sudip Misra",
+            "week": 1,
+            "topics": "Introduction: Sensing & actuation, Communication-Part I, Part II, Networking-Part I, Part II",
+            "score": 0.706
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Industry 4.0",
+        "matches": [
+          {
+            "nptel_id": "106105195",
+            "nptel_title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+            "professor": "Prof. Sudip Misra",
+            "week": 2,
+            "topics": "Industry 4.0: Globalization and Emerging Issues, The Fourth Revolution, LEAN Production Systems, Smart and Connected Business Perspective, Smart Factories",
+            "score": 0.89
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Basic principles and technologies of a Smart Factory",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Industrial IoT",
+        "matches": [
+          {
+            "nptel_id": "106105195",
+            "nptel_title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+            "professor": "Prof. Sudip Misra",
+            "week": 8,
+            "topics": "Industrial IoT: Big Data Analytics and Software Defined Networks: IIoT Analytics - Introduction, Machine Learning and Data Science - Part I, Part II, R and Julia Programming, Data Management with Hadoop.",
+            "score": 0.66
+          },
+          {
+            "nptel_id": "106105195",
+            "nptel_title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+            "professor": "Prof. Sudip Misra",
+            "week": 9,
+            "topics": "Industrial IoT: Big Data Analytics and Software Defined Networks: SDN in IIoT-Part I, Part II, Data Center Networks, Industrial IoT: Security and Fog Computing: Cloud Computing in IIoT-Part I, Part II.",
+            "score": 0.533
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Industrial IoT- Application Domains",
+        "matches": [
+          {
+            "nptel_id": "106105195",
+            "nptel_title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+            "professor": "Prof. Sudip Misra",
+            "week": 11,
+            "topics": "Industrial IoT- Application Domains: Healthcare, Power Plants, Inventory Management & Quality Control, Plant Safety and Security (Including AR and VR safety applications), Facility Management.",
+            "score": 0.752
+          },
+          {
+            "nptel_id": "106105195",
+            "nptel_title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+            "professor": "Prof. Sudip Misra",
+            "week": 10,
+            "topics": "Industrial IoT: Security and Fog Computing - Fog Computing in IIoT, Security in IIoT-Part I, Part II, Industrial IoT- Application Domains: Factories and Assembly Line, Food Industry.",
+            "score": 0.358
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

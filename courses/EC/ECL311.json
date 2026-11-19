@@ -1,0 +1,154 @@
+{
+  "id": 206,
+  "course_code": "ECL311",
+  "cross_listed_codes": [],
+  "course_name": "VLSI Technology",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Vivek Raghuvanshi"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL203, ECL214",
+    "expression": {
+      "text": "ECL203, ECL214",
+      "course_codes": [
+        "ECL203",
+        "ECL214"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: History of integrated circuits, CMOS Process flow, Modern CMOS Technologies, Wafer Manufacturing: Single crystal growth, Czochralski and FZ growth methods, Wafer preparation and specifications, SOI Wafer manufacturing, Cleaning Processes: Clean Rooms, Wafer Cleaning, Thermal oxidation of silicon: Wet and Dry oxidation, growth kinetics and models, electronic defects, characterization methods. Optical lithography: Light sources, Wafer exposure systems, Photo resists, Mask making, Mask Engineering, Limits and future trends, Solid state diffusion: Various Models for diffusion, Manufacturing and Characterization methods, Future trend, Ion implantation: Basic concepts, High/Low energy implants, Limits and future trends, RTA Process & dopant activation, Thin Film Deposition: Physical and chemical vapor deposition techniques, Etching: Wet and dry etching, Reactive and plasma etching. Advanced/Applied Topics: Backend Technology and VLSI/ULSI process integration, Multilevel Interconnects, Silicide formation, planarization, packaging, innovative fabrication processes, challenges, and future trends.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "History of integrated circuits, CMOS Process flow, Modern CMOS Technologies, Wafer Manufacturing: Single crystal growth, Czochralski and FZ growth methods, Wafer preparation and specifications, SOI Wafer manufacturing, Cleaning Processes: Clean Rooms, Wafer Cleaning, Thermal oxidation of silicon: Wet and Dry oxidation, growth kinetics and models, electronic defects, characterization methods. Optical lithography: Light sources, Wafer exposure systems, Photo resists, Mask making, Mask Engineering, Limits and future trends, Solid state diffusion: Various Models for diffusion, Manufacturing and Characterization methods, Future trend, Ion implantation: Basic concepts, High/Low energy implants, Limits and future trends, RTA Process & dopant activation, Thin Film Deposition: Physical and chemical vapor deposition techniques, Etching: Wet and dry etching, Reactive and plasma etching. Advanced/Applied Topics: Backend Technology and VLSI/ULSI process integration, Multilevel Interconnects, Silicide formation, planarization, packaging, innovative fabrication processes, challenges, and future trends"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "VLSI Technology",
+        "score": 0.62,
+        "nptel_ids": [
+          "117106093"
+        ],
+        "professors": [
+          "Dr. Nandita Dasgupta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "VLSI Process Technology",
+        "score": 0.479,
+        "swayam_id": "ntr26_ed194",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. D. Suresh",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed194/preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": 264,
+  "course_code": "LAL713",
+  "cross_listed_codes": [],
+  "course_name": "Urban Writing in South Asia",
+  "level": "NA",
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "PhD"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anubhav Pradhan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Literary canonisation – urban in literature – textuality and form – literary and linguistic registers. Affect and the city: nostalgia and belonging – love and/in the city -uncanny architectures – risk and violence. South Asian urbanisms: urban histories of South Asia – urbanity in pre-modern literary traditions – modernity, imperialism, and institutionalisation – nationalism, planning, and globalisation. Planning and its imprints: colonialism and planning – parastatals and urban land development – aspirational planning and spectacular accumulation – formal and informal. Experiencing home: public and private in South Asia – domestic typologies – livelihood and habitation -homelessness and alienation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Literary canonisation – urban in literature – textuality and form – literary and linguistic registers. Affect and the city: nostalgia and belonging – love and/in the city -uncanny architectures – risk and violence. South Asian urbanisms: urban histories of South Asia – urbanity in pre-modern literary traditions – modernity, imperialism, and institutionalisation – nationalism, planning, and globalisation. Planning and its imprints: colonialism and planning – parastatals and urban land development – aspirational planning and spectacular accumulation – formal and informal. Experiencing home: public and private in South Asia – domestic typologies – livelihood and habitation -homelessness and alienation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

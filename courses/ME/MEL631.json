@@ -1,0 +1,214 @@
+{
+  "id": 112,
+  "course_code": "MEL631",
+  "cross_listed_codes": [],
+  "course_name": "Continuum Mechanics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ME - DM"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A/ED-2 206/207",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-2 206/207"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anshul Faye"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL232 (or equivalent)",
+    "expression": {
+      "text": "MEL232 (or equivalent)",
+      "course_codes": [
+        "MEL232"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to vectors and tensors: Indicial notations - Tensor Algebra - Higher order tensors - Transformation laws-Integral theorems; Kinematics: Motion-Various measures of Deformation; Concept of Stress: Traction vector and stress tensor - Cauchy’s stress theorem - State of Stress; Balance principles: Conservation of Mass - Momentum, Energy - Reynolds' Transport Theorem, Objectivity; Linear elasticity: Small strains, Compatibility equations - Equations of elasticity - Boundary value problems.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to vectors and tensors",
+        "topics": "Indicial notations - Tensor Algebra - Higher order tensors - Transformation laws-Integral theorems"
+      },
+      {
+        "index": 2,
+        "title": "Kinematics",
+        "topics": "Motion-Various measures of Deformation"
+      },
+      {
+        "index": 3,
+        "title": "Concept of Stress",
+        "topics": "Traction vector and stress tensor - Cauchy’s stress theorem - State of Stress"
+      },
+      {
+        "index": 4,
+        "title": "Balance principles",
+        "topics": "Conservation of Mass - Momentum, Energy - Reynolds' Transport Theorem, Objectivity"
+      },
+      {
+        "index": 5,
+        "title": "Linear elasticity",
+        "topics": "Small strains, Compatibility equations - Equations of elasticity - Boundary value problems"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Continuum Mechanics",
+        "score": 0.645,
+        "nptel_ids": [
+          "112103167"
+        ],
+        "professors": [
+          "A. Narayana Reddy"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Computational Continuum Mechanics",
+        "score": 0.516,
+        "nptel_ids": [
+          "112103296"
+        ],
+        "professors": [
+          "Prof. Sachin Singh Gautam"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.4,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112103296",
+        "title": "Computational Continuum Mechanics",
+        "professor": "Prof. Sachin Singh Gautam",
+        "modules_covered": [
+          1,
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to vectors and tensors",
+        "matches": [
+          {
+            "nptel_id": "112103296",
+            "nptel_title": "Computational Continuum Mechanics",
+            "professor": "Prof. Sachin Singh Gautam",
+            "week": 2,
+            "topics": "Mathematical Preliminaries -1: Tensors and tensor algebra",
+            "score": 0.286
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Kinematics",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Concept of Stress",
+        "matches": [
+          {
+            "nptel_id": "112103296",
+            "nptel_title": "Computational Continuum Mechanics",
+            "professor": "Prof. Sachin Singh Gautam",
+            "week": 6,
+            "topics": "Kinetics - 1 : Cauchy stress tensor, Equilibrium equations,Principle of virtual work",
+            "score": 0.28
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Balance principles",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Linear elasticity",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

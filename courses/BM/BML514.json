@@ -1,0 +1,414 @@
+{
+  "id": 353,
+  "course_code": "BML514",
+  "cross_listed_codes": [],
+  "course_name": "Evolutionary Principles in Health and Disease",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "BML603",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "1. Introduction to Evolutionary Theories: Historical background; Genetic Variation, Natural Selection, and Genetic Drift; Genetic interactions and Pleiotropy; Fitness Landscapes; Phylogenetics. 2. Evolution of Infectious Diseases: (a) Evolution of Pathogen Virulence (Trade-off Hypothesis; Virulence-Transmission Relationships; Host Exploitation Strategies), (b) Antimicrobial Resistance (Adaptation in Response to Antimicrobial Drug; Fitness Costs and Reversibility; Misuse and Overuse of Antibiotics; Laboratory Evolution Studies), (c) Within-Host Evolution [Clonal Interference; Spatial Structure in Infections; Spread of Chronic Infections (for instance, Tuberculosis, HJV)]. 3. Host-Pathogen Coevolution: Coevolutionary Dynamics - Arms Race and Red Queen Dynamics; Host Defense versus Pathogen Offense; Antigenic Variation and Immune Evasion; Evolutionary Trade- offs in Immune Responses; Autoimmunity and Immunopathology. 4. Genetic and Mendelian Diseases: Persistence of Deleterious Alleles; Mutation-Selection Balance; Heterozygote Advantage; Genetic Load; Evolutionary Mismatch; Environmental Effects on Disease Risk. 5. Evolution of Ageing and Life-History Trade-offs: Evolutionary Theories of Ageing (Mutation Accumulation; Antagonistic Pleiotropy; Disposable Soma Theory); Late-onset Diseases; Trade-offs between Reproduction and Survivorship; Metabolic and Degenerative Disorders. 6. Cancer as an Evolutionary Process: Clonal Evolution and Tumor Heterogeneity; Tumor Microenvironment; Therapeutic Strategies; Relapse and Resistance Dynamics. 7. Evolutionary Medicine and Challenges: Adaptive Therapy; Phage Therapy; Microbiome Evolution; Predicting Disease Risk; Personalized and Precision Medicine.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "1. Introduction to Evolutionary Theories",
+        "topics": "Historical background"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Genetic Variation, Natural Selection, and Genetic Drift"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Genetic interactions and Pleiotropy"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Fitness Landscapes"
+      },
+      {
+        "index": 5,
+        "title": "Phylogenetics. 2. Evolution of Infectious Diseases",
+        "topics": "(a) Evolution of Pathogen Virulence (Trade-off Hypothesis"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Virulence-Transmission Relationships"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Host Exploitation Strategies), (b) Antimicrobial Resistance (Adaptation in Response to Antimicrobial Drug"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Fitness Costs and Reversibility"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Misuse and Overuse of Antibiotics"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Laboratory Evolution Studies), (c) Within-Host Evolution [Clonal Interference"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Spatial Structure in Infections"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Spread of Chronic Infections (for instance, Tuberculosis, HJV)]. 3. Host-Pathogen Coevolution: Coevolutionary Dynamics - Arms Race and Red Queen Dynamics"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "Host Defense versus Pathogen Offense"
+      },
+      {
+        "index": 14,
+        "title": null,
+        "topics": "Antigenic Variation and Immune Evasion"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "Evolutionary Trade- offs in Immune Responses"
+      },
+      {
+        "index": 16,
+        "title": "Autoimmunity and Immunopathology. 4. Genetic and Mendelian Diseases",
+        "topics": "Persistence of Deleterious Alleles"
+      },
+      {
+        "index": 17,
+        "title": null,
+        "topics": "Mutation-Selection Balance"
+      },
+      {
+        "index": 18,
+        "title": null,
+        "topics": "Heterozygote Advantage"
+      },
+      {
+        "index": 19,
+        "title": null,
+        "topics": "Genetic Load"
+      },
+      {
+        "index": 20,
+        "title": null,
+        "topics": "Evolutionary Mismatch"
+      },
+      {
+        "index": 21,
+        "title": null,
+        "topics": "Environmental Effects on Disease Risk. 5. Evolution of Ageing and Life-History Trade-offs: Evolutionary Theories of Ageing (Mutation Accumulation"
+      },
+      {
+        "index": 22,
+        "title": null,
+        "topics": "Antagonistic Pleiotropy"
+      },
+      {
+        "index": 23,
+        "title": null,
+        "topics": "Disposable Soma Theory)"
+      },
+      {
+        "index": 24,
+        "title": null,
+        "topics": "Late-onset Diseases"
+      },
+      {
+        "index": 25,
+        "title": null,
+        "topics": "Trade-offs between Reproduction and Survivorship"
+      },
+      {
+        "index": 26,
+        "title": null,
+        "topics": "Metabolic and Degenerative Disorders. 6. Cancer as an Evolutionary Process: Clonal Evolution and Tumor Heterogeneity"
+      },
+      {
+        "index": 27,
+        "title": null,
+        "topics": "Tumor Microenvironment"
+      },
+      {
+        "index": 28,
+        "title": null,
+        "topics": "Therapeutic Strategies"
+      },
+      {
+        "index": 29,
+        "title": null,
+        "topics": "Relapse and Resistance Dynamics. 7. Evolutionary Medicine and Challenges: Adaptive Therapy"
+      },
+      {
+        "index": 30,
+        "title": null,
+        "topics": "Phage Therapy"
+      },
+      {
+        "index": 31,
+        "title": null,
+        "topics": "Microbiome Evolution"
+      },
+      {
+        "index": 32,
+        "title": null,
+        "topics": "Predicting Disease Risk"
+      },
+      {
+        "index": 33,
+        "title": null,
+        "topics": "Personalized and Precision Medicine"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "1. Introduction to Evolutionary Theories",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Phylogenetics. 2. Evolution of Infectious Diseases",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 14,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 16,
+        "title": "Autoimmunity and Immunopathology. 4. Genetic and Mendelian Diseases",
+        "matches": []
+      },
+      {
+        "index": 17,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 18,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 19,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 20,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 21,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 22,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 23,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 24,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 25,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 26,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 27,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 28,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 29,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 30,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 31,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 32,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 33,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

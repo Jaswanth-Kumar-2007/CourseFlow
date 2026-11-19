@@ -1,0 +1,188 @@
+{
+  "id": 174,
+  "course_code": "CYL506",
+  "cross_listed_codes": [],
+  "course_name": "Bioinorganic Chemistry",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "CY",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ramasamy Mayilmurugan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CYL503",
+    "expression": {
+      "course_code": "CYL503"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CYL100"
+    }
+  ],
+  "syllabus": {
+    "raw": "Metal ions in biology: occurrence and function, active-site structure and function of metalloproteins and metalloenzymes with various transition metal ions and ligand systems; oxygen binding properties of heme and non-heme proteins, their coordination geometry and electronic structure. Electron Transfer Proteins: Types of copper proteins and enzymes, mechanism of electron transport, structure and bonding of plastocyanin, azurin. - Fe-S proteins and Rieske iron-sulfur proteins [2Fe-2S], cytochromes and their comparisons. Electron transport and energy metabolism: Photosynthesis (Photosystem I and II), Mn-cluster for electron release. Mobilization of iron: Siderophores; transport of iron: transferrin, storage of iron: Ferritin – hemosiderine. Oxygen transport and storage: Hemoglobin - myoglobin - co-operativity effect, Hill coefficient and Bohr Effect; hemerythrine - hemocyanine. characterization of O bound species by Raman and infrared spectroscopic methods. Small molecule activation: Nitrogen fixation and mechanism, hydrogenases. Oxygen activation: Cu and Fe containing enzymes - representative synthetic models of heme and non-heme systems and cytochrome P450, Cu-Zn-superoxide dismutase - Zn-containing enzymes - types of Mo-enzymes. Metals in medicine: Vitamin B12 and its mechanisms of action, MRI contrast agents, radio-isotopes (e.g., Tc & I) and therapeutic applications of cis-platin and Au complex. Toxicity of metals: Cd, Hg and Cr toxic effects with specific examples.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Metal ions in biology",
+        "topics": "occurrence and function, active-site structure and function of metalloproteins and metalloenzymes with various transition metal ions and ligand systems"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "oxygen binding properties of heme and non-heme proteins, their coordination geometry and electronic structure. Electron Transfer Proteins: Types of copper proteins and enzymes, mechanism of electron transport, structure and bonding of plastocyanin, azurin. - Fe-S proteins and Rieske iron-sulfur proteins [2Fe-2S], cytochromes and their comparisons. Electron transport and energy metabolism: Photosynthesis (Photosystem I and II), Mn-cluster for electron release. Mobilization of iron: Siderophores"
+      },
+      {
+        "index": 3,
+        "title": "transport of iron",
+        "topics": "transferrin, storage of iron: Ferritin – hemosiderine. Oxygen transport and storage: Hemoglobin - myoglobin - co-operativity effect, Hill coefficient and Bohr Effect"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "hemerythrine - hemocyanine. characterization of O bound species by Raman and infrared spectroscopic methods. Small molecule activation: Nitrogen fixation and mechanism, hydrogenases. Oxygen activation: Cu and Fe containing enzymes - representative synthetic models of heme and non-heme systems and cytochrome P450, Cu-Zn-superoxide dismutase - Zn-containing enzymes - types of Mo-enzymes. Metals in medicine: Vitamin B12 and its mechanisms of action, MRI contrast agents, radio-isotopes (e.g., Tc & I) and therapeutic applications of cis-platin and Au complex. Toxicity of metals: Cd, Hg and Cr toxic effects with specific examples"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Bioinorganic Chemistry",
+        "score": 0.614,
+        "nptel_ids": [
+          "104104109"
+        ],
+        "professors": [
+          "Prof. S. P. Rath"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.25,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104105130",
+        "title": "Biological Inorganic Chemistry",
+        "professor": "Prof. Debashis Ray",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Metal ions in biology",
+        "matches": [
+          {
+            "nptel_id": "104105130",
+            "nptel_title": "Biological Inorganic Chemistry",
+            "professor": "Prof. Debashis Ray",
+            "week": 1,
+            "topics": "Outline of metal ions in biology",
+            "score": 0.391
+          },
+          {
+            "nptel_id": "104105130",
+            "nptel_title": "Biological Inorganic Chemistry",
+            "professor": "Prof. Debashis Ray",
+            "week": 12,
+            "topics": "Metal ions in brain and medicine",
+            "score": 0.255
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "transport of iron",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

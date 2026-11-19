@@ -1,0 +1,89 @@
+{
+  "id": 429,
+  "course_code": "LAL223",
+  "cross_listed_codes": [],
+  "course_name": "Introduction to Partition Literature",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Historical background. Testimonies and accounts: Urvashi Butalia's The Other Side of Silence. Trauma and memory: Manta's \"Toba Tek Singh\" and \"Khol Do\" - Excerpts from Khushwant Singh's Train to Pakistan - Excerpts from Bhisham Sahni's Tamas.Women's experience - Chughtai's \"Roots\" - Uttamchandani's \"Bhoori\" – Manik Bandopadhyay's \"The Final Solution\" -Amrita Pritam's \"Ode to Waris Shah\". Partition Literature and film - Garam Hava - Meghe Dhaka Tara.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Historical background. Testimonies and accounts",
+        "topics": "Urvashi Butalia's The Other Side of Silence. Trauma and memory: Manta's \"Toba Tek Singh\" and \"Khol Do\" - Excerpts from Khushwant Singh's Train to Pakistan - Excerpts from Bhisham Sahni's Tamas.Women's experience - Chughtai's \"Roots\" - Uttamchandani's \"Bhoori\" – Manik Bandopadhyay's \"The Final Solution\" -Amrita Pritam's \"Ode to Waris Shah\". Partition Literature and film - Garam Hava - Meghe Dhaka Tara"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Historical background. Testimonies and accounts",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

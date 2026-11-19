@@ -1,0 +1,168 @@
+{
+  "id": 215,
+  "course_code": "ECP212",
+  "cross_listed_codes": [],
+  "course_name": "Digital Signal Processing lab",
+  "level": 2,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "Q",
+        "slots": [
+          {
+            "id": "Q",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Karthikeyan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL202, ECL212",
+    "expression": {
+      "text": "ECL202, ECL212",
+      "course_codes": [
+        "ECL202",
+        "ECL212"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to Code Composer Studio (CCS), Introduction to TMS320C6748, Performing different operations on DSP processor TMS320C6748 using Code Composer Studio are Convolution Operation, Discrete Fourier Transform, Fast Fourier Transform, FIR and IIR Digital Filter Design, Decimation and Interpolation..",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Code Composer Studio (CCS), Introduction to TMS320C6748, Performing different operations on DSP processor TMS320C6748 using Code Composer Studio are Convolution Operation, Discrete Fourier Transform, Fast Fourier Transform, FIR and IIR Digital Filter Design, Decimation and Interpolation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Digital Signal Processing",
+        "score": 0.644,
+        "nptel_ids": [
+          "108105055",
+          "108106151",
+          "117102060",
+          "117104070"
+        ],
+        "professors": [
+          "C. S. Ramalingam",
+          "Prof. Govind Sharma",
+          "Prof. S.C. Dutta Roy",
+          "Prof. T.K. Basu"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Digital Signal Processing and its Applications",
+        "score": 0.499,
+        "nptel_ids": [
+          "108101174"
+        ],
+        "professors": [
+          "Prof. V. M. Gadre"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117105134",
+        "title": "Discrete Time Signal Processing",
+        "professor": "Prof. Mrityunjoy Chakraborty",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105134",
+            "nptel_title": "Discrete Time Signal Processing",
+            "professor": "Prof. Mrityunjoy Chakraborty",
+            "week": 8,
+            "topics": "Fast Fourier Transform",
+            "score": 0.299
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

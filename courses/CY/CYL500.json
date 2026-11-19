@@ -1,0 +1,452 @@
+{
+  "id": 365,
+  "course_code": "CYL500",
+  "cross_listed_codes": [],
+  "course_name": "Quantum Chemistry",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Why and how quantum mechanics came into existence; Difficulties with classical theory; Black-body radiation, photoelectric effect, Bohr’s theory of hydrogen atom, wave-particle duality, de Broglie’s idea, double-slit experiment, concept of matter-wave, group and phase velocity, Heisenberg Uncertainty principle; Postulates of quantum mechanics – meaning of wavefunction, operators, eigenvalue problems, Time- dependent and time-independent Schrödinger equation; Model problems – the particle-in-a-box, the harmonic oscillator, and molecular vibration and normal modes, Angular momentum; Hydrogen atom, concept of atomic orbitals, probabilities and electron- density distribution, Born-Oppenheimer approximation – limitations and applications; Molecular orbitals from valence bond and molecular orbital theory; Concept of LCAO and introduction to basis- set; Concepts in computational chemistry; Hartree-Fock Self-Consistent Field (SCF) theory and concept of electron correlation and variational principle; Electron spin and the Pauli principle; Relativity in chemistry – Brief introduction to relativistic quantum mechanics.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Why and how quantum mechanics came into existence"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Difficulties with classical theory"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Black-body radiation, photoelectric effect, Bohr’s theory of hydrogen atom, wave-particle duality, de Broglie’s idea, double-slit experiment, concept of matter-wave, group and phase velocity, Heisenberg Uncertainty principle"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Postulates of quantum mechanics – meaning of wavefunction, operators, eigenvalue problems, Time- dependent and time-independent Schrödinger equation"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Model problems – the particle-in-a-box, the harmonic oscillator, and molecular vibration and normal modes, Angular momentum"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Hydrogen atom, concept of atomic orbitals, probabilities and electron- density distribution, Born-Oppenheimer approximation – limitations and applications"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Molecular orbitals from valence bond and molecular orbital theory"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Concept of LCAO and introduction to basis- set"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Concepts in computational chemistry"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Hartree-Fock Self-Consistent Field (SCF) theory and concept of electron correlation and variational principle"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Electron spin and the Pauli principle"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Relativity in chemistry – Brief introduction to relativistic quantum mechanics"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introductory Quantum Chemistry",
+        "score": 0.48,
+        "nptel_ids": [
+          "104108057"
+        ],
+        "professors": [
+          "Prof. K.L. Sebastian"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Time dependent Quantum chemistry",
+        "score": 0.415,
+        "nptel_ids": [
+          "104108132"
+        ],
+        "professors": [
+          "Prof. Atanu Bhattacharya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Chemistry I:Introduction To Quantum Chemistry And Molecular Spectroscopy",
+        "score": 0.396,
+        "nptel_ids": [
+          "104106083"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.75,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104101366",
+        "title": "Many body methods in quantum chemistry",
+        "professor": "Prof. Sourav Pal, Prof. Achintya Kumar Dutta",
+        "modules_covered": [
+          1,
+          8,
+          10,
+          12
+        ]
+      },
+      {
+        "nptel_id": "104101124",
+        "title": "Quantum Chemistry of Atoms and Molecules",
+        "professor": "Prof. Anindya Datta",
+        "modules_covered": [
+          3,
+          4,
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "104105128",
+        "title": "Approximate Methods in Quantum Chemistry",
+        "professor": "Prof. Sabyashachi Mishra",
+        "modules_covered": [
+          1,
+          10,
+          12
+        ]
+      },
+      {
+        "nptel_id": "104106074",
+        "title": "Chemistry - II",
+        "professor": "Prof. K. Mangala Sunder",
+        "modules_covered": [
+          1,
+          12
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104105128",
+            "nptel_title": "Approximate Methods in Quantum Chemistry",
+            "professor": "Prof. Sabyashachi Mishra",
+            "week": 1,
+            "topics": "Review of quantum mechanics",
+            "score": 0.353
+          },
+          {
+            "nptel_id": "104106074",
+            "nptel_title": "Chemistry - II",
+            "professor": "Prof. K. Mangala Sunder",
+            "week": 2,
+            "topics": "Introductory Quantum Mechanics",
+            "score": 0.323
+          },
+          {
+            "nptel_id": "104101366",
+            "nptel_title": "Many body methods in quantum chemistry",
+            "professor": "Prof. Sourav Pal, Prof. Achintya Kumar Dutta",
+            "week": 1,
+            "topics": "Overview of basics of quantum Mechanics",
+            "score": 0.291
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101124",
+            "nptel_title": "Quantum Chemistry of Atoms and Molecules",
+            "professor": "Prof. Anindya Datta",
+            "week": 2,
+            "topics": "Hydrogen atom spectrum. Bohr Sommerfeld theory. Uncertainty principle. Wave particle duality.",
+            "score": 0.333
+          },
+          {
+            "nptel_id": "104106083",
+            "nptel_title": "Chemistry I:Introduction To Quantum Chemistry And Molecular Spectroscopy",
+            "professor": "Prof. K. Mangala Sunder",
+            "week": 5,
+            "topics": "Heisenberg's uncertainty principle",
+            "score": 0.299
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101124",
+            "nptel_title": "Quantum Chemistry of Atoms and Molecules",
+            "professor": "Prof. Anindya Datta",
+            "week": 4,
+            "topics": "Postulates of quantum mechanics. Introduction to operator algebra.",
+            "score": 0.234
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "115104096",
+            "nptel_title": "Introductory Quantum Mechanics",
+            "professor": "Prof. Manoj K Harbola",
+            "week": 1,
+            "topics": "Wilson-Sommerfeld quantization condition and application to particle in a box and harmonic oscillator",
+            "score": 0.331
+          },
+          {
+            "nptel_id": "115101107",
+            "nptel_title": "Quantum Mechanics I",
+            "professor": "Prof. Ramadevi",
+            "week": 1,
+            "topics": "Introduction to Quantum Mechanics-I, Introduction to Quantum Mechanics-II, Review of Particle in Box, Potential Well, Barrier, Harmonic Oscillator-I, Review of Particle in Box, Potential Well, Barrier, Harmonic Oscillator-II",
+            "score": 0.255
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101124",
+            "nptel_title": "Quantum Chemistry of Atoms and Molecules",
+            "professor": "Prof. Anindya Datta",
+            "week": 6,
+            "topics": "Hydrogen atom.",
+            "score": 0.298
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101124",
+            "nptel_title": "Quantum Chemistry of Atoms and Molecules",
+            "professor": "Prof. Anindya Datta",
+            "week": 9,
+            "topics": "Valence bond and molecular orbital theories. Molecular orbitals of homonuclear and heteronuclear diatomic molecules.",
+            "score": 0.583
+          },
+          {
+            "nptel_id": "104101124",
+            "nptel_title": "Quantum Chemistry of Atoms and Molecules",
+            "professor": "Prof. Anindya Datta",
+            "week": 10,
+            "topics": "VSEPR. Molecular orbital and Valence bond approaches to polyatomic molecules. Hybrid orbitals.",
+            "score": 0.418
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101366",
+            "nptel_title": "Many body methods in quantum chemistry",
+            "professor": "Prof. Sourav Pal, Prof. Achintya Kumar Dutta",
+            "week": 15,
+            "topics": "Dipole moment introduction of basis set",
+            "score": 0.468
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104105128",
+            "nptel_title": "Approximate Methods in Quantum Chemistry",
+            "professor": "Prof. Sabyashachi Mishra",
+            "week": 6,
+            "topics": "Self-consistent field method",
+            "score": 0.382
+          },
+          {
+            "nptel_id": "104105128",
+            "nptel_title": "Approximate Methods in Quantum Chemistry",
+            "professor": "Prof. Sabyashachi Mishra",
+            "week": 2,
+            "topics": "Variational principle",
+            "score": 0.328
+          },
+          {
+            "nptel_id": "104101366",
+            "nptel_title": "Many body methods in quantum chemistry",
+            "professor": "Prof. Sourav Pal, Prof. Achintya Kumar Dutta",
+            "week": 7,
+            "topics": "Derivation of Hartree Fock equation",
+            "score": 0.239
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104105128",
+            "nptel_title": "Approximate Methods in Quantum Chemistry",
+            "professor": "Prof. Sabyashachi Mishra",
+            "week": 1,
+            "topics": "Review of quantum mechanics",
+            "score": 0.269
+          },
+          {
+            "nptel_id": "104106074",
+            "nptel_title": "Chemistry - II",
+            "professor": "Prof. K. Mangala Sunder",
+            "week": 2,
+            "topics": "Introductory Quantum Mechanics",
+            "score": 0.246
+          },
+          {
+            "nptel_id": "104101366",
+            "nptel_title": "Many body methods in quantum chemistry",
+            "professor": "Prof. Sourav Pal, Prof. Achintya Kumar Dutta",
+            "week": 1,
+            "topics": "Overview of basics of quantum Mechanics",
+            "score": 0.223
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Chemistry of d – Block Elements, Quantum Chemistry and Spectroscopy",
+        "score": 0.401,
+        "swayam_id": "cec26_cy09",
+        "national_coordinator": "CEC",
+        "host_institute": "Dr. Harisingh Gaur Vishwavidyalaya, Sagar",
+        "instructors": "Dr. Niraj Upadhyay",
+        "credits": 4,
+        "weeks": 16,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_cy09/preview"
+      }
+    ]
+  }
+}

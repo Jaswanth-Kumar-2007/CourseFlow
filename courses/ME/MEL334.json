@@ -1,0 +1,281 @@
+{
+  "id": 308,
+  "course_code": "MEL334",
+  "cross_listed_codes": [],
+  "course_name": "Theory of Mechanisms and Machine",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0.5-0",
+    "lecture": 3,
+    "tutorial": 0.5,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3.5,
+    "max": 3.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME",
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "M1",
+        "slots": [
+          {
+            "id": "M",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Offered by Dept. of MT"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Kinematics of Mechanisms: Kinematic pairs, diagrams, and inversion; Mobility and range of movement; Displacement, velocity, and acceleration; Analysis of planar linkages; Design of Mechanisms: Dimensional synthesis for motion, path, and function generation; Gears and gear trains; Cam mechanisms, Cam profile synthesis; Dynamics of Machines: Dynamic force analysis; Inertia forces and balancing for rotating and reciprocating machines; Flywheels, Governors; Vibration: Introduction, Single degree of freedom system; Free and forced vibration; Damped, undamped, and overdamped system.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Kinematics of Mechanisms",
+        "topics": "Kinematic pairs, diagrams, and inversion"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Mobility and range of movement"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Displacement, velocity, and acceleration"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Analysis of planar linkages"
+      },
+      {
+        "index": 5,
+        "title": "Design of Mechanisms",
+        "topics": "Dimensional synthesis for motion, path, and function generation"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Gears and gear trains"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Cam mechanisms, Cam profile synthesis"
+      },
+      {
+        "index": 8,
+        "title": "Dynamics of Machines",
+        "topics": "Dynamic force analysis"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Inertia forces and balancing for rotating and reciprocating machines"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Flywheels, Governors"
+      },
+      {
+        "index": 11,
+        "title": "Vibration",
+        "topics": "Introduction, Single degree of freedom system"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Free and forced vibration"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "Damped, undamped, and overdamped system"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Theory Of Mechanisms",
+        "score": 0.562,
+        "nptel_ids": [
+          "112106270"
+        ],
+        "professors": [
+          "Prof. Sujatha Srinivasan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.08,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112105268",
+        "title": "Kinematics of Mechanisms and Machines",
+        "professor": "Prof. A. Dasgupta",
+        "modules_covered": [
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Kinematics of Mechanisms",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Design of Mechanisms",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112105268",
+            "nptel_title": "Kinematics of Mechanisms and Machines",
+            "professor": "Prof. A. Dasgupta",
+            "week": 8,
+            "topics": "Analysis of gear trains (2.0 hr).",
+            "score": 0.504
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": "Dynamics of Machines",
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": "Vibration",
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

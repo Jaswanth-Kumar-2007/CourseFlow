@@ -1,0 +1,171 @@
+{
+  "id": 149,
+  "course_code": "BML604",
+  "cross_listed_codes": [],
+  "course_name": "Research Methodology and Biostatistics *",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "BSBM"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Neetika Ahlawat"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Research Methodology",
+        "score": 0.65,
+        "nptel_ids": [
+          "127106227"
+        ],
+        "professors": [
+          "Prof. Soumitro Banerjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Research (Research Methodology)",
+        "score": 0.572,
+        "nptel_ids": [
+          "121106007"
+        ],
+        "professors": [
+          "Dr. Prathap Haridoss, Prof. Edamana Prasad"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Research Methodology",
+        "score": 0.678,
+        "swayam_id": "cec26_lw10",
+        "national_coordinator": "CEC",
+        "host_institute": "National Law University, Delhi",
+        "instructors": "Prof.G.S.Bajpai",
+        "credits": 4,
+        "weeks": 15,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_lw10/preview"
+      },
+      {
+        "title": "MCO-03: Research Methodology and Statistical Analysis",
+        "score": 0.561,
+        "swayam_id": "nou26_cm14",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Prof. Subodh Kesharwani",
+        "credits": 6,
+        "weeks": 16,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_cm14/preview"
+      },
+      {
+        "title": "Business Research Methodology",
+        "score": 0.546,
+        "swayam_id": "ini26_cm09",
+        "national_coordinator": "INI",
+        "host_institute": "Banaras Hindu University, Banaras",
+        "instructors": "Prof. S.C. Das",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-27",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_cm09/preview"
+      }
+    ]
+  }
+}

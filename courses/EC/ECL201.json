@@ -1,0 +1,187 @@
+{
+  "id": 41,
+  "course_code": "ECL201",
+  "cross_listed_codes": [],
+  "course_name": "Digital Design",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E/L-102",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-102"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Karthikeyan E"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "Nill",
+    "expression": {
+      "text": "Nill"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL203",
+      "percentage": 25
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Digital Electronics, Number system and arithmetic operations. Logic gates, Minimization of functions using Boolean identities and Karnaugh map. CMOS and its electrical properties. Combinational logic circuits: arithmetic circuits, code converters, comparators, multiplexers, decoders. Sequential circuits: latches and flip-flops, counters, shift-registers, finite state machines. Data converters: sample and hold circuits, ADCs and DACs. Semiconductor memories: ROM, SRAM, DRAM etc.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Digital Electronics, Number system and arithmetic operations. Logic gates, Minimization of functions using Boolean identities and Karnaugh map. CMOS and its electrical properties. Combinational logic circuits: arithmetic circuits, code converters, comparators, multiplexers, decoders. Sequential circuits: latches and flip-flops, counters, shift-registers, finite state machines. Data converters: sample and hold circuits, ADCs and DACs. Semiconductor memories: ROM, SRAM, DRAM etc"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital System Design",
+        "score": 0.526,
+        "nptel_ids": [
+          "108106177"
+        ],
+        "professors": [
+          "Prof. Neeraj Goel"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Digital IC Design",
+        "score": 0.486,
+        "nptel_ids": [
+          "108106158"
+        ],
+        "professors": [
+          "Prof. Janakiraman"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Digital Systems Design",
+        "score": 0.457,
+        "nptel_ids": [
+          "117105080"
+        ],
+        "professors": [
+          "Prof. D. Roychoudhury"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108105113",
+        "title": "Digital Circuits",
+        "professor": "Prof. Santanu Chattopadhyay",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105113",
+            "nptel_title": "Digital Circuits",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 9,
+            "topics": "Data Converters - Sample and hold circuits, ADCs, DACs",
+            "score": 0.393
+          },
+          {
+            "nptel_id": "108105113",
+            "nptel_title": "Digital Circuits",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 10,
+            "topics": "Semiconductor Memories - ROM, SRAM, DRAM",
+            "score": 0.312
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

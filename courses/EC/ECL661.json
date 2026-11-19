@@ -1,0 +1,107 @@
+{
+  "id": 425,
+  "course_code": "ECL661",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Antenna Engineering",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL302/EEL204",
+    "expression": {
+      "text": "ECL302/EEL204",
+      "course_codes": [
+        "ECL302",
+        "EEL204"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Vector potentials, Antenna related theorems and definitions, conventional antennas: dipole, monopole, and loop antennas, microstrip patch antenna, horn antenna, broadband antennas and matching techniques, antenna arrays and synthesis, advanced topics: multiple-input multiple-output (MIMO) antennas, isolation enhancement, practical aspects of phased array antenna design, multi- functional/reconfigurable antennas, on-chip antennas.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Vector potentials, Antenna related theorems and definitions, conventional antennas: dipole, monopole, and loop antennas, microstrip patch antenna, horn antenna, broadband antennas and matching techniques, antenna arrays and synthesis, advanced topics: multiple-input multiple-output (MIMO) antennas, isolation enhancement, practical aspects of phased array antenna design, multi- functional/reconfigurable antennas, on-chip antennas"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Advanced Antenna Theory",
+        "score": 0.541,
+        "nptel_ids": [
+          "117107035"
+        ],
+        "professors": [
+          "Dr. Amalendu Patnaik"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

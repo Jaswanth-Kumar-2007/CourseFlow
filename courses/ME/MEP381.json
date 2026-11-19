@@ -1,0 +1,221 @@
+{
+  "id": 110,
+  "course_code": "MEP381",
+  "cross_listed_codes": [],
+  "course_name": "Manufacturing and Metrology Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "Q/DEPT",
+        "slots": [
+          {
+            "id": "Q",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Rahul Jain"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Casting; Metal forming: Rolling, Extrusion, sheet metal forming, forging; Welding: Metal inert gas welding, TIG, gas welding, Spot welding, friction stir welding; Machining: Turning, milling, drilling; Metrology: Coordinate measuring machine, vernier calipers/screw gauge.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Casting"
+      },
+      {
+        "index": 2,
+        "title": "Metal forming",
+        "topics": "Rolling, Extrusion, sheet metal forming, forging"
+      },
+      {
+        "index": 3,
+        "title": "Welding",
+        "topics": "Metal inert gas welding, TIG, gas welding, Spot welding, friction stir welding"
+      },
+      {
+        "index": 4,
+        "title": "Machining",
+        "topics": "Turning, milling, drilling"
+      },
+      {
+        "index": 5,
+        "title": "Metrology",
+        "topics": "Coordinate measuring machine, vernier calipers/screw gauge"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Metrology",
+        "score": 0.425,
+        "nptel_ids": [
+          "112106179"
+        ],
+        "professors": [
+          "Dr. K. Sadashivappa"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.4,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112104204",
+        "title": "Manufacturing Process Technology - II",
+        "professor": "Dr. Shantanu Bhattacharya",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "112104195",
+        "title": "Manufacturing Process Technology -Part I",
+        "professor": "Dr. Shantanu Bhattacharya",
+        "modules_covered": [
+          1,
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112104204",
+            "nptel_title": "Manufacturing Process Technology - II",
+            "professor": "Dr. Shantanu Bhattacharya",
+            "week": 2,
+            "topics": "and 3: Casting processes",
+            "score": 0.593
+          },
+          {
+            "nptel_id": "112104195",
+            "nptel_title": "Manufacturing Process Technology -Part I",
+            "professor": "Dr. Shantanu Bhattacharya",
+            "week": 2,
+            "topics": "and 3: Casting processes",
+            "score": 0.593
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Metal forming",
+        "matches": [
+          {
+            "nptel_id": "112104204",
+            "nptel_title": "Manufacturing Process Technology - II",
+            "professor": "Dr. Shantanu Bhattacharya",
+            "week": 7,
+            "topics": "Metal Forming Processes",
+            "score": 0.521
+          },
+          {
+            "nptel_id": "112104195",
+            "nptel_title": "Manufacturing Process Technology -Part I",
+            "professor": "Dr. Shantanu Bhattacharya",
+            "week": 7,
+            "topics": "Metal Forming Processes",
+            "score": 0.521
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Welding",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Machining",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Metrology",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

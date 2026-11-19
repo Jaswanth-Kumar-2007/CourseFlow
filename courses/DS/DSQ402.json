@@ -1,0 +1,107 @@
+{
+  "id": 26,
+  "course_code": "DSQ402",
+  "cross_listed_codes": [],
+  "course_name": "BTech Project - II",
+  "level": 4,
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-6",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 6
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE - DSAI"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "V,P/DEPT",
+        "slots": [
+          {
+            "id": "V",
+            "occurrences": [
+              1
+            ]
+          },
+          {
+            "id": "P",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Dhiman Saha",
+        "Dr. Amit Kumar Dhar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "The student are expected to work towards the goals set in DSQ401. At the end of the project students are expected to demonstrate a solution and possible future work on the same problem. Students need to submit a report outlining the details of the problem, including a literature survey and various results obtained along with their solutions.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "The student are expected to work towards the goals set in DSQ401. At the end of the project students are expected to demonstrate a solution and possible future work on the same problem. Students need to submit a report outlining the details of the problem, including a literature survey and various results obtained along with their solutions"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "not_applicable",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "not_applicable",
+    "matches": []
+  }
+}

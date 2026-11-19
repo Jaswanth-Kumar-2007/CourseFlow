@@ -1,0 +1,172 @@
+{
+  "id": 380,
+  "course_code": "CSL504",
+  "cross_listed_codes": [],
+  "course_name": "Graph Theory and Applications",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL201",
+      "percentage": 10
+    },
+    {
+      "raw": "CS502-old (90%)",
+      "percentage_raw": "90%"
+    }
+  ],
+  "syllabus": {
+    "raw": "Fundamental concepts and definitions of graph theory: Graphs, digraphs, representation of graphs, isomorphism, graphic sequences, bipartite graphs. Trees and distance in graphs. Matchings and covers, Independent sets, Hall's theorem, Tutte's theorem, Stable Matchings. Cuts and Connectivity: Cut vertices, Cut edges, Vertex connectivity, Edge connectivity, blocks, Menger's theorem. Graph Coloring: Vertex coloring, Brooks theorem, Turan's theorem, color critical graphs, line graphs, edge coloring, Vizing's theorem. Eulerian Graphs, Hamiltonian Graph sand Applications. Planar Graphs: Euler's formula, coloring of planar graphs, Kuratowski's theorem, outer planar graphs. Graph classes: Interval graphs, Chordal graphs, Split graphs, Comparable and Co-comparable graphs, Perfect graphs.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Fundamental concepts and definitions of graph theory",
+        "topics": "Graphs, digraphs, representation of graphs, isomorphism, graphic sequences, bipartite graphs. Trees and distance in graphs. Matchings and covers, Independent sets, Hall's theorem, Tutte's theorem, Stable Matchings. Cuts and Connectivity: Cut vertices, Cut edges, Vertex connectivity, Edge connectivity, blocks, Menger's theorem. Graph Coloring: Vertex coloring, Brooks theorem, Turan's theorem, color critical graphs, line graphs, edge coloring, Vizing's theorem. Eulerian Graphs, Hamiltonian Graph sand Applications. Planar Graphs: Euler's formula, coloring of planar graphs, Kuratowski's theorem, outer planar graphs. Graph classes: Interval graphs, Chordal graphs, Split graphs, Comparable and Co-comparable graphs, Perfect graphs"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Graph Theory",
+        "score": 0.501,
+        "nptel_ids": [
+          "106108054",
+          "111106050",
+          "111106102"
+        ],
+        "professors": [
+          "Dr. L. Sunil Chandran",
+          "Dr. Soumen Maity",
+          "Prof. S.A. Choudum"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Advanced Graph Theory",
+        "score": 0.385,
+        "nptel_ids": [
+          "106104170"
+        ],
+        "professors": [
+          "Dr.Rajiv Misra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111106102",
+        "title": "Graph Theory",
+        "professor": "Dr. Soumen Maity",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "106104170",
+        "title": "Advanced Graph Theory",
+        "professor": "Dr.Rajiv Misra",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Fundamental concepts and definitions of graph theory",
+        "matches": [
+          {
+            "nptel_id": "111106102",
+            "nptel_title": "Graph Theory",
+            "professor": "Dr. Soumen Maity",
+            "week": 8,
+            "topics": "Planar graphs; Coloring of graphs",
+            "score": 0.269
+          },
+          {
+            "nptel_id": "106104170",
+            "nptel_title": "Advanced Graph Theory",
+            "professor": "Dr.Rajiv Misra",
+            "week": 7,
+            "topics": "Planar Graphs, Characterization of Planar Graphs, Kuratowski's Theorem, Wagner's Theorem.",
+            "score": 0.256
+          },
+          {
+            "nptel_id": "106104170",
+            "nptel_title": "Advanced Graph Theory",
+            "professor": "Dr.Rajiv Misra",
+            "week": 6,
+            "topics": "Vertex Coloring and Upper Bounds, Brooks' Theorem and Color-Critical Graphs, Counting Proper Colorings.",
+            "score": 0.234
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

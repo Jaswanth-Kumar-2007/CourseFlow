@@ -1,0 +1,343 @@
+{
+  "id": 6,
+  "course_code": "BML513",
+  "cross_listed_codes": [],
+  "course_name": "Biochemistry",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "BSBM"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "BSBM",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C12/L-103",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "L-103"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ashish Kumar Tripathi"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "BML101",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Properties of water – Water as biological solvents, role of water for life on earth, physiological buffers, fitness of aqueous environment for living organisms, Henderson Hasselbach equations; Biomolecules – Nucleic acids, proteins, carbohydrates, lipids and vitamins – their structure, function and metabolism. Central dogma. Helical structure of DNA and RNA; Protein – Different level of structure and folding, Ramachandran plot and its significant, intermolecular interactions. Glycoproteins and glycolipids. Structure determination – Experimental methods to identify biomolecular structures: NMR, Xray crystallography, cryo-electron microscopy; Enzymes kinetics – Michaelis-Menten kinetics, lock and key hypothesis, enzyme inhibitors. RNA enzymes (ribozymes). Enzyme engineering and its applications; Membrane proteins – Lipid bilayer structure and their assembly. Membrane proteins, transporters, channels, receptors and GPCRs; Respiration – Glycolysis, TCA cycle and oxidative phosphorylation. Role of mitochondria; Photosynthesis – Light and dark reactions, photophosphorylation, pentose phosphate pathway.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Properties of water – Water as biological solvents, role of water for life on earth, physiological buffers, fitness of aqueous environment for living organisms, Henderson Hasselbach equations"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Biomolecules – Nucleic acids, proteins, carbohydrates, lipids and vitamins – their structure, function and metabolism. Central dogma. Helical structure of DNA and RNA"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Protein – Different level of structure and folding, Ramachandran plot and its significant, intermolecular interactions. Glycoproteins and glycolipids. Structure determination – Experimental methods to identify biomolecular structures: NMR, Xray crystallography, cryo-electron microscopy"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Enzymes kinetics – Michaelis-Menten kinetics, lock and key hypothesis, enzyme inhibitors. RNA enzymes (ribozymes). Enzyme engineering and its applications"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Membrane proteins – Lipid bilayer structure and their assembly. Membrane proteins, transporters, channels, receptors and GPCRs"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Respiration – Glycolysis, TCA cycle and oxidative phosphorylation. Role of mitochondria"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Photosynthesis – Light and dark reactions, photophosphorylation, pentose phosphate pathway"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "BioChemistry I",
+        "score": 0.585,
+        "nptel_ids": [
+          "102105034"
+        ],
+        "professors": [
+          "Prof. S. Dasgupta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Biochemistry",
+        "score": 0.556,
+        "nptel_ids": [
+          "104105076"
+        ],
+        "professors": [
+          "Prof. S. Dasgupta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Biochemistry _ IITM",
+        "score": 0.439,
+        "nptel_ids": [
+          "102106087"
+        ],
+        "professors": [
+          "Prof. Subramaniam K"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.57,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "102106087",
+        "title": "Biochemistry _ IITM",
+        "professor": "Prof. Subramaniam K",
+        "modules_covered": [
+          4,
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "104105076",
+        "title": "Biochemistry",
+        "professor": "Prof. S. Dasgupta",
+        "modules_covered": [
+          2,
+          4
+        ]
+      },
+      {
+        "nptel_id": "104105102",
+        "title": "Experimental Biochemistry",
+        "professor": "Prof. Swagata Dasgupta \n, Prof. Soumya De",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104105076",
+            "nptel_title": "Biochemistry",
+            "professor": "Prof. S. Dasgupta",
+            "week": 8,
+            "topics": "Nucleic acids",
+            "score": 0.3
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102106087",
+            "nptel_title": "Biochemistry _ IITM",
+            "professor": "Prof. Subramaniam K",
+            "week": 4,
+            "topics": "Enzyme inhibitors; Carbohydrates",
+            "score": 0.255
+          },
+          {
+            "nptel_id": "104105076",
+            "nptel_title": "Biochemistry",
+            "professor": "Prof. S. Dasgupta",
+            "week": 4,
+            "topics": "Enzymes",
+            "score": 0.246
+          },
+          {
+            "nptel_id": "102106087",
+            "nptel_title": "Biochemistry _ IITM",
+            "professor": "Prof. Subramaniam K",
+            "week": 3,
+            "topics": "Enzymes",
+            "score": 0.246
+          },
+          {
+            "nptel_id": "104105102",
+            "nptel_title": "Experimental Biochemistry",
+            "professor": "Prof. Swagata Dasgupta \n, Prof. Soumya De",
+            "week": 8,
+            "topics": "Enzyme Kinetics",
+            "score": 0.223
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102106087",
+            "nptel_title": "Biochemistry _ IITM",
+            "professor": "Prof. Subramaniam K",
+            "week": 7,
+            "topics": "Citric acid cycle; oxidative phosphorylation; ATP synthesis",
+            "score": 0.328
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102106087",
+            "nptel_title": "Biochemistry _ IITM",
+            "professor": "Prof. Subramaniam K",
+            "week": 8,
+            "topics": "Photosynthesis",
+            "score": 0.235
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Biochemistry and Cell Biology",
+        "score": 0.425,
+        "swayam_id": "cec26_cy12",
+        "national_coordinator": "CEC",
+        "host_institute": "Devi Ahilya Vishwavidyalaya, Indore",
+        "instructors": "Dr. Anjana Jajoo",
+        "credits": 3,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_cy12/preview"
+      },
+      {
+        "title": "Analytical Techniques In Biochemistry",
+        "score": 0.365,
+        "swayam_id": "cec26_cy11",
+        "national_coordinator": "CEC",
+        "host_institute": "All India Institute of Medical Sciences, New Delhi",
+        "instructors": "Dr. Ashok Sharma",
+        "credits": 4,
+        "weeks": 15,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_cy11/preview"
+      }
+    ]
+  }
+}

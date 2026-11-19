@@ -1,0 +1,123 @@
+{
+  "id": 301,
+  "course_code": "MEL656",
+  "cross_listed_codes": [],
+  "course_name": "LASER Materials Processing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "NA",
+    "lecture": "NA",
+    "tutorial": "NA",
+    "practical": "NA"
+  },
+  "credits": {
+    "min": "NA",
+    "max": "NA"
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Kaushik Bandyopadhyay"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL251 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MEL251"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to laser, basics of laser, laser properties, advantages and disadvantages, application. Working principle of different industrial laser, CO2 Laser, Nd-YAG laser, Diode laser, Excimer laser, Fiber laser etc. Laser interaction with materials. Laser Safety. Physical demonstration of laser material processing. Laser cutting, drilling, welding and forming. Laser based surface engineering techniques. Laser assisted manufacturing processes.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to laser, basics of laser, laser properties, advantages and disadvantages, application. Working principle of different industrial laser, CO2 Laser, Nd-YAG laser, Diode laser, Excimer laser, Fiber laser etc. Laser interaction with materials. Laser Safety. Physical demonstration of laser material processing. Laser cutting, drilling, welding and forming. Laser based surface engineering techniques. Laser assisted manufacturing processes"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to LASER",
+        "score": 0.368,
+        "nptel_ids": [
+          "115102124"
+        ],
+        "professors": [],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

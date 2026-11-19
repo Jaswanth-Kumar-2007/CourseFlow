@@ -1,0 +1,89 @@
+{
+  "id": 434,
+  "course_code": "LAL245",
+  "cross_listed_codes": [],
+  "course_name": "Concepts of Personality Psychology",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to Personality Psychology- what is personality? Introduction to Schools of Personality Psychology. Selected Trait and type approaches- search for basis traits- Allport and Cattle, the big five personality traits, body type theory, raj as, ta mas and sattva theory, Friedman and Rosenman's theory. Psychoanalysis and Psychodynamic approaches- structure of the mind, psychosexual stages of development, neo-freudians. Behavioristic Approach- Skinners, Watson and Pavlov's experiments and theories. Humanistic Approach- Maslow's hierarchy of needs, the study of selfactualizing persons, Roger's theory of the self. Assessment of Personality- self report tests of personality, projective techniques, behavioural observations, interviews and biological methods.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Personality Psychology- what is personality? Introduction to Schools of Personality Psychology. Selected Trait and type approaches- search for basis traits- Allport and Cattle, the big five personality traits, body type theory, raj as, ta mas and sattva theory, Friedman and Rosenman's theory. Psychoanalysis and Psychodynamic approaches- structure of the mind, psychosexual stages of development, neo-freudians. Behavioristic Approach- Skinners, Watson and Pavlov's experiments and theories. Humanistic Approach- Maslow's hierarchy of needs, the study of selfactualizing persons, Roger's theory of the self. Assessment of Personality- self report tests of personality, projective techniques, behavioural observations, interviews and biological methods"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

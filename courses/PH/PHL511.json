@@ -1,0 +1,276 @@
+{
+  "id": 486,
+  "course_code": "PHL511",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Micro-and Nanofabrication and Electrical Characterization",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "PHL613",
+      "percentage": 10
+    },
+    {
+      "course_code": "MML556",
+      "percentage": 5
+    },
+    {
+      "course_code": "MML351",
+      "percentage": 15
+    },
+    {
+      "course_code": "PHL610",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Module 1: Cleanroom Introduction - Cleanroom classifications, contamination control, safety procedures; Gowning protocols, Equipment overview; Basic process flow structuring, Wafer type selection, and cleaning methods. Module 2: Lithography - Optical lithography fundamentals, Contact lithography; Mask design, Direct- laser writing, Different resists; Electron-beam lithography, Resolution limits, and Ion beam patterning. Module 3: Etching Processes - Wet etching: TMAH, KOH, HNA; Dry etching: plasma etching, Reactive Ion Etching (RIE), Deep Reactive Ion Etching (DRIE); Isotropic and Anisotropic etching, Etching curves, Selectivity. Module 4: Deposition Techniques - Thermal and electron-beam evaporation, Sputtering; Atomic Layer Deposition (ALO), Chemical Vapor Deposition (CVD); Spin coating and Thin-film growth dynamics. Module 5: Bonding and Packaging - Wafer dicing, Scribing and Cleaving; Mechanical scribing and laser scribing, Wafer bonding, Die bonding; Wire bonding, and chip-mounting techniques. Module 6: Electrical Characterization Techniques - Two-probe & four-probe measurements: principles, contact resistance; Sheet resistance, Van der Pauw method (theory, carrier concentration, mobility); Hall effect measurements, and Temperature-dependent I-V characterization.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "topics": "Cleanroom Introduction - Cleanroom classifications, contamination control, safety procedures"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Gowning protocols, Equipment overview"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Basic process flow structuring, Wafer type selection, and cleaning methods. Module 2: Lithography - Optical lithography fundamentals, Contact lithography"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Mask design, Direct- laser writing, Different resists"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Electron-beam lithography, Resolution limits, and Ion beam patterning. Module 3: Etching Processes - Wet etching: TMAH, KOH, HNA"
+      },
+      {
+        "index": 6,
+        "title": "Dry etching",
+        "topics": "plasma etching, Reactive Ion Etching (RIE), Deep Reactive Ion Etching (DRIE)"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Isotropic and Anisotropic etching, Etching curves, Selectivity. Module 4: Deposition Techniques - Thermal and electron-beam evaporation, Sputtering"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Atomic Layer Deposition (ALO), Chemical Vapor Deposition (CVD)"
+      },
+      {
+        "index": 9,
+        "title": "Spin coating and Thin-film growth dynamics. Module 5",
+        "topics": "Bonding and Packaging - Wafer dicing, Scribing and Cleaving"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Mechanical scribing and laser scribing, Wafer bonding, Die bonding"
+      },
+      {
+        "index": 11,
+        "title": "Wire bonding, and chip-mounting techniques. Module 6",
+        "topics": "Electrical Characterization Techniques - Two-probe & four-probe measurements: principles, contact resistance"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Sheet resistance, Van der Pauw method (theory, carrier concentration, mobility)"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "Hall effect measurements, and Temperature-dependent I-V characterization"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Fundamentals of micro and nanofabrication",
+        "score": 0.408,
+        "nptel_ids": [
+          "102108078"
+        ],
+        "professors": [
+          "Prof Sushobhan Avasti, Prof. Shankar Selvaraja"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.15,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "102108078",
+        "title": "Fundamentals of micro and nanofabrication",
+        "professor": "Prof Sushobhan Avasti, Prof. Shankar Selvaraja",
+        "modules_covered": [
+          3,
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102108078",
+            "nptel_title": "Fundamentals of micro and nanofabrication",
+            "professor": "Prof Sushobhan Avasti, Prof. Shankar Selvaraja",
+            "week": 8,
+            "topics": "Lithography 1",
+            "score": 0.331
+          },
+          {
+            "nptel_id": "102108078",
+            "nptel_title": "Fundamentals of micro and nanofabrication",
+            "professor": "Prof Sushobhan Avasti, Prof. Shankar Selvaraja",
+            "week": 9,
+            "topics": "Lithography 2",
+            "score": 0.331
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Dry etching",
+        "matches": [
+          {
+            "nptel_id": "102108078",
+            "nptel_title": "Fundamentals of micro and nanofabrication",
+            "professor": "Prof Sushobhan Avasti, Prof. Shankar Selvaraja",
+            "week": 11,
+            "topics": "Subtractive Process: Dry Etching",
+            "score": 0.266
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": "Spin coating and Thin-film growth dynamics. Module 5",
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": "Wire bonding, and chip-mounting techniques. Module 6",
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": 351,
+  "course_code": "BMP501",
+  "cross_listed_codes": [],
+  "course_name": "Biomedical Engineering Lab",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "0-0-2",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "BMP581",
+      "percentage": 10
+    },
+    {
+      "course_code": "BMP582",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Physiological Principles: Basic human physiology relevant to device design, including anatomy, histology, and system functions. Introduction to Biomedical Device Engineering: Overview of the field, ethical considerations, and the role of biomedical engineers. Medical Device Design: Design process, materials selection, biocompatibility, and sterilization methods. Medical Device Regulations and Standards: Regulatory approval processes, ISO standards, and other regulatory requirements. Hands on training on medical equipments: Physiological Monitoring Systems, stethoscope, BP Apparatus, Pulse Oximeter, audiometer, syringe pump, infusion devices, wearable devices, etc. Diagnostic Devices: Design and application of devices like X-ray, ultrasound, ECG, EEG, EMG, and medical imaging technologies.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Physiological Principles",
+        "topics": "Basic human physiology relevant to device design, including anatomy, histology, and system functions. Introduction to Biomedical Device Engineering: Overview of the field, ethical considerations, and the role of biomedical engineers. Medical Device Design: Design process, materials selection, biocompatibility, and sterilization methods. Medical Device Regulations and Standards: Regulatory approval processes, ISO standards, and other regulatory requirements. Hands on training on medical equipments: Physiological Monitoring Systems, stethoscope, BP Apparatus, Pulse Oximeter, audiometer, syringe pump, infusion devices, wearable devices, etc. Diagnostic Devices: Design and application of devices like X-ray, ultrasound, ECG, EEG, EMG, and medical imaging technologies"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Statistics for Biomedical Engineers",
+        "score": 0.384,
+        "nptel_ids": [
+          "102106457"
+        ],
+        "professors": [
+          "Prof. Babji Srinivasan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Physiological Principles",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

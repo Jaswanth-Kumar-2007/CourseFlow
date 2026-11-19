@@ -1,0 +1,185 @@
+{
+  "id": 109,
+  "course_code": "MEP371",
+  "cross_listed_codes": [],
+  "course_name": "Thermal and Fluid Engineering Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "O/DEPT",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Udayraj"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Experiments to demonstrate major and minor pipe losses, Bernoulli's principle, Flow regimes, flow measurement devices, performance of turbines, hydraulic/pneumatic systems will be covered under fluid mechanics and machine domain; Whereas experiments to demonstrate different modes of heat transfer (Conduction, Convection and Radiation), and the performance of refrigerator, air conditioner, internal combustion engine will be covered under the domain of thermal engineering.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Experiments to demonstrate major and minor pipe losses, Bernoulli's principle, Flow regimes, flow measurement devices, performance of turbines, hydraulic/pneumatic systems will be covered under fluid mechanics and machine domain"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Whereas experiments to demonstrate different modes of heat transfer (Conduction, Convection and Radiation), and the performance of refrigerator, air conditioner, internal combustion engine will be covered under the domain of thermal engineering"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Introduction to Fluid Mechanics and Fluid Engineering",
+        "score": 0.377,
+        "nptel_ids": [
+          "112105183"
+        ],
+        "professors": [
+          "Prof. S. Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Thermal Engineering: Basic and Applied",
+        "score": 0.361,
+        "nptel_ids": [
+          "112103316"
+        ],
+        "professors": [
+          "Prof. Pranab K. Mondal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "103105218",
+        "title": "Chemical Engineering Fluid Dynamics and Heat Transfer",
+        "professor": "Prof. Rabibrata Mukherjee, Prof. Arnab Atta",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "126105018",
+        "title": "Thermal Operations in Food Process Engineering: Theory and Applications",
+        "professor": "Prof. Tridib Kumar Goswami",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "103105218",
+            "nptel_title": "Chemical Engineering Fluid Dynamics and Heat Transfer",
+            "professor": "Prof. Rabibrata Mukherjee, Prof. Arnab Atta",
+            "week": 7,
+            "topics": "Fundamentals and mechanism of heat transfer: Conduction, Convection, and Radiation, Differential equations of heat transfer",
+            "score": 0.301
+          },
+          {
+            "nptel_id": "126105018",
+            "nptel_title": "Thermal Operations in Food Process Engineering: Theory and Applications",
+            "professor": "Prof. Tridib Kumar Goswami",
+            "week": 4,
+            "topics": "Transient heat transfer by conduction",
+            "score": 0.234
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

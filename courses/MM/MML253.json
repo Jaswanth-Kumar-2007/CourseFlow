@@ -1,0 +1,265 @@
+{
+  "id": 313,
+  "course_code": "MML253",
+  "cross_listed_codes": [],
+  "course_name": "Computational Materials Science and Engineering",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Milan Kumar Jena"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML554",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to computational material science and engineering – Goal and various approaches; Multiscale Simulation Methods – Finite element analysis, Monte Carlo Method, Molecular Dynamics, ab initio methods; Specific computer literacy required for computational material science: Linux, bash scripting, MATLAB; Atomistic theory of matter: Basics of quantum mechanics, Hartree-Fock theory, basis sets; Statistical mechanics of materials: equilibrium and non-equilibrium systems and ensembles, microcanonical, canonical, grand canonical ensembles; Stochastic processes and stochastic modelling: Genetic algorithm for atomic clusters; Introduction to basics of coarse graining in materials simulation: energy-, force-matching, and structure-based coarse graining.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to computational material science and engineering – Goal and various approaches"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Multiscale Simulation Methods – Finite element analysis, Monte Carlo Method, Molecular Dynamics, ab initio methods"
+      },
+      {
+        "index": 3,
+        "title": "Specific computer literacy required for computational material science",
+        "topics": "Linux, bash scripting, MATLAB"
+      },
+      {
+        "index": 4,
+        "title": "Atomistic theory of matter",
+        "topics": "Basics of quantum mechanics, Hartree-Fock theory, basis sets"
+      },
+      {
+        "index": 5,
+        "title": "Statistical mechanics of materials",
+        "topics": "equilibrium and non-equilibrium systems and ensembles, microcanonical, canonical, grand canonical ensembles"
+      },
+      {
+        "index": 6,
+        "title": "Stochastic processes and stochastic modelling",
+        "topics": "Genetic algorithm for atomic clusters"
+      },
+      {
+        "index": 7,
+        "title": "Introduction to basics of coarse graining in materials simulation",
+        "topics": "energy-, force-matching, and structure-based coarse graining"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Computational Approach to Materials Science and Engineering",
+        "score": 0.535,
+        "nptel_ids": [
+          "113101002"
+        ],
+        "professors": [
+          "Dr. Prita Pant, Dr. M.P. Gururajan"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Computational Science in Engineering",
+        "score": 0.527,
+        "nptel_ids": [
+          "101104086"
+        ],
+        "professors": [
+          "Prof. Ashoke De"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Material Science and Engineering",
+        "score": 0.504,
+        "nptel_ids": [
+          "113107078"
+        ],
+        "professors": [
+          "Dr. Vivek Pancholi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.29,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112106289",
+        "title": "Foundations of Computational Materials Modelling",
+        "professor": "Dr.Narasimhan Swaminathan",
+        "modules_covered": [
+          1,
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112106289",
+            "nptel_title": "Foundations of Computational Materials Modelling",
+            "professor": "Dr.Narasimhan Swaminathan",
+            "week": 1,
+            "topics": "Introduction to Computational Modeling",
+            "score": 0.268
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Specific computer literacy required for computational material science",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Atomistic theory of matter",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Statistical mechanics of materials",
+        "matches": [
+          {
+            "nptel_id": "112106289",
+            "nptel_title": "Foundations of Computational Materials Modelling",
+            "professor": "Dr.Narasimhan Swaminathan",
+            "week": 7,
+            "topics": "Statistical Mechanics",
+            "score": 0.289
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Stochastic processes and stochastic modelling",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Introduction to basics of coarse graining in materials simulation",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Material Science",
+        "score": 0.389,
+        "swayam_id": "nou26_mm03",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Shashank Shrivastava",
+        "credits": 3,
+        "weeks": 16,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_mm03/preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "id": 196,
+  "course_code": "DSP352",
+  "cross_listed_codes": [],
+  "course_name": "Big Data Analytics Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-2",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "N23",
+        "slots": [
+          {
+            "id": "N",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL303",
+    "expression": {
+      "course_code": "CSL303"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Map Reduce Basic Design patterns: Word Count, Summarization, Indexing, Filtering, Top-K, Partitioning, Binning; Map Reduce Advanced Design patterns: Joins, Job Chaining, I/O Patterns; Map Reduce Scheduling with YARN; Hadoop Ecosystem: Pig, Hive, Hbase; Apache Spark; Apache Cassandra; MongoDB; Complete end-to-end pipeline in project mode.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Map Reduce Basic Design patterns",
+        "topics": "Word Count, Summarization, Indexing, Filtering, Top-K, Partitioning, Binning"
+      },
+      {
+        "index": 2,
+        "title": "Map Reduce Advanced Design patterns",
+        "topics": "Joins, Job Chaining, I/O Patterns"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Map Reduce Scheduling with YARN"
+      },
+      {
+        "index": 4,
+        "title": "Hadoop Ecosystem",
+        "topics": "Pig, Hive, Hbase"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Apache Spark"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Apache Cassandra"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "MongoDB"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Complete end-to-end pipeline in project mode"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Introduction to Data analytics",
+        "score": 0.402,
+        "nptel_ids": [
+          "110106072"
+        ],
+        "professors": [
+          "Prof. Nandan Sudarsanam, Dr. Balaraman Ravindran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Map Reduce Basic Design patterns",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Map Reduce Advanced Design patterns",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Hadoop Ecosystem",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Data Analytics",
+        "score": 0.531,
+        "swayam_id": "ntr26_ed134",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. Chandan Chakraborty & Dr. Samir Roy",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed134/preview"
+      }
+    ]
+  }
+}

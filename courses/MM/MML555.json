@@ -1,0 +1,121 @@
+{
+  "id": 318,
+  "course_code": "MML555",
+  "cross_listed_codes": [],
+  "course_name": "Microstructural Engineering of Structural Materials",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nithin B"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML551",
+      "percentage": 5
+    },
+    {
+      "course_code": "MEL659",
+      "percentage": 10
+    },
+    {
+      "course_code": "MML204",
+      "percentage": 10
+    },
+    {
+      "course_code": "MML202",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Basics of solidifications, microstructures, and solid-state phase transformation in relation to processing: Basics of solidifications, Microstructural constituents, Solid-state phase transformation and Thermo- mechanical processing. Case studies of some structural materials. Steels: Microstructure and processing - Introduction to the history of Iron and Steel with a bird’s eye view on applications over the years. Introduction to Fe-C phase diagram: Classification of Iron and Steel alloys, various phase transformations. Introduction to Ferritic, Austenitic, and Martensitic steels with their applications and various alloying additions to attain these phases. Understanding the role of kinetics in phase transformation, displacive and Reconstructive transformation in steels, and their effect on microstructure evolution and mechanical properties. Microstructural tailoring based on atomic mechanisms and phase transformation kinetics of advanced high-strength steels (TRIP, TWIP, IF, Dual-Phase, and Bainitic steels)-the interdependence of alloying addition, stacking fault energies, cooling rate, and temperatures. Understanding the effect of microstructure on the properties of various steels and focusing on tuning the microstructures for applications (Case Studies). Light metals and alloys (Al-based and Ti-based): History of Aluminium alloys and their classifications, Strengthening Mechanisms in Al alloys, Case studies for the application of heat-treatable and non- heat-treatable Al alloys, Introduction and classification of Titanium alloys. Phase diagrams of various Ti alloys and phase transformations involved, Properties of various phases and influence on mechanical behavior, Role of heat treatments and thermo-mechanical processing routes to attain various, microstructures in different Ti alloys, Case studies for applications of various Ti alloys. Superalloys: Microstructure and high-temperature properties - Introduction to superalloys with their classification and applications, Various phases present in superalloys, the criticality of alloying additions in achieving various phases, and their stability, Defects in superalloys: Partial Dislocations, Stacking Faults, Anti Phase Boundaries, KW locks, Strengthening Mechanisms in superalloys. Yield Strength Anomaly, Creep, and Fatigue properties, Single crystal superalloys: Introduction to Bridgman route for production, advantages over directionally solidified and conventional cast alloys, Case studies: Application of superalloys as turbine disc and turbine blade materials, microstructural engineering involved in tuning the alloys, Discussion on design aspects of blade, introduction to thermal barrier coatings for improving operating temperatures.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Basics of solidifications, microstructures, and solid-state phase transformation in relation to processing: Basics of solidifications, Microstructural constituents, Solid-state phase transformation and Thermo- mechanical processing. Case studies of some structural materials. Steels: Microstructure and processing - Introduction to the history of Iron and Steel with a bird’s eye view on applications over the years. Introduction to Fe-C phase diagram: Classification of Iron and Steel alloys, various phase transformations. Introduction to Ferritic, Austenitic, and Martensitic steels with their applications and various alloying additions to attain these phases. Understanding the role of kinetics in phase transformation, displacive and Reconstructive transformation in steels, and their effect on microstructure evolution and mechanical properties. Microstructural tailoring based on atomic mechanisms and phase transformation kinetics of advanced high-strength steels (TRIP, TWIP, IF, Dual-Phase, and Bainitic steels)-the interdependence of alloying addition, stacking fault energies, cooling rate, and temperatures. Understanding the effect of microstructure on the properties of various steels and focusing on tuning the microstructures for applications (Case Studies). Light metals and alloys (Al-based and Ti-based): History of Aluminium alloys and their classifications, Strengthening Mechanisms in Al alloys, Case studies for the application of heat-treatable and non- heat-treatable Al alloys, Introduction and classification of Titanium alloys. Phase diagrams of various Ti alloys and phase transformations involved, Properties of various phases and influence on mechanical behavior, Role of heat treatments and thermo-mechanical processing routes to attain various, microstructures in different Ti alloys, Case studies for applications of various Ti alloys. Superalloys: Microstructure and high-temperature properties - Introduction to superalloys with their classification and applications, Various phases present in superalloys, the criticality of alloying additions in achieving various phases, and their stability, Defects in superalloys: Partial Dislocations, Stacking Faults, Anti Phase Boundaries, KW locks, Strengthening Mechanisms in superalloys. Yield Strength Anomaly, Creep, and Fatigue properties, Single crystal superalloys: Introduction to Bridgman route for production, advantages over directionally solidified and conventional cast alloys, Case studies: Application of superalloys as turbine disc and turbine blade materials, microstructural engineering involved in tuning the alloys, Discussion on design aspects of blade, introduction to thermal barrier coatings for improving operating temperatures"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

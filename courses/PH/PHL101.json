@@ -1,0 +1,249 @@
+{
+  "id": 142,
+  "course_code": "PHL101",
+  "cross_listed_codes": [],
+  "course_name": "Physics for Engineers",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "PH"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G/L-209(LH300)",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-209(LH300)"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "E2/Batch-1 L-201,Batch-2 L-202,Batch -3\nL-205,Batch -4 L-206,Batch -5 L-207,\nBatch-6 L-208",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Mahavir Sharma",
+        "Dr. Praveen Kumar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Mechanics -generalized coordinates, Lagrangian and Hamiltonian formulation, simple, damped, forced –oscillations; Optics -interference, diffraction, polarization, LASER; Electromagnetism -Maxwell equation, dielectrics, metals, theory of radiation; Modern physics –atomic structure, quantum mechanics, photoelectric effect, relativity, nuclear physics; Astrophysics -Kepler’s problem, stars, white-dwarfs, neutron stars, black holes, geometry of the universe, Materials property -electrical, thermal, magnetic, mechanical properties.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Mechanics -generalized coordinates, Lagrangian and Hamiltonian formulation, simple, damped, forced –oscillations"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Optics -interference, diffraction, polarization, LASER"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Electromagnetism -Maxwell equation, dielectrics, metals, theory of radiation"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Modern physics –atomic structure, quantum mechanics, photoelectric effect, relativity, nuclear physics"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Astrophysics -Kepler’s problem, stars, white-dwarfs, neutron stars, black holes, geometry of the universe, Materials property -electrical, thermal, magnetic, mechanical properties"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Engineering Physics I",
+        "score": 0.407,
+        "nptel_ids": [
+          "122107035"
+        ],
+        "professors": [
+          "Prof. G.D. Verma, Prof.  M. K. Srivastava                                       , Prof. B. K. Patra, Prof. Rajdeep Chatterjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Engineering Physics II",
+        "score": 0.385,
+        "nptel_ids": [
+          "122101002",
+          "122104016"
+        ],
+        "professors": [
+          "Prof. D.K. Ghosh",
+          "Prof. V. Ravishankar, Prof. S. Raychaudhuri"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Engineering Physics I (Theory)",
+        "score": 0.353,
+        "nptel_ids": [
+          "122103011"
+        ],
+        "professors": [
+          "Prof. Alika Khare , Prof. Pratima Agarwal, Prof. S. Ravi"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

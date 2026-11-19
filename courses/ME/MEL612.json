@@ -1,0 +1,638 @@
+{
+  "id": 115,
+  "course_code": "MEL612",
+  "cross_listed_codes": [],
+  "course_name": "Conduction and Radiation Heat Transfer",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ME - TF"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B/L-205",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-205"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Pravesh C Shukla"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL313 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MEL313"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "ME313",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Conduction; Derivation of heat conduction equation; Summary of basic 1D conduction; Fins with variable cross-section; Multi-dimensional steady and unsteady problems in Cartesian and Cylindrical coordinates. Semi-infinite solids; Duhamel’s Superposition Integral; Solidification and Melting; Inverse heat conduction; Microscale heat transfer; Radiation; Physical mechanism. Laws of thermal radiation. Radiation properties of surfaces; View factors for diffuse radiation. Radiation exchange in black and diffuse-gray enclosures; Radiation effects in temperature measurement. Enclosure theory for surfaces with wall temperatures that are continuous functions of space. Spectrally diffuse enclosure surfaces. Specularly reflecting surfaces; The equation of radiative properties in participating media. Radiative properties of molecular gases. Approximate solution methods for one-dimensional media: The optically thin and optically thick approximations; Radiation in participating media: Gas radiation; Combined Conduction and Radiation: Example of a spacecraft radiator. Solar radiation. Greenhouse effect.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Conduction"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Derivation of heat conduction equation"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Summary of basic 1D conduction"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Fins with variable cross-section"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Multi-dimensional steady and unsteady problems in Cartesian and Cylindrical coordinates. Semi-infinite solids"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Duhamel’s Superposition Integral"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Solidification and Melting"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Inverse heat conduction"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Microscale heat transfer"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Radiation"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Physical mechanism. Laws of thermal radiation. Radiation properties of surfaces"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "View factors for diffuse radiation. Radiation exchange in black and diffuse-gray enclosures"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "Radiation effects in temperature measurement. Enclosure theory for surfaces with wall temperatures that are continuous functions of space. Spectrally diffuse enclosure surfaces. Specularly reflecting surfaces"
+      },
+      {
+        "index": 14,
+        "title": null,
+        "topics": "The equation of radiative properties in participating media. Radiative properties of molecular gases. Approximate solution methods for one-dimensional media: The optically thin and optically thick approximations"
+      },
+      {
+        "index": 15,
+        "title": "Radiation in participating media",
+        "topics": "Gas radiation"
+      },
+      {
+        "index": 16,
+        "title": "Combined Conduction and Radiation",
+        "topics": "Example of a spacecraft radiator. Solar radiation. Greenhouse effect"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Radiation Heat Transfer",
+        "score": 0.622,
+        "nptel_ids": [
+          "119108004"
+        ],
+        "professors": [
+          "Prof. J. Srinivasan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Conduction And Radiation",
+        "score": 0.568,
+        "nptel_ids": [
+          "112106155"
+        ],
+        "professors": [
+          "Prof. C. Balaji"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.69,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112103276",
+        "title": "Fundamentals of Conduction and Radiation",
+        "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+        "modules_covered": [
+          1,
+          2,
+          8,
+          9,
+          10,
+          12,
+          14,
+          15
+        ]
+      },
+      {
+        "nptel_id": "103101137",
+        "title": "Heat transfer",
+        "professor": "Prof. Ganesh A. Viswanathan",
+        "modules_covered": [
+          1,
+          4,
+          9,
+          10,
+          12,
+          13
+        ]
+      },
+      {
+        "nptel_id": "112105271",
+        "title": "Conduction and Convection Heat Transfer",
+        "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+        "modules_covered": [
+          1,
+          2,
+          8,
+          9
+        ]
+      },
+      {
+        "nptel_id": "112107256",
+        "title": "Radiative Heat Transfer",
+        "professor": "Prof. Ankit Bansal",
+        "modules_covered": [
+          11,
+          14,
+          15
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 2,
+            "topics": "Introduction to Conduction",
+            "score": 0.563
+          },
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 1,
+            "topics": "Introduction to Conduction",
+            "score": 0.563
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 2,
+            "topics": "Introduction to Conduction",
+            "score": 0.563
+          },
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 8,
+            "topics": "Numerical Methods in Conduction",
+            "score": 0.42
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 7,
+            "topics": "Transient Heat Conduction",
+            "score": 0.404
+          },
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 3,
+            "topics": "1-D Steady-state Heat Conduction",
+            "score": 0.368
+          },
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 2,
+            "topics": "1-D Steady State Heat Conduction",
+            "score": 0.368
+          },
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 5,
+            "topics": "2-D Steady State Heat Conduction; Transient Heat Conduction - Lumped Analysis",
+            "score": 0.341
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 11,
+            "topics": "Extended Surfaces III - Varying Cross-section area",
+            "score": 0.243
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 7,
+            "topics": "Transient Heat Conduction",
+            "score": 0.483
+          },
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 3,
+            "topics": "1-D Steady-state Heat Conduction",
+            "score": 0.44
+          },
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 2,
+            "topics": "1-D Steady State Heat Conduction",
+            "score": 0.44
+          },
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 5,
+            "topics": "2-D Steady State Heat Conduction; Transient Heat Conduction - Lumped Analysis",
+            "score": 0.407
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 1,
+            "topics": "Introduction to Heat Transfer",
+            "score": 0.439
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 16,
+            "topics": "Introduction to Convective Heat Transfer",
+            "score": 0.325
+          },
+          {
+            "nptel_id": "112108246",
+            "nptel_title": "Convective Heat Transfer",
+            "professor": "Prof. Saptarshi Basu",
+            "week": 1,
+            "topics": "Introduction to Convective Heat Transfer",
+            "score": 0.325
+          },
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 4,
+            "topics": "Heat Transfer from Extended Surfaces",
+            "score": 0.316
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 43,
+            "topics": "Radiation : Introduction",
+            "score": 0.531
+          },
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 11,
+            "topics": "Radiation Exchange between Surfaces",
+            "score": 0.366
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 55,
+            "topics": "More Examples : Volumetric Radiation",
+            "score": 0.346
+          },
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 9,
+            "topics": "Fundamentals of Radiation Heat Transfer",
+            "score": 0.34
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112107256",
+            "nptel_title": "Radiative Heat Transfer",
+            "professor": "Prof. Ankit Bansal",
+            "week": 1,
+            "topics": "Fundamentals of Thermal Radiation, Introduction, Basic Laws of Thermal Radiation, Introduction to Radiative Properties, Radiative Properties of Opaque Surfaces",
+            "score": 0.361
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "103105140",
+            "nptel_title": "Heat Transfer",
+            "professor": "Prof. Sunando Dasgupta",
+            "week": 12,
+            "topics": "Radiation Exchange Between Surfaces - The View Factor, Blackbody Radiation Exchange, Radiation Exchange Between Opaque, Diffuse, Gray Surfaces in an Enclosure, Radiation Exchange with Participating Media",
+            "score": 0.375
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 52,
+            "topics": "Diffuse, Gray Surfaces in an Enclosure",
+            "score": 0.315
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 49,
+            "topics": "Radiation Exchange - View Factor",
+            "score": 0.301
+          },
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 11,
+            "topics": "Radiation Exchange between Surfaces",
+            "score": 0.282
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 52,
+            "topics": "Diffuse, Gray Surfaces in an Enclosure",
+            "score": 0.239
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112107256",
+            "nptel_title": "Radiative Heat Transfer",
+            "professor": "Prof. Ankit Bansal",
+            "week": 7,
+            "topics": "Radiative Properties of Participating Media: Gas Properties, particle Properties",
+            "score": 0.402
+          },
+          {
+            "nptel_id": "112107256",
+            "nptel_title": "Radiative Heat Transfer",
+            "professor": "Prof. Ankit Bansal",
+            "week": 4,
+            "topics": "Equation of Radiative Transfer for participating media",
+            "score": 0.367
+          },
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 10,
+            "topics": "Radiative Properties of Real Surfaces",
+            "score": 0.276
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "title": "Radiation in participating media",
+        "matches": [
+          {
+            "nptel_id": "112103276",
+            "nptel_title": "Fundamentals of Conduction and Radiation",
+            "professor": "Dr. Amaresh Dalal, Prof. Dipankar N. Basu",
+            "week": 12,
+            "topics": "Radiation Exchange with Participating Media",
+            "score": 0.49
+          },
+          {
+            "nptel_id": "112107256",
+            "nptel_title": "Radiative Heat Transfer",
+            "professor": "Prof. Ankit Bansal",
+            "week": 7,
+            "topics": "Radiative Properties of Participating Media: Gas Properties, particle Properties",
+            "score": 0.411
+          },
+          {
+            "nptel_id": "112107256",
+            "nptel_title": "Radiative Heat Transfer",
+            "professor": "Prof. Ankit Bansal",
+            "week": 4,
+            "topics": "Equation of Radiative Transfer for participating media",
+            "score": 0.315
+          },
+          {
+            "nptel_id": "103105140",
+            "nptel_title": "Heat Transfer",
+            "professor": "Prof. Sunando Dasgupta",
+            "week": 12,
+            "topics": "Radiation Exchange Between Surfaces - The View Factor, Blackbody Radiation Exchange, Radiation Exchange Between Opaque, Diffuse, Gray Surfaces in an Enclosure, Radiation Exchange with Participating Media",
+            "score": 0.261
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "title": "Combined Conduction and Radiation",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

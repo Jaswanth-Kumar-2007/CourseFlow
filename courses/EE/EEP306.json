@@ -1,0 +1,319 @@
+{
+  "id": 235,
+  "course_code": "EEP306",
+  "cross_listed_codes": [],
+  "course_name": "Machines Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "U",
+        "slots": [
+          {
+            "id": "U",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Lalit Sahu"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL206, EEL301",
+    "expression": {
+      "text": "EEL206, EEL301",
+      "course_codes": [
+        "EEL206",
+        "EEL301"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "To Study open circuit and short circuit tests of single-phase transformer; To Study Polarity and Sumpner's test of a transformer; To Study Speed control of a DC shunt motor; To Study V, and inverted V curves of synchronous motor; To Study No load test and blocked rotor tests of a 3-phase induction motor; Determination of the open circuit characteristics of a 3-phase Synchronous generator; Determination of the open circuit characteristics of a DC shunt generator.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "To Study open circuit and short circuit tests of single-phase transformer"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "To Study Polarity and Sumpner's test of a transformer"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "To Study Speed control of a DC shunt motor"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "To Study V, and inverted V curves of synchronous motor"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "To Study No load test and blocked rotor tests of a 3-phase induction motor"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Determination of the open circuit characteristics of a 3-phase Synchronous generator"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Determination of the open circuit characteristics of a DC shunt generator"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Fluid Machines",
+        "score": 0.37,
+        "nptel_ids": [
+          "112105206"
+        ],
+        "professors": [
+          "Prof. Suman Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Dynamics of Machines",
+        "score": 0.365,
+        "nptel_ids": [
+          "112101096",
+          "112104114"
+        ],
+        "professors": [
+          "Prof. Amitabha Ghosh",
+          "Prof. C. Amarnath, Prof. K. Kurien Issac, Prof. P. Seshu"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.71,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108105155",
+        "title": "Electrical Machines - I",
+        "professor": "Prof. Tapas Kumar Bhattacharya",
+        "modules_covered": [
+          1,
+          3,
+          7
+        ]
+      },
+      {
+        "nptel_id": "108102146",
+        "title": "Electrical Machines",
+        "professor": "Prof. G.Bhuvaneshwari",
+        "modules_covered": [
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "108105131",
+        "title": "Electrical Machines - II",
+        "professor": "Prof. Tapas Kumar Bhattacharya",
+        "modules_covered": [
+          5
+        ]
+      },
+      {
+        "nptel_id": "108102372",
+        "title": "Computer-Aided Design of Electrical Machines",
+        "professor": "Prof. Bhim Singh",
+        "modules_covered": [
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105155",
+            "nptel_title": "Electrical Machines - I",
+            "professor": "Prof. Tapas Kumar Bhattacharya",
+            "week": 5,
+            "topics": "Open circuit and short circuit tests. Estimation of equivalent circuit parameters.",
+            "score": 0.549
+          },
+          {
+            "nptel_id": "108105155",
+            "nptel_title": "Electrical Machines - I",
+            "professor": "Prof. Tapas Kumar Bhattacharya",
+            "week": 1,
+            "topics": "Single phase Ideal transformer and basic equations. Its equivalent circuit.",
+            "score": 0.231
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105155",
+            "nptel_title": "Electrical Machines - I",
+            "professor": "Prof. Tapas Kumar Bhattacharya",
+            "week": 12,
+            "topics": "Starting, speed control and braking of DC motor. Testing.",
+            "score": 0.291
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108102146",
+            "nptel_title": "Electrical Machines",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 11,
+            "topics": "Single-phase induction motor",
+            "score": 0.394
+          },
+          {
+            "nptel_id": "108102146",
+            "nptel_title": "Electrical Machines",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 9,
+            "topics": "Single-phase induction motor",
+            "score": 0.394
+          },
+          {
+            "nptel_id": "108105131",
+            "nptel_title": "Electrical Machines - II",
+            "professor": "Prof. Tapas Kumar Bhattacharya",
+            "week": 7,
+            "topics": "Estimation of equivalent circuit parameters from no load and locked(blocked) rotor tests. Problem solving.",
+            "score": 0.34
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108102146",
+            "nptel_title": "Electrical Machines",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 12,
+            "topics": "Three-phase Synchronous Machine 204",
+            "score": 0.265
+          },
+          {
+            "nptel_id": "108102372",
+            "nptel_title": "Computer-Aided Design of Electrical Machines",
+            "professor": "Prof. Bhim Singh",
+            "week": 4,
+            "topics": "Design of Three-phase Synchronous Machines - I Design of Three-phase Synchronous Machines - II Design of Three-phase Synchronous Machines - III Design of Three-phase Synchronous Machines - IV",
+            "score": 0.26
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105155",
+            "nptel_title": "Electrical Machines - I",
+            "professor": "Prof. Tapas Kumar Bhattacharya",
+            "week": 9,
+            "topics": "Torque equation. Separately excited and shunt generator characteristics.",
+            "score": 0.263
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": 160,
+  "course_code": "CSL516",
+  "cross_listed_codes": [],
+  "course_name": "Parallelization of Programs",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Vishwesh Jatala"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS516",
+      "percentage": 90
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to parallel processing; Overview of parallel architectures; Performance of parallel programs; Parallel Programming on GPUs using CUDA: Introduction to GPUs and CUDA—CUDA Thread Organization -- GPU Memories -- Synchronization -- Optimizing Data Transfers – Case Studies. Extracting Parallelism from Sequential Programs: Dependency analysis and testing -- Compile-time parallelization techniques -- Run-time parallelization techniques.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to parallel processing"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Overview of parallel architectures"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Performance of parallel programs"
+      },
+      {
+        "index": 4,
+        "title": "Parallel Programming on GPUs using CUDA",
+        "topics": "Introduction to GPUs and CUDA—CUDA Thread Organization -- GPU Memories -- Synchronization -- Optimizing Data Transfers – Case Studies. Extracting Parallelism from Sequential Programs: Dependency analysis and testing -- Compile-time parallelization techniques -- Run-time parallelization techniques"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.75,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106103359",
+        "title": "Parallel Computer Architecture",
+        "professor": "Prof. Hemangee K. Kapoor",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "106103188",
+        "title": "Parallel Algorithms",
+        "professor": "Prof. Sajith Gopalan",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106103359",
+            "nptel_title": "Parallel Computer Architecture",
+            "professor": "Prof. Hemangee K. Kapoor",
+            "week": 1,
+            "topics": "Introduction to Parallel Architectures",
+            "score": 0.535
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106103359",
+            "nptel_title": "Parallel Computer Architecture",
+            "professor": "Prof. Hemangee K. Kapoor",
+            "week": 1,
+            "topics": "Introduction to Parallel Architectures",
+            "score": 0.607
+          },
+          {
+            "nptel_id": "106103359",
+            "nptel_title": "Parallel Computer Architecture",
+            "professor": "Prof. Hemangee K. Kapoor",
+            "week": 2,
+            "topics": "Parallel Programming models and Architectures",
+            "score": 0.244
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106103188",
+            "nptel_title": "Parallel Algorithms",
+            "professor": "Prof. Sajith Gopalan",
+            "week": 2,
+            "topics": "Performance of parallel algorithms,Basic techniques",
+            "score": 0.401
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Parallel Programming on GPUs using CUDA",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

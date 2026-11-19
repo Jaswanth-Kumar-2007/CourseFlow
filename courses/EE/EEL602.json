@@ -1,0 +1,201 @@
+{
+  "id": 228,
+  "course_code": "EEL602",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Sensing Techniques",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Snehanjan Acharyya"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL208",
+      "percentage": 25
+    }
+  ],
+  "syllabus": {
+    "raw": "Physical Sensors: Thermal Sensors – Motion Sensors – Force Sensors – Flow sensors – MEMS Sensors; Signal Conditioning Circuits: Bridges – Op amps – IA – Filters – FIR and IIR Filters; Chemical Sensors: Optical chemical sensor – biochemical sensor – enzyme sensor – Sensor array – Lab on chip/senor platform technology; Data Analysis: Statistical Parameters – Principal Component Analysis – Machine Learning Classifiers – Neural Network in designing Sensor Array; Sensors for Control Application: Robot Sensors Introduction – Vision sensors – Robotic Perception – Exteroceptive Sensors – Tactile Sensors – Interoceptive Sensors; Reconstruction: Feature extraction – State estimation – Kalman Filter – Multi Sensor Fusion – Environmental modelling.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Physical Sensors",
+        "topics": "Thermal Sensors – Motion Sensors – Force Sensors – Flow sensors – MEMS Sensors"
+      },
+      {
+        "index": 2,
+        "title": "Signal Conditioning Circuits",
+        "topics": "Bridges – Op amps – IA – Filters – FIR and IIR Filters"
+      },
+      {
+        "index": 3,
+        "title": "Chemical Sensors",
+        "topics": "Optical chemical sensor – biochemical sensor – enzyme sensor – Sensor array – Lab on chip/senor platform technology"
+      },
+      {
+        "index": 4,
+        "title": "Data Analysis",
+        "topics": "Statistical Parameters – Principal Component Analysis – Machine Learning Classifiers – Neural Network in designing Sensor Array"
+      },
+      {
+        "index": 5,
+        "title": "Sensors for Control Application",
+        "topics": "Robot Sensors Introduction – Vision sensors – Robotic Perception – Exteroceptive Sensors – Tactile Sensors – Interoceptive Sensors"
+      },
+      {
+        "index": 6,
+        "title": "Reconstruction",
+        "topics": "Feature extraction – State estimation – Kalman Filter – Multi Sensor Fusion – Environmental modelling"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Advanced Computational Techniques",
+        "score": 0.351,
+        "nptel_ids": [
+          "111105164"
+        ],
+        "professors": [
+          "Prof. Somnath Bhattacharyya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.17,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108108113",
+        "title": "Fabrication Techniques for MEMs-based sensors : Clinical perspective",
+        "professor": "Prof. Hardik Jeetendra Pandya",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Physical Sensors",
+        "matches": [
+          {
+            "nptel_id": "108108113",
+            "nptel_title": "Fabrication Techniques for MEMs-based sensors : Clinical perspective",
+            "professor": "Prof. Hardik Jeetendra Pandya",
+            "week": 10,
+            "topics": "Process Flow for Fabricating Flexible Force Sensors and Force Sensors on Silicon, Process Flow for Fabricating VOC sensors, Biochips",
+            "score": 0.276
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Signal Conditioning Circuits",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Chemical Sensors",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Data Analysis",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Sensors for Control Application",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Reconstruction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

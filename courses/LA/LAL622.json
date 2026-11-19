@@ -1,0 +1,134 @@
+{
+  "id": 261,
+  "course_code": "LAL622",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Macroeconomics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "PhD"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rekha Ravindran"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "LA321"
+    },
+    {
+      "course_code": "LAL200",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Economic Growth Models: Neo Classical Growth Models - AK Model of Endogenous Growth - Solow Model - New Keynesian Models. Business Cycles: Consumer Spending and Investment - Real Business Cycle Models - Phases of Business Cycle - Policy Responses to Business Cycles - Countercyclical Policies - Monetary Non- neutrality and Nominal Rigidities - Phillips Curve and Rational Expectations Theory. Monetary Policy: Monetary policy in the New Keynesian Model - Types of Monetary Policy - Strategies in Practice of Monetary Policy - Monetary Policy Transmission Mechanism - Issues in Monetary Policy Effectiveness - Yield Curve. Fiscal Policy: Government Expenditures and Fiscal Multipliers - Fiscal Policy and the Macroeconomy - Automatic Stabilizers - Budget Deficit and Debt Sustainability – Fiscal Stance - Pump Priming- Fiscal Neutrality - Fiscal Policy and Climate Change. Open Economy Macroeconomics: Exchange Rate and International Trade - Theories of Exchange Rate Determination - Impossible Trinity - Global Imbalances – Mundell Fleming Model - Policy Effectiveness Under the Fixed and Floating Exchange Rate Regimes.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Economic Growth Models",
+        "topics": "Neo Classical Growth Models - AK Model of Endogenous Growth - Solow Model - New Keynesian Models. Business Cycles: Consumer Spending and Investment - Real Business Cycle Models - Phases of Business Cycle - Policy Responses to Business Cycles - Countercyclical Policies - Monetary Non- neutrality and Nominal Rigidities - Phillips Curve and Rational Expectations Theory. Monetary Policy: Monetary policy in the New Keynesian Model - Types of Monetary Policy - Strategies in Practice of Monetary Policy - Monetary Policy Transmission Mechanism - Issues in Monetary Policy Effectiveness - Yield Curve. Fiscal Policy: Government Expenditures and Fiscal Multipliers - Fiscal Policy and the Macroeconomy - Automatic Stabilizers - Budget Deficit and Debt Sustainability – Fiscal Stance - Pump Priming- Fiscal Neutrality - Fiscal Policy and Climate Change. Open Economy Macroeconomics: Exchange Rate and International Trade - Theories of Exchange Rate Determination - Impossible Trinity - Global Imbalances – Mundell Fleming Model - Policy Effectiveness Under the Fixed and Floating Exchange Rate Regimes"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Economic Growth Models",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Foundations of Macroeconomics",
+        "score": 0.385,
+        "swayam_id": "imb26_mg166",
+        "national_coordinator": "IIMB",
+        "host_institute": "IIM Bangalore",
+        "instructors": "Prof. Rupa Chanda",
+        "credits": 2,
+        "weeks": 6,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg166/preview"
+      }
+    ]
+  }
+}

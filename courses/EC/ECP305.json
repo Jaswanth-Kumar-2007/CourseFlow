@@ -1,0 +1,209 @@
+{
+  "id": 49,
+  "course_code": "ECP305",
+  "cross_listed_codes": [],
+  "course_name": "Digital Electronics Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-2",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "U23/DEPT",
+        "slots": [
+          {
+            "id": "U",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Manish Pandey"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL201",
+    "expression": {
+      "course_code": "ECL201"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "ECL101"
+    }
+  ],
+  "syllabus": {
+    "raw": "Combinational logic circuits: arithmetic circuits, code converters, comparators, multiplexers, decoders. Sequential circuits: latches and flip-flops, counters, shift-registers, finite state machines.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Combinational logic circuits",
+        "topics": "arithmetic circuits, code converters, comparators, multiplexers, decoders. Sequential circuits: latches and flip-flops, counters, shift-registers, finite state machines"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Basic Electronics and Lab",
+        "score": 0.473,
+        "nptel_ids": [
+          "122106025",
+          "122106026"
+        ],
+        "professors": [
+          "Prof. T.S. Natarajan"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Electronics",
+        "score": 0.45,
+        "nptel_ids": [
+          "115102014"
+        ],
+        "professors": [
+          "Prof. D.C. Dube"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Digital Electronic Circuits",
+        "score": 0.385,
+        "nptel_ids": [
+          "108105132"
+        ],
+        "professors": [
+          "Prof. Goutam Saha"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108105113",
+        "title": "Digital Circuits",
+        "professor": "Prof. Santanu Chattopadhyay",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Combinational logic circuits",
+        "matches": [
+          {
+            "nptel_id": "108105113",
+            "nptel_title": "Digital Circuits",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 8,
+            "topics": "Counters, Shift Registers, Finite State Machines",
+            "score": 0.494
+          },
+          {
+            "nptel_id": "108105113",
+            "nptel_title": "Digital Circuits",
+            "professor": "Prof. Santanu Chattopadhyay",
+            "week": 7,
+            "topics": "Sequential Circuits - Latches and Flip-flops",
+            "score": 0.486
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Digital Electronics: Theory and Practice (In Punjabi)",
+        "score": 0.383,
+        "swayam_id": "ntr26_ed137",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. Balwinder Singh Dhaliwal",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "Punjabi",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed137/preview"
+      }
+    ]
+  }
+}

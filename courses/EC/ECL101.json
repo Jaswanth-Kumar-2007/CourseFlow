@@ -1,0 +1,273 @@
+{
+  "id": 201,
+  "course_code": "ECL101",
+  "cross_listed_codes": [],
+  "course_name": "Basic Electronics Engineering",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "OWQSU",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Vivek Raghuvanshi+Dr. Bitan Banerjee+ Dr.Manish Pandey"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Semiconductor Diode, V-I characteristics of Diode, Half-Wave and Full-Wave Rectifier Circuits. Transistors: Bipolar Junction Transistor, MOSFET: Biasing, Small Signal model, Amplifiers Operational Amplifiers: Ideal Op-Amp, Application of Op-Amp; Diode Characteristics and applications (rectifiers/clipping). Transistors with at least one application (amplification/switching). Op-Amp: Analog to digital converter implementation; Logic Gates and Combinational Circuits: Number Systems and Binary Codes, Boolean Algebra and Logic Gates, DeMorgan’s Theorems, Sum-of Product and Product-of-Sum Forms, Algebraic Simplification, Karnaugh-Map Method, Combinational Logic Circuits, Binary Half and Full adder-subtractor, Adders, Comparators, Multiplexers, Decoders/encoders, Parity Generator-Checker; Basic Combinational Circuits. Synchronous and Ripple Counters. (Done using discrete components); Communications: Analog and Digital communication introduction and implementation. Frequency modulation and its circuit using discrete electrical/electronic components, Digital communication using Visible Light Communication (concept of digital communications, using parity bits); FM Demodulator hardware, FM Demodulator in USRP using gnuradio, Visible light communication using Arduino.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Semiconductor Diode, V-I characteristics of Diode, Half-Wave and Full-Wave Rectifier Circuits. Transistors: Bipolar Junction Transistor, MOSFET: Biasing, Small Signal model, Amplifiers Operational Amplifiers: Ideal Op-Amp, Application of Op-Amp"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Diode Characteristics and applications (rectifiers/clipping). Transistors with at least one application (amplification/switching). Op-Amp: Analog to digital converter implementation"
+      },
+      {
+        "index": 3,
+        "title": "Logic Gates and Combinational Circuits",
+        "topics": "Number Systems and Binary Codes, Boolean Algebra and Logic Gates, DeMorgan’s Theorems, Sum-of Product and Product-of-Sum Forms, Algebraic Simplification, Karnaugh-Map Method, Combinational Logic Circuits, Binary Half and Full adder-subtractor, Adders, Comparators, Multiplexers, Decoders/encoders, Parity Generator-Checker"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Basic Combinational Circuits. Synchronous and Ripple Counters. (Done using discrete components)"
+      },
+      {
+        "index": 5,
+        "title": "Communications",
+        "topics": "Analog and Digital communication introduction and implementation. Frequency modulation and its circuit using discrete electrical/electronic components, Digital communication using Visible Light Communication (concept of digital communications, using parity bits)"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "FM Demodulator hardware, FM Demodulator in USRP using gnuradio, Visible light communication using Arduino"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Basic Electronics",
+        "score": 0.532,
+        "nptel_ids": [
+          "108101091",
+          "117103063",
+          "117107095",
+          "122104013"
+        ],
+        "professors": [
+          "Dr. Pramod Agarwal",
+          "Prof. Chitralekha Mahanta",
+          "Prof. Mahesh B. Patil",
+          "Prof. Yatindra N Singh, Prof. Joseph John"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Basic Electronics and Lab",
+        "score": 0.464,
+        "nptel_ids": [
+          "122106025",
+          "122106026"
+        ],
+        "professors": [
+          "Prof. T.S. Natarajan"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Electronics",
+        "score": 0.4,
+        "nptel_ids": [
+          "115102014"
+        ],
+        "professors": [
+          "Prof. D.C. Dube"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.17,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108101091",
+        "title": "Basic Electronics",
+        "professor": "Prof. Mahesh B. Patil",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 22,
+            "topics": "Bipolar Junction Transistor-1  Lecture 23 : Bipolar Junction Transistor-2  Lecture 24 : Bipolar Junction Transistor-3",
+            "score": 0.223
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Logic Gates and Combinational Circuits",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Communications",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

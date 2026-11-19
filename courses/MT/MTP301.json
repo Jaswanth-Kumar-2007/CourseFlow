@@ -1,0 +1,176 @@
+{
+  "id": 334,
+  "course_code": "MTP301",
+  "cross_listed_codes": [],
+  "course_name": "Mechanism Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "S",
+        "slots": [
+          {
+            "id": "S",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Saikat Sahoo"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Rigid link mechanism: Analysis, synthesis and fabrication; Path planning for mechanism labs; Fabrication of robotic linkage; Evaluation material properties: Hardness, tensile strength, coefficient of friction etc; Actuation of mechanisms; Measurement of torque and forces in mechanism.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Rigid link mechanism",
+        "topics": "Analysis, synthesis and fabrication"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Path planning for mechanism labs"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Fabrication of robotic linkage"
+      },
+      {
+        "index": 4,
+        "title": "Evaluation material properties",
+        "topics": "Hardness, tensile strength, coefficient of friction etc"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Actuation of mechanisms"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Measurement of torque and forces in mechanism"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Theory Of Mechanisms",
+        "score": null,
+        "nptel_ids": [
+          "112106270"
+        ],
+        "professors": [
+          "Prof. Sujatha Srinivasan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Rigid link mechanism",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Evaluation material properties",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

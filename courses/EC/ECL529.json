@@ -1,0 +1,214 @@
+{
+  "id": 208,
+  "course_code": "ECL529",
+  "cross_listed_codes": [],
+  "course_name": "Fundamentals of wireless and cellular communications",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "L",
+        "slots": [
+          {
+            "id": "L",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sreejith T V"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EE301 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "EE301"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EE529",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Overview of Cellular Systems and evolution 2G/3G/4G/5G. Cellular Concepts- Frequency reuse, Co- channel and Adjacent channel Interference, Handoff, Blocking, Erlang Capacity. Wireless propagation- Link budget, Free-space path loss, Noise figure of receiver. Wireless propagation – Multipath fading, Shadowing, Fading margin, Shadowing margin, Large Scale Propagation effects and Channel Models. Wide Sense Stationary Uncorrelated Scattering Channel Model. Antenna Diversity, Wireless Channel Capacity. Introduction to MIMO, CDMA, OFDM.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Overview of Cellular Systems and evolution 2G/3G/4G/5G. Cellular Concepts- Frequency reuse, Co- channel and Adjacent channel Interference, Handoff, Blocking, Erlang Capacity. Wireless propagation- Link budget, Free-space path loss, Noise figure of receiver. Wireless propagation – Multipath fading, Shadowing, Fading margin, Shadowing margin, Large Scale Propagation effects and Channel Models. Wide Sense Stationary Uncorrelated Scattering Channel Model. Antenna Diversity, Wireless Channel Capacity. Introduction to MIMO, CDMA, OFDM"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Wireless and Cellular Communications",
+        "score": 0.564,
+        "nptel_ids": [
+          "106106167"
+        ],
+        "professors": [
+          "Prof. David KoilPillai"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Fundamentals Of Wireless Communication (Hindi)",
+        "score": 0.445,
+        "nptel_ids": [
+          "108106192"
+        ],
+        "professors": [
+          "Dr.Vivek Bohara"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Fundamentals of MIMO Wireless Communication",
+        "score": 0.415,
+        "nptel_ids": [
+          "117105132"
+        ],
+        "professors": [
+          "Prof. Suvra Sekhar Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106106167",
+        "title": "Introduction to Wireless and Cellular Communications",
+        "professor": "Prof. David KoilPillai",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "108106192",
+        "title": "Fundamentals Of Wireless Communication (Hindi)",
+        "professor": "Dr.Vivek Bohara",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "117105132",
+        "title": "Fundamentals of MIMO Wireless Communication",
+        "professor": "Prof. Suvra Sekhar Das",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106167",
+            "nptel_title": "Introduction to Wireless and Cellular Communications",
+            "professor": "Prof. David KoilPillai",
+            "week": 3,
+            "topics": "Wireless propagation Part 1 - Link budget, Free-space path loss, Noise figure of receiver",
+            "score": 0.429
+          },
+          {
+            "nptel_id": "106106167",
+            "nptel_title": "Introduction to Wireless and Cellular Communications",
+            "professor": "Prof. David KoilPillai",
+            "week": 4,
+            "topics": "Wireless propagation Part II - Multipath fading, Shadowing, Fading margin, Shadowing margin,",
+            "score": 0.399
+          },
+          {
+            "nptel_id": "108106192",
+            "nptel_title": "Fundamentals Of Wireless Communication (Hindi)",
+            "professor": "Dr.Vivek Bohara",
+            "week": 2,
+            "topics": "Wireless Channel Models",
+            "score": 0.238
+          },
+          {
+            "nptel_id": "117105132",
+            "nptel_title": "Fundamentals of MIMO Wireless Communication",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 2,
+            "topics": "Wireless channel models",
+            "score": 0.238
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

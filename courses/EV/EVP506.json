@@ -1,0 +1,183 @@
+{
+  "id": 246,
+  "course_code": "EVP506",
+  "cross_listed_codes": [],
+  "course_name": "Power Electronics for EV Lab",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EVT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "N",
+        "slots": [
+          {
+            "id": "N",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Shashank Kurm"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL101 (or equivalent), EEL201 (or equivalent)",
+    "expression": {
+      "text": "EEL101 (or equivalent), EEL201 (or equivalent)",
+      "course_codes": [
+        "EEL101",
+        "EEL201"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Lab exercises: Gate pulse generation for DC-DC converter using microcontroller, Voltage control of Phase Shift Full Bridge, Power control of a Dual Active Bridge converter, Control of a Totem pole converter for EV charging application, Simulation of Series, parallel and Series-Parallel HEV throughout drive cycle, Demonstration of V2G operation in simulation, Demonstration of G2V operation in simulation, The charge and discharge characteristics of a supercapacitor, The charge and discharge characteristics of a Li-ion battery, The charge and discharge characteristics of a Fuel cell.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Lab exercises",
+        "topics": "Gate pulse generation for DC-DC converter using microcontroller, Voltage control of Phase Shift Full Bridge, Power control of a Dual Active Bridge converter, Control of a Totem pole converter for EV charging application, Simulation of Series, parallel and Series-Parallel HEV throughout drive cycle, Demonstration of V2G operation in simulation, Demonstration of G2V operation in simulation, The charge and discharge characteristics of a supercapacitor, The charge and discharge characteristics of a Li-ion battery, The charge and discharge characteristics of a Fuel cell"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Power Electronics",
+        "score": 0.52,
+        "nptel_ids": [
+          "108101038",
+          "108102145",
+          "108105066"
+        ],
+        "professors": [
+          "Prof. B.G. Fernandes, Prof. Kishore Chatterjee",
+          "Prof. D.Prasad, Prof. N.K. De, Dr. D.Kastha, Prof. Sabyasachi Sengupta",
+          "Prof. G.Bhuvaneshwari"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Electronics",
+        "score": 0.39,
+        "nptel_ids": [
+          "115102014"
+        ],
+        "professors": [
+          "Prof. D.C. Dube"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Power Electronics Applications in Power Systems",
+        "score": 0.378,
+        "nptel_ids": [
+          "117103488"
+        ],
+        "professors": [
+          "Prof. Sanjib Ganguly"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Lab exercises",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Application in Power Electronics Engineering",
+        "score": 0.379,
+        "swayam_id": "ntr26_ed160",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. G.A. Rathy",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed160/preview"
+      }
+    ]
+  }
+}

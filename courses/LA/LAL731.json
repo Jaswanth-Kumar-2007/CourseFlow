@@ -1,0 +1,112 @@
+{
+  "id": 440,
+  "course_code": "LAL731",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Positive Psychology",
+  "level": 7,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "LA702",
+      "percentage": 100
+    },
+    {
+      "course_code": "LAL247",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Medical model and its differences with the strengths model. Shift from the traditional deficit approach to the strengths approach. Historical and philosophical foundations both Western and Eastern. Determinants of well-being- research, implications and areas to explore the study of Strengths: different strength classifications with focus on VIA (three/four strengths in detail). The role of negative in positive psychology: charting the domain of uneasy but necessary emotions and experiences- resilience – post traumatic growth. Positive Health- research and practice, effect of interventions. Issues in Assessment of well-being: Tools and their standardization, methodological constraints, accepted physiological and psychological indicators. Prospects, practices and prescriptions for attainment of well-being- Criticism and prospects of positive psychology - practice in clinical, organizational, health, and teaching.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Medical model and its differences with the strengths model. Shift from the traditional deficit approach to the strengths approach. Historical and philosophical foundations both Western and Eastern. Determinants of well-being- research, implications and areas to explore the study of Strengths: different strength classifications with focus on VIA (three/four strengths in detail). The role of negative in positive psychology: charting the domain of uneasy but necessary emotions and experiences- resilience – post traumatic growth. Positive Health- research and practice, effect of interventions. Issues in Assessment of well-being: Tools and their standardization, methodological constraints, accepted physiological and psychological indicators. Prospects, practices and prescriptions for attainment of well-being- Criticism and prospects of positive psychology - practice in clinical, organizational, health, and teaching"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Positive Psychology",
+        "score": 0.576,
+        "nptel_ids": [
+          "109102157"
+        ],
+        "professors": [
+          "Prof. Kamlesh Singh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

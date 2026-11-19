@@ -1,0 +1,269 @@
+{
+  "id": 117,
+  "course_code": "MEL333",
+  "cross_listed_codes": [
+    {
+      "code": "ME334",
+      "credits": {
+        "min": 3.5,
+        "max": 3.5
+      },
+      "for_program": "BTech"
+    }
+  ],
+  "course_name": "Design of Machine Elements",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0.5-0",
+    "lecture": 3,
+    "tutorial": 0.5,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3.5,
+    "max": 3.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME",
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E/ED-2 206/207",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-2 206/207"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "D3/ED-2 206/207",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-2 206/207"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anshul Faye"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL232",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Basics: Introduction to Mechanical Engineering Design, Engineering Materials - Load and Stress Analysis, Deflection and Stiffness; Failure Prevention: Failure resulting from static loading; Fatigue failure resulting from variable loading; Design of Mechanical elements: Shafts; Power Screw, Threaded Joints, Bolt, Rivet, Weld; Springs; Bearings; Gears; Clutch, Break, Belts.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Basics",
+        "topics": "Introduction to Mechanical Engineering Design, Engineering Materials - Load and Stress Analysis, Deflection and Stiffness"
+      },
+      {
+        "index": 2,
+        "title": "Failure Prevention",
+        "topics": "Failure resulting from static loading"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Fatigue failure resulting from variable loading"
+      },
+      {
+        "index": 4,
+        "title": "Design of Mechanical elements",
+        "topics": "Shafts"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Power Screw, Threaded Joints, Bolt, Rivet, Weld"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Springs"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Bearings"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Gears"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Clutch, Break, Belts"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Design of Machine Elements I",
+        "score": 0.691,
+        "nptel_ids": [
+          "112105124",
+          "112105125"
+        ],
+        "professors": [
+          "Prof. G. Chakraborty, Prof. S.K. Roychowdhury, Prof. B. Maiti"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.11,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112105306",
+        "title": "Elements of metal cutting, Machine tools, gear cutting and CNC machining",
+        "professor": "Prof. Asimava Roy Choudhury",
+        "modules_covered": [
+          8
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Basics",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Failure Prevention",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Design of Mechanical elements",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112105306",
+            "nptel_title": "Elements of metal cutting, Machine tools, gear cutting and CNC machining",
+            "professor": "Prof. Asimava Roy Choudhury",
+            "week": 5,
+            "topics": "Introduction to gears, simples calculations involving gears",
+            "score": 0.457
+          },
+          {
+            "nptel_id": "112105306",
+            "nptel_title": "Elements of metal cutting, Machine tools, gear cutting and CNC machining",
+            "professor": "Prof. Asimava Roy Choudhury",
+            "week": 6,
+            "topics": "Milling of gears, simple and differential indexing",
+            "score": 0.319
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

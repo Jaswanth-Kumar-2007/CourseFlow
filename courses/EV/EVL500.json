@@ -1,0 +1,237 @@
+{
+  "id": 405,
+  "course_code": "EVL500",
+  "cross_listed_codes": [],
+  "course_name": "Electrochemical Energy Conversion and Storage Technologies",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction - origin of energy conversion and storage systems and devices, fossil fuels, the carbon cycle, classification and key parameters of energy conversion and storage technologies; Electrochemical cell, Fuel Cell, PEM Fuel Cells, Solid oxide fuel cells, Electrochemical hydrogen production and storage; Rechargeable batteries and their Fundamental electrochemistry: Lithium batteries, Nickel metal hydride battery, Lead-acid battery, Li-ion batteries, Na-ion batteries, Solid state batteries and Redox flow batteries; Electrochemical double-layer capacitors and supercapacitors, Hybrid capacitors, Super Batteries, their characteristics, efficiency, ageing and application; Electrochemical Energy Storage - key parameters of battery cells, losses and an in-depth look into the processes happening in Lead-acid batteries, Li-ion batteries and Supercapacitors; Chemical Energy Storage - various aspects of (green) hydrogen and (green) methane production; Battery terminologies, Battery design parameters for several Electric Vehicles, Battery Architecture and Engineering; Manufacturing technologies of batteries, Sustainable design of batteries, Hybridization of battery, Battery applications for stationary and secondary use.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction - origin of energy conversion and storage systems and devices, fossil fuels, the carbon cycle, classification and key parameters of energy conversion and storage technologies"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Electrochemical cell, Fuel Cell, PEM Fuel Cells, Solid oxide fuel cells, Electrochemical hydrogen production and storage"
+      },
+      {
+        "index": 3,
+        "title": "Rechargeable batteries and their Fundamental electrochemistry",
+        "topics": "Lithium batteries, Nickel metal hydride battery, Lead-acid battery, Li-ion batteries, Na-ion batteries, Solid state batteries and Redox flow batteries"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Electrochemical double-layer capacitors and supercapacitors, Hybrid capacitors, Super Batteries, their characteristics, efficiency, ageing and application"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Electrochemical Energy Storage - key parameters of battery cells, losses and an in-depth look into the processes happening in Lead-acid batteries, Li-ion batteries and Supercapacitors"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Chemical Energy Storage - various aspects of (green) hydrogen and (green) methane production"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Battery terminologies, Battery design parameters for several Electric Vehicles, Battery Architecture and Engineering"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Manufacturing technologies of batteries, Sustainable design of batteries, Hybridization of battery, Battery applications for stationary and secondary use"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Electrochemical Energy Storage",
+        "score": 0.502,
+        "nptel_ids": [
+          "113105102"
+        ],
+        "professors": [
+          "Prof. Subhasish Basu Majumder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Energy Conversion Technologies (Biomass And Coal)",
+        "score": 0.371,
+        "nptel_ids": [
+          "103103222"
+        ],
+        "professors": [
+          "Prof. Vaibhav V. Goud"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.25,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "103108162",
+        "title": "Electrochemical Technology in Pollution Control",
+        "professor": "Prof. J. R. Mudakavi",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "103101215",
+        "title": "Hydrogen Energy: Production, Storage, Transportation and Safety",
+        "professor": "Prof. Pratibha Sharma",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "113105102",
+        "title": "Electrochemical Energy Storage",
+        "professor": "Prof. Subhasish Basu Majumder",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "103108162",
+            "nptel_title": "Electrochemical Technology in Pollution Control",
+            "professor": "Prof. J. R. Mudakavi",
+            "week": 8,
+            "topics": "Batteries and fuel cells and ZLD",
+            "score": 0.268
+          },
+          {
+            "nptel_id": "103101215",
+            "nptel_title": "Hydrogen Energy: Production, Storage, Transportation and Safety",
+            "professor": "Prof. Pratibha Sharma",
+            "week": 11,
+            "topics": "Use of hydrogen in internal combustion engines, fuel cells, hydrogen sensing",
+            "score": 0.226
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Rechargeable batteries and their Fundamental electrochemistry",
+        "matches": [
+          {
+            "nptel_id": "113105102",
+            "nptel_title": "Electrochemical Energy Storage",
+            "professor": "Prof. Subhasish Basu Majumder",
+            "week": 3,
+            "topics": "Lithium batteries",
+            "score": 0.351
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

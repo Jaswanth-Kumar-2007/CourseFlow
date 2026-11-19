@@ -1,0 +1,136 @@
+{
+  "id": 362,
+  "course_code": "BML617",
+  "cross_listed_codes": [],
+  "course_name": "Biomedical Imaging and Signal Analysis",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "BML101 or equivalent.",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "BML101"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "BML101",
+      "percentage": 5
+    },
+    {
+      "course_code": "BML512",
+      "percentage": 5
+    },
+    {
+      "course_code": "BML616",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Biomedical Signals and Images: ECG: Cardiac electrophysiology, relation of electrocardiogram (ECG) components to cardiac events, clinical applications. Speech Signals: The source-filter model of speech production, spectrographic analysis of speech. Speech Coding: Analysis-synthesis systems, channel vocoders, linear prediction of speech, linear prediction vocoders. Imaging Modalities: Survey of major modalities for medical imaging: ultrasound, X-ray, CT, MRI, PET, and SPECT. MRI: Physics and signal processing for magnetic resonance imaging. Surgical Applications: A survey of surgical applications of medical image processing. Fundamentals of Deterministic Signal and Image Processing: Data Acquisition: Sampling in time, aliasing, interpolation, and quantization. Digital Filtering: Difference equations, FIR and IIR filters, basic properties of discrete-time systems, convolution. DTFT: The discrete-time Fourier transform and its properties. FIR filter design using windows. DFT: The discrete Fourier transform and its properties, the fast Fourier transform (FFT), the overlap-save algorithm, digital filtering of continuous-time signals. Sampling Revisited: Sampling and aliasing in time and frequency, spectral analysis. Image processing I: Extension of filtering and Fourier methods to 2-D signals and systems. Image processing II: Interpolation, noise reduction methods, edge detection, homomorphic filtering. Probability and Random Signals: PDFs: Introduction to random variables and probability density functions (PDFs). Classification: Bayes’ rule, detection, statistical classification. Estimating PDFs: Practical techniques for estimating PDFs from real data. Random signals I: Time averages, ensemble averages, autocorrelation functions, cross correlation functions. Random signals II: Random signals and linear systems, power spectra, cross spectra, Wiener filters. Blind source separation: Use of principal component analysis (PCA) and independent component analysis (ICA) for filtering. Image Segmentation and Registration: Image Segmentation: statistical classification, morphological operators, connected components. Image Registration I: Rigid and non-rigid transformations, objective functions. Image Registration II: Joint entropy, optimization methods.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Biomedical Signals and Images",
+        "topics": "ECG: Cardiac electrophysiology, relation of electrocardiogram (ECG) components to cardiac events, clinical applications. Speech Signals: The source-filter model of speech production, spectrographic analysis of speech. Speech Coding: Analysis-synthesis systems, channel vocoders, linear prediction of speech, linear prediction vocoders. Imaging Modalities: Survey of major modalities for medical imaging: ultrasound, X-ray, CT, MRI, PET, and SPECT. MRI: Physics and signal processing for magnetic resonance imaging. Surgical Applications: A survey of surgical applications of medical image processing. Fundamentals of Deterministic Signal and Image Processing: Data Acquisition: Sampling in time, aliasing, interpolation, and quantization. Digital Filtering: Difference equations, FIR and IIR filters, basic properties of discrete-time systems, convolution. DTFT: The discrete-time Fourier transform and its properties. FIR filter design using windows. DFT: The discrete Fourier transform and its properties, the fast Fourier transform (FFT), the overlap-save algorithm, digital filtering of continuous-time signals. Sampling Revisited: Sampling and aliasing in time and frequency, spectral analysis. Image processing I: Extension of filtering and Fourier methods to 2-D signals and systems. Image processing II: Interpolation, noise reduction methods, edge detection, homomorphic filtering. Probability and Random Signals: PDFs: Introduction to random variables and probability density functions (PDFs). Classification: Bayes’ rule, detection, statistical classification. Estimating PDFs: Practical techniques for estimating PDFs from real data. Random signals I: Time averages, ensemble averages, autocorrelation functions, cross correlation functions. Random signals II: Random signals and linear systems, power spectra, cross spectra, Wiener filters. Blind source separation: Use of principal component analysis (PCA) and independent component analysis (ICA) for filtering. Image Segmentation and Registration: Image Segmentation: statistical classification, morphological operators, connected components. Image Registration I: Rigid and non-rigid transformations, objective functions. Image Registration II: Joint entropy, optimization methods"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Biomedical Imaging Systems",
+        "score": 0.435,
+        "nptel_ids": [
+          "102105090"
+        ],
+        "professors": [
+          "Prof. Arun K. Thittai"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Biomedical Signal Processing",
+        "score": 0.377,
+        "nptel_ids": [
+          "108105101"
+        ],
+        "professors": [
+          "Prof. Sudipta Mukhopadhyay"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Biomedical Signals and Images",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

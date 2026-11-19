@@ -1,0 +1,103 @@
+{
+  "id": 439,
+  "course_code": "LAL714",
+  "cross_listed_codes": [],
+  "course_name": "Feminist Theory in Literature",
+  "level": 7,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Contextualizing Feminist Theory: Introduction of the feminist theory – Feminism-feminine and female – Feminist standpoint theory. Women in Literary history: Revisiting Literary canon – Women’s literary history – Subverting Canonical works – Classical women’s literature – Ecriture feminine. Women’s literature in the postcolonial contexts: Feminist theory of colour – Womanism -Writing back from the postcolonial -Feminism in South Asian contexts – Feminist writings in India. Feminist histographies: History through feminist perspective – Deconstructing patriarchy in historiography – Feminist methodology in Archival work – History to herstory – mnemonic fictions. Feminist fictions and Intersectionality: Identity formation and woman’s question in literary works – Nationalist movement and women’s writings – Gender and caste – Subalternity – Women’s writings from the margins.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Contextualizing Feminist Theory",
+        "topics": "Introduction of the feminist theory – Feminism-feminine and female – Feminist standpoint theory. Women in Literary history: Revisiting Literary canon – Women’s literary history – Subverting Canonical works – Classical women’s literature – Ecriture feminine. Women’s literature in the postcolonial contexts: Feminist theory of colour – Womanism -Writing back from the postcolonial -Feminism in South Asian contexts – Feminist writings in India. Feminist histographies: History through feminist perspective – Deconstructing patriarchy in historiography – Feminist methodology in Archival work – History to herstory – mnemonic fictions. Feminist fictions and Intersectionality: Identity formation and woman’s question in literary works – Nationalist movement and women’s writings – Gender and caste – Subalternity – Women’s writings from the margins"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Feminist Writings",
+        "score": 0.368,
+        "nptel_ids": [
+          "109106146"
+        ],
+        "professors": [
+          "Prof. Avishek Parui"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Contextualizing Feminist Theory",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

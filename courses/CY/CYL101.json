@@ -1,0 +1,247 @@
+{
+  "id": 37,
+  "course_code": "CYL101",
+  "cross_listed_codes": [],
+  "course_name": "Environmental Science",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E3/L-209(LH300)",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-209(LH300)"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Raghavender Medishetty"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Understanding our environment: atmosphere composition and behaviour, temperature and pressure profile of atmosphere, Atmospheric Photochemistry: Electromagnetic radiations, kinetics of thermal and photochemical processes, Reactions in the upper atmosphere, photo processes in the troposphere, photochemical smog, photosynthesis, Ozone chemistry, brief overviews of ozone depletion and atmospheric pollutants. Air pollution: Standards, effect of air pollutants, origin and fate of air pollutants, atmospheric dispersion. Global warming: greenhouse gases, results of global warming, Principle and applications, green chemical industrial process, sustainable fuel for automobiles and power generation. Water pollution: Chemistry in aqueous media; Chemical and physical reactions in the water environment; Major contaminant groups and their natural pathways for removal from lakes, rivers and oceans. Soil pollution: Groundwater and subsurface contamination, Soil profiles, Acid-base and ion exchange reactions in soils, Fertilizers, wastes and pollutants in soil. Organic and Inorganic chemicals in environment: Ecosystem, flow of energy and nutrient cycles, sustainability, toxicity, polychlorinated hydrocarbons like DDT, polymers, detergents. impact on environment.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Understanding our environment",
+        "topics": "atmosphere composition and behaviour, temperature and pressure profile of atmosphere, Atmospheric Photochemistry: Electromagnetic radiations, kinetics of thermal and photochemical processes, Reactions in the upper atmosphere, photo processes in the troposphere, photochemical smog, photosynthesis, Ozone chemistry, brief overviews of ozone depletion and atmospheric pollutants. Air pollution: Standards, effect of air pollutants, origin and fate of air pollutants, atmospheric dispersion. Global warming: greenhouse gases, results of global warming, Principle and applications, green chemical industrial process, sustainable fuel for automobiles and power generation. Water pollution: Chemistry in aqueous media"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Chemical and physical reactions in the water environment"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Major contaminant groups and their natural pathways for removal from lakes, rivers and oceans. Soil pollution: Groundwater and subsurface contamination, Soil profiles, Acid-base and ion exchange reactions in soils, Fertilizers, wastes and pollutants in soil. Organic and Inorganic chemicals in environment: Ecosystem, flow of energy and nutrient cycles, sustainability, toxicity, polychlorinated hydrocarbons like DDT, polymers, detergents. impact on environment"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Environmental Science",
+        "score": 0.604,
+        "nptel_ids": [
+          "109105203"
+        ],
+        "professors": [
+          "Dr. Samik Chowdhury ,  Dr. Sudha Goel"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.33,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "105101196",
+        "title": "Environmental Geotechnics",
+        "professor": "Prof. Devendra Narain Singh",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Understanding our environment",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "105101196",
+            "nptel_title": "Environmental Geotechnics",
+            "professor": "Prof. Devendra Narain Singh",
+            "week": 4,
+            "topics": "Soil- Water- Environment Interaction, Soil- contaminant Interaction",
+            "score": 0.235
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Environmental Science and Engineering",
+        "score": 0.504,
+        "swayam_id": "ntr26_ed176",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. M. Anil Kumar and Dr. M. Seenuvasan",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed176/preview"
+      },
+      {
+        "title": "Environmental Geology",
+        "score": 0.354,
+        "swayam_id": "cec26_ce04",
+        "national_coordinator": "CEC",
+        "host_institute": "Dr. Harisingh Gaur Vishwavidyalaya, Sagar",
+        "instructors": "Dr. G. K. Singh",
+        "credits": 2,
+        "weeks": 8,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_ce04/preview"
+      }
+    ]
+  }
+}

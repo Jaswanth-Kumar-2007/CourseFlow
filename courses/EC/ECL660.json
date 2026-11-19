@@ -1,0 +1,105 @@
+{
+  "id": 424,
+  "course_code": "ECL660",
+  "cross_listed_codes": [],
+  "course_name": "Sensors and Measurements",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL101 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "ECL101"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL208",
+      "percentage": 25
+    },
+    {
+      "course_code": "EEL602",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Sensor Characteristics: Definitions and Terminology, static and dynamic, sensitivity, stability, resolution, accuracy, precision, calibration, and Errors. Physical Principles of Sensing and their Applications: Capacitance, Magnetism in Sensing Technologies, Inductive Sensing Principles, Resistance-Based Sensing Methods, Piezoelectric Effect, Pyroelectric Effect in Temperature Measurement, Hall Effect, Thermoelectric Effect and Temperature Sensors, Temperature and Thermal Properties of Materials, Heat Transfer Principles in Sensing Applications, Fundamentals of Optical Sensing, Fiber Optics and Waveguide Technologies. Sensor Interface and Applications: Input Characteristics of Interface Circuits, Role of Amplifiers in Sensor Systems, Light-to-Voltage Conversion Techniques, Capacitance-to-Voltage Conversion, Bridge Circuits: Theory and Applications, Excitation Circuits for Sensor Operation. Wearable Tactile sensors: Strategies to implement wearable tactile sensors, Skin based wearable tactile sensors, Textile based wearable tactile sensors, Printable and flexible sensors, and their applications. Case Studies: Inertial Sensors (Accelerometers and Gyroscopes), Healthcare Sensors (Glucometers, ECGs, and MRI Systems), Smart Building Sensors: (Smoke Detectors and Occupancy Sensors).",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Sensor Characteristics",
+        "topics": "Definitions and Terminology, static and dynamic, sensitivity, stability, resolution, accuracy, precision, calibration, and Errors. Physical Principles of Sensing and their Applications: Capacitance, Magnetism in Sensing Technologies, Inductive Sensing Principles, Resistance-Based Sensing Methods, Piezoelectric Effect, Pyroelectric Effect in Temperature Measurement, Hall Effect, Thermoelectric Effect and Temperature Sensors, Temperature and Thermal Properties of Materials, Heat Transfer Principles in Sensing Applications, Fundamentals of Optical Sensing, Fiber Optics and Waveguide Technologies. Sensor Interface and Applications: Input Characteristics of Interface Circuits, Role of Amplifiers in Sensor Systems, Light-to-Voltage Conversion Techniques, Capacitance-to-Voltage Conversion, Bridge Circuits: Theory and Applications, Excitation Circuits for Sensor Operation. Wearable Tactile sensors: Strategies to implement wearable tactile sensors, Skin based wearable tactile sensors, Textile based wearable tactile sensors, Printable and flexible sensors, and their applications. Case Studies: Inertial Sensors (Accelerometers and Gyroscopes), Healthcare Sensors (Glucometers, ECGs, and MRI Systems), Smart Building Sensors: (Smoke Detectors and Occupancy Sensors)"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Sensor Characteristics",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

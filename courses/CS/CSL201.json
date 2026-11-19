@@ -1,0 +1,434 @@
+{
+  "id": 30,
+  "course_code": "CSL201",
+  "cross_listed_codes": [
+    {
+      "code": "MAL503",
+      "credits": {
+        "min": 4,
+        "max": 4
+      },
+      "for_program": "MSc"
+    }
+  ],
+  "course_name": "Discrete Mathematics",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech",
+      "MSc"
+    ],
+    "disciplines": [
+      "CSE",
+      "DSAI",
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A/ED-1 203/204",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 203/204"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "B3/ED-1 203/204",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 203/204"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rishi Ranjan Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Sets, relations, functions, Equivalence and Partial order relations; Formal logic: Propositional logic and truth tables, normal forms, Predicates and Quantification; Notion of proof: proof techniques, Mathematical Induction; Combinatorics: Basic counting techniques, The pigeonhole principle, countable and uncountable sets, recurrence relations The principle of Inclusion-exclusion; Graph theory: Graph terminology, representation of graphs, Isomorphism, trees, Eulerian and Hamiltonian graphs, Graph coloring and Planar graphs; Number theory: Divisibility, GCD, The Euclidean algorithm, The fundamental theorem of arithmetic, Modular arithmetic; Group theory: Groups, subgroups, finite groups, cyclic groups, permutation groups.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Sets, relations, functions, Equivalence and Partial order relations"
+      },
+      {
+        "index": 2,
+        "title": "Formal logic",
+        "topics": "Propositional logic and truth tables, normal forms, Predicates and Quantification"
+      },
+      {
+        "index": 3,
+        "title": "Notion of proof",
+        "topics": "proof techniques, Mathematical Induction"
+      },
+      {
+        "index": 4,
+        "title": "Combinatorics",
+        "topics": "Basic counting techniques, The pigeonhole principle, countable and uncountable sets, recurrence relations The principle of Inclusion-exclusion"
+      },
+      {
+        "index": 5,
+        "title": "Graph theory",
+        "topics": "Graph terminology, representation of graphs, Isomorphism, trees, Eulerian and Hamiltonian graphs, Graph coloring and Planar graphs"
+      },
+      {
+        "index": 6,
+        "title": "Number theory",
+        "topics": "Divisibility, GCD, The Euclidean algorithm, The fundamental theorem of arithmetic, Modular arithmetic"
+      },
+      {
+        "index": 7,
+        "title": "Group theory",
+        "topics": "Groups, subgroups, finite groups, cyclic groups, permutation groups"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Discrete Mathematics",
+        "score": 0.626,
+        "nptel_ids": [
+          "106103205",
+          "106106183",
+          "111104026",
+          "111106086",
+          "111107058"
+        ],
+        "professors": [
+          "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+          "Dr. Sugata Gangopadhyay, Dr. Aditi Gangopadhyay",
+          "Prof. A.K. Lal",
+          "Prof. Benny George K, Prof. Sajith Gopalan",
+          "Prof. Sourav Chakraborty"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Discrete Mathematics _ IIITB",
+        "score": 0.481,
+        "nptel_ids": [
+          "106108227"
+        ],
+        "professors": [
+          "Prof. Ashish Choudhury"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.86,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106106183",
+        "title": "Discrete Mathematics",
+        "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "nptel_id": "106108227",
+        "title": "Discrete Mathematics _ IIITB",
+        "professor": "Prof. Ashish Choudhury",
+        "modules_covered": [
+          1,
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "106105192",
+        "title": "Discrete Structures",
+        "professor": "Prof. Dipanwita Roychowdhury",
+        "modules_covered": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "nptel_id": "106103205",
+        "title": "Discrete Mathematics",
+        "professor": "Prof. Benny George K, Prof. Sajith Gopalan",
+        "modules_covered": [
+          5,
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106183",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+            "week": 4,
+            "topics": "Relations",
+            "score": 0.384
+          },
+          {
+            "nptel_id": "106108227",
+            "nptel_title": "Discrete Mathematics _ IIITB",
+            "professor": "Prof. Ashish Choudhury",
+            "week": 4,
+            "topics": "Various types of relations and functions",
+            "score": 0.332
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Formal logic",
+        "matches": [
+          {
+            "nptel_id": "106105192",
+            "nptel_title": "Discrete Structures",
+            "professor": "Prof. Dipanwita Roychowdhury",
+            "week": 1,
+            "topics": "Introduction to Propositional Logic",
+            "score": 0.332
+          },
+          {
+            "nptel_id": "106106183",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+            "week": 3,
+            "topics": "Logic",
+            "score": 0.28
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Notion of proof",
+        "matches": [
+          {
+            "nptel_id": "106108227",
+            "nptel_title": "Discrete Mathematics _ IIITB",
+            "professor": "Prof. Ashish Choudhury",
+            "week": 2,
+            "topics": "Advanced proof techniques, resolution, induction",
+            "score": 0.373
+          },
+          {
+            "nptel_id": "106106183",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+            "week": 6,
+            "topics": "Mathematical Induction and Pegionhole Principle",
+            "score": 0.289
+          },
+          {
+            "nptel_id": "106108227",
+            "nptel_title": "Discrete Mathematics _ IIITB",
+            "professor": "Prof. Ashish Choudhury",
+            "week": 1,
+            "topics": "Logic: Proposition and Predicate Logic, introduction to proof techniques",
+            "score": 0.24
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Combinatorics",
+        "matches": [
+          {
+            "nptel_id": "106105192",
+            "nptel_title": "Discrete Structures",
+            "professor": "Prof. Dipanwita Roychowdhury",
+            "week": 8,
+            "topics": "Counting Techniques and Pigeonhole Principle",
+            "score": 0.515
+          },
+          {
+            "nptel_id": "106106183",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+            "week": 10,
+            "topics": "Principle of Inclusion-Exclusion",
+            "score": 0.449
+          },
+          {
+            "nptel_id": "106105192",
+            "nptel_title": "Discrete Structures",
+            "professor": "Prof. Dipanwita Roychowdhury",
+            "week": 7,
+            "topics": "Recurrence Relations",
+            "score": 0.336
+          },
+          {
+            "nptel_id": "106106183",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Dr. Anil Shukla, Prof. Sudarshan Iyengar",
+            "week": 11,
+            "topics": "Recurrence relations",
+            "score": 0.336
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Graph theory",
+        "matches": [
+          {
+            "nptel_id": "106103205",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Prof. Benny George K, Prof. Sajith Gopalan",
+            "week": 11,
+            "topics": "Graph Theory",
+            "score": 0.333
+          },
+          {
+            "nptel_id": "106108227",
+            "nptel_title": "Discrete Mathematics _ IIITB",
+            "professor": "Prof. Ashish Choudhury",
+            "week": 10,
+            "topics": "Graph theory part II: isomorphism, vertex-connectivity, edge-connectivity, Euler graphs and Hamiltonian graphs, various characterizations, vertex and edge coloring",
+            "score": 0.269
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Number theory",
+        "matches": [
+          {
+            "nptel_id": "106105192",
+            "nptel_title": "Discrete Structures",
+            "professor": "Prof. Dipanwita Roychowdhury",
+            "week": 11,
+            "topics": "Rings and Modular Arithmetic",
+            "score": 0.344
+          },
+          {
+            "nptel_id": "106103205",
+            "nptel_title": "Discrete Mathematics",
+            "professor": "Prof. Benny George K, Prof. Sajith Gopalan",
+            "week": 5,
+            "topics": "Number Theory",
+            "score": 0.302
+          },
+          {
+            "nptel_id": "106108227",
+            "nptel_title": "Discrete Mathematics _ IIITB",
+            "professor": "Prof. Ashish Choudhury",
+            "week": 12,
+            "topics": "Basic number theory: modular arithmetic, prime numbers and properties, GCD, Chinese remainder theorem, Fermat's little theorem, RSA cryptosystem",
+            "score": 0.262
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Group theory",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Discrete Mathematics",
+        "score": 0.641,
+        "swayam_id": "cec26_ma14",
+        "national_coordinator": "CEC",
+        "host_institute": "UNIVERSITY OF CALICUT, MALAPPURAM",
+        "instructors": "Dr. Minirani S",
+        "credits": 2,
+        "weeks": 10,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_ma14/preview"
+      }
+    ]
+  }
+}

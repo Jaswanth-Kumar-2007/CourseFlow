@@ -1,0 +1,146 @@
+{
+  "id": 127,
+  "course_code": "MMP302",
+  "cross_listed_codes": [],
+  "course_name": "Industrial Exposure to Metals Processing",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-2",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "Q12/DEPT",
+        "slots": [
+          {
+            "id": "Q",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Yagnesh Shadangi",
+        "Dr. Nithin B"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL205",
+    "expression": {
+      "course_code": "MEL205"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to industrial systems/units involved in metal processing; Systematic study of metal processing chain including Extraction, alloying, solidification, heat treatment and preparation of primary products in the industry environment; Understanding the working principles of essential elements / units like blast furnace, coke oven, sintering plant, ESP, boiler, turbines, etc; The course will be conducted in form of Industrial visits to relevant plant / training labs and will be evaluated based on corresponding viva-voce and reports.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to industrial systems/units involved in metal processing"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Systematic study of metal processing chain including Extraction, alloying, solidification, heat treatment and preparation of primary products in the industry environment"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Understanding the working principles of essential elements / units like blast furnace, coke oven, sintering plant, ESP, boiler, turbines, etc"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "The course will be conducted in form of Industrial visits to relevant plant / training labs and will be evaluated based on corresponding viva-voce and reports"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

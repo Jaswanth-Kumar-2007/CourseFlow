@@ -1,0 +1,164 @@
+{
+  "id": 371,
+  "course_code": "CYL600",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Organic Chemistry",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CY504 and CY508",
+    "expression": {
+      "all_of": [
+        {
+          "course_code": "CY504"
+        },
+        {
+          "course_code": "CY508"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Retrosynthesis: Basic principles and terminology of retrosynthesis, concepts of latent polarity, umpolung, and synthetic equivalents, important functional group transposition and functional group interconversions, important strategies of retrosysnthesis, synthesis of monofunctional, difunctional and multifunctional group target molecules, synthesis of aromatic target molecules, concept of enzymatic retrosynthsis. Protecting groups: Protection and deprotection of hydroxy, carboxyl, carbonyl, carboxy amino groups and carbon-carbon multiple bonds; chemo- and regioselective protection and deprotection, illustration of protection and deprotection in organic synthesis. Construction of ring systems: Baldwin’s rules, methodolgies for the construction of three, four, five, six and seven membered rings, medium and large rings, methods for ring contration, application in total synthesis. Target oriented synthesis: Scope and brief history of total synthesis, tactics, strategy and control in organic synthesis, concept of semi-synthesis, linear, convergent, cascasde and diversity-oriented synthesis, total synthesis of biologically active representative molecules.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Retrosynthesis",
+        "topics": "Basic principles and terminology of retrosynthesis, concepts of latent polarity, umpolung, and synthetic equivalents, important functional group transposition and functional group interconversions, important strategies of retrosysnthesis, synthesis of monofunctional, difunctional and multifunctional group target molecules, synthesis of aromatic target molecules, concept of enzymatic retrosynthsis. Protecting groups: Protection and deprotection of hydroxy, carboxyl, carbonyl, carboxy amino groups and carbon-carbon multiple bonds"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "chemo- and regioselective protection and deprotection, illustration of protection and deprotection in organic synthesis. Construction of ring systems: Baldwin’s rules, methodolgies for the construction of three, four, five, six and seven membered rings, medium and large rings, methods for ring contration, application in total synthesis. Target oriented synthesis: Scope and brief history of total synthesis, tactics, strategy and control in organic synthesis, concept of semi-synthesis, linear, convergent, cascasde and diversity-oriented synthesis, total synthesis of biologically active representative molecules"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Basic Organic Chemistry",
+        "score": 0.454,
+        "nptel_ids": [
+          "104103071"
+        ],
+        "professors": [
+          "Prof. T. Punniyamurthy"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Bio-organic chemistry",
+        "score": 0.45,
+        "nptel_ids": [
+          "104103018"
+        ],
+        "professors": [
+          "Dr. S.S. Bag"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Introductory Organic Chemistry I",
+        "score": 0.391,
+        "nptel_ids": [
+          "104106119"
+        ],
+        "professors": [
+          "Prof. Harinath Chakrapani, Prof. Neeraja Dashaputre"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Retrosynthesis",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Basic Organic Chemistry",
+        "score": 0.481,
+        "swayam_id": "cec26_cy10",
+        "national_coordinator": "CEC",
+        "host_institute": "Jawaharlal Nehru University",
+        "instructors": "Prof. B. S. Balaji",
+        "credits": 4,
+        "weeks": 15,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_cy10/preview"
+      }
+    ]
+  }
+}

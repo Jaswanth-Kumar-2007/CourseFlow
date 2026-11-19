@@ -1,0 +1,188 @@
+{
+  "id": 148,
+  "course_code": "BML603",
+  "cross_listed_codes": [],
+  "course_name": "Fundamentals of Genetics and Molecular Biology",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "BSBM"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Henu Kumar Verma"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "BML101 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "BML101"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Principles of Molecular Genetics: Mendelian & Non-Mendelian Genetics - Mendel’s laws and inheritance patterns, Extensions: incomplete dominance, codominance, epistasis; Genetic variation influencing disease. Chromosomes, Genome Structure & Mutations - Chromosome organization and genome architecture, Types of mutations and molecular impact, Mutation detection and clinical significance. Population Genetics & Human Variation - Hardy–Weinberg equilibrium, Genetic drift, selection, mutation; Population-level variation and disease susceptibility. Human Genetic Diseases: Monogenic Disorders - Sickle cell disease, Thalassemia, Cystic fibrosis; Mutation types, inheritance, genotype–phenotype links. Chromosomal Disorders - Aneuploidies: Down, Turner, Klinefelter syndromes; Structural abnormalities: deletions, duplications, translocations. Complex & Multifactorial Diseases - Cancer genetics and hereditary predisposition, Metabolic and cardiovascular disorders, Gene–environment interactions. Diagnostics in Molecular Genetics: Genetic Testing Techniques - PCR, qPCR, molecular markers; Chromosomal analysis (karyotyping, FISH), Clinical genetic testing workflow. Sequencing-Based Diagnostics - Sanger vs Next-Generation Sequencing, Variant annotation and interpretation, Use of genetic data in clinical decisions. Genetic Therapeutics & Applications: Gene Editing & Gene Therapy - Gene delivery methods, Applications in monogenic disorders, CRISPR-Cas systems. Precision Medicine & Personalized Therapeutics – Targeted therapies for genetic diseases, Ethical and clinical considerations.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Principles of Molecular Genetics",
+        "topics": "Mendelian & Non-Mendelian Genetics - Mendel’s laws and inheritance patterns, Extensions: incomplete dominance, codominance, epistasis"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Genetic variation influencing disease. Chromosomes, Genome Structure & Mutations - Chromosome organization and genome architecture, Types of mutations and molecular impact, Mutation detection and clinical significance. Population Genetics & Human Variation - Hardy–Weinberg equilibrium, Genetic drift, selection, mutation"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Population-level variation and disease susceptibility. Human Genetic Diseases: Monogenic Disorders - Sickle cell disease, Thalassemia, Cystic fibrosis"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Mutation types, inheritance, genotype–phenotype links. Chromosomal Disorders - Aneuploidies: Down, Turner, Klinefelter syndromes"
+      },
+      {
+        "index": 5,
+        "title": "Structural abnormalities",
+        "topics": "deletions, duplications, translocations. Complex & Multifactorial Diseases - Cancer genetics and hereditary predisposition, Metabolic and cardiovascular disorders, Gene–environment interactions. Diagnostics in Molecular Genetics: Genetic Testing Techniques - PCR, qPCR, molecular markers"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Chromosomal analysis (karyotyping, FISH), Clinical genetic testing workflow. Sequencing-Based Diagnostics - Sanger vs Next-Generation Sequencing, Variant annotation and interpretation, Use of genetic data in clinical decisions. Genetic Therapeutics & Applications: Gene Editing & Gene Therapy - Gene delivery methods, Applications in monogenic disorders, CRISPR-Cas systems. Precision Medicine & Personalized Therapeutics – Targeted therapies for genetic diseases, Ethical and clinical considerations"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Molecular Biology",
+        "score": 0.436,
+        "nptel_ids": [
+          "102103341"
+        ],
+        "professors": [
+          "Prof. Vishal Trivedi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Human Molecular Genetics",
+        "score": 0.433,
+        "nptel_ids": [
+          "102104052"
+        ],
+        "professors": [
+          "S. Ganesh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Principles of Molecular Genetics",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Structural abnormalities",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

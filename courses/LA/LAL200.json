@@ -1,0 +1,240 @@
+{
+  "id": 254,
+  "course_code": "LAL200",
+  "cross_listed_codes": [
+    {
+      "code": "LA321",
+      "credits": {
+        "min": 2,
+        "max": 2
+      },
+      "for_program": "BTech"
+    }
+  ],
+  "course_name": "Macroeconomics",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H12",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rekha Ravindran"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "LA321",
+      "percentage": 80
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Circular flow of income; National Income Accounts and Distribution of Income/GDP: concept, methods of measurement, composition; GNP, NNP; Real GDP­ Nominal GDP-GDP deflator; inflation-Consumer price index; unemployment- natural rate of unemployment- Okun's Law- The Phillips curve. Classical Theory: Economy in long run-factors of production- production function­ supply of goods and services; Factor prices-firms demand for factors-division of national income; Demand for goods & services-consumption and investment-goods market equilibrium-financial market equilibrium. Money and Inflation: functions, types- role of banks in the monetary system-money supply-instruments of monetary policy-role of central bank- money demand function­ Quantity Theory of Money-inflation and interest rates-real and nominal interest rate­ Demand for money-hyperinflation-classical dichotomy. Business cycle theory: Economy in short run- aggregate demand and supply­ stabilization policy-lS- LM framework-fluctuations and shocks in IS-LM model-policy analysis- Great depression spending and money hypothesis. Open economy: International flow of capital and goods-exports-trade balance – trade openness-capital mobility and small open economy-exchange rates-Mundell-Fleming Model-Asian financial crisis 1997 and financial crisis 2008. Indian Economy: Fiscal Policy analysis, Functions of Reserve Bank, Monetary Policy Committee, Inflation targeting and Monetary policy analysis.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Circular flow of income"
+      },
+      {
+        "index": 2,
+        "title": "National Income Accounts and Distribution of Income/GDP",
+        "topics": "concept, methods of measurement, composition"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "GNP, NNP"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Real GDP­ Nominal GDP-GDP deflator"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "inflation-Consumer price index"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "unemployment- natural rate of unemployment- Okun's Law- The Phillips curve. Classical Theory: Economy in long run-factors of production- production function­ supply of goods and services"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Factor prices-firms demand for factors-division of national income"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Demand for goods & services-consumption and investment-goods market equilibrium-financial market equilibrium. Money and Inflation: functions, types- role of banks in the monetary system-money supply-instruments of monetary policy-role of central bank- money demand function­ Quantity Theory of Money-inflation and interest rates-real and nominal interest rate­ Demand for money-hyperinflation-classical dichotomy. Business cycle theory: Economy in short run- aggregate demand and supply­ stabilization policy-lS- LM framework-fluctuations and shocks in IS-LM model-policy analysis- Great depression spending and money hypothesis. Open economy: International flow of capital and goods-exports-trade balance – trade openness-capital mobility and small open economy-exchange rates-Mundell-Fleming Model-Asian financial crisis 1997 and financial crisis 2008. Indian Economy: Fiscal Policy analysis, Functions of Reserve Bank, Monetary Policy Committee, Inflation targeting and Monetary policy analysis"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Microfoundations of Macroeconomics",
+        "score": 0.387,
+        "nptel_ids": [
+          "130104114"
+        ],
+        "professors": [
+          "Prof. Wasim Ahmad"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "National Income Accounts and Distribution of Income/GDP",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Foundations of Macroeconomics",
+        "score": 0.445,
+        "swayam_id": "imb26_mg166",
+        "national_coordinator": "IIMB",
+        "host_institute": "IIM Bangalore",
+        "instructors": "Prof. Rupa Chanda",
+        "credits": 2,
+        "weeks": 6,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg166/preview"
+      },
+      {
+        "title": "Intermediate Macroeconomics - I",
+        "score": 0.391,
+        "swayam_id": "cec26_hs131",
+        "national_coordinator": "CEC",
+        "host_institute": "University of Mysore, Mysore",
+        "instructors": "Dr. Venkatesh R",
+        "credits": 5,
+        "weeks": 13,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_hs131/preview"
+      }
+    ]
+  }
+}

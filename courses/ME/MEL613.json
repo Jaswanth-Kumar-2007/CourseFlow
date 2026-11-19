@@ -1,0 +1,622 @@
+{
+  "id": 293,
+  "course_code": "MEL613",
+  "cross_listed_codes": [],
+  "course_name": "Convective Heat Transfer",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sampad Laha"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL212, MEL313",
+    "expression": {
+      "text": "MEL212, MEL313",
+      "course_codes": [
+        "MEL212",
+        "MEL313"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL313",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Overview of continuity and momentum equations and derivation of energy equation; Solutions for laminar external forced convection; Solutions for Laminar internal forced convection; Transition flow - Heat transfer in transition flow; Turbulent flow - Reynolds averaged equations of motion, Averaged energy equations; Turbulent flow and heat transfer over a flat plate; Turbulent flow and heat transfer in pipes and channels; Laminar and turbulent natural convection - laminar and turbulent mixed convection; Boiling heat Transfer-Pool boiling, nucleate boiling, film boiling, flow boiling; Condensation- dropwise condensation, film condensation; Combined convection and radiation; Some special topics (subjected to availability of time)- Convective heat transfer with nanofluids, Heat transfer in impinging continuous/pulsating jets, Double diffusive convection, conjugate heat transfer.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Overview of continuity and momentum equations and derivation of energy equation"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Solutions for laminar external forced convection"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Solutions for Laminar internal forced convection"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Transition flow - Heat transfer in transition flow"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Turbulent flow - Reynolds averaged equations of motion, Averaged energy equations"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Turbulent flow and heat transfer over a flat plate"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Turbulent flow and heat transfer in pipes and channels"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Laminar and turbulent natural convection - laminar and turbulent mixed convection"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Boiling heat Transfer-Pool boiling, nucleate boiling, film boiling, flow boiling"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Condensation- dropwise condensation, film condensation"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Combined convection and radiation"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Some special topics (subjected to availability of time)- Convective heat transfer with nanofluids, Heat transfer in impinging continuous/pulsating jets, Double diffusive convection, conjugate heat transfer"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Convective Heat Transfer",
+        "score": 0.676,
+        "nptel_ids": [
+          "112106170",
+          "112107211",
+          "112108246"
+        ],
+        "professors": [
+          "Dr. Arup Kumar Das",
+          "Dr. Arvind Pattamatta, Prof. Ajit K. Kolar",
+          "Prof. Saptarshi Basu"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Convective Heat and Mass Transfer",
+        "score": 0.568,
+        "nptel_ids": [
+          "112101002",
+          "112104159"
+        ],
+        "professors": [
+          "Dr. Amaresh Dalal, Prof. Gautam Biswas",
+          "Prof. A.W. Date"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Fundamentals of Convective Heat Transfer",
+        "score": 0.556,
+        "nptel_ids": [
+          "112103297"
+        ],
+        "professors": [
+          "Prof. Amaresh Dalal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.75,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "103101137",
+        "title": "Heat transfer",
+        "professor": "Prof. Ganesh A. Viswanathan",
+        "modules_covered": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ]
+      },
+      {
+        "nptel_id": "112103297",
+        "title": "Fundamentals of Convective Heat Transfer",
+        "professor": "Prof. Amaresh Dalal",
+        "modules_covered": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ]
+      },
+      {
+        "nptel_id": "112108246",
+        "title": "Convective Heat Transfer",
+        "professor": "Prof. Saptarshi Basu",
+        "modules_covered": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          12
+        ]
+      },
+      {
+        "nptel_id": "112105271",
+        "title": "Conduction and Convection Heat Transfer",
+        "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+        "modules_covered": [
+          2,
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112108246",
+            "nptel_title": "Convective Heat Transfer",
+            "professor": "Prof. Saptarshi Basu",
+            "week": 2,
+            "topics": "Introduction to external forced convection",
+            "score": 0.609
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 25,
+            "topics": "Forced Convection : Introduction",
+            "score": 0.385
+          },
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 9,
+            "topics": "Internal Forced Convection",
+            "score": 0.368
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 35,
+            "topics": "Example problems : Forced Convection",
+            "score": 0.318
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112105271",
+            "nptel_title": "Conduction and Convection Heat Transfer",
+            "professor": "Prof. S. Chakraborty, Prof. Sankar Kumar Som",
+            "week": 9,
+            "topics": "Internal Forced Convection",
+            "score": 0.71
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 25,
+            "topics": "Forced Convection : Introduction",
+            "score": 0.388
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 35,
+            "topics": "Example problems : Forced Convection",
+            "score": 0.32
+          },
+          {
+            "nptel_id": "112108246",
+            "nptel_title": "Convective Heat Transfer",
+            "professor": "Prof. Saptarshi Basu",
+            "week": 2,
+            "topics": "Introduction to external forced convection",
+            "score": 0.311
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103297",
+            "nptel_title": "Fundamentals of Convective Heat Transfer",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 11,
+            "topics": "Turbulent flow and heat transfer",
+            "score": 0.446
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 57,
+            "topics": "Parallel Flow Heat Exchangers",
+            "score": 0.256
+          },
+          {
+            "nptel_id": "112108246",
+            "nptel_title": "Convective Heat Transfer",
+            "professor": "Prof. Saptarshi Basu",
+            "week": 7,
+            "topics": "Heat transfer to developing flow-II",
+            "score": 0.234
+          },
+          {
+            "nptel_id": "112108246",
+            "nptel_title": "Convective Heat Transfer",
+            "professor": "Prof. Saptarshi Basu",
+            "week": 6,
+            "topics": "Heat transfer to fully developed flow-I",
+            "score": 0.223
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103297",
+            "nptel_title": "Fundamentals of Convective Heat Transfer",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 11,
+            "topics": "Turbulent flow and heat transfer",
+            "score": 0.716
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 26,
+            "topics": "Flow Past Flat Plate I - Method of Blasius",
+            "score": 0.309
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 27,
+            "topics": "Flow Past Flat Plate II - Correlations for Heat and Mass Transport",
+            "score": 0.295
+          },
+          {
+            "nptel_id": "112108246",
+            "nptel_title": "Convective Heat Transfer",
+            "professor": "Prof. Saptarshi Basu",
+            "week": 12,
+            "topics": "Introduction to turbulent heat transfer -II",
+            "score": 0.287
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103297",
+            "nptel_title": "Fundamentals of Convective Heat Transfer",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 11,
+            "topics": "Turbulent flow and heat transfer",
+            "score": 0.692
+          },
+          {
+            "nptel_id": "112108246",
+            "nptel_title": "Convective Heat Transfer",
+            "professor": "Prof. Saptarshi Basu",
+            "week": 12,
+            "topics": "Introduction to turbulent heat transfer -II",
+            "score": 0.277
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 29,
+            "topics": "Flow through Pipes I",
+            "score": 0.275
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 57,
+            "topics": "Parallel Flow Heat Exchangers",
+            "score": 0.245
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 19,
+            "topics": "Laminar and Turbulent Flows ; Momentum Balance",
+            "score": 0.359
+          },
+          {
+            "nptel_id": "112103297",
+            "nptel_title": "Fundamentals of Convective Heat Transfer",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 9,
+            "topics": "Internal natural convection",
+            "score": 0.308
+          },
+          {
+            "nptel_id": "112103297",
+            "nptel_title": "Fundamentals of Convective Heat Transfer",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 8,
+            "topics": "External natural convection",
+            "score": 0.302
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 34,
+            "topics": "Flow through Pipes VI - Correlations for Laminar and Turbulent Conditions",
+            "score": 0.282
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 39,
+            "topics": "Boiling I",
+            "score": 0.506
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 40,
+            "topics": "Boiling II",
+            "score": 0.297
+          },
+          {
+            "nptel_id": "112103297",
+            "nptel_title": "Fundamentals of Convective Heat Transfer",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 12,
+            "topics": "Boiling and condensation",
+            "score": 0.284
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 41,
+            "topics": "Condensation : I",
+            "score": 0.569
+          },
+          {
+            "nptel_id": "103105140",
+            "nptel_title": "Heat Transfer",
+            "professor": "Prof. Sunando Dasgupta",
+            "week": 9,
+            "topics": "Boiling and Condensation, Boiling Modes, Forced Convection Boiling, Condensation - laminar and Turbulent Film in Different Geometries, Dropwise Condensation",
+            "score": 0.353
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 42,
+            "topics": "Condensation : II",
+            "score": 0.324
+          },
+          {
+            "nptel_id": "112103297",
+            "nptel_title": "Fundamentals of Convective Heat Transfer",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 12,
+            "topics": "Boiling and condensation",
+            "score": 0.305
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112108246",
+            "nptel_title": "Convective Heat Transfer",
+            "professor": "Prof. Saptarshi Basu",
+            "week": 1,
+            "topics": "Introduction to Convective Heat Transfer",
+            "score": 0.334
+          },
+          {
+            "nptel_id": "103101137",
+            "nptel_title": "Heat transfer",
+            "professor": "Prof. Ganesh A. Viswanathan",
+            "week": 16,
+            "topics": "Introduction to Convective Heat Transfer",
+            "score": 0.334
+          },
+          {
+            "nptel_id": "112103297",
+            "nptel_title": "Fundamentals of Convective Heat Transfer",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 5,
+            "topics": "Convective heat transfer in internal flows - I",
+            "score": 0.279
+          },
+          {
+            "nptel_id": "112103297",
+            "nptel_title": "Fundamentals of Convective Heat Transfer",
+            "professor": "Prof. Amaresh Dalal",
+            "week": 3,
+            "topics": "Convective heat transfer in external flows - I",
+            "score": 0.271
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

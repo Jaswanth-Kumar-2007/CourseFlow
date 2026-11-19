@@ -1,0 +1,318 @@
+{
+  "id": 244,
+  "course_code": "EEL205",
+  "cross_listed_codes": [],
+  "course_name": "Control Systems",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE",
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "H1",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sandeep Kumar Soni"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL201",
+    "expression": {
+      "course_code": "EEL201"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL201",
+      "percentage": 2
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Open loop and Closed loop – Feedback and Feed forward – Block Diagram – Noise and Disturbance – Transfer Function – Order, Type, Pole and Zero; Modelling: Physical System Dynamics– Block Diagram Reduction – Mason’s Gain Formula – Analogous System; Time Response: First and Second Order Transient – Steady States – Impulse, Step and Ramp Response – Performance Indices – Effect of Zero – MATLAB simulation; Stability: BIBO stability – Asymptotic Stability – RH Criteria – Root Locus – Root Contour; Frequency Response: Frequency Response – Resonant Peak of Second Order System – Polar Plots – Bode Plots – Nyquist Plots – Principle of Augmentation – Relative Stability – GM, PM, GCF, PCF – Non-minimal Phase System – Transportation Lag; Compensators : Lead – Lag – Lead Lag – Design using Time Response Analysis – Simulation – PID Controller; State Space Control – State Variables – Uniqueness – Transfer Function – Transformation Matrix – Eigen Values – Minimal Representations – Generalized Eigen Vector – State Transition Matrix – Controllability – Observability – State Feedback Control - State Observer – MATLAB Simulation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Open loop and Closed loop – Feedback and Feed forward – Block Diagram – Noise and Disturbance – Transfer Function – Order, Type, Pole and Zero"
+      },
+      {
+        "index": 2,
+        "title": "Modelling",
+        "topics": "Physical System Dynamics– Block Diagram Reduction – Mason’s Gain Formula – Analogous System"
+      },
+      {
+        "index": 3,
+        "title": "Time Response",
+        "topics": "First and Second Order Transient – Steady States – Impulse, Step and Ramp Response – Performance Indices – Effect of Zero – MATLAB simulation"
+      },
+      {
+        "index": 4,
+        "title": "Stability",
+        "topics": "BIBO stability – Asymptotic Stability – RH Criteria – Root Locus – Root Contour"
+      },
+      {
+        "index": 5,
+        "title": "Frequency Response",
+        "topics": "Frequency Response – Resonant Peak of Second Order System – Polar Plots – Bode Plots – Nyquist Plots – Principle of Augmentation – Relative Stability – GM, PM, GCF, PCF – Non-minimal Phase System – Transportation Lag"
+      },
+      {
+        "index": 6,
+        "title": "Compensators",
+        "topics": "Lead – Lag – Lead Lag – Design using Time Response Analysis – Simulation – PID Controller"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "State Space Control – State Variables – Uniqueness – Transfer Function – Transformation Matrix – Eigen Values – Minimal Representations – Generalized Eigen Vector – State Transition Matrix – Controllability – Observability – State Feedback Control - State Observer – MATLAB Simulation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Control systems",
+        "score": 0.57,
+        "nptel_ids": [
+          "107106081"
+        ],
+        "professors": [
+          "Prof. C.S.Shankar Ram"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Advanced Control Systems",
+        "score": 0.466,
+        "nptel_ids": [
+          "108103007"
+        ],
+        "professors": [
+          "Prof. S. Majhi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.57,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108106098",
+        "title": "Control engineering",
+        "professor": "Prof. Ramkrishna.P",
+        "modules_covered": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "107106081",
+        "title": "Control systems",
+        "professor": "Prof. C.S.Shankar Ram",
+        "modules_covered": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "101104330",
+        "title": "Introduction to Aircraft Control System",
+        "professor": "Prof. Dipak Kumar Giri",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Modelling",
+        "matches": [
+          {
+            "nptel_id": "108106098",
+            "nptel_title": "Control engineering",
+            "professor": "Prof. Ramkrishna.P",
+            "week": 3,
+            "topics": "Block diagram reduction, Time response characteristics.",
+            "score": 0.33
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Time Response",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Stability",
+        "matches": [
+          {
+            "nptel_id": "108106098",
+            "nptel_title": "Control engineering",
+            "professor": "Prof. Ramkrishna.P",
+            "week": 5,
+            "topics": "Root locus plots, stability margins.",
+            "score": 0.298
+          },
+          {
+            "nptel_id": "108106098",
+            "nptel_title": "Control engineering",
+            "professor": "Prof. Ramkrishna.P",
+            "week": 8,
+            "topics": "Design using Root Locus",
+            "score": 0.297
+          },
+          {
+            "nptel_id": "107106081",
+            "nptel_title": "Control systems",
+            "professor": "Prof. C.S.Shankar Ram",
+            "week": 8,
+            "topics": "Root Locus and its Application in Control Design.",
+            "score": 0.253
+          },
+          {
+            "nptel_id": "101104330",
+            "nptel_title": "Introduction to Aircraft Control System",
+            "professor": "Prof. Dipak Kumar Giri",
+            "week": 5,
+            "topics": "Effect of Disturbance on steady state performance, Examples. Stability Analysis for Autopilot Design: Routh Stability Criteria, Marginal Stability, Root Locus.",
+            "score": 0.22
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Frequency Response",
+        "matches": [
+          {
+            "nptel_id": "107106081",
+            "nptel_title": "Control systems",
+            "professor": "Prof. C.S.Shankar Ram",
+            "week": 9,
+            "topics": "Frequency Response, Bode Plots, Nyquist Plots.",
+            "score": 0.438
+          },
+          {
+            "nptel_id": "108106098",
+            "nptel_title": "Control engineering",
+            "professor": "Prof. Ramkrishna.P",
+            "week": 6,
+            "topics": "Frequency response analysis: Nyquist stability criterion, Bode plots and stability margins in frequency domain.",
+            "score": 0.242
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Compensators",
+        "matches": [
+          {
+            "nptel_id": "107106081",
+            "nptel_title": "Control systems",
+            "professor": "Prof. C.S.Shankar Ram",
+            "week": 11,
+            "topics": "Control System Design via Frequency Response - Lead, Lag and Lag-Lead Compensation.",
+            "score": 0.462
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

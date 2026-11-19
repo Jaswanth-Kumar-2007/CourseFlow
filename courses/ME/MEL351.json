@@ -1,0 +1,429 @@
+{
+  "id": 108,
+  "course_code": "MEL351",
+  "cross_listed_codes": [],
+  "course_name": "Machining and Machine Tools",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B/L-201",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-201"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Purnendu Das"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Machining as secondary manufacturing processes, types of machining processes, types of cutting tools, Different output characteristics in machining processes; Concept of directrix and generatrix, types of surfaces generated in machining; Determination of material removal rate and machining time in different machining processes; Cutting tool geometry, concepts of master line; Mechanics of chip formation, concept of orthogonal and oblique cutting; Analysis of cutting forces in orthogonal cutting, experimental measurement of cutting force; Cutting temperature: causes, effects, measurement and control; Cutting tool materials, Cutting fluid, tool wear and tool life, role of geometrical and process parameters and cutting fluid on machinability; Machine tools: Types, mechanisms and work holding devices; Grinding: introduction and types of grinding operations, and specifications of grinding wheels.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Machining as secondary manufacturing processes, types of machining processes, types of cutting tools, Different output characteristics in machining processes"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Concept of directrix and generatrix, types of surfaces generated in machining"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Determination of material removal rate and machining time in different machining processes"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Cutting tool geometry, concepts of master line"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Mechanics of chip formation, concept of orthogonal and oblique cutting"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Analysis of cutting forces in orthogonal cutting, experimental measurement of cutting force"
+      },
+      {
+        "index": 7,
+        "title": "Cutting temperature",
+        "topics": "causes, effects, measurement and control"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Cutting tool materials, Cutting fluid, tool wear and tool life, role of geometrical and process parameters and cutting fluid on machinability"
+      },
+      {
+        "index": 9,
+        "title": "Machine tools",
+        "topics": "Types, mechanisms and work holding devices"
+      },
+      {
+        "index": 10,
+        "title": "Grinding",
+        "topics": "introduction and types of grinding operations, and specifications of grinding wheels"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Metal Cutting and Machine tools",
+        "score": 0.414,
+        "nptel_ids": [
+          "112105233"
+        ],
+        "professors": [
+          "Prof. Asimava Roy Choudhury"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Elements of metal cutting, Machine tools, gear cutting and CNC machining",
+        "score": 0.392,
+        "nptel_ids": [
+          "112105306"
+        ],
+        "professors": [
+          "Prof. Asimava Roy Choudhury"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Machining and Machining Fluids",
+        "score": 0.375,
+        "nptel_ids": [
+          "112103245"
+        ],
+        "professors": [
+          "Prof. Mamilla Ravi Sankar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.7,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112103248",
+        "title": "Mechanics of Machining",
+        "professor": "Dr. Uday S. Dixit",
+        "modules_covered": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "nptel_id": "112105306",
+        "title": "Elements of metal cutting, Machine tools, gear cutting and CNC machining",
+        "professor": "Prof. Asimava Roy Choudhury",
+        "modules_covered": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "112103245",
+        "title": "Introduction to Machining and Machining Fluids",
+        "professor": "Prof. Mamilla Ravi Sankar",
+        "modules_covered": [
+          4,
+          8
+        ]
+      },
+      {
+        "nptel_id": "112105233",
+        "title": "Metal Cutting and Machine tools",
+        "professor": "Prof. Asimava Roy Choudhury",
+        "modules_covered": [
+          6,
+          8
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103248",
+            "nptel_title": "Mechanics of Machining",
+            "professor": "Dr. Uday S. Dixit",
+            "week": 8,
+            "topics": "Introduction to advanced machining processes",
+            "score": 0.292
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103248",
+            "nptel_title": "Mechanics of Machining",
+            "professor": "Dr. Uday S. Dixit",
+            "week": 8,
+            "topics": "Introduction to advanced machining processes",
+            "score": 0.258
+          },
+          {
+            "nptel_id": "112104425",
+            "nptel_title": "Advanced Machining Processes",
+            "professor": "Prof. Shantanu Bhattacharya",
+            "week": 3,
+            "topics": "Introduction to abrasive jet machining (AJM), Mechanics of AJM, AJM process parameters, Components of AJM (Abrasive, Gas, Setup), Mixing and Mass ratio and Material removal rate, Numerical approach to AJM, Modelling of Material Removal Rate (MRR). AJMM, Mask materials of AJMM and applications. Basic",
+            "score": 0.222
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112105306",
+            "nptel_title": "Elements of metal cutting, Machine tools, gear cutting and CNC machining",
+            "professor": "Prof. Asimava Roy Choudhury",
+            "week": 1,
+            "topics": "Introduction to metal cutting: Tool geometry",
+            "score": 0.48
+          },
+          {
+            "nptel_id": "112103248",
+            "nptel_title": "Mechanics of Machining",
+            "professor": "Dr. Uday S. Dixit",
+            "week": 2,
+            "topics": "Tool geometry: single point cutting tool specifications Tool specifications, conversion of tool angles      cutting,  force  relationships Multi-point cutting tools, Mechanics of orthogonal",
+            "score": 0.269
+          },
+          {
+            "nptel_id": "112103245",
+            "nptel_title": "Introduction to Machining and Machining Fluids",
+            "professor": "Prof. Mamilla Ravi Sankar",
+            "week": 2,
+            "topics": "2.1 Cutting tool: Tool Geometry, Tool signature. 2.2 Cutting forces and Cutting velocities : Cutting forces, Merchant Circle, Empirical Models, Chip thickness ratio, Cutting velocities, Strain rates, Mathematical formulations.",
+            "score": 0.248
+          },
+          {
+            "nptel_id": "112105306",
+            "nptel_title": "Elements of metal cutting, Machine tools, gear cutting and CNC machining",
+            "professor": "Prof. Asimava Roy Choudhury",
+            "week": 2,
+            "topics": "Tool geometry, Mechanism of chip formation, orthogonal cutting, forces in metal cutting (orthogonal cutting)",
+            "score": 0.246
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103248",
+            "nptel_title": "Mechanics of Machining",
+            "professor": "Dr. Uday S. Dixit",
+            "week": 4,
+            "topics": "Mechanics of oblique cutting Measurement of cutting forces",
+            "score": 0.327
+          },
+          {
+            "nptel_id": "112105306",
+            "nptel_title": "Elements of metal cutting, Machine tools, gear cutting and CNC machining",
+            "professor": "Prof. Asimava Roy Choudhury",
+            "week": 2,
+            "topics": "Tool geometry, Mechanism of chip formation, orthogonal cutting, forces in metal cutting (orthogonal cutting)",
+            "score": 0.297
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103248",
+            "nptel_title": "Mechanics of Machining",
+            "professor": "Dr. Uday S. Dixit",
+            "week": 4,
+            "topics": "Mechanics of oblique cutting Measurement of cutting forces",
+            "score": 0.434
+          },
+          {
+            "nptel_id": "112105306",
+            "nptel_title": "Elements of metal cutting, Machine tools, gear cutting and CNC machining",
+            "professor": "Prof. Asimava Roy Choudhury",
+            "week": 2,
+            "topics": "Tool geometry, Mechanism of chip formation, orthogonal cutting, forces in metal cutting (orthogonal cutting)",
+            "score": 0.401
+          },
+          {
+            "nptel_id": "112105233",
+            "nptel_title": "Metal Cutting and Machine tools",
+            "professor": "Prof. Asimava Roy Choudhury",
+            "week": 2,
+            "topics": "Mechanism of chip formation, Calculation of Cutting forces, Measurement of cutting forces Tool wear and tool life MCQ discussion",
+            "score": 0.313
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Cutting temperature",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103248",
+            "nptel_title": "Mechanics of Machining",
+            "professor": "Dr. Uday S. Dixit",
+            "week": 5,
+            "topics": "Thermal aspects of machining: Temperatures in orthogonal cutting Tool wear and tool life and tool life equations Economics in machining",
+            "score": 0.361
+          },
+          {
+            "nptel_id": "112104290",
+            "nptel_title": "Machining Science",
+            "professor": "Prof. Sounak Kumar Choudhury",
+            "week": 4,
+            "topics": "Measurement of Cutting Forces: Basic methods of measurement: Axially Loaded members, Cantilever Beam, Rings and Octagon, dynamometer requirements; machine tool dynamometers; Types of tool wear; Mechanisms of wear: Abrasion, Adhesion and Diffusion. Progressive tool wear: flank and crater wear. Tool L",
+            "score": 0.329
+          },
+          {
+            "nptel_id": "112105233",
+            "nptel_title": "Metal Cutting and Machine tools",
+            "professor": "Prof. Asimava Roy Choudhury",
+            "week": 2,
+            "topics": "Mechanism of chip formation, Calculation of Cutting forces, Measurement of cutting forces Tool wear and tool life MCQ discussion",
+            "score": 0.308
+          },
+          {
+            "nptel_id": "112103245",
+            "nptel_title": "Introduction to Machining and Machining Fluids",
+            "professor": "Prof. Mamilla Ravi Sankar",
+            "week": 4,
+            "topics": "4.1 Tool Wear and Tool life: Carter wear, flank wear, nose wear, other tool wears, tool life criteria. 4.2 Tool Materials and Coatings: Coating materials, PVD, CVD, RF, Laser coatings, Tool texturing.",
+            "score": 0.298
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": "Machine tools",
+        "matches": [
+          {
+            "nptel_id": "112105231",
+            "nptel_title": "Introduction to Mechanical Micro Machining",
+            "professor": "Prof. Ajay M Sidpara",
+            "week": 9,
+            "topics": "Miniature machine tools",
+            "score": 0.276
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": "Grinding",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

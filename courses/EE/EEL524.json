@@ -1,0 +1,190 @@
+{
+  "id": 412,
+  "course_code": "EEL524",
+  "cross_listed_codes": [],
+  "course_name": "Computer Aided Power System Analysis",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL207 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "EEL207"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL207",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Module-I General Introduction: Modern Power Systems Operation and Control, Different types of Power System Analysis, Per-Unit Representation of Power System. Module-II: AC Power Flow Analysis: Introduction, Modelling of Power System Components, Power Flow Equations, Formation of Y-bus Matrix (for transformer, transmission lines, and mutually coupled elements). Power Flow Solution Algorithms, Gauss-Siedel Load Flow Method, Newton-Raphson Load Flow Method. Fast Decoupled Load Flow Method, and Current Injection Load Flow Method. AC-DC System Power Flow Analysis- including Sequential and Simultaneous Solution Algorithms. Module-Ill Sparse Matrices: Sparse matrix techniques including sparsity patterns in power system network matrices, sparsity-directed optimal ordering schemes, and their significance in reducing computational burden in large-scale power system studies. Solution algorithms such as LU factorization, bi-factorization, and iterative methods with emphasis on their application in load flow analysis, state estimation, and contingency analysis. Module- IV: Fault Analysis in Power Systems: Bus impedance matrix (Z-bus) formation using the building algorithm; short-circuit studies using computer methods. Symmetrical components and sequence networks. Analysis of single line-to-ground, line-to-line, and double line-to-ground faults; and fault analysis using the Z-bus method in power systems. Open Conductor Faults. Module-V: Security Analysis: Basic Concepts, Static Security Analysis of Control Centres. Contingency Analysis, Contingency Selection. Module-VI: State Estimation: Introduction, Weighted Least Squares Method, Error analysis, Test for Bad Data Detection, and Power system state estimation. Module-VII: Economic Operation of Power Systems: Economic operation of power systems including economic dispatch without transmission losses, economic dispatch with transmission losses, penalty factors, lambda- iteration method, basic concepts of the unit commitment problem.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module-I General Introduction",
+        "topics": "Modern Power Systems Operation and Control, Different types of Power System Analysis, Per-Unit Representation of Power System. Module-II: AC Power Flow Analysis: Introduction, Modelling of Power System Components, Power Flow Equations, Formation of Y-bus Matrix (for transformer, transmission lines, and mutually coupled elements). Power Flow Solution Algorithms, Gauss-Siedel Load Flow Method, Newton-Raphson Load Flow Method. Fast Decoupled Load Flow Method, and Current Injection Load Flow Method. AC-DC System Power Flow Analysis- including Sequential and Simultaneous Solution Algorithms. Module-Ill Sparse Matrices: Sparse matrix techniques including sparsity patterns in power system network matrices, sparsity-directed optimal ordering schemes, and their significance in reducing computational burden in large-scale power system studies. Solution algorithms such as LU factorization, bi-factorization, and iterative methods with emphasis on their application in load flow analysis, state estimation, and contingency analysis. Module- IV: Fault Analysis in Power Systems: Bus impedance matrix (Z-bus) formation using the building algorithm"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "short-circuit studies using computer methods. Symmetrical components and sequence networks. Analysis of single line-to-ground, line-to-line, and double line-to-ground faults"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "and fault analysis using the Z-bus method in power systems. Open Conductor Faults. Module-V: Security Analysis: Basic Concepts, Static Security Analysis of Control Centres. Contingency Analysis, Contingency Selection. Module-VI: State Estimation: Introduction, Weighted Least Squares Method, Error analysis, Test for Bad Data Detection, and Power system state estimation. Module-VII: Economic Operation of Power Systems: Economic operation of power systems including economic dispatch without transmission losses, economic dispatch with transmission losses, penalty factors, lambda- iteration method, basic concepts of the unit commitment problem"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Computer Aided Power System Analysis",
+        "score": 0.693,
+        "nptel_ids": [
+          "108107028",
+          "108107127"
+        ],
+        "professors": [
+          "Dr. B. Das, Dr. Vinay Pant",
+          "Prof. Biswarup Das"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117105140",
+        "title": "Power system analysis",
+        "professor": "Prof. Debapriya Das",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "108107127",
+        "title": "Computer Aided Power System Analysis",
+        "professor": "Prof. Biswarup Das",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module-I General Introduction",
+        "matches": [
+          {
+            "nptel_id": "108107127",
+            "nptel_title": "Computer Aided Power System Analysis",
+            "professor": "Prof. Biswarup Das",
+            "week": 5,
+            "topics": "Fast Decoupled load flow method and AC-DC load flow method",
+            "score": 0.319
+          },
+          {
+            "nptel_id": "117105140",
+            "nptel_title": "Power system analysis",
+            "professor": "Prof. Debapriya Das",
+            "week": 5,
+            "topics": "Load Flow Analysis",
+            "score": 0.268
+          },
+          {
+            "nptel_id": "108107127",
+            "nptel_title": "Computer Aided Power System Analysis",
+            "professor": "Prof. Biswarup Das",
+            "week": 4,
+            "topics": "Newton-Raphson load flow in rectangular co-ordinate and introduction to Fast Decoupled load flow method",
+            "score": 0.26
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105140",
+            "nptel_title": "Power system analysis",
+            "professor": "Prof. Debapriya Das",
+            "week": 10,
+            "topics": "Symmetrical Components",
+            "score": 0.268
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

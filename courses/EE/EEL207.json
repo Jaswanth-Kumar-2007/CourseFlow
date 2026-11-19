@@ -1,0 +1,244 @@
+{
+  "id": 226,
+  "course_code": "EEL207",
+  "cross_listed_codes": [],
+  "course_name": "Power System Analysis",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Krishna Murari"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL101, EEL201",
+    "expression": {
+      "text": "EEL101, EEL201",
+      "course_codes": [
+        "EEL101",
+        "EEL201"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Power Systems Evolution of Power Systems, Energy Sources Structure of Bulk Power Systems Basic three phase system concepts Power System Components: Generators, Loads, Transformers, Transmission Lines etc.; Modeling of Short, Medium, and Long Transmission Lines; Solution of steady state equations for interconnected systems: Balanced and Unbalanced systems. Positive Sequence Network, Per Unit System, Y-bus formation Simple example of a load flow solution; Introduction to generator swing equations and stability issues, Simple Example of Loss of synchronism Interconnected System Operation and Control: Operational Objectives, Frequency Control, Voltage Control and Power Flow Control: Analysis of Faulted Power Systems and Protection: Unbalanced System Analysis using Sequence Components.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Power Systems Evolution of Power Systems, Energy Sources Structure of Bulk Power Systems Basic three phase system concepts Power System Components: Generators, Loads, Transformers, Transmission Lines etc"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Modeling of Short, Medium, and Long Transmission Lines"
+      },
+      {
+        "index": 3,
+        "title": "Solution of steady state equations for interconnected systems",
+        "topics": "Balanced and Unbalanced systems. Positive Sequence Network, Per Unit System, Y-bus formation Simple example of a load flow solution"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Introduction to generator swing equations and stability issues, Simple Example of Loss of synchronism Interconnected System Operation and Control: Operational Objectives, Frequency Control, Voltage Control and Power Flow Control: Analysis of Faulted Power Systems and Protection: Unbalanced System Analysis using Sequence Components"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Power System Analysis",
+        "score": 0.622,
+        "nptel_ids": [
+          "108105067",
+          "117105140"
+        ],
+        "professors": [
+          "Prof. A.K. Sinha",
+          "Prof. Debapriya Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Power Systems Analysis",
+        "score": 0.552,
+        "nptel_ids": [
+          "108104051"
+        ],
+        "professors": [
+          "Prof. Arindam Ghosh"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112103421",
+        "title": "Power Plant System Engineering",
+        "professor": "Prof. Niranjan Sahoo",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "117105140",
+        "title": "Power system analysis",
+        "professor": "Prof. Debapriya Das",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "117103488",
+        "title": "Power Electronics Applications in Power Systems",
+        "professor": "Prof. Sanjib Ganguly",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112103421",
+            "nptel_title": "Power Plant System Engineering",
+            "professor": "Prof. Niranjan Sahoo",
+            "week": 2,
+            "topics": "Vapour Power Systems - 1",
+            "score": 0.285
+          },
+          {
+            "nptel_id": "112103421",
+            "nptel_title": "Power Plant System Engineering",
+            "professor": "Prof. Niranjan Sahoo",
+            "week": 3,
+            "topics": "Vapour Power Systems - 1",
+            "score": 0.285
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105140",
+            "nptel_title": "Power system analysis",
+            "professor": "Prof. Debapriya Das",
+            "week": 4,
+            "topics": "Characteristics and Performance of Transmission Lines",
+            "score": 0.268
+          },
+          {
+            "nptel_id": "117103488",
+            "nptel_title": "Power Electronics Applications in Power Systems",
+            "professor": "Prof. Sanjib Ganguly",
+            "week": 3,
+            "topics": "Power flow in Long transmission lines: 7. Derivation of the expressions of active and reactive power 8. Numerical Example 9. Numerical Example",
+            "score": 0.248
+          },
+          {
+            "nptel_id": "117105140",
+            "nptel_title": "Power system analysis",
+            "professor": "Prof. Debapriya Das",
+            "week": 2,
+            "topics": "Resistance, Inductance, and Capacitance of Transmission Lines",
+            "score": 0.224
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Solution of steady state equations for interconnected systems",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

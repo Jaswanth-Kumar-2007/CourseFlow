@@ -1,0 +1,246 @@
+{
+  "id": 36,
+  "course_code": "CYL100",
+  "cross_listed_codes": [],
+  "course_name": "Applied Chemistry",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D/L-209(LH300)",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-209(LH300)"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sanjib Banerjee (IC)",
+        "Dr. Torsha Moitra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Electrochemical Systems: Electrochemical cells and EMF, Applications of EMF measurements, Nernst Equation, Batteries, Fuel cell, corrosion and its control; Kinetics of Chemical Reactions and catalysis: Reversible, consecutive and parallel reactions, Steady state approximation, and Chain reactions. Physical adsorption, chemisorption, Freundlich’s expression, Langmuir adsorption isotherm, and heterogeneous catalysis; Bonding Models in inorganic Chemistry: Molecular orbital theory, Valence- bond theory, LCAO, and Crystal field theory; Coordination Chemistry: Coordination numbers, Chelate effect, Coordination complexes and application, Bio-inorganic chemistry: Metal ions in Biological systems, environmental aspects of Metals, Organometallic chemistry, 18 electron rules, Industrially relevant chemical reactions and mechanism, Meallic-lithium, sodium and its compounds and their energy storage applications; Engineering materials and Polymer Chemistry: Glass, ceramics, refractory, composites, magnetic materials, Polymer, Properties, Polymer processing, Industrial polymers, conducting polymers; Natural Products and Biomolecules: Amino acids/nucleic acids/proteins/lipids, Enzymes, Vitamins, Biomacromolecules, and Solid phase synthesis; Fuels and Combustion: Properties of fuels, Calorific value, Petroleum and petrochemicals, biofuels.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Electrochemical Systems",
+        "topics": "Electrochemical cells and EMF, Applications of EMF measurements, Nernst Equation, Batteries, Fuel cell, corrosion and its control"
+      },
+      {
+        "index": 2,
+        "title": "Kinetics of Chemical Reactions and catalysis",
+        "topics": "Reversible, consecutive and parallel reactions, Steady state approximation, and Chain reactions. Physical adsorption, chemisorption, Freundlich’s expression, Langmuir adsorption isotherm, and heterogeneous catalysis"
+      },
+      {
+        "index": 3,
+        "title": "Bonding Models in inorganic Chemistry",
+        "topics": "Molecular orbital theory, Valence- bond theory, LCAO, and Crystal field theory"
+      },
+      {
+        "index": 4,
+        "title": "Coordination Chemistry",
+        "topics": "Coordination numbers, Chelate effect, Coordination complexes and application, Bio-inorganic chemistry: Metal ions in Biological systems, environmental aspects of Metals, Organometallic chemistry, 18 electron rules, Industrially relevant chemical reactions and mechanism, Meallic-lithium, sodium and its compounds and their energy storage applications"
+      },
+      {
+        "index": 5,
+        "title": "Engineering materials and Polymer Chemistry",
+        "topics": "Glass, ceramics, refractory, composites, magnetic materials, Polymer, Properties, Polymer processing, Industrial polymers, conducting polymers"
+      },
+      {
+        "index": 6,
+        "title": "Natural Products and Biomolecules",
+        "topics": "Amino acids/nucleic acids/proteins/lipids, Enzymes, Vitamins, Biomacromolecules, and Solid phase synthesis"
+      },
+      {
+        "index": 7,
+        "title": "Fuels and Combustion",
+        "topics": "Properties of fuels, Calorific value, Petroleum and petrochemicals, biofuels"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Chemistry - I",
+        "score": 0.385,
+        "nptel_ids": [
+          "104106072"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Chemistry - II",
+        "score": 0.358,
+        "nptel_ids": [
+          "104106074"
+        ],
+        "professors": [
+          "Prof. K. Mangala Sunder"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Electrochemical Systems",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Kinetics of Chemical Reactions and catalysis",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Bonding Models in inorganic Chemistry",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Coordination Chemistry",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Engineering materials and Polymer Chemistry",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Natural Products and Biomolecules",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Fuels and Combustion",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

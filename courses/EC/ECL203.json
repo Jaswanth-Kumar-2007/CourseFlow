@@ -1,0 +1,297 @@
+{
+  "id": 51,
+  "course_code": "ECL203",
+  "cross_listed_codes": [],
+  "course_name": "Introduction to Electronics",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F/L-104",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-104"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Vivek Raghuwanshi"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL101",
+    "expression": {
+      "course_code": "ECL101"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL202"
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Passive devices, diode, Transistors (bipolar junction transistor (BJT), junction field-effect transistor (JFET), Metal oxide semiconductor field-effect transistor (MOSFET)). Diode: Basic structure and operating principle, I-V characteristic, diode models. Diode Applications: Voltage regulator, Rectifier, clipper, and clamper circuits. Bipolar Junction Transistors and their Applications: Transistor construction, types and modes of operation, DC analysis of transistor circuits; BJT as a switch, BJT as an amplifier, small-signal equivalent circuits, single-stage BJT amplifier; Various biasing schemes, biasstability, different configurations and their features, AC analysis, small signal analysis, low frequency transistor models, estimation of voltage gain, input resistance, output resistance. MOSFET and its applications: Structure and physical operation of n-type and p-type MOSFET; DC and AC analysis of MOSFET circuits; MOSFET as a switch and amplifier. Operational Amplifier (Op Amp): Ideal Opamp: Ideal op amp; inverting and non-inverting amplifier, basic linear applications. Feedback: Basic concept positive and negative feedback, ideal feedback topologies. Oscillators: Basic principle of sinusoidal oscillation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Passive devices, diode, Transistors (bipolar junction transistor (BJT), junction field-effect transistor (JFET), Metal oxide semiconductor field-effect transistor (MOSFET)). Diode: Basic structure and operating principle, I-V characteristic, diode models. Diode Applications: Voltage regulator, Rectifier, clipper, and clamper circuits. Bipolar Junction Transistors and their Applications: Transistor construction, types and modes of operation, DC analysis of transistor circuits"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "BJT as a switch, BJT as an amplifier, small-signal equivalent circuits, single-stage BJT amplifier"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Various biasing schemes, biasstability, different configurations and their features, AC analysis, small signal analysis, low frequency transistor models, estimation of voltage gain, input resistance, output resistance. MOSFET and its applications: Structure and physical operation of n-type and p-type MOSFET"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "DC and AC analysis of MOSFET circuits"
+      },
+      {
+        "index": 5,
+        "title": "MOSFET as a switch and amplifier. Operational Amplifier (Op Amp)",
+        "topics": "Ideal Opamp: Ideal op amp"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "inverting and non-inverting amplifier, basic linear applications. Feedback: Basic concept positive and negative feedback, ideal feedback topologies. Oscillators: Basic principle of sinusoidal oscillation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Electronics",
+        "score": 0.443,
+        "nptel_ids": [
+          "115102014"
+        ],
+        "professors": [
+          "Prof. D.C. Dube"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction To Electronic Circuits",
+        "score": 0.389,
+        "nptel_ids": [
+          "108102097"
+        ],
+        "professors": [
+          "Prof. S.C. Dutta Roy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "An Introduction to Electronics Systems Packaging",
+        "score": 0.383,
+        "nptel_ids": [
+          "108108031"
+        ],
+        "professors": [
+          "Prof. G.V. Mahesh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108101091",
+        "title": "Basic Electronics",
+        "professor": "Prof. Mahesh B. Patil",
+        "modules_covered": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "nptel_id": "108102185",
+        "title": "Introduction to Electrical Engineering",
+        "professor": "Prof. Bhim Singh",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "108102145",
+        "title": "Power Electronics",
+        "professor": "Prof. G.Bhuvaneshwari",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 22,
+            "topics": "Bipolar Junction Transistor-1  Lecture 23 : Bipolar Junction Transistor-2  Lecture 24 : Bipolar Junction Transistor-3",
+            "score": 0.28
+          },
+          {
+            "nptel_id": "108102185",
+            "nptel_title": "Introduction to Electrical Engineering",
+            "professor": "Prof. Bhim Singh",
+            "week": 6,
+            "topics": "Bipolar Junction Transistors and Operational Amplifiers",
+            "score": 0.244
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 28,
+            "topics": "BJT amplifier-4  Lecture 29 : BJT amplifier-5  Lecture 30 : BJT amplifier-6",
+            "score": 0.425
+          },
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 5,
+            "topics": "Lecture 25 : BJT amplifier-1  Lecture 26 : BJT amplifier-2  Lecture 27 : BJT amplifier-3",
+            "score": 0.393
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108102145",
+            "nptel_title": "Power Electronics",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 8,
+            "topics": "DC-AC Inverters: Single-phase and three-phase, modulation techniques",
+            "score": 0.227
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "MOSFET as a switch and amplifier. Operational Amplifier (Op Amp)",
+        "matches": [
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 34,
+            "topics": "Op-amp circuits-2  Lecture 35 : Op-amp circuits-3  Lecture 36 : Difference amplifier",
+            "score": 0.311
+          },
+          {
+            "nptel_id": "108101091",
+            "nptel_title": "Basic Electronics",
+            "professor": "Prof. Mahesh B. Patil",
+            "week": 8,
+            "topics": "Lecture 43 : Bode plots-3  Lecture 44 : Op-amp filters  Lecture 45 : Simulation of op-amp filter",
+            "score": 0.24
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

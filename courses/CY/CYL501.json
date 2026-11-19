@@ -1,0 +1,116 @@
+{
+  "id": 366,
+  "course_code": "CYL501",
+  "cross_listed_codes": [],
+  "course_name": "Stereochemistry and Reaction Mechanism",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Stereochemistry: Introduction to molecular symmetry and point groups. Topicity and prostereoisomerism, nomenclature of stereotopic ligands and faces, stereoheterotopic ligands. Basic terminology: threo and erythro isomers, endo- and exo- compounds, atropisomerism. Centre of chirality, assignment of absolute stereochemistry, CIP rules. Axial chirality (biaryls, spiro compounds, adamentoids, allenes, hemispiranes/alkylidene cycloalkanes and catenanes), planar chirality (cyclophanes, metallocenes and transcycloalkene) and helicity, descriptors for absolute stereochemistry Conformational analysis: acyclic systems, cyclic systems, cyclohexane and decalins, conformation and reactivity with examples from molecular rearrangements, neighbouring group participation, elimination reactions, formation and cleavage of epoxides, quantitative correlation between conformation and reactivity. Stereoselectivity: Classification, terminology such as stereomutation, stereoablation, and stereodiscordance, principle of stereoselectivity, examples of diastereoselectivity and enantioselectivity. Stereoselectivity using chiral reagent, chiral catalysts, chiral auxiliary and chiral substrates. Kinetic resolution, parallel kinetic resolution, dynamic kinetic resolution. Circular dichroism, ORD, cotton effect, application of ORD and CD in steriods, examples illustrating the usefulness of Cotton effect. Reaction mechanisms: Nucleophilic substitution, various types, stability and reactivity of carbocations, nucleophilicity and basicity, neighbouring group participation and rearrangements, steric effects in substitution reactions, classical and non-classical carbocations. Umpolung chemistry with emphasis on thiamine, triazolium, cyanohydrins, metallophosphites and dithianes. Cyclization in organic chemistry, anionic and cationic cascades cyclization, radical induced cyclization, ring-closing metathesis, organocatalysts in cyclization. Rearrangements: neighboring group participation, ring expansion, carbocation, pinacol, dienone- phenol, benzilic, Favorskii, Baeyer-Villiger and Beckmann rearrangements.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Stereochemistry",
+        "topics": "Introduction to molecular symmetry and point groups. Topicity and prostereoisomerism, nomenclature of stereotopic ligands and faces, stereoheterotopic ligands. Basic terminology: threo and erythro isomers, endo- and exo- compounds, atropisomerism. Centre of chirality, assignment of absolute stereochemistry, CIP rules. Axial chirality (biaryls, spiro compounds, adamentoids, allenes, hemispiranes/alkylidene cycloalkanes and catenanes), planar chirality (cyclophanes, metallocenes and transcycloalkene) and helicity, descriptors for absolute stereochemistry Conformational analysis: acyclic systems, cyclic systems, cyclohexane and decalins, conformation and reactivity with examples from molecular rearrangements, neighbouring group participation, elimination reactions, formation and cleavage of epoxides, quantitative correlation between conformation and reactivity. Stereoselectivity: Classification, terminology such as stereomutation, stereoablation, and stereodiscordance, principle of stereoselectivity, examples of diastereoselectivity and enantioselectivity. Stereoselectivity using chiral reagent, chiral catalysts, chiral auxiliary and chiral substrates. Kinetic resolution, parallel kinetic resolution, dynamic kinetic resolution. Circular dichroism, ORD, cotton effect, application of ORD and CD in steriods, examples illustrating the usefulness of Cotton effect. Reaction mechanisms: Nucleophilic substitution, various types, stability and reactivity of carbocations, nucleophilicity and basicity, neighbouring group participation and rearrangements, steric effects in substitution reactions, classical and non-classical carbocations. Umpolung chemistry with emphasis on thiamine, triazolium, cyanohydrins, metallophosphites and dithianes. Cyclization in organic chemistry, anionic and cationic cascades cyclization, radical induced cyclization, ring-closing metathesis, organocatalysts in cyclization. Rearrangements: neighboring group participation, ring expansion, carbocation, pinacol, dienone- phenol, benzilic, Favorskii, Baeyer-Villiger and Beckmann rearrangements"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Stereochemistry",
+        "score": 0.444,
+        "nptel_ids": [
+          "104105086"
+        ],
+        "professors": [
+          "Prof. A. Basak"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Organic Reaction Mechanism",
+        "score": 0.381,
+        "nptel_ids": [
+          "104101005"
+        ],
+        "professors": [
+          "Dr. R.B. Sunoj"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Stereochemistry",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

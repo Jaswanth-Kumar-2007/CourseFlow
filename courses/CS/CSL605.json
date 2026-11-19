@@ -1,0 +1,478 @@
+{
+  "id": 16,
+  "course_code": "CSL605",
+  "cross_listed_codes": [],
+  "course_name": "Computer Networks and Cyber Security",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F23/ED-1 212/213",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 212/213"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "O23/DEPT",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Anand M Baswade",
+        "Prof. Souradyuti Poul"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL351",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Computer Networks: Overview of computer networks, TCP/IP suite of Protocols; Application Layer: HTTP, DNS; Transport Layer: TCP, UDP, Congestion and flow control, QUIC, client- server; communication using socket programming; Network Layer: IP addressing, ICMP, ARP, DHCP, Routing, BGP, OSPF; Data Link Layer: Ethernet, Wi-Fi, MAC protocols for high-speed LANs and wireless LANs; IPv6: basic protocol, extensions, and options; Advanced Topics: SDN and OpenFlow protocol; The tool-set: NS-3, Wireshark, Socket Programming, Mininet, RYU/ONOS Controller; Understanding Cyber Security: Attacks vectors, Attack surface; The underlying framework; Cryptography— privacy, integrity, authenticity, symmetric/asymmetric cryptosystems, modern ciphers, hash functions, MACs, digital signature schemes; Data at Rest Security: System Security: OS Security, Trojan, Rootkit, Backdoors; Data in Motion Security: Network security: firewall, access control, VPN, VLAN, DNS, DHCP; Web security— database vulnerability, XSS, XXE, CSRF, penetration testing, clickjacking, API vulnerabilities; Botnets, Malware and ransomware; The IAM Paradigm - Identity Access Management; The tool-set: WireShark, Cain and Abel, Kali, Metasploit.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Computer Networks",
+        "topics": "Overview of computer networks, TCP/IP suite of Protocols"
+      },
+      {
+        "index": 2,
+        "title": "Application Layer",
+        "topics": "HTTP, DNS"
+      },
+      {
+        "index": 3,
+        "title": "Transport Layer",
+        "topics": "TCP, UDP, Congestion and flow control, QUIC, client- server"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "communication using socket programming"
+      },
+      {
+        "index": 5,
+        "title": "Network Layer",
+        "topics": "IP addressing, ICMP, ARP, DHCP, Routing, BGP, OSPF"
+      },
+      {
+        "index": 6,
+        "title": "Data Link Layer",
+        "topics": "Ethernet, Wi-Fi, MAC protocols for high-speed LANs and wireless LANs"
+      },
+      {
+        "index": 7,
+        "title": "IPv6",
+        "topics": "basic protocol, extensions, and options"
+      },
+      {
+        "index": 8,
+        "title": "Advanced Topics",
+        "topics": "SDN and OpenFlow protocol"
+      },
+      {
+        "index": 9,
+        "title": "The tool-set",
+        "topics": "NS-3, Wireshark, Socket Programming, Mininet, RYU/ONOS Controller"
+      },
+      {
+        "index": 10,
+        "title": "Understanding Cyber Security",
+        "topics": "Attacks vectors, Attack surface"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "The underlying framework"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Cryptography— privacy, integrity, authenticity, symmetric/asymmetric cryptosystems, modern ciphers, hash functions, MACs, digital signature schemes"
+      },
+      {
+        "index": 13,
+        "title": "Data at Rest Security",
+        "topics": "System Security: OS Security, Trojan, Rootkit, Backdoors"
+      },
+      {
+        "index": 14,
+        "title": "Data in Motion Security",
+        "topics": "Network security: firewall, access control, VPN, VLAN, DNS, DHCP"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "Web security— database vulnerability, XSS, XXE, CSRF, penetration testing, clickjacking, API vulnerabilities"
+      },
+      {
+        "index": 16,
+        "title": null,
+        "topics": "Botnets, Malware and ransomware"
+      },
+      {
+        "index": 17,
+        "title": null,
+        "topics": "The IAM Paradigm - Identity Access Management"
+      },
+      {
+        "index": 18,
+        "title": "The tool-set",
+        "topics": "WireShark, Cain and Abel, Kali, Metasploit"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Computer Networks",
+        "score": 0.463,
+        "nptel_ids": [
+          "106105080",
+          "106105081",
+          "106106091"
+        ],
+        "professors": [
+          "Prof. Ajit Pal",
+          "Prof. Hema A Murthy",
+          "Prof. Sujoy Ghosh"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Practical Cyber Security for Cyber Security Practitioners",
+        "score": 0.391,
+        "nptel_ids": [
+          "106104467"
+        ],
+        "professors": [
+          "Prof. Sandeep K. Shukla"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Advanced Computer Networks",
+        "score": 0.383,
+        "nptel_ids": [
+          "106106243"
+        ],
+        "professors": [
+          "Prof. Neminath Hubballi, Prof. Sameer Kulkarni"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.33,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105183",
+        "title": "Computer Networks and Internet Protocol",
+        "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "nptel_id": "117105148",
+        "title": "Communication Networks",
+        "professor": "Prof. Goutam Das",
+        "modules_covered": [
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "106104467",
+        "title": "Practical Cyber Security for Cyber Security Practitioners",
+        "professor": "Prof. Sandeep K. Shukla",
+        "modules_covered": [
+          10
+        ]
+      },
+      {
+        "nptel_id": "106106248",
+        "title": "Cyber Security and Privacy",
+        "professor": "Prof. Saji K Mathew",
+        "modules_covered": [
+          10
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Computer Networks",
+        "matches": [
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 1,
+            "topics": "Introduction to Computer Networks History, Circuit Switching and Packet Switching",
+            "score": 0.294
+          },
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 12,
+            "topics": "End to End Principles of Computer Networks",
+            "score": 0.285
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Application Layer",
+        "matches": [
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 3,
+            "topics": "Application Layer Services (HTTP, FTP, Email, DNS)",
+            "score": 0.481
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Transport Layer",
+        "matches": [
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 5,
+            "topics": "Flow Control and Congestion Control at the Transport Layer",
+            "score": 0.379
+          },
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 8,
+            "topics": "Transport Layer",
+            "score": 0.335
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Network Layer",
+        "matches": [
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 6,
+            "topics": "Network Layer - IP",
+            "score": 0.445
+          },
+          {
+            "nptel_id": "106105183",
+            "nptel_title": "Computer Networks and Internet Protocol",
+            "professor": "Prof. Soumya Kanti Ghosh, Prof.  Sandip Chakraborty",
+            "week": 7,
+            "topics": "Network Layer Primitives - IP Addressing",
+            "score": 0.377
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Data Link Layer",
+        "matches": [
+          {
+            "nptel_id": "117105148",
+            "nptel_title": "Communication Networks",
+            "professor": "Prof. Goutam Das",
+            "week": 5,
+            "topics": "MAC Protocols - Ethernet, Wireless LAN, PON",
+            "score": 0.253
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "IPv6",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": "Advanced Topics",
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": "The tool-set",
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": "Understanding Cyber Security",
+        "matches": [
+          {
+            "nptel_id": "106104467",
+            "nptel_title": "Practical Cyber Security for Cyber Security Practitioners",
+            "professor": "Prof. Sandeep K. Shukla",
+            "week": 8,
+            "topics": "Cyber Security Risk Management",
+            "score": 0.295
+          },
+          {
+            "nptel_id": "106104467",
+            "nptel_title": "Practical Cyber Security for Cyber Security Practitioners",
+            "professor": "Prof. Sandeep K. Shukla",
+            "week": 10,
+            "topics": "Cyber Security Policy Formulation",
+            "score": 0.289
+          },
+          {
+            "nptel_id": "106106248",
+            "nptel_title": "Cyber Security and Privacy",
+            "professor": "Prof. Saji K Mathew",
+            "week": 7,
+            "topics": "Cyber security: Industry perspective - Defense Technologies, Attack, Exploits.",
+            "score": 0.242
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": "Data at Rest Security",
+        "matches": []
+      },
+      {
+        "index": 14,
+        "title": "Data in Motion Security",
+        "matches": []
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 16,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 17,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 18,
+        "title": "The tool-set",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

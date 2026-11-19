@@ -1,0 +1,140 @@
+{
+  "id": 4,
+  "course_code": "BML511",
+  "cross_listed_codes": [],
+  "course_name": "Physiology",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "BSBM"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "BSBM",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "MTech",
+      "discipline": "BMD",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "TBA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "DPGC_BSBM"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "General and Nerve-muscle Physiology, Cardio-vascular Physiology, Respiratory Physiology, Renal Physiology and Acid-Base Balance, Endocrine & Reproductive Physiology, Gastro-Intestinal Physiology, Nervous System, Special Senses: Vision and Auditory Sense, Principles of Optics, signal transduction & visual pathway, functional anatomy of ear and mechanism of hearing.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "General and Nerve-muscle Physiology, Cardio-vascular Physiology, Respiratory Physiology, Renal Physiology and Acid-Base Balance, Endocrine & Reproductive Physiology, Gastro-Intestinal Physiology, Nervous System, Special Senses: Vision and Auditory Sense, Principles of Optics, signal transduction & visual pathway, functional anatomy of ear and mechanism of hearing"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Human Physiology",
+        "score": 0.467,
+        "nptel_ids": [
+          "102106340"
+        ],
+        "professors": [
+          "Prof. Nishikant Subedar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Animal Physiology",
+        "score": 0.429,
+        "nptel_ids": [
+          "102104042",
+          "102104058"
+        ],
+        "professors": [
+          "Prof. Mainak Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

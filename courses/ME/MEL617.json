@@ -1,0 +1,128 @@
+{
+  "id": 467,
+  "course_code": "MEL617",
+  "cross_listed_codes": [],
+  "course_name": "Microfluidics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MEL212 (or equivalent)",
+    "expression": {
+      "text": "MEL212 (or equivalent)",
+      "course_codes": [
+        "MEL212"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL212",
+      "percentage": 7
+    },
+    {
+      "course_code": "BML611",
+      "percentage": 27
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Significance in fundamental and applications of microdevices, scaling laws. Transport laws and boundary conditions: overview of conservation of mass, momentum and energy equations, momentum/thermal accommodation coefficients, Maxwell’s slip model, few exact solutions with slip and temperature jump boundary conditions, scaling and microscale effects such as compressibility and refraction. Channel flow: Hydraulic resistance, equivalent circuit theory, pressure drive flows, Stokes flow, compliance due to soft wall and entrapped gasses in the channel. Surface tension driven flows: Dynamic contact angle, thermocapilarity, Electrowetting, Concept of Debye layer, Electrokinetic phenomena. Microfabrication: Functional materials, Lithography, Subtractive and additive techniques, laser microfabrication, bonding, Polymer based fabrication techniques. Microdevices: Design parameters and fabrication steps for fabricating Micropumps, Microvalves, Micro flow sensors, Lab-on-a-chip devices, Microneedles, Micromixers. Demonstration sessions of some fabrication techniques.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Significance in fundamental and applications of microdevices, scaling laws. Transport laws and boundary conditions: overview of conservation of mass, momentum and energy equations, momentum/thermal accommodation coefficients, Maxwell’s slip model, few exact solutions with slip and temperature jump boundary conditions, scaling and microscale effects such as compressibility and refraction. Channel flow: Hydraulic resistance, equivalent circuit theory, pressure drive flows, Stokes flow, compliance due to soft wall and entrapped gasses in the channel. Surface tension driven flows: Dynamic contact angle, thermocapilarity, Electrowetting, Concept of Debye layer, Electrokinetic phenomena. Microfabrication: Functional materials, Lithography, Subtractive and additive techniques, laser microfabrication, bonding, Polymer based fabrication techniques. Microdevices: Design parameters and fabrication steps for fabricating Micropumps, Microvalves, Micro flow sensors, Lab-on-a-chip devices, Microneedles, Micromixers. Demonstration sessions of some fabrication techniques"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Microfluidics",
+        "score": 0.586,
+        "nptel_ids": [
+          "112106169"
+        ],
+        "professors": [
+          "Dr. Ashis Kumar Sen"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Microfluidics And Nanofluidics",
+        "score": 0.475,
+        "nptel_ids": [
+          "112105318"
+        ],
+        "professors": [
+          "Prof. Suman Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

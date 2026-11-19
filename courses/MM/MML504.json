@@ -1,0 +1,198 @@
+{
+  "id": 131,
+  "course_code": "MML504",
+  "cross_listed_codes": [],
+  "course_name": "Materials Synthesis and Processing",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I/L-203",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-203"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Amit Kumar Mishra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML203"
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Atomic Structure, bonding, and phase of materials, Definition of synthesis; historical examples of key synthetic discoveries; prospects; Basics of nucleation and growth processes. Chemical methods: Precipitation, reflux, sol-gel techniques: synthesis from metal salts, hydrothermal methods, soft and hard templating, soft chemical reaction, spray pyrolysis, combustion synthesis, plasma synthesis etc. Solid State Materials Synthesis and Processing: Mechano-chemical synthesis of materials-Mechanical milling, mechanical alloying, cryomilling etc.; Pressure ­ less sintering, cold isostatic pressing, hot isostatic pressing, hot pressing, microwave sintering, spark plasma sintering etc. Application of solid state synthesis and processing for metals, alloys, intermetallics and ceramics. Polymer synthesis: Polymer Design and Synthesis, Reaction Types and Processes, Free Radical Polymerization, Controlled Radical Polymerization, Ionic Polymerization, Homogeneous and Heterogeneous Polymerization. Thin Film deposition: Vapor Phase Synthesis: Gas phase reactions; solid substrate-vapor interactions in CVD, PVD (Pulsed laser deposition, DC, RF and Magnetron Sputtering, Thermal evaporator). Effect of vapor deposition conditions on growth and morphology thin films; molecular beam epitaxy. Advanced synthesis procedure for synthesizing low dimensional materials: Solid-liquid interface interaction, influence of reaction conditions on morphological properties of materials, quantum dots, nanowires, carbon nanotubes, nanosheets, Graphene and other 2D materials.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Atomic Structure, bonding, and phase of materials, Definition of synthesis"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "historical examples of key synthetic discoveries"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "prospects"
+      },
+      {
+        "index": 4,
+        "title": "Basics of nucleation and growth processes. Chemical methods",
+        "topics": "Precipitation, reflux, sol-gel techniques: synthesis from metal salts, hydrothermal methods, soft and hard templating, soft chemical reaction, spray pyrolysis, combustion synthesis, plasma synthesis etc. Solid State Materials Synthesis and Processing: Mechano-chemical synthesis of materials-Mechanical milling, mechanical alloying, cryomilling etc"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Pressure ­ less sintering, cold isostatic pressing, hot isostatic pressing, hot pressing, microwave sintering, spark plasma sintering etc. Application of solid state synthesis and processing for metals, alloys, intermetallics and ceramics. Polymer synthesis: Polymer Design and Synthesis, Reaction Types and Processes, Free Radical Polymerization, Controlled Radical Polymerization, Ionic Polymerization, Homogeneous and Heterogeneous Polymerization. Thin Film deposition: Vapor Phase Synthesis: Gas phase reactions"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "solid substrate-vapor interactions in CVD, PVD (Pulsed laser deposition, DC, RF and Magnetron Sputtering, Thermal evaporator). Effect of vapor deposition conditions on growth and morphology thin films"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "molecular beam epitaxy. Advanced synthesis procedure for synthesizing low dimensional materials: Solid-liquid interface interaction, influence of reaction conditions on morphological properties of materials, quantum dots, nanowires, carbon nanotubes, nanosheets, Graphene and other 2D materials"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.14,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113104075",
+        "title": "Fundamentals of Material Processing - Part 2",
+        "professor": "Prof. Shashank Shekhar, Prof. Jitesh J Thakkar",
+        "modules_covered": [
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Basics of nucleation and growth processes. Chemical methods",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113104075",
+            "nptel_title": "Fundamentals of Material Processing - Part 2",
+            "professor": "Prof. Shashank Shekhar, Prof. Jitesh J Thakkar",
+            "week": 7,
+            "topics": "Chemical Vapor Deposition",
+            "score": 0.256
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

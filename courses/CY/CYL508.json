@@ -1,0 +1,235 @@
+{
+  "id": 176,
+  "course_code": "CYL508",
+  "cross_listed_codes": [],
+  "course_name": "Organic Photochemistry and Pericyclic Reactions",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Raghavender Medishetty"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CYL505",
+    "expression": {
+      "course_code": "CYL505"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Photochemistry: Basics principles of organic photochemistry - Reactivity of simple chromophores – photochemistry of carbon centered radicals. Photochemistry of Alkenes: Excited States of alkenes - photochemistry of alkene - geometrical isomerisation - photosensitised geometrical isomerisation – photocycloaddition reactions of alkene-di- pi-methane rearrangement - electron transfer mediated reactions of alkene. Photochemistry of carbonyl compounds: Norrish type I and type II reactions – photochemical cycloadditions- photochemistry of aromatic systems- electron transfer and nucleophile. Introduction to Pericyclic Reaction. Cycloaddition reactions: Diels-Alder reaction; general features, dienes, dienophiles, selectivity, intramolecular and intermolecular reactions, hetero-Diels Alder reaction. 1,3-dipoIar GycIoaddition reactions; general features, dipoles, dipolarophiles. Cycloaddition reactions; general features, selected examples. Molecular rearrangements: Illustration of electron deficient and electron rich skeletal rearrangements with examples; Sigmatropic rearrangements-Claisen and related rearrangements, Copeandoxy- Coperearrangements;2,3-sigmatropicrearrangements and ene reaction.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Photochemistry",
+        "topics": "Basics principles of organic photochemistry - Reactivity of simple chromophores – photochemistry of carbon centered radicals. Photochemistry of Alkenes: Excited States of alkenes - photochemistry of alkene - geometrical isomerisation - photosensitised geometrical isomerisation – photocycloaddition reactions of alkene-di- pi-methane rearrangement - electron transfer mediated reactions of alkene. Photochemistry of carbonyl compounds: Norrish type I and type II reactions – photochemical cycloadditions- photochemistry of aromatic systems- electron transfer and nucleophile. Introduction to Pericyclic Reaction. Cycloaddition reactions: Diels-Alder reaction"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "general features, dienes, dienophiles, selectivity, intramolecular and intermolecular reactions, hetero-Diels Alder reaction. 1,3-dipoIar GycIoaddition reactions"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "general features, dipoles, dipolarophiles. Cycloaddition reactions"
+      },
+      {
+        "index": 4,
+        "title": "general features, selected examples. Molecular rearrangements",
+        "topics": "Illustration of electron deficient and electron rich skeletal rearrangements with examples"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Sigmatropic rearrangements-Claisen and related rearrangements, Copeandoxy- Coperearrangements"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "2,3-sigmatropicrearrangements and ene reaction"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Organic photochemistry and pericyclic reactions",
+        "score": 0.744,
+        "nptel_ids": [
+          "104105038"
+        ],
+        "professors": [
+          "Dr. N.D. Pradeep Singh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Pericyclic Reactions and Organic Photochemistry",
+        "score": 0.715,
+        "nptel_ids": [
+          "104106077"
+        ],
+        "professors": [
+          "Prof. S. Sankararaman"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104106077",
+        "title": "Pericyclic Reactions and Organic Photochemistry",
+        "professor": "Prof. S. Sankararaman",
+        "modules_covered": [
+          1,
+          3,
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Photochemistry",
+        "matches": [
+          {
+            "nptel_id": "104106077",
+            "nptel_title": "Pericyclic Reactions and Organic Photochemistry",
+            "professor": "Prof. S. Sankararaman",
+            "week": 7,
+            "topics": "Organic photochemistry - introduction, definitions, importance Electronic excitation and spin configurations - Jabolanski diagram Energy transfer and electron transfer processes - quenching of excited states Photochemistry of carbonyl compounds",
+            "score": 0.225
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104106077",
+            "nptel_title": "Pericyclic Reactions and Organic Photochemistry",
+            "professor": "Prof. S. Sankararaman",
+            "week": 3,
+            "topics": "Electrocyclic (continued), Cycloaddition reactions, Woodward- Hoffmann rules for cycloaddition reactions, stereochemical aspects and modes of cycloaddition reactions, analysis of cycloaddition reactions by various methods",
+            "score": 0.284
+          },
+          {
+            "nptel_id": "104106077",
+            "nptel_title": "Pericyclic Reactions and Organic Photochemistry",
+            "professor": "Prof. S. Sankararaman",
+            "week": 5,
+            "topics": "1,3-Dipolar cycloaddition reactions, higher order cycloaddition reactions, sigmatropic rearrangements, Woodward Hoffmann rules for sigmatropic rearrangements",
+            "score": 0.221
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "general features, selected examples. Molecular rearrangements",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104106077",
+            "nptel_title": "Pericyclic Reactions and Organic Photochemistry",
+            "professor": "Prof. S. Sankararaman",
+            "week": 6,
+            "topics": "Sigmatropic rearrangements - examples, Claisen and Cope rearrangements [2,3]-sigmatropic rearrangements and higher order rearrangements Chelotropic reactions - introduction, definition and classification, Ene reaction.",
+            "score": 0.36
+          },
+          {
+            "nptel_id": "104106077",
+            "nptel_title": "Pericyclic Reactions and Organic Photochemistry",
+            "professor": "Prof. S. Sankararaman",
+            "week": 5,
+            "topics": "1,3-Dipolar cycloaddition reactions, higher order cycloaddition reactions, sigmatropic rearrangements, Woodward Hoffmann rules for sigmatropic rearrangements",
+            "score": 0.291
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

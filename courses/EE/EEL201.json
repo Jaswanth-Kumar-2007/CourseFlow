@@ -1,0 +1,204 @@
+{
+  "id": 80,
+  "course_code": "EEL201",
+  "cross_listed_codes": [],
+  "course_name": "Circuit and System",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE",
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F/L-201",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-201"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "X/L-201",
+        "slots": [
+          {
+            "id": "X",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-201"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nitin Khanna"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL101",
+    "expression": {
+      "course_code": "EEL101"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL205",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Analog Signals: Introduction to Signals – Fourier Series (Trigonometric and Exponential) – Fourier Transform – Reconstruction of Signals – Symmetry; Laplace Transform: Origin of LT – Fundamental Formula – Laplace Transform of Signals – Application on Circuit Analysis – Inverse LT – Initial Condition; Time Response: LTI System – Transfer Function – Pole and Zeroes – First and Second Order System – Time Response Parameters – Steady State – Final Value Theorem; Two Port Network: Definitions – Types (Z, Y, ABCD, Inv. ABCD, g, h) and Parameters – Interconnection – Inter- conversion; Circuit Synthesis : Nullator and Norator – Foster I and II – Coyer I and II; Filters: Introduction – Types (LP, HP, BP, BR and AP) – Transfer Functions (First and Second Order) – Butterworth Filter – Chebyshev and Inverse Chebyshev Filter – Elliptical Filter (Brief idea) – Passive Realization – Active Realization – Twin T Notch – PSpice Simulations.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Analog Signals",
+        "topics": "Introduction to Signals – Fourier Series (Trigonometric and Exponential) – Fourier Transform – Reconstruction of Signals – Symmetry"
+      },
+      {
+        "index": 2,
+        "title": "Laplace Transform",
+        "topics": "Origin of LT – Fundamental Formula – Laplace Transform of Signals – Application on Circuit Analysis – Inverse LT – Initial Condition"
+      },
+      {
+        "index": 3,
+        "title": "Time Response",
+        "topics": "LTI System – Transfer Function – Pole and Zeroes – First and Second Order System – Time Response Parameters – Steady State – Final Value Theorem"
+      },
+      {
+        "index": 4,
+        "title": "Two Port Network",
+        "topics": "Definitions – Types (Z, Y, ABCD, Inv. ABCD, g, h) and Parameters – Interconnection – Inter- conversion"
+      },
+      {
+        "index": 5,
+        "title": "Circuit Synthesis",
+        "topics": "Nullator and Norator – Foster I and II – Coyer I and II"
+      },
+      {
+        "index": 6,
+        "title": "Filters",
+        "topics": "Introduction – Types (LP, HP, BP, BR and AP) – Transfer Functions (First and Second Order) – Butterworth Filter – Chebyshev and Inverse Chebyshev Filter – Elliptical Filter (Brief idea) – Passive Realization – Active Realization – Twin T Notch – PSpice Simulations"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Circuit Theory",
+        "score": 0.384,
+        "nptel_ids": [
+          "108102042"
+        ],
+        "professors": [
+          "Prof. S.C. Dutta Roy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Analog Signals",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Laplace Transform",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Time Response",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Two Port Network",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Circuit Synthesis",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Filters",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

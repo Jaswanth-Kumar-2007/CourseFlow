@@ -1,0 +1,389 @@
+{
+  "id": 159,
+  "course_code": "CSL505",
+  "cross_listed_codes": [],
+  "course_name": "Cryptography",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "J",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Dhiman Saha"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS553",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction, Formal Notions, Maths Recap, Historical Ciphers; More Historical Ciphers, Attack Models, Informational and Computational Security, Perfect Secrecy; Block Ciphers and Block Cipher Cryptanalysis; More on Differential Cryptanalysis and Automated Cryptanalysis; Linear Cryptanalysis; AES; Analysing AES; Mode of Operation and Stream Ciphers; LFSR and Hash Functions; Hash Collisions and Birthday Paradox, Concrete Hash Constructions; Keyed Hashing- MAC, Authenticated Encryption, Computational Hardness; Public Key Cryptography, RSA, ECC; Quantum Cryptography, Case-Studies: PKI, VPN, Secure Messaging.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction, Formal Notions, Maths Recap, Historical Ciphers"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "More Historical Ciphers, Attack Models, Informational and Computational Security, Perfect Secrecy"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Block Ciphers and Block Cipher Cryptanalysis"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "More on Differential Cryptanalysis and Automated Cryptanalysis"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Linear Cryptanalysis"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "AES"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Analysing AES"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Mode of Operation and Stream Ciphers"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "LFSR and Hash Functions"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Hash Collisions and Birthday Paradox, Concrete Hash Constructions"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Keyed Hashing- MAC, Authenticated Encryption, Computational Hardness"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Public Key Cryptography, RSA, ECC"
+      },
+      {
+        "index": 13,
+        "title": "Quantum Cryptography, Case-Studies",
+        "topics": "PKI, VPN, Secure Messaging"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Foundations of Cryptography",
+        "score": 0.451,
+        "nptel_ids": [
+          "106106221"
+        ],
+        "professors": [
+          "Prof. Ashish Choudhury"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Cryptography and Network Security",
+        "score": 0.407,
+        "nptel_ids": [
+          "106105031",
+          "106105162"
+        ],
+        "professors": [
+          "Dr. Debdeep Mukhopadhyay",
+          "Prof. Sourav Mukhopadhyay"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Quantum Algorithms and Cryptography",
+        "score": 0.397,
+        "nptel_ids": [
+          "106106241"
+        ],
+        "professors": [
+          "Prof. Shweta Agrawal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.54,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106106221",
+        "title": "Foundations of Cryptography",
+        "professor": "Prof. Ashish Choudhury",
+        "modules_covered": [
+          2,
+          3,
+          6,
+          9,
+          12
+        ]
+      },
+      {
+        "nptel_id": "106105162",
+        "title": "Cryptography And Network Security",
+        "professor": "Prof. Sourav Mukhopadhyay",
+        "modules_covered": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "nptel_id": "106106241",
+        "title": "Quantum Algorithms and Cryptography",
+        "professor": "Prof. Shweta Agrawal",
+        "modules_covered": [
+          12
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106221",
+            "nptel_title": "Foundations of Cryptography",
+            "professor": "Prof. Ashish Choudhury",
+            "week": 1,
+            "topics": "Course Overview, Symmetric-key Encryption, Historical Ciphers, Perfect Security and Its Limitations",
+            "score": 0.231
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106221",
+            "nptel_title": "Foundations of Cryptography",
+            "professor": "Prof. Ashish Choudhury",
+            "week": 4,
+            "topics": "CPA-Secure Ciphers from PRF, Modes of Operations of Block Ciphers, Theoretical Constructions of Block Ciphers and Practical Constructions of Block Ciphers",
+            "score": 0.358
+          },
+          {
+            "nptel_id": "106105162",
+            "nptel_title": "Cryptography And Network Security",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 1,
+            "topics": "Introduction to cryptography, Classical Cryptosystem, Block Cipher.",
+            "score": 0.325
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105162",
+            "nptel_title": "Cryptography And Network Security",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 10,
+            "topics": "Cryptanalysis, Time-Memory Trade-off Attack, Differential and Linear Cryptanalysis.",
+            "score": 0.302
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105162",
+            "nptel_title": "Cryptography And Network Security",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 10,
+            "topics": "Cryptanalysis, Time-Memory Trade-off Attack, Differential and Linear Cryptanalysis.",
+            "score": 0.518
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106221",
+            "nptel_title": "Foundations of Cryptography",
+            "professor": "Prof. Ashish Choudhury",
+            "week": 5,
+            "topics": "DES, AES and Message Authentication Codes (MAC)",
+            "score": 0.278
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106221",
+            "nptel_title": "Foundations of Cryptography",
+            "professor": "Prof. Ashish Choudhury",
+            "week": 7,
+            "topics": "Birthday Attacks on Cryptographic Hash Functions, Applications of Hash Functions, Random Oracle Model and Authenticated Encryption",
+            "score": 0.34
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106241",
+            "nptel_title": "Quantum Algorithms and Cryptography",
+            "professor": "Prof. Shweta Agrawal",
+            "week": 11,
+            "topics": "Quantum public key encryption",
+            "score": 0.29
+          },
+          {
+            "nptel_id": "106106241",
+            "nptel_title": "Quantum Algorithms and Cryptography",
+            "professor": "Prof. Shweta Agrawal",
+            "week": 4,
+            "topics": "Introduction to Cryptography, principles of cryptographic design, building cryptography from RSA, Discrete Log",
+            "score": 0.281
+          },
+          {
+            "nptel_id": "106106221",
+            "nptel_title": "Foundations of Cryptography",
+            "professor": "Prof. Ashish Choudhury",
+            "week": 10,
+            "topics": "El Gamal Encryption Scheme, RSA Assumption, RSA Public-key Cryptosystem, KEM-DEM Paradigm and CCA-security in the Public-key Domain",
+            "score": 0.274
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "title": "Quantum Cryptography, Case-Studies",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": 494,
+  "course_code": "PHL610",
+  "cross_listed_codes": [],
+  "course_name": "Science and Technology of Thin Films",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to thin films and their relevance. Introduction to vacuum science and Technology, gas transport and pumping systems, pressure measurements. Physics of thin film deposition, adsorption, surface deposition, nucleation, growth and structure development, surface structure, role of surfaces, epitaxial growth, lattice mismatch, strain, and growth modes. Various thin film fabrication techniques: Thermal evaporation, Knudsen cell, Sputtering, E-beam evaporation, Atomic layer deposition, electrospinning, dry and wet etching, Chemical vapor deposition (CVD), sol-gel, Electrodeposition, Spray pyrolysis, spin-coating, and Langmuir-Blodgett technique, etc. Phase transformations in thin films, Overview of various properties of thin films and their relation to their microstructures.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to thin films and their relevance. Introduction to vacuum science and Technology, gas transport and pumping systems, pressure measurements. Physics of thin film deposition, adsorption, surface deposition, nucleation, growth and structure development, surface structure, role of surfaces, epitaxial growth, lattice mismatch, strain, and growth modes. Various thin film fabrication techniques: Thermal evaporation, Knudsen cell, Sputtering, E-beam evaporation, Atomic layer deposition, electrospinning, dry and wet etching, Chemical vapor deposition (CVD), sol-gel, Electrodeposition, Spray pyrolysis, spin-coating, and Langmuir-Blodgett technique, etc. Phase transformations in thin films, Overview of various properties of thin films and their relation to their microstructures"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Thin Film Technology",
+        "score": 0.392,
+        "nptel_ids": [
+          "127105531"
+        ],
+        "professors": [
+          "Prof. Samit K Ray"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Soil Science and Technology",
+        "score": 0.358,
+        "nptel_ids": [
+          "126105016"
+        ],
+        "professors": [
+          "Prof. Somsubhra Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

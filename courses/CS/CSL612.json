@@ -1,0 +1,180 @@
+{
+  "id": 394,
+  "course_code": "CSL612",
+  "cross_listed_codes": [],
+  "course_name": "Introduction to Computational Complexity",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL253",
+    "expression": {
+      "course_code": "CSL253"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL253",
+      "percentage": 15
+    },
+    {
+      "course_code": "CS612",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "The Computational Model, Turing Machines, Decidability, Reducibility. Time Complexity, Space Complexity, Hierarchy Theorems. Boolean Circuits, Circuit Complexity. Limits of the diagonalization method. Randomized Computation, Probabilistic Turing machine, Interactive Proofs, Introduction to Quantum Computation and Algorithms.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "The Computational Model, Turing Machines, Decidability, Reducibility. Time Complexity, Space Complexity, Hierarchy Theorems. Boolean Circuits, Circuit Complexity. Limits of the diagonalization method. Randomized Computation, Probabilistic Turing machine, Interactive Proofs, Introduction to Quantum Computation and Algorithms"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Computational Complexity",
+        "score": 0.623,
+        "nptel_ids": [
+          "106106229"
+        ],
+        "professors": [
+          "Prof. Subrahmanyam Kalyanasundaram"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Computational Complexity Theory",
+        "score": 0.564,
+        "nptel_ids": [
+          "106104227"
+        ],
+        "professors": [
+          "Prof. Raghunath Tewari"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Basics of Computational Complexity",
+        "score": 0.543,
+        "nptel_ids": [
+          "106104357"
+        ],
+        "professors": [
+          "Prof. Nitin Saxena"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106104227",
+        "title": "Computational Complexity Theory",
+        "professor": "Prof. Raghunath Tewari",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "106104357",
+        "title": "Basics of Computational Complexity",
+        "professor": "Prof. Nitin Saxena",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106104227",
+            "nptel_title": "Computational Complexity Theory",
+            "professor": "Prof. Raghunath Tewari",
+            "week": 2,
+            "topics": "Hierarchy Theorems, Space Complexity",
+            "score": 0.28
+          },
+          {
+            "nptel_id": "106104227",
+            "nptel_title": "Computational Complexity Theory",
+            "professor": "Prof. Raghunath Tewari",
+            "week": 5,
+            "topics": "Circuit Complexity",
+            "score": 0.255
+          },
+          {
+            "nptel_id": "106104357",
+            "nptel_title": "Basics of Computational Complexity",
+            "professor": "Prof. Nitin Saxena",
+            "week": 7,
+            "topics": "Space complexity.",
+            "score": 0.251
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

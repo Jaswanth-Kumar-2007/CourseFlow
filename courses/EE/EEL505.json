@@ -1,0 +1,192 @@
+{
+  "id": 68,
+  "course_code": "EEL505",
+  "cross_listed_codes": [],
+  "course_name": "MACHINE LEARNING FUNDAMENTALS FOR SENSING APPLICATIONS",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E/ED-2 210-211",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-2 210-211"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Avishek Adhikari"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL101 or equivalent, MAL101 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "EEL101"
+        },
+        {
+          "text": "equivalent, MAL101"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DSL501",
+      "percentage": 40
+    }
+  ],
+  "syllabus": {
+    "raw": "Module 1: Introduction: Basic definitions, types of learning, hypothesis space and inductive bias with sensor data examples, evaluation, cross-validation. Module 2: Linear regression, Decision trees, overfitting, A Typical case studies on Sugar sensing. Module 3: Instance based learning, Feature reduction, Collaborative filtering-based recommendation. A Case study on Speech Sensing, Probability and Bayes learning. Module 4: Logistic Regression, Support Vector Machine, Kernel function and Kernel SVM. A Case Study on Biological Samples. Module 5: Neural network: Perceptron, multilayer network, backpropagation, introduction to deep neural network. A Case Study on Radio Imaging. Module 6: Clustering: k-means, adaptive hierarchical clustering, Gaussian mixture model: A Case Study on Food and Agricultural Data.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "topics": "Introduction: Basic definitions, types of learning, hypothesis space and inductive bias with sensor data examples, evaluation, cross-validation. Module 2: Linear regression, Decision trees, overfitting, A Typical case studies on Sugar sensing. Module 3: Instance based learning, Feature reduction, Collaborative filtering-based recommendation. A Case study on Speech Sensing, Probability and Bayes learning. Module 4: Logistic Regression, Support Vector Machine, Kernel function and Kernel SVM. A Case Study on Biological Samples. Module 5: Neural network: Perceptron, multilayer network, backpropagation, introduction to deep neural network. A Case Study on Radio Imaging. Module 6: Clustering: k-means, adaptive hierarchical clustering, Gaussian mixture model: A Case Study on Food and Agricultural Data"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Machine Learning And Deep Learning -- Fundamentals And Applications",
+        "score": 0.503,
+        "nptel_ids": [
+          "108103192"
+        ],
+        "professors": [
+          "Prof. M.K. Bhuyan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Machine Learning for Engineering and Science Applications",
+        "score": 0.373,
+        "nptel_ids": [
+          "106106198"
+        ],
+        "professors": [
+          "Prof. Balaji Srinivasan, Prof. Ganapathy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106105152",
+        "title": "Introduction to Machine Learning",
+        "professor": "Prof. S. Sarkar",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "108103192",
+        "title": "Machine Learning And Deep Learning -- Fundamentals And Applications",
+        "professor": "Prof. M.K. Bhuyan",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "matches": [
+          {
+            "nptel_id": "106105152",
+            "nptel_title": "Introduction to Machine Learning",
+            "professor": "Prof. S. Sarkar",
+            "week": 3,
+            "topics": "Instance based learning, Feature reduction, Collaborative filtering based recommendation.",
+            "score": 0.33
+          },
+          {
+            "nptel_id": "106105152",
+            "nptel_title": "Introduction to Machine Learning",
+            "professor": "Prof. S. Sarkar",
+            "week": 1,
+            "topics": "Introduction: Basic definitions, types of learning, hypothesis space and inductive bias, evaluation, cross-validation.",
+            "score": 0.33
+          },
+          {
+            "nptel_id": "108103192",
+            "nptel_title": "Machine Learning And Deep Learning -- Fundamentals And Applications",
+            "professor": "Prof. M.K. Bhuyan",
+            "week": 10,
+            "topics": "Neural Network Neural network: Perceptron, multilayer network, backpropagation, RBF Neural Network, Applications",
+            "score": 0.233
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

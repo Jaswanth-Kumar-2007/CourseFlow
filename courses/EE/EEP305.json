@@ -1,0 +1,234 @@
+{
+  "id": 70,
+  "course_code": "EEP305",
+  "cross_listed_codes": [],
+  "course_name": "Power System Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "U/DEPT",
+        "slots": [
+          {
+            "id": "U",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Krishna Murari"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL207",
+    "expression": {
+      "course_code": "EEL207"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Familiarization with PSCAD/EMTDC and Understanding of Reactive Power and Power Factor Correction in AC Circuits; Obtaining Parameters of a 345 kV Transmission Line and Modeling it in PSCAD/EMTDC; Bus Admittance Matrix Formulation in PowerWorld; Power Flow of IEEE 9 Bus System using MATLAB and PowerWorld; Including Transformers in Power Flow using PowerWorld and Confirmation by MATLAB; Synchronous Generators: To obtain the effect of sudden short-circuit on a synchronous generator; Transmission Line Short Circuit Faults using MATLAB and PowerWorld, and Overloading of Transmission Lines using PowerWorld.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Familiarization with PSCAD/EMTDC and Understanding of Reactive Power and Power Factor Correction in AC Circuits"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Obtaining Parameters of a 345 kV Transmission Line and Modeling it in PSCAD/EMTDC"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Bus Admittance Matrix Formulation in PowerWorld"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Power Flow of IEEE 9 Bus System using MATLAB and PowerWorld"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Including Transformers in Power Flow using PowerWorld and Confirmation by MATLAB"
+      },
+      {
+        "index": 6,
+        "title": "Synchronous Generators",
+        "topics": "To obtain the effect of sudden short-circuit on a synchronous generator"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Transmission Line Short Circuit Faults using MATLAB and PowerWorld, and Overloading of Transmission Lines using PowerWorld"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Power System Analysis",
+        "score": 0.386,
+        "nptel_ids": [
+          "108105067",
+          "117105140"
+        ],
+        "professors": [
+          "Prof. A.K. Sinha",
+          "Prof. Debapriya Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Power System Dynamics",
+        "score": 0.376,
+        "nptel_ids": [
+          "108102080"
+        ],
+        "professors": [
+          "Dr. M.L. Kothari"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Power System Engineering",
+        "score": 0.372,
+        "nptel_ids": [
+          "108105104"
+        ],
+        "professors": [
+          "Prof. Debapriya Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.14,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117103488",
+        "title": "Power Electronics Applications in Power Systems",
+        "professor": "Prof. Sanjib Ganguly",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117103488",
+            "nptel_title": "Power Electronics Applications in Power Systems",
+            "professor": "Prof. Sanjib Ganguly",
+            "week": 1,
+            "topics": "Introduction: 1. Introduction 2. Active and reactive power in electrical circuits 3. Reactive power compensation",
+            "score": 0.232
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Synchronous Generators",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

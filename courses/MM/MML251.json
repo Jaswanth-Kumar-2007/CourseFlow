@@ -1,0 +1,298 @@
+{
+  "id": 311,
+  "course_code": "MML251",
+  "cross_listed_codes": [],
+  "course_name": "Physical Properties of Materials",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arvind Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "PH513",
+      "percentage": 60
+    },
+    {
+      "course_code": "MML202",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Electron transport in metals, semiconductors, organic semiconductors, transport mechanisms including hopping, hole transport, ionic conductors etc. Dielectric and optical properties of semiconductors and metals, excitons, dielectric constant, polarizability, sources of polarizaility- dipolar, ionic, electronic, complex dielectric constant, dielectric losses, optical transitions, selection rules, absorption, transmission, emission, direct and indirect transitions in inorganic and organic semiconductors. Magnetic Properties, microscopic origin of magnetism, dia-, para-, ferro-, ferri-, and antiferro-magnetism, anisotropic effects, magnetic domains, magnetostriction, soft and hard magnetic materials; Bonding of atoms, Crystal Structure and reciprocal lattice, Wigner seitz cells; Free-electron theory: electron gas, Fermi-Dirac distribution, density of states for electrons, Fermi Energy, Fermi surface, Fermi temperature; Band theory of solids, Bloch Theorem, Brillouin zone, Kronig Penney model, band gap and structure, effective mass, holes, conductivity of metals, semiconductors, impurity contributions, intrinsic and extrinsic semiconductors, carrier concentration, electrical conductivity and mobility of semiconductors, Hall effect, direct and indirect band gap; Lattice dynamics: phonons, Thermal properties, Drude model for electronic conductivity and thermal conductivity; Wiedemann Franz Law.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Electron transport in metals, semiconductors, organic semiconductors, transport mechanisms including hopping, hole transport, ionic conductors etc. Dielectric and optical properties of semiconductors and metals, excitons, dielectric constant, polarizability, sources of polarizaility- dipolar, ionic, electronic, complex dielectric constant, dielectric losses, optical transitions, selection rules, absorption, transmission, emission, direct and indirect transitions in inorganic and organic semiconductors. Magnetic Properties, microscopic origin of magnetism, dia-, para-, ferro-, ferri-, and antiferro-magnetism, anisotropic effects, magnetic domains, magnetostriction, soft and hard magnetic materials"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Bonding of atoms, Crystal Structure and reciprocal lattice, Wigner seitz cells"
+      },
+      {
+        "index": 3,
+        "title": "Free-electron theory",
+        "topics": "electron gas, Fermi-Dirac distribution, density of states for electrons, Fermi Energy, Fermi surface, Fermi temperature"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Band theory of solids, Bloch Theorem, Brillouin zone, Kronig Penney model, band gap and structure, effective mass, holes, conductivity of metals, semiconductors, impurity contributions, intrinsic and extrinsic semiconductors, carrier concentration, electrical conductivity and mobility of semiconductors, Hall effect, direct and indirect band gap"
+      },
+      {
+        "index": 5,
+        "title": "Lattice dynamics",
+        "topics": "phonons, Thermal properties, Drude model for electronic conductivity and thermal conductivity"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Wiedemann Franz Law"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Properties of Materials (Nature and Properties of Materials : III)",
+        "score": 0.47,
+        "nptel_ids": [
+          "113104096"
+        ],
+        "professors": [
+          "Dr. Ashish Garg"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Nature and Properties of Materials",
+        "score": 0.438,
+        "nptel_ids": [
+          "112104203"
+        ],
+        "professors": [
+          "Prof. Bishakh Bhattacharya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.83,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113106039",
+        "title": "Physics of Materials",
+        "professor": "Dr. Prathap Haridoss",
+        "modules_covered": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "112104203",
+        "title": "Nature and Properties of Materials",
+        "professor": "Prof. Bishakh Bhattacharya",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "113104096",
+        "title": "Properties of Materials (Nature and Properties of Materials : III)",
+        "professor": "Dr. Ashish Garg",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113106039",
+            "nptel_title": "Physics of Materials",
+            "professor": "Dr. Prathap Haridoss",
+            "week": 6,
+            "topics": "Fermi Energy, Fermi Surface, Fermi Temperature; Reciprocal space ; Wigner seitz cells Brillouin zones;",
+            "score": 0.315
+          },
+          {
+            "nptel_id": "112104203",
+            "nptel_title": "Nature and Properties of Materials",
+            "professor": "Prof. Bishakh Bhattacharya",
+            "week": 2,
+            "topics": "Atomic bonding and crystal structure",
+            "score": 0.252
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Free-electron theory",
+        "matches": [
+          {
+            "nptel_id": "113106039",
+            "nptel_title": "Physics of Materials",
+            "professor": "Dr. Prathap Haridoss",
+            "week": 6,
+            "topics": "Fermi Energy, Fermi Surface, Fermi Temperature; Reciprocal space ; Wigner seitz cells Brillouin zones;",
+            "score": 0.394
+          },
+          {
+            "nptel_id": "113106039",
+            "nptel_title": "Physics of Materials",
+            "professor": "Dr. Prathap Haridoss",
+            "week": 5,
+            "topics": "Sommerfeld model, Fermi-Dirac Statistics; Confinement and quantization; calculating density of available states for electrons;",
+            "score": 0.25
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113106039",
+            "nptel_title": "Physics of Materials",
+            "professor": "Dr. Prathap Haridoss",
+            "week": 9,
+            "topics": "Direct Band gap, indirect Band gap semiconductors; Magnetic properties; Electron compounds/ Hume Rothery phases.",
+            "score": 0.255
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Lattice dynamics",
+        "matches": [
+          {
+            "nptel_id": "113106039",
+            "nptel_title": "Physics of Materials",
+            "professor": "Dr. Prathap Haridoss",
+            "week": 3,
+            "topics": "Drude model for electronic conductivity and for thermal conductivity; Successes and Limitations of the Drude model -",
+            "score": 0.62
+          },
+          {
+            "nptel_id": "113104096",
+            "nptel_title": "Properties of Materials (Nature and Properties of Materials : III)",
+            "professor": "Dr. Ashish Garg",
+            "week": 8,
+            "topics": "Thermal properties",
+            "score": 0.351
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113106039",
+            "nptel_title": "Physics of Materials",
+            "professor": "Dr. Prathap Haridoss",
+            "week": 4,
+            "topics": "The Wiedemann Franz Law; Statistical Mechanics, Maxwell-Boltzmann statistics; history of quantum mechanics; Drude",
+            "score": 0.498
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

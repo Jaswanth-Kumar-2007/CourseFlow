@@ -1,0 +1,171 @@
+{
+  "id": 260,
+  "course_code": "LAL621",
+  "cross_listed_codes": [],
+  "course_name": "Applied Econometrics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "PhD"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "J",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sreelakshmi R"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Econometric Models - Structure of Economic Data - Principle of Least Squares - OLS: Gauss Markov theorem - Estimating and Interpreting Simple Econometric Models. Multiple Linear Regression Model: Auto Correlation - Heteroskedasticity - Multicollinearity - Detection Tests for Auto Correlation, Heteroskedasticity and Multicollinearity-Chow Test - Structural Break Analysis - Dummy Variables- DID Model. Time Series Data Modelling: Tests for Stationarity - Distributed Lag Models - Cointegration and Error Correction Models - Vector Auto Regressive Models - Estimation of VAR Models-Volatility Modelling: ARCH-GARCH Models. Panel Data Models: Fixed Effects Model - Random Effects Model - Instrumental Variable Estimation: Simultaneity Bias, Endogeneity and Measurement Error, IV Estimation - GMM Estimation. Qualitative Response Models and Limited Dependent Models: Linear Probability Model - Logit and Probit Models - Multinomial Logit Model - Conditional Logit Model - Ordered Logit and Probit Models - Censored and Truncated models - Tobit Model.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Econometric Models - Structure of Economic Data - Principle of Least Squares - OLS: Gauss Markov theorem - Estimating and Interpreting Simple Econometric Models. Multiple Linear Regression Model: Auto Correlation - Heteroskedasticity - Multicollinearity - Detection Tests for Auto Correlation, Heteroskedasticity and Multicollinearity-Chow Test - Structural Break Analysis - Dummy Variables- DID Model. Time Series Data Modelling: Tests for Stationarity - Distributed Lag Models - Cointegration and Error Correction Models - Vector Auto Regressive Models - Estimation of VAR Models-Volatility Modelling: ARCH-GARCH Models. Panel Data Models: Fixed Effects Model - Random Effects Model - Instrumental Variable Estimation: Simultaneity Bias, Endogeneity and Measurement Error, IV Estimation - GMM Estimation. Qualitative Response Models and Limited Dependent Models: Linear Probability Model - Logit and Probit Models - Multinomial Logit Model - Conditional Logit Model - Ordered Logit and Probit Models - Censored and Truncated models - Tobit Model"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Applied Econometrics",
+        "score": 0.614,
+        "nptel_ids": [
+          "110105153",
+          "110106165"
+        ],
+        "professors": [
+          "Prof. Sabuj Kumar Mandal",
+          "Prof. Tutan Ahmed"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Applied Statistics and Econometrics",
+        "score": 0.465,
+        "nptel_ids": [
+          "109104182"
+        ],
+        "professors": [
+          "Prof. Deep Mukherjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "130106001",
+        "title": "Introduction to Econometrics",
+        "professor": "Prof. Sabuj Kumar Mandal",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "130106001",
+            "nptel_title": "Introduction to Econometrics",
+            "professor": "Prof. Sabuj Kumar Mandal",
+            "week": 11,
+            "topics": "Heteroskedasticity: Introduction- Consequences-Detection-Remedial measures; Qualitative Response Models: Linear Probability Model,Logit Model",
+            "score": 0.251
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "manual",
+    "matches": [
+      {
+        "title": "Econometric Methods",
+        "score": null,
+        "swayam_id": "ini26_cm23",
+        "national_coordinator": "INI",
+        "host_institute": "Aligarh Muslim University, Aligarh",
+        "instructors": "Dr. Md. Imdadul Haque",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-27",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_cm23/preview"
+      }
+    ]
+  }
+}

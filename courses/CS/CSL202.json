@@ -1,0 +1,271 @@
+{
+  "id": 31,
+  "course_code": "CSL202",
+  "cross_listed_codes": [
+    {
+      "code": "MAL504",
+      "credits": {
+        "min": 4,
+        "max": 4
+      },
+      "for_program": "MSc"
+    }
+  ],
+  "course_name": "Data Structures",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1-2",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech",
+      "MSc"
+    ],
+    "disciplines": [
+      "CSE",
+      "DSAI",
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F12/L-101",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "L-101"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "F3/L101",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L101"
+        ]
+      },
+      "lab_slot": {
+        "raw": "O23/DEPT",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Prof. Souradyuti Poul"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL100",
+    "expression": {
+      "course_code": "CSL100"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Stacks, Queues, Lists; Sorting and Searching; Trees, Tree Traversals; Heaps, Binary Search; Binary Search Trees, Balanced BSTs; Graphs: Representations, Depth First Search, Breadth First Search.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Stacks, Queues, Lists"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Sorting and Searching"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Trees, Tree Traversals"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Heaps, Binary Search"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Binary Search Trees, Balanced BSTs"
+      },
+      {
+        "index": 6,
+        "title": "Graphs",
+        "topics": "Representations, Depth First Search, Breadth First Search"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Data Structures And Algorithms",
+        "score": 0.473,
+        "nptel_ids": [
+          "106102064"
+        ],
+        "professors": [
+          "Prof. Naveen Garg"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Programming and Data structures (PDS)",
+        "score": 0.397,
+        "nptel_ids": [
+          "106106130"
+        ],
+        "professors": [
+          "Dr. N S. Narayanaswamy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Data Structures and Program Methodology",
+        "score": 0.384,
+        "nptel_ids": [
+          "106103069"
+        ],
+        "professors": [
+          "Dr. S.V. Rao, Dr. Pradip K Das"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.33,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106106145",
+        "title": "Programming, Data Structures and Algorithms using Python",
+        "professor": "Prof. Madhavan Mukund",
+        "modules_covered": [
+          4,
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106145",
+            "nptel_title": "Programming, Data Structures and Algorithms using Python",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 7,
+            "topics": "Abstract datatypes Classes and objects in Python \"Linked\" lists: find, insert, delete Binary search trees: find, insert, delete Height-balanced binary search trees",
+            "score": 0.248
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106145",
+            "nptel_title": "Programming, Data Structures and Algorithms using Python",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 7,
+            "topics": "Abstract datatypes Classes and objects in Python \"Linked\" lists: find, insert, delete Binary search trees: find, insert, delete Height-balanced binary search trees",
+            "score": 0.355
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Graphs",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

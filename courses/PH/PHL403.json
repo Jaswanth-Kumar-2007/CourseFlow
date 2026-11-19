@@ -1,0 +1,141 @@
+{
+  "id": 480,
+  "course_code": "PHL403",
+  "cross_listed_codes": [],
+  "course_name": "Mathematical Physics",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Vector space, orthogonality, matrices, Cayley-Hamilton Theorem, eigenvalues, eigenvectors. Complex variable, Singularities, Taylor and Laurent series, residue theorem, contour integration; Fourier series, Fourier transformation, Laplace transformation. Special function: Gamma, Hermite, Bessel, Legendre, Laguerre and Green functions; Introduction of tensor and group theory, representation of O(N), SU(N).",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Vector space, orthogonality, matrices, Cayley-Hamilton Theorem, eigenvalues, eigenvectors. Complex variable, Singularities, Taylor and Laurent series, residue theorem, contour integration"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Fourier series, Fourier transformation, Laplace transformation. Special function: Gamma, Hermite, Bessel, Legendre, Laguerre and Green functions"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Introduction of tensor and group theory, representation of O(N), SU(N)"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Mathematical Physics - 1",
+        "score": 0.643,
+        "nptel_ids": [
+          "115103036"
+        ],
+        "professors": [
+          "Dr. Saurabh Basu"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.33,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111105134",
+        "title": "Engineering Mathematics II",
+        "professor": "Prof. Jitendra Kumar",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111105134",
+            "nptel_title": "Engineering Mathematics II",
+            "professor": "Prof. Jitendra Kumar",
+            "week": 4,
+            "topics": "Cauchy's integral theorem,Power series, radius of convergence. Taylor's and Laurent's series, zeros and singularities,residue theorem",
+            "score": 0.292
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

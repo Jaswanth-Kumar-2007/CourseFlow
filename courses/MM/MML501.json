@@ -1,0 +1,354 @@
+{
+  "id": 129,
+  "course_code": "MML501",
+  "cross_listed_codes": [],
+  "course_name": "Characterization and Testing of Materials",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G/ED-2 212/213",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-2 212/213"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Yagnesh Shadangi and Dr. Nithin B."
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML252",
+      "percentage": 50
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Scope and methods used for materials characterization. Mechanical properties of materials. Microstructural components of materials; Metallographic preparation methods: slicing, mounting, mechanical grinding, polishing – mechanical, electrical. Ion-based. Special technique for TEM preparation; Optical Microscopy: Optical microscopy techniques including polarised light and phase contrast; Quantitative microscopy and its applications; Scanning Electron Microscopy: Working principle of SEM, image formation methods in SEM, voltage contrast, Energy Dispersive Spectroscopy (EDS) and Wavelength Dispersive Spectroscopy (WDS), electron back scattered diffraction; Transmission Electron Microscopy: Working principle of TEM, formation of image and selected area diffraction pattern. High resolution electron microscopy. Convergent Beam Electron Diffraction (CBED), Electron Energy Loss Spectroscopy (EELS) and Scanning Transmission Electron Microscopy (STEM); X-ray Diffraction: X-ray diffraction techniques, factors affecting diffracted intensity, application of X-ray diffraction to phase identification, order-disorder transformation, texture determination, dislocation density; Mechanical characterization: Indentation Hardness, Monotonic tensile and compression loading, Fracture toughness, Time and rate dependent deformation, fatigue loading. Tribological and wear testing.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Scope and methods used for materials characterization. Mechanical properties of materials. Microstructural components of materials"
+      },
+      {
+        "index": 2,
+        "title": "Metallographic preparation methods",
+        "topics": "slicing, mounting, mechanical grinding, polishing – mechanical, electrical. Ion-based. Special technique for TEM preparation"
+      },
+      {
+        "index": 3,
+        "title": "Optical Microscopy",
+        "topics": "Optical microscopy techniques including polarised light and phase contrast"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Quantitative microscopy and its applications"
+      },
+      {
+        "index": 5,
+        "title": "Scanning Electron Microscopy",
+        "topics": "Working principle of SEM, image formation methods in SEM, voltage contrast, Energy Dispersive Spectroscopy (EDS) and Wavelength Dispersive Spectroscopy (WDS), electron back scattered diffraction"
+      },
+      {
+        "index": 6,
+        "title": "Transmission Electron Microscopy",
+        "topics": "Working principle of TEM, formation of image and selected area diffraction pattern. High resolution electron microscopy. Convergent Beam Electron Diffraction (CBED), Electron Energy Loss Spectroscopy (EELS) and Scanning Transmission Electron Microscopy (STEM)"
+      },
+      {
+        "index": 7,
+        "title": "X-ray Diffraction",
+        "topics": "X-ray diffraction techniques, factors affecting diffracted intensity, application of X-ray diffraction to phase identification, order-disorder transformation, texture determination, dislocation density"
+      },
+      {
+        "index": 8,
+        "title": "Mechanical characterization",
+        "topics": "Indentation Hardness, Monotonic tensile and compression loading, Fracture toughness, Time and rate dependent deformation, fatigue loading. Tribological and wear testing"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Characterization of Materials",
+        "score": 0.499,
+        "nptel_ids": [
+          "115103030"
+        ],
+        "professors": [
+          "Dr. A. Perumal"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Material Characterization",
+        "score": 0.438,
+        "nptel_ids": [
+          "113106034"
+        ],
+        "professors": [
+          "Dr. S. Sankaran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Characterization of Construction Materials",
+        "score": 0.413,
+        "nptel_ids": [
+          "105106200"
+        ],
+        "professors": [
+          "Prof. Piyush Chaunsali, Prof. Manu Santhanam"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "105106200",
+        "title": "Characterization of Construction Materials",
+        "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+        "modules_covered": [
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "113106034",
+        "title": "Material Characterization",
+        "professor": "Dr. S. Sankaran",
+        "modules_covered": [
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "113105101",
+        "title": "Techniques of Material Characterization",
+        "professor": "Prof. Shibayan Roy",
+        "modules_covered": [
+          3,
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Metallographic preparation methods",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Optical Microscopy",
+        "matches": [
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 7,
+            "topics": "Optical microscopy",
+            "score": 0.561
+          },
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 2,
+            "topics": "3. Variants in the optical microscopes and image formation 4. Phase contrast, Polarised light, Differential interference contrast, Fluorescence microscopy",
+            "score": 0.351
+          },
+          {
+            "nptel_id": "113105101",
+            "nptel_title": "Techniques of Material Characterization",
+            "professor": "Prof. Shibayan Roy",
+            "week": 2,
+            "topics": "Various modes of optical microscopy a. Bright field mode (transmission vs. reflection) b. Contrast enhancing modes (dark field, polarized light, interference contrast, fluorescent microscopy etc.)",
+            "score": 0.224
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Scanning Electron Microscopy",
+        "matches": [
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 8,
+            "topics": "Scanning electron microscopy",
+            "score": 0.305
+          },
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 4,
+            "topics": "6. Introduction to Scanning electron microscopy (SEM)",
+            "score": 0.295
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Transmission Electron Microscopy",
+        "matches": [
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 8,
+            "topics": "Scanning electron microscopy",
+            "score": 0.341
+          },
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 10,
+            "topics": "16. Introduction to transmission electron microscopy (TEM)",
+            "score": 0.331
+          },
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 4,
+            "topics": "6. Introduction to Scanning electron microscopy (SEM)",
+            "score": 0.247
+          },
+          {
+            "nptel_id": "113105101",
+            "nptel_title": "Techniques of Material Characterization",
+            "professor": "Prof. Shibayan Roy",
+            "week": 5,
+            "topics": "Electron diffraction in TEM a. Concept of reciprocal lattice, Ewald sphere, diffraction from finite crystal b. Diffraction pattern (Single crystal vs. polycrystalline diffraction, selected area diffraction etc.), c. Indexing of diffraction pattern (camera constant, structure d. Application of electr",
+            "score": 0.221
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "X-ray Diffraction",
+        "matches": [
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 3,
+            "topics": "X-ray diffraction",
+            "score": 0.47
+          },
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 4,
+            "topics": "X-ray diffraction,cont'd",
+            "score": 0.339
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": "Mechanical characterization",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

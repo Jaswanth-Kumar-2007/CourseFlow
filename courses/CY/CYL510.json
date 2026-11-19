@@ -1,0 +1,162 @@
+{
+  "id": 177,
+  "course_code": "CYL510",
+  "cross_listed_codes": [],
+  "course_name": "Physical Organic Chemistry",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Hemanta Kumar Kisan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CYL501",
+    "expression": {
+      "course_code": "CYL501"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Symmetry-adapted orbitals. Mixing rules and buildup approach to molecules and molecular complexes. Energy surface for bond breaking and making, pre-reacting complex, transition state, activation-strain analysis, Gibbs free energy profile for C-H activation using Pd-catalyst and also using Iodine(III). Kinetic vs thermodynamic control of products, Curtin-Hammett principle, Hammond Postulate, isotope effects. Examples of Curtin—Hammett paradigm for stereo control in organocatalysis, and intramolecular cyclization. Reactive intermediates: Carbocations, carbanions, carbenes, benzyne. Empirical scales for electronic, steric, and solvent effects (dielectric constant), salt effects, ion pairs in solvolysis reaction, stereoelectronic effects such as effect of anchimeric assistance on rate of the reaction. Mechanism according to free-energy correlation and correspondence with theory of orbital interaction. Linear free energy relationship, Yukawa-tsuno equation, Hammett and Taft equations with Illustrative examples: hydrolysis of aryl ester, acetolysis substituted aryl brosylate.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Symmetry-adapted orbitals. Mixing rules and buildup approach to molecules and molecular complexes. Energy surface for bond breaking and making, pre-reacting complex, transition state, activation-strain analysis, Gibbs free energy profile for C-H activation using Pd-catalyst and also using Iodine(III). Kinetic vs thermodynamic control of products, Curtin-Hammett principle, Hammond Postulate, isotope effects. Examples of Curtin—Hammett paradigm for stereo control in organocatalysis, and intramolecular cyclization. Reactive intermediates: Carbocations, carbanions, carbenes, benzyne. Empirical scales for electronic, steric, and solvent effects (dielectric constant), salt effects, ion pairs in solvolysis reaction, stereoelectronic effects such as effect of anchimeric assistance on rate of the reaction. Mechanism according to free-energy correlation and correspondence with theory of orbital interaction. Linear free energy relationship, Yukawa-tsuno equation, Hammett and Taft equations with Illustrative examples: hydrolysis of aryl ester, acetolysis substituted aryl brosylate"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Basic Organic Chemistry",
+        "score": 0.441,
+        "nptel_ids": [
+          "104103071"
+        ],
+        "professors": [
+          "Prof. T. Punniyamurthy"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Bio-organic chemistry",
+        "score": 0.438,
+        "nptel_ids": [
+          "104103018"
+        ],
+        "professors": [
+          "Dr. S.S. Bag"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Introductory Organic Chemistry I",
+        "score": 0.38,
+        "nptel_ids": [
+          "104106119"
+        ],
+        "professors": [
+          "Prof. Harinath Chakrapani, Prof. Neeraja Dashaputre"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Basic Organic Chemistry",
+        "score": 0.47,
+        "swayam_id": "cec26_cy10",
+        "national_coordinator": "CEC",
+        "host_institute": "Jawaharlal Nehru University",
+        "instructors": "Prof. B. S. Balaji",
+        "credits": 4,
+        "weeks": 15,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_cy10/preview"
+      }
+    ]
+  }
+}

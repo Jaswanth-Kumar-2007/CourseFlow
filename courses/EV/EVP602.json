@@ -1,0 +1,126 @@
+{
+  "id": 247,
+  "course_code": "EVP602",
+  "cross_listed_codes": [],
+  "course_name": "Drives Lab",
+  "level": 6,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EVT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "V",
+        "slots": [
+          {
+            "id": "V",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Shailendra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EVL503",
+    "expression": {
+      "course_code": "EVL503"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "TO STUDY THE RECTIFIER FED DC MOTOR DRIVES: Simulate the system under study, Record the supply voltage and current, armature voltage, current and speed of the DC motor, Plot the variation of armature voltage and speed with respect to the control angle. TO STUDY THE CHOPPER FED DC MOTOR DRIVES: Simulate the system under study, Record the supply voltage and current, armature voltage, current and speed of the DC motor, Plot the variation of armature voltage and speed with respect to the control angle. STUDY OF THE PERFORMANCE OF OPEN AND CLOSE LOOP v/F CONTROL OF THREE PHASE INDUCTION MOTOR DRIVE AT NO LOAD AND FULL LOAD: Record the voltage and current waveform at different loads, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed and load, Plot (i) speed vs torque, (ii) supply current vs torque (iii) efficiency vs. output power, Simulate the performance of the drive in MATLAB. STUDY OF THE PERFORMANCE OF VECTOR CONTROL OF THREE PHASE INDUCTION MOTOR DRIVE AT NO LOAD AND FULL LOAD: Record the voltage and current waveform at different loads, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed and load, Plot (i) speed vs torque, (ii) supply current vs torque (iii) efficiency vs. output power, Simulate the performance of the drive in MATLAB. STUDY OF THE STEADY STATE PERFORMANCE OF A VECTOR CONTROL FED THREEPHASE SYNCHRONOUS MOTOR DRIVE: Record the voltage and current waveforms at different voltages, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed, Plot (i) speed vs torque, (ii) supply current vs torque (iii) efficiency vs. output power at different voltages, Simulate the performance of drive in MATLAB/ LABVIEW. STUDY OF THE STEADY STATE PERFORMANCE OF A SRM (SWITCHED RELUCTANCE MOTOR) DRIVE: Simulate the performance of drive in LABVIEW/MATLAB, Record the voltage and current waveforms at different voltages and different loads, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed and load, Plot (i) speed vs torque, (ii) supply current vs torque (iii) efficiency vs. output power Simulate the performance of drive in MATLAB, Power Quality: To obtain the current harmonics drawn by power electronics interface. TO STUDY THE ELECTRONIC COMMUTATION AND SPEED CONTROL OF BRUSHLESS DC (BLDC) MOTOR DRIVE: Analyze the starting, dynamic and steady state behaviour of BLDC motor drive, Simulate the performance of drive in LABVIEW/MATLAB, Record the supply voltage and current, DC link voltage, motor terminal voltage and stator current at different speed, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed. STUDY OF THE STEADY STATE PERFORMANCE OF A VECTOR CONTROLLED SYRM DRIVE: Record the voltage and current waveform at different voltages and different frequency and THD of voltage and current of variable frequency control fed three-phase S drive and of AC mains, Record the rms voltage, rms current, power, power factor and THD of voltage and current of AC mains at different voltages under different loads and plot (i) speed vs torque, (ii) supply current vs torque (iii) stator current vs torque, (iv) supply power factor vs torque, (vi) efficiency vs. output power at different frequency, Simulate the performance of drive in MATLAB. STUDY THE PERFORMANCE OF PMSM DRIVE USING VECTOR CONTROL METHOD: Record the voltage and current waveforms at different speed, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed, To conduct load test on the motor and plot the graph of Current Vs THDI and Voltage Vs THDV, Simulate the performance of drive in MATLAB, To measure the parameters such as resistance, inductance and back emf constant. Courses offered in the Discipline of Electrical Engineering",
+    "modules": [
+      {
+        "index": 1,
+        "title": "TO STUDY THE RECTIFIER FED DC MOTOR DRIVES",
+        "topics": "Simulate the system under study, Record the supply voltage and current, armature voltage, current and speed of the DC motor, Plot the variation of armature voltage and speed with respect to the control angle. TO STUDY THE CHOPPER FED DC MOTOR DRIVES: Simulate the system under study, Record the supply voltage and current, armature voltage, current and speed of the DC motor, Plot the variation of armature voltage and speed with respect to the control angle. STUDY OF THE PERFORMANCE OF OPEN AND CLOSE LOOP v/F CONTROL OF THREE PHASE INDUCTION MOTOR DRIVE AT NO LOAD AND FULL LOAD: Record the voltage and current waveform at different loads, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed and load, Plot (i) speed vs torque, (ii) supply current vs torque (iii) efficiency vs. output power, Simulate the performance of the drive in MATLAB. STUDY OF THE PERFORMANCE OF VECTOR CONTROL OF THREE PHASE INDUCTION MOTOR DRIVE AT NO LOAD AND FULL LOAD: Record the voltage and current waveform at different loads, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed and load, Plot (i) speed vs torque, (ii) supply current vs torque (iii) efficiency vs. output power, Simulate the performance of the drive in MATLAB. STUDY OF THE STEADY STATE PERFORMANCE OF A VECTOR CONTROL FED THREEPHASE SYNCHRONOUS MOTOR DRIVE: Record the voltage and current waveforms at different voltages, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed, Plot (i) speed vs torque, (ii) supply current vs torque (iii) efficiency vs. output power at different voltages, Simulate the performance of drive in MATLAB/ LABVIEW. STUDY OF THE STEADY STATE PERFORMANCE OF A SRM (SWITCHED RELUCTANCE MOTOR) DRIVE: Simulate the performance of drive in LABVIEW/MATLAB, Record the voltage and current waveforms at different voltages and different loads, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed and load, Plot (i) speed vs torque, (ii) supply current vs torque (iii) efficiency vs. output power Simulate the performance of drive in MATLAB, Power Quality: To obtain the current harmonics drawn by power electronics interface. TO STUDY THE ELECTRONIC COMMUTATION AND SPEED CONTROL OF BRUSHLESS DC (BLDC) MOTOR DRIVE: Analyze the starting, dynamic and steady state behaviour of BLDC motor drive, Simulate the performance of drive in LABVIEW/MATLAB, Record the supply voltage and current, DC link voltage, motor terminal voltage and stator current at different speed, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed. STUDY OF THE STEADY STATE PERFORMANCE OF A VECTOR CONTROLLED SYRM DRIVE: Record the voltage and current waveform at different voltages and different frequency and THD of voltage and current of variable frequency control fed three-phase S drive and of AC mains, Record the rms voltage, rms current, power, power factor and THD of voltage and current of AC mains at different voltages under different loads and plot (i) speed vs torque, (ii) supply current vs torque (iii) stator current vs torque, (iv) supply power factor vs torque, (vi) efficiency vs. output power at different frequency, Simulate the performance of drive in MATLAB. STUDY THE PERFORMANCE OF PMSM DRIVE USING VECTOR CONTROL METHOD: Record the voltage and current waveforms at different speed, Record the various power quality indices e.g. power factor of the supply and THD of supply current at different speed, To conduct load test on the motor and plot the graph of Current Vs THDI and Voltage Vs THDV, Simulate the performance of drive in MATLAB, To measure the parameters such as resistance, inductance and back emf constant. Courses offered in the Discipline of Electrical Engineering"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Industrial Drives",
+        "score": 0.36,
+        "nptel_ids": [
+          "108102046"
+        ],
+        "professors": [
+          "Dr.K .R. Rajagopal"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "TO STUDY THE RECTIFIER FED DC MOTOR DRIVES",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

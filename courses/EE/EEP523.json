@@ -1,0 +1,307 @@
+{
+  "id": 240,
+  "course_code": "EEP523",
+  "cross_listed_codes": [],
+  "course_name": "Power Systems Lab",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "S",
+        "slots": [
+          {
+            "id": "S",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Krishna Murari"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL622",
+    "expression": {
+      "course_code": "EEL622"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Including an HVDC Transmission Line for Power Flow Calculations in PowerWorld and Modeling of Thyristor Converters in PSCAD/EMTDC; Power Quality: To obtain the current harmonics drawn by power electronics interface; Voltage Regulation; To study the effect of real and reactive powers on bus voltages; Modeling of Thyristor Controlled Reactors (TCR); Modeling of Thyristor Controlled Series Capacitors (TCSC); To calculate transient stability in a 3-bus example power system; AGC using Simulink and Economic Dispatch using PowerWorld; Switching Over-Voltages and Modelling of Surge Arresters using PSCAD/EMTDC; Lightening and TOV Studies.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Including an HVDC Transmission Line for Power Flow Calculations in PowerWorld and Modeling of Thyristor Converters in PSCAD/EMTDC"
+      },
+      {
+        "index": 2,
+        "title": "Power Quality",
+        "topics": "To obtain the current harmonics drawn by power electronics interface"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Voltage Regulation"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "To study the effect of real and reactive powers on bus voltages"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Modeling of Thyristor Controlled Reactors (TCR)"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Modeling of Thyristor Controlled Series Capacitors (TCSC)"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "To calculate transient stability in a 3-bus example power system"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "AGC using Simulink and Economic Dispatch using PowerWorld"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Switching Over-Voltages and Modelling of Surge Arresters using PSCAD/EMTDC"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Lightening and TOV Studies"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Power Systems Analysis",
+        "score": 0.433,
+        "nptel_ids": [
+          "108104051"
+        ],
+        "professors": [
+          "Prof. Arindam Ghosh"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Power Electronics Applications in Power Systems",
+        "score": 0.39,
+        "nptel_ids": [
+          "117103488"
+        ],
+        "professors": [
+          "Prof. Sanjib Ganguly"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.4,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117103488",
+        "title": "Power Electronics Applications in Power Systems",
+        "professor": "Prof. Sanjib Ganguly",
+        "modules_covered": [
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "108102145",
+        "title": "Power Electronics",
+        "professor": "Prof. G.Bhuvaneshwari",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "108104191",
+        "title": "Economic Operations And Control Of Power Systems",
+        "professor": "Prof. Gururaj Mirle Vishwanath,  Prof. Narayana Prasad\r\n  Padhy",
+        "modules_covered": [
+          8
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Power Quality",
+        "matches": [
+          {
+            "nptel_id": "108102145",
+            "nptel_title": "Power Electronics",
+            "professor": "Prof. G.Bhuvaneshwari",
+            "week": 1,
+            "topics": "Introduction to Power Electronics",
+            "score": 0.312
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117103488",
+            "nptel_title": "Power Electronics Applications in Power Systems",
+            "professor": "Prof. Sanjib Ganguly",
+            "week": 5,
+            "topics": "Static VAR Compensator (SVC): Part-I 14. Different types of SVC: Thyristor controlled Reactor (TCR) - I 15. Different types of SVC: Thyristor controlled Reactor (TCR) - II 16. Different types of SVC: Fixed capacitor TCR and Mechanically switched capacitor TCR",
+            "score": 0.273
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117103488",
+            "nptel_title": "Power Electronics Applications in Power Systems",
+            "professor": "Prof. Sanjib Ganguly",
+            "week": 10,
+            "topics": "Thyristor controlled series capacitor (TCSC) - II: 26. Application of TCSC in power systems - I 27. Application of TCSC in power systems - II",
+            "score": 0.35
+          },
+          {
+            "nptel_id": "117103488",
+            "nptel_title": "Power Electronics Applications in Power Systems",
+            "professor": "Prof. Sanjib Ganguly",
+            "week": 9,
+            "topics": "Thyristor controlled series capacitor(TCSC) - I: 24. Basic mathematical modelling - I 25. Basic mathematical modelling - II",
+            "score": 0.323
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108104191",
+            "nptel_title": "Economic Operations And Control Of Power Systems",
+            "professor": "Prof. Gururaj Mirle Vishwanath,  Prof. Narayana Prasad\r\n  Padhy",
+            "week": 1,
+            "topics": "Economic Dispatch using Dynamic Programming-GMV",
+            "score": 0.377
+          },
+          {
+            "nptel_id": "108104191",
+            "nptel_title": "Economic Operations And Control Of Power Systems",
+            "professor": "Prof. Gururaj Mirle Vishwanath,  Prof. Narayana Prasad\r\n  Padhy",
+            "week": 3,
+            "topics": "Economic Dispatch using Numerical Methods-I-GMV",
+            "score": 0.376
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

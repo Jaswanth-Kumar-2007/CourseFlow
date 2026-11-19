@@ -1,0 +1,164 @@
+{
+  "id": 24,
+  "course_code": "DSP301",
+  "cross_listed_codes": [],
+  "course_name": "AI and ML Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE - DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "S/DEPT",
+        "slots": [
+          {
+            "id": "S",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Rajesh Kumar Mundotiya"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Design and implementation of Al and machine learning models for image processing; Design and implementation of Al and machine learning models for speech processing; Design and implementation of Al and machine learning models for NLP; Design and implementation of Al and machine learning models for Game playing; Deploy machine learning models on mobile; Developing applications with Al/ML development board/kits.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Design and implementation of Al and machine learning models for image processing"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Design and implementation of Al and machine learning models for speech processing"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Design and implementation of Al and machine learning models for NLP"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Design and implementation of Al and machine learning models for Game playing"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Deploy machine learning models on mobile"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Developing applications with Al/ML development board/kits"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

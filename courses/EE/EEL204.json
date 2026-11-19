@@ -1,0 +1,358 @@
+{
+  "id": 65,
+  "course_code": "EEL204",
+  "cross_listed_codes": [],
+  "course_name": "Engineering Electromagnetics",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A/ED-1 207/208",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 207/208"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "DUGC_EE"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "PHL101",
+      "percentage": 10
+    },
+    {
+      "course_code": "EEL101",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "General field properties; Review of vector calculus and coordinate systems; static electric fields, static magnetic fields; Biot-Savart and Ampere’s laws; Boundary value problems and method of images; Magnetic vector potential; Materials: dielectric and magnetic materials, their properties, capacitance and inductance, applications, Transformers and electrical machines; Time-varying fields and Maxwell’s equations in differential, integral and phasor forms. Wave equation, Transmission lines, Smith Charts, Impedance matching; Waveguides and Antennas (12 lectures).",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "General field properties"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Review of vector calculus and coordinate systems"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "static electric fields, static magnetic fields"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Biot-Savart and Ampere’s laws"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Boundary value problems and method of images"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Magnetic vector potential"
+      },
+      {
+        "index": 7,
+        "title": "Materials",
+        "topics": "dielectric and magnetic materials, their properties, capacitance and inductance, applications, Transformers and electrical machines"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Time-varying fields and Maxwell’s equations in differential, integral and phasor forms. Wave equation, Transmission lines, Smith Charts, Impedance matching"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Waveguides and Antennas (12 lectures)"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Engineering Electromagnetics",
+        "score": 0.64,
+        "nptel_ids": [
+          "108102119"
+        ],
+        "professors": [
+          "Prof. Sheel Aditya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.56,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "115106122",
+        "title": "Electromagnetism",
+        "professor": "Prof. Nirmal Ganguli",
+        "modules_covered": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "nptel_id": "108104087",
+        "title": "Electromagnetic theory",
+        "professor": "Dr. Pradeep Kumar K",
+        "modules_covered": [
+          3,
+          4,
+          8
+        ]
+      },
+      {
+        "nptel_id": "108104099",
+        "title": "Applied Electromagnetics For Engineers",
+        "professor": "Dr. Pradeep Kumar K",
+        "modules_covered": [
+          2,
+          4
+        ]
+      },
+      {
+        "nptel_id": "108106152",
+        "title": "Computational Electromagnetics",
+        "professor": "Prof. Uday Khankhoje",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108106152",
+            "nptel_title": "Computational Electromagnetics",
+            "professor": "Prof. Uday Khankhoje",
+            "week": 1,
+            "topics": "Review of vector calculus, electromagnetic fields, and an overview of computational electromagnetics",
+            "score": 0.367
+          },
+          {
+            "nptel_id": "108104099",
+            "nptel_title": "Applied Electromagnetics For Engineers",
+            "professor": "Dr. Pradeep Kumar K",
+            "week": 4,
+            "topics": "Case study: High-speed digital signals on PCBs Transients with reactive termination Application: Time-domain reflectometry Review of Coordinate Systems Review of Vector analysis -1",
+            "score": 0.264
+          },
+          {
+            "nptel_id": "115106122",
+            "nptel_title": "Electromagnetism",
+            "professor": "Prof. Nirmal Ganguli",
+            "week": 1,
+            "topics": "Vector algebra, Introduction to vector calculus: gradient, divergence, and curl",
+            "score": 0.254
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108104087",
+            "nptel_title": "Electromagnetic theory",
+            "professor": "Dr. Pradeep Kumar K",
+            "week": 1,
+            "topics": "Coulomb's law and electric fields",
+            "score": 0.345
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108104087",
+            "nptel_title": "Electromagnetic theory",
+            "professor": "Dr. Pradeep Kumar K",
+            "week": 4,
+            "topics": "Biot-Savart and Ampere's laws, inductance calculation",
+            "score": 0.794
+          },
+          {
+            "nptel_id": "108104099",
+            "nptel_title": "Applied Electromagnetics For Engineers",
+            "professor": "Dr. Pradeep Kumar K",
+            "week": 7,
+            "topics": "Magnetostatic fields: Biot Savart and Ampere's laws Magnetic field calculations Inductance and inductance calculation Quasi-statics: Fields of a wire Quasi-static analysis of skin effect",
+            "score": 0.405
+          },
+          {
+            "nptel_id": "115106122",
+            "nptel_title": "Electromagnetism",
+            "professor": "Prof. Nirmal Ganguli",
+            "week": 8,
+            "topics": "Magnetostatics: Biot-Savart law, Divergence and curl of B, Differential and integral form of Ampere's law",
+            "score": 0.337
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "115104134",
+            "nptel_title": "Introduction To Electromagnetic Theory (Hindi)",
+            "professor": "Prof. Manoj Harbola",
+            "week": 5,
+            "topics": "Study of static magnetic field, Biot-Savart law:Some examples, Ampere's law and its applications, Magnetic vector potential and equation for it, Multiple expansion for vector potential and magnetic dipole, Magnetism in magnetic material-I, Bound currents corresponding to magnetization.",
+            "score": 0.405
+          },
+          {
+            "nptel_id": "115106122",
+            "nptel_title": "Electromagnetism",
+            "professor": "Prof. Nirmal Ganguli",
+            "week": 9,
+            "topics": "Vector potential, Magnetic dipoles, Magnetization in materials, Dia, para, and ferromagnetism",
+            "score": 0.302
+          },
+          {
+            "nptel_id": "115104088",
+            "nptel_title": "Introduction to Electromagnetic Theory",
+            "professor": "Prof. Manoj K Harbola",
+            "week": 4,
+            "topics": "Magnetic eld due to a magnet Magnetic eld due to a steady current Divergence and curl of magnetic eld Ampere's law The vector potential Magnetization and bound currents.",
+            "score": 0.249
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Materials",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108104087",
+            "nptel_title": "Electromagnetic theory",
+            "professor": "Dr. Pradeep Kumar K",
+            "week": 9,
+            "topics": "Transmission lines, Smith chart, impedance matching",
+            "score": 0.387
+          },
+          {
+            "nptel_id": "108104130",
+            "nptel_title": "Electromagnetic\nWaves in Guided and Wireless Media",
+            "professor": "Dr. Pradeep Kumar K",
+            "week": 1,
+            "topics": "Transmission lines",
+            "score": 0.26
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

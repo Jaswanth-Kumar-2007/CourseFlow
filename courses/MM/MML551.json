@@ -1,0 +1,117 @@
+{
+  "id": 447,
+  "course_code": "MML551",
+  "cross_listed_codes": [],
+  "course_name": "Thermodynamics and Phase Diagram",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Thermodynamic fundamentals: principles and equations for closed and open systems, criteria for equilibrium of multicomponent multiphase systems. Stable, metastable, and unstable equilibria, stability function for binary and multicomponent phases. Principle of irreversible thermodynamics, Driving force and fluxes for diffusion, laws of diffusion and their application. Kinetics: Absolute reaction rate theory and its applications to simple metallurgical reactions. Solutions: Thermodynamic formalisms for binary and multicomponent metallic solutions, compounds and ordered phases. Gibbs energy - composition diagrams. Binary Phase Diagrams and their Computation: Thermodynamics of phase equilibria: Computation of phase diagrams of unary and simple binary systems; Isomorphous systems, congruent minima and maxima, iso-Gibbs energy curves, miscibility gaps and spinodal, eutectic and peritectic type phase diagrams, phase diagrams with ordered phases, ordering spinodal, metastable extensions of phase boundaries, slopes and curvatures of phase boundaries and their consequences on the topologies of phase diagrams, retrograde solubility. Evolution of microstructures during equilibrium cooling of alloys in different types of phase diagrams. Ternary phase diagrams: Representation, lever rule, two-, three-, and four-phase equilibria, isomorphous systems, congruent minima and maxima, miscibility gaps, eutectic, peritectic and quasi peritectic phase diagrams. Interpretation of ternary phase diagrams. Scheil’s scheme of representing reactions taking place in ternary alloys during equilibrium cooling.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Thermodynamic fundamentals",
+        "topics": "principles and equations for closed and open systems, criteria for equilibrium of multicomponent multiphase systems. Stable, metastable, and unstable equilibria, stability function for binary and multicomponent phases. Principle of irreversible thermodynamics, Driving force and fluxes for diffusion, laws of diffusion and their application. Kinetics: Absolute reaction rate theory and its applications to simple metallurgical reactions. Solutions: Thermodynamic formalisms for binary and multicomponent metallic solutions, compounds and ordered phases. Gibbs energy - composition diagrams. Binary Phase Diagrams and their Computation: Thermodynamics of phase equilibria: Computation of phase diagrams of unary and simple binary systems"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Isomorphous systems, congruent minima and maxima, iso-Gibbs energy curves, miscibility gaps and spinodal, eutectic and peritectic type phase diagrams, phase diagrams with ordered phases, ordering spinodal, metastable extensions of phase boundaries, slopes and curvatures of phase boundaries and their consequences on the topologies of phase diagrams, retrograde solubility. Evolution of microstructures during equilibrium cooling of alloys in different types of phase diagrams. Ternary phase diagrams: Representation, lever rule, two-, three-, and four-phase equilibria, isomorphous systems, congruent minima and maxima, miscibility gaps, eutectic, peritectic and quasi peritectic phase diagrams. Interpretation of ternary phase diagrams. Scheil’s scheme of representing reactions taking place in ternary alloys during equilibrium cooling"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Thermodynamics",
+        "score": 0.383,
+        "nptel_ids": [
+          "102106026",
+          "112102255",
+          "127106135"
+        ],
+        "professors": [
+          "Prof. Anand T. N. C",
+          "Prof. G.K. Suraishkumar",
+          "Prof. S.R kale"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Thermodynamic fundamentals",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

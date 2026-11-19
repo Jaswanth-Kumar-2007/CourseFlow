@@ -1,0 +1,177 @@
+{
+  "id": 441,
+  "course_code": "LAL732",
+  "cross_listed_codes": [],
+  "course_name": "Positive Organizational Behaviour",
+  "level": 7,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction and brief overview- need and call for Positive Organizational Behaviour (POB), Understanding what is positive- traits, states, and processes. Understanding POB and Positive Organizational Scholarship (POS) and their differences. Framework: Psychological Capital and its effects on the workplace. Framework: Work engagement and its effects on the workplace. Understanding the two major methodological challenges in POB. Positive Organizational Psychology in India: Current position of positive organizational psychology in India and identifying the areas which still need to be explored. Interventions in the workplace: effects on well-being and performance, current state of positive psychology interventions at the workplace in India, scope of cross cultural interventions for influencing workplace well-being and performance, designing a workplace intervention.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction and brief overview- need and call for Positive Organizational Behaviour (POB), Understanding what is positive- traits, states, and processes. Understanding POB and Positive Organizational Scholarship (POS) and their differences. Framework: Psychological Capital and its effects on the workplace. Framework: Work engagement and its effects on the workplace. Understanding the two major methodological challenges in POB. Positive Organizational Psychology in India: Current position of positive organizational psychology in India and identifying the areas which still need to be explored. Interventions in the workplace: effects on well-being and performance, current state of positive psychology interventions at the workplace in India, scope of cross cultural interventions for influencing workplace well-being and performance, designing a workplace intervention"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Organizational Behaviour",
+        "score": 0.59,
+        "nptel_ids": [
+          "110105033",
+          "110105034",
+          "110106145"
+        ],
+        "professors": [
+          "Dr. Susmita Mukhopadhyay",
+          "Prof. M. P. Ganesh"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Organizational Behaviour - II",
+        "score": 0.527,
+        "nptel_ids": [
+          "110105154"
+        ],
+        "professors": [
+          "Prof. Susmita Mukhopadyay, Prof. Sangeeta Sahney, Prof. S. Srinivasan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Advanced Organizational Behaviour",
+        "score": 0.5,
+        "swayam_id": "ini26_cm11",
+        "national_coordinator": "INI",
+        "host_institute": "Banaras Hindu University, Banaras",
+        "instructors": "Prof. S.C. Das",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-27",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_cm11/preview"
+      },
+      {
+        "title": "Understanding Organizational Behaviour",
+        "score": 0.481,
+        "swayam_id": "imb26_mg208",
+        "national_coordinator": "IIMB",
+        "host_institute": "IIM Sirmaur",
+        "instructors": "Prof. Sanjay Singh",
+        "credits": 2,
+        "weeks": 6,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg208/preview"
+      },
+      {
+        "title": "Advanced Topics in Organizational Behaviour",
+        "score": 0.436,
+        "swayam_id": "imb26_mg209",
+        "national_coordinator": "IIMB",
+        "host_institute": "IIM Sirmaur",
+        "instructors": "Prof. Sanjay Singh",
+        "credits": 2,
+        "weeks": 6,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg209/preview"
+      }
+    ]
+  }
+}

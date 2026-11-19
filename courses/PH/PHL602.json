@@ -1,0 +1,108 @@
+{
+  "id": 487,
+  "course_code": "PHL602",
+  "cross_listed_codes": [],
+  "course_name": "Astrophysics and Cosmology",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "PH660",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Astrophysics: basics, spectra, radiative transfer, stars, end-states of stars (white dwarfs, Chandrasekhar's mass limit, neutron stars, supernovae, black holes), quasars, gamma ray bursts, astrophysical fluids& plasmas, applications to stars/galaxies and the Universe. Einstein’s relativity: special relativity, equivalence principle, basics of general relativity. Cosmology: redshift, FRLW models of the Universe, expansion, Hubble's law, the early Universe, big- bang model, inflation, nucleosynthesis, matter and radiation dominated era. Dark matter, dark energy, cosmic microwave background, baryon acoustic oscillations, formation of galaxies and stars, current forefront of research, supermassive black holes, first stars, epoch of reionization, 21 cm cosmology, N-body simulations.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Astrophysics",
+        "topics": "basics, spectra, radiative transfer, stars, end-states of stars (white dwarfs, Chandrasekhar's mass limit, neutron stars, supernovae, black holes), quasars, gamma ray bursts, astrophysical fluids& plasmas, applications to stars/galaxies and the Universe. Einstein’s relativity: special relativity, equivalence principle, basics of general relativity. Cosmology: redshift, FRLW models of the Universe, expansion, Hubble's law, the early Universe, big- bang model, inflation, nucleosynthesis, matter and radiation dominated era. Dark matter, dark energy, cosmic microwave background, baryon acoustic oscillations, formation of galaxies and stars, current forefront of research, supermassive black holes, first stars, epoch of reionization, 21 cm cosmology, N-body simulations"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Astrophysics & Cosmology",
+        "score": 0.653,
+        "nptel_ids": [
+          "115105046"
+        ],
+        "professors": [
+          "Prof. S. Bharadwaj"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Astrophysics",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": 263,
+  "course_code": "LAL712",
+  "cross_listed_codes": [],
+  "course_name": "Cultural Studies: Theories and Practice",
+  "level": "NA",
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "PhD"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "L",
+        "slots": [
+          {
+            "id": "L",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sruthi Vinayan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Key concepts and debates, Debates on culture: Arnold-Leavis-Thompson-Williams, Popular culture and/or mass culture: Adorno-Hall-Fiske. Ideology-hegemony-Power: Williams-Althusser-Gramsci- Foucault. Representation – Hall. Modern contexts: Globalisation – Neoliberalism – Social movements shaping questions of identity: gender, class, caste, race and sexuality. Texts and practices: Media- spaces-subcultures-everyday practices.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Key concepts and debates, Debates on culture",
+        "topics": "Arnold-Leavis-Thompson-Williams, Popular culture and/or mass culture: Adorno-Hall-Fiske. Ideology-hegemony-Power: Williams-Althusser-Gramsci- Foucault. Representation – Hall. Modern contexts: Globalisation – Neoliberalism – Social movements shaping questions of identity: gender, class, caste, race and sexuality. Texts and practices: Media- spaces-subcultures-everyday practices"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Cultural Studies",
+        "score": 0.506,
+        "nptel_ids": [
+          "109103018",
+          "109103019"
+        ],
+        "professors": [
+          "Dr. Liza Das"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Introduction to cultural studies",
+        "score": 0.427,
+        "nptel_ids": [
+          "109106136"
+        ],
+        "professors": [
+          "Prof. Avishek Parui"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Key concepts and debates, Debates on culture",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

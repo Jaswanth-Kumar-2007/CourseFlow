@@ -1,0 +1,266 @@
+{
+  "id": 303,
+  "course_code": "MEP302",
+  "cross_listed_codes": [],
+  "course_name": "Engineering and Machine Drawing",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-4",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 4
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "Q & K3",
+        "slots": [
+          {
+            "id": "K",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Jose Immanuel R"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEP102",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Engineering curves; Theory of projections: 1st and 3rd angle projection, isometric projection; Projection of line, planes, and solids; Projection of section of solids; Development of surfaces; Geometric dimensioning and tolerances: Limits, Fits, tolerances (geometric and dimensional), Tolerance stack up analysis for assembly, concept of production drawing; Keys, cotters and pin joints; Shaft coupling, Gears; 2D assembly drawing.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Engineering curves"
+      },
+      {
+        "index": 2,
+        "title": "Theory of projections",
+        "topics": "1st and 3rd angle projection, isometric projection"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Projection of line, planes, and solids"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Projection of section of solids"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Development of surfaces"
+      },
+      {
+        "index": 6,
+        "title": "Geometric dimensioning and tolerances",
+        "topics": "Limits, Fits, tolerances (geometric and dimensional), Tolerance stack up analysis for assembly, concept of production drawing"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Keys, cotters and pin joints"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Shaft coupling, Gears"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "2D assembly drawing"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Engineering Drawing",
+        "score": 0.517,
+        "nptel_ids": [
+          "112103019",
+          "112104172"
+        ],
+        "professors": [
+          "Dr. Anupam Saxena",
+          "Prof. P.S. Robi"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.22,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "124107159",
+        "title": "Engineering/Architectural Graphics – part II – Isometric and Axonometric Drawings",
+        "professor": "Prof. Avlokita Agrawal",
+        "modules_covered": [
+          2,
+          4
+        ]
+      },
+      {
+        "nptel_id": "112105294",
+        "title": "Engineering drawing and computer graphics",
+        "professor": "Prof. Rajaram Lakkaraju",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Theory of projections",
+        "matches": [
+          {
+            "nptel_id": "124107159",
+            "nptel_title": "Engineering/Architectural Graphics – part II – Isometric and Axonometric Drawings",
+            "professor": "Prof. Avlokita Agrawal",
+            "week": 2,
+            "topics": "Isometric projection of Straight Cylinders; Isometric projection of Cones; Isometric projection of Frustums of cones and pyramids; Isometric projection of section of solids; Isometric projection of spheres",
+            "score": 0.329
+          },
+          {
+            "nptel_id": "124107159",
+            "nptel_title": "Engineering/Architectural Graphics – part II – Isometric and Axonometric Drawings",
+            "professor": "Prof. Avlokita Agrawal",
+            "week": 1,
+            "topics": "Introduction to isometric projection and isometric Scale; Isometric projection of planar figures- quadrilaterals; Isometric projection of planar figures- circles, semi circles and curves; Isometri projection of straight prisms; Isometric projection of straight pyramids",
+            "score": 0.305
+          },
+          {
+            "nptel_id": "112105294",
+            "nptel_title": "Engineering drawing and computer graphics",
+            "professor": "Prof. Rajaram Lakkaraju",
+            "week": 6,
+            "topics": "Isometric projections",
+            "score": 0.267
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "124107159",
+            "nptel_title": "Engineering/Architectural Graphics – part II – Isometric and Axonometric Drawings",
+            "professor": "Prof. Avlokita Agrawal",
+            "week": 2,
+            "topics": "Isometric projection of Straight Cylinders; Isometric projection of Cones; Isometric projection of Frustums of cones and pyramids; Isometric projection of section of solids; Isometric projection of spheres",
+            "score": 0.389
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Geometric dimensioning and tolerances",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

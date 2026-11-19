@@ -1,0 +1,201 @@
+{
+  "id": 124,
+  "course_code": "MML302",
+  "cross_listed_codes": [],
+  "course_name": "Iron and Steel Making",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C/L-202",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-202"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anirban Dasgupta"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Historical Development: Introduction to history of iron making in India and World; Raw Materials: Iron ore types and properties: Strength, Reducibility, Swelling and Softening tests etc. Prepared Ore Feed: Pellet, sinter and Briquettes. Reductant types and properties: Role of coal & Coke, Coke reactivity index (CRI) and strength after reaction (CSR). Fluxes: Types, properties and its role; Reduction Mechanism of iron ore: Reduction of iron ore by CO, H2. Thermodynamic and kinetic requirements; Blast Furnace process of Iron Making: Construction, Refractories, charging, burden distribution, thermal and chemical profile. Reactions in shaft, bosh and hearth. Control of hot metal composition and temperature. Modern Practices: High top pressure, fuel injection (coal dust injection), oxygen enrichment, humidification and use of pre-reduced burden. Blast furnace operations, problems with remedies. Gas cleaning. Hot blast stove, Pig casting, Slag granulation Instrumentation and automation; Alternative Methods of Iron Making: Need and classification, Coal based rotary kiln and Gas based shaft method of DRI production. DRI storage and passivation, Principles of smelting reduction; COREX process, Scope of renewable sources of energy in Iron making and iron making industries in India.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Historical Development",
+        "topics": "Introduction to history of iron making in India and World"
+      },
+      {
+        "index": 2,
+        "title": "Raw Materials",
+        "topics": "Iron ore types and properties: Strength, Reducibility, Swelling and Softening tests etc. Prepared Ore Feed: Pellet, sinter and Briquettes. Reductant types and properties: Role of coal & Coke, Coke reactivity index (CRI) and strength after reaction (CSR). Fluxes: Types, properties and its role"
+      },
+      {
+        "index": 3,
+        "title": "Reduction Mechanism of iron ore",
+        "topics": "Reduction of iron ore by CO, H2. Thermodynamic and kinetic requirements"
+      },
+      {
+        "index": 4,
+        "title": "Blast Furnace process of Iron Making",
+        "topics": "Construction, Refractories, charging, burden distribution, thermal and chemical profile. Reactions in shaft, bosh and hearth. Control of hot metal composition and temperature. Modern Practices: High top pressure, fuel injection (coal dust injection), oxygen enrichment, humidification and use of pre-reduced burden. Blast furnace operations, problems with remedies. Gas cleaning. Hot blast stove, Pig casting, Slag granulation Instrumentation and automation"
+      },
+      {
+        "index": 5,
+        "title": "Alternative Methods of Iron Making",
+        "topics": "Need and classification, Coal based rotary kiln and Gas based shaft method of DRI production. DRI storage and passivation, Principles of smelting reduction"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "COREX process, Scope of renewable sources of energy in Iron making and iron making industries in India"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Steel Making",
+        "score": 0.549,
+        "nptel_ids": [
+          "113104013",
+          "113104059"
+        ],
+        "professors": [
+          "Prof. Dipak Mazumdar, Prof. Satish Ch. Koria",
+          "Prof. Satish Ch. Koria"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.17,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113105098",
+        "title": "Ironmaking and Steelmaking",
+        "professor": "Prof. Gour Gopal Roy",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Historical Development",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Raw Materials",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Reduction Mechanism of iron ore",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Blast Furnace process of Iron Making",
+        "matches": [
+          {
+            "nptel_id": "113105098",
+            "nptel_title": "Ironmaking and Steelmaking",
+            "professor": "Prof. Gour Gopal Roy",
+            "week": 6,
+            "topics": "Burden distribution in Blast Furnace. Auxiliary injection, fuel efficiency and productivity in Blast furnace.",
+            "score": 0.26
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Alternative Methods of Iron Making",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

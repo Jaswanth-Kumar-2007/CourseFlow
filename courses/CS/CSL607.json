@@ -1,0 +1,108 @@
+{
+  "id": 391,
+  "course_code": "CSL607",
+  "cross_listed_codes": [],
+  "course_name": "Adversarial Machine Learning: Security and Privacy of ML",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS607",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Adversarial Machine Learning (AML): Basic vulnerabilities associated with Machine Learning. Implementation of attacks on object detection model. Adversarial Training: The formal approach to secure machine learning models. Adversarial Attack and Defense: Decision Time Attack and Defense, Data Poisoning Attack and Defense, Black box and white box attack and defenses. Generative Models in defense against adversarial attacks. Backdoors, Trojans and Honeypots in Machine learning models. Model Inversion and Membership inference attacks. Differential Privacy in adversarial defense.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Adversarial Machine Learning (AML)",
+        "topics": "Basic vulnerabilities associated with Machine Learning. Implementation of attacks on object detection model. Adversarial Training: The formal approach to secure machine learning models. Adversarial Attack and Defense: Decision Time Attack and Defense, Data Poisoning Attack and Defense, Black box and white box attack and defenses. Generative Models in defense against adversarial attacks. Backdoors, Trojans and Honeypots in Machine learning models. Model Inversion and Membership inference attacks. Differential Privacy in adversarial defense"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Machine Learning,ML",
+        "score": 0.355,
+        "nptel_ids": [
+          "106106202"
+        ],
+        "professors": [
+          "Prof. Carl Gustaf Jansson"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Adversarial Machine Learning (AML)",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

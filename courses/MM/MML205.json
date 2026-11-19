@@ -1,0 +1,298 @@
+{
+  "id": 122,
+  "course_code": "MML205",
+  "cross_listed_codes": [],
+  "course_name": "Principle of Extractive Metallurgy",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C/L-201",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-201"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Shobhit Pratap Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Mineral dressing, size reduction of solids, selection, breakage and classification function, particle size distributions, minimum sample size for ground material, slurry characterization, Metallurgical accounting and control, principles of flotation, design of mineral flotation circuits,floation columns; General equations of heat, mass and momentum balance, laminar, turbulent flow, concept of boundary layer, friction factor, heat and mass transfer coefficients and dimensionless correlations; Fluid flow and heat transfer in packed and fluidized bed, momentum transfer associated with high velocity gas jet and gas bubbles in liquid. Heat and mass transfer of moving boundary problems involving melting, solidification and reactions; Radiative heat exchange in transparent and absorbing medium. Refractories and uses; Unit Processes in pyrometallurgy: Fuels for metallurgical processes; Drying, calcination, roasting, pelletising and sintering; Thermodynamics of metal extraction, Slags, classification and properties. Reduction smelting in shaft furnace, alternative reductants, hydrogen as reductant, metallothermic reduction; Reactor design considerations, sizing of fluidized and fixed bed metallurgical reactors; Thermodynamic principles and applications of matte smelting and converting. Flash smelting and submerged bath smelting; Principles of metal refining with examples for metals like copper, nickel, lead, and zinc; design of metal separation using high temperature distillation; Unit processes in hydrometallurgy: leaching, purification of leach liquor, solvent extraction and ion exchange systems and flow sheet design; Unit processes in electrometallurgy: Faradays laws of electrolysis, concept of overvoltage, limiting current density, overall cell voltage, series and parallel electrical circuits in refining. Electrowinning and electrorefining with reference to metals like Cu, Zu, Al and Mg.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Mineral dressing, size reduction of solids, selection, breakage and classification function, particle size distributions, minimum sample size for ground material, slurry characterization, Metallurgical accounting and control, principles of flotation, design of mineral flotation circuits,floation columns"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "General equations of heat, mass and momentum balance, laminar, turbulent flow, concept of boundary layer, friction factor, heat and mass transfer coefficients and dimensionless correlations"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Fluid flow and heat transfer in packed and fluidized bed, momentum transfer associated with high velocity gas jet and gas bubbles in liquid. Heat and mass transfer of moving boundary problems involving melting, solidification and reactions"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Radiative heat exchange in transparent and absorbing medium. Refractories and uses"
+      },
+      {
+        "index": 5,
+        "title": "Unit Processes in pyrometallurgy",
+        "topics": "Fuels for metallurgical processes"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Drying, calcination, roasting, pelletising and sintering"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Thermodynamics of metal extraction, Slags, classification and properties. Reduction smelting in shaft furnace, alternative reductants, hydrogen as reductant, metallothermic reduction"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Reactor design considerations, sizing of fluidized and fixed bed metallurgical reactors"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Thermodynamic principles and applications of matte smelting and converting. Flash smelting and submerged bath smelting"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Principles of metal refining with examples for metals like copper, nickel, lead, and zinc"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "design of metal separation using high temperature distillation"
+      },
+      {
+        "index": 12,
+        "title": "Unit processes in hydrometallurgy",
+        "topics": "leaching, purification of leach liquor, solvent extraction and ion exchange systems and flow sheet design"
+      },
+      {
+        "index": 13,
+        "title": "Unit processes in electrometallurgy",
+        "topics": "Faradays laws of electrolysis, concept of overvoltage, limiting current density, overall cell voltage, series and parallel electrical circuits in refining. Electrowinning and electrorefining with reference to metals like Cu, Zu, Al and Mg"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Principles of Extractive Metallurgy",
+        "score": 0.588,
+        "nptel_ids": [
+          "113105441"
+        ],
+        "professors": [
+          "Prof. Tarun Kumar Kundu"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.31,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113105441",
+        "title": "Principles of Extractive Metallurgy",
+        "professor": "Prof. Tarun Kumar Kundu",
+        "modules_covered": [
+          5,
+          6,
+          9,
+          12
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Unit Processes in pyrometallurgy",
+        "matches": [
+          {
+            "nptel_id": "113105441",
+            "nptel_title": "Principles of Extractive Metallurgy",
+            "professor": "Prof. Tarun Kumar Kundu",
+            "week": 5,
+            "topics": "Classification and Use of Fuels in Metallurgical Processes, Characterization of Fuels, Coke-Making, Flame Temperature Calculation",
+            "score": 0.358
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113105441",
+            "nptel_title": "Principles of Extractive Metallurgy",
+            "professor": "Prof. Tarun Kumar Kundu",
+            "week": 7,
+            "topics": "Unit Processes for Chemical Treatment of Ores: Calcination, Roasting, Thermodynamics of Roasting: Predominant Area Diagram (PDA)",
+            "score": 0.256
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113105441",
+            "nptel_title": "Principles of Extractive Metallurgy",
+            "professor": "Prof. Tarun Kumar Kundu",
+            "week": 9,
+            "topics": "Unit Process for Extraction from Sulfides: Matte Smelting, Conversion, Application to Copper and Nickel Extraction, Flash Smelting, Continuous Conversion",
+            "score": 0.301
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": "Unit processes in hydrometallurgy",
+        "matches": [
+          {
+            "nptel_id": "113105441",
+            "nptel_title": "Principles of Extractive Metallurgy",
+            "professor": "Prof. Tarun Kumar Kundu",
+            "week": 11,
+            "topics": "Unit Process in Hydrometallurgy: Leaching, solvent extraction, ion-exchange, adsorption on charcoal, reduction of ions in solutions, application in Gold, Nickel, Alumina",
+            "score": 0.329
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "title": "Unit processes in electrometallurgy",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

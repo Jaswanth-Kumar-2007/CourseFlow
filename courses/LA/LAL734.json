@@ -1,0 +1,89 @@
+{
+  "id": 443,
+  "course_code": "LAL734",
+  "cross_listed_codes": [],
+  "course_name": "Allied Health Studies",
+  "level": 7,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Health: Knowledge and understanding. Meaning and definition of Health, determinants of health, strategies that influence health, frameworks, health measurements, health equity, Global burden of disease and risk factors, Maternal and child health issues, biomedical vs biopsychosocial model, programs — solutions to global health problems, Sustainable Development Goal. Social, Behavioral factors and Health: What is Belief, attitude and value, the relationship between beliefs, attitudes and values, Influence of beliefs, attitudes, values and norms on decision making of the health behaviour, theories and models of beliefs, attitudes, values and behaviour change. Diseases: Prevention, control and management of diseases Prevention, control and management of Non-communicable Diseases, Communicable Diseases, Neglected tropical diseases, waterborne diseases, vaccine preventable diseases. Health Programme, Policy and Planning: Health policy, process and planning, Programme planning and evaluation of public health programmes, Translating research into policy and health advocacy, Current issues in Health Policy: National and global perspective, Role of non-governmental organizations in health care.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Health",
+        "topics": "Knowledge and understanding. Meaning and definition of Health, determinants of health, strategies that influence health, frameworks, health measurements, health equity, Global burden of disease and risk factors, Maternal and child health issues, biomedical vs biopsychosocial model, programs — solutions to global health problems, Sustainable Development Goal. Social, Behavioral factors and Health: What is Belief, attitude and value, the relationship between beliefs, attitudes and values, Influence of beliefs, attitudes, values and norms on decision making of the health behaviour, theories and models of beliefs, attitudes, values and behaviour change. Diseases: Prevention, control and management of diseases Prevention, control and management of Non-communicable Diseases, Communicable Diseases, Neglected tropical diseases, waterborne diseases, vaccine preventable diseases. Health Programme, Policy and Planning: Health policy, process and planning, Programme planning and evaluation of public health programmes, Translating research into policy and health advocacy, Current issues in Health Policy: National and global perspective, Role of non-governmental organizations in health care"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Health",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

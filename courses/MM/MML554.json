@@ -1,0 +1,215 @@
+{
+  "id": 317,
+  "course_code": "MML554",
+  "cross_listed_codes": [],
+  "course_name": "Computational methods in Materials science",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "L",
+        "slots": [
+          {
+            "id": "L",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Milan Kumar Jena"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Revisiting some numerical techniques – numerical differentiation and integration, curve fitting, matrix diagonalization, matrix inversion; Group theory: Symmetry elements, symmetry operations, Great Orthogonality theorem and character tables, Applications to solid structure; Quantum-Mechanical calculations: Revisiting basics of Quantum Mechanics, Revisiting Hartree-Fock Theory and its solution for single molecule, Revisiting Tight binding model and simple band structure calculations, Introduction to Density functional theory (DFT). Basics of Molecular dynamics (MD): Force field – different interactions and respective potentials, MD in different ensembles, MD algorithm; Introductory Monte Carlo techniques used in material science; Basic introduction to Genetic Algorithm used in material science.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Revisiting some numerical techniques – numerical differentiation and integration, curve fitting, matrix diagonalization, matrix inversion"
+      },
+      {
+        "index": 2,
+        "title": "Group theory",
+        "topics": "Symmetry elements, symmetry operations, Great Orthogonality theorem and character tables, Applications to solid structure"
+      },
+      {
+        "index": 3,
+        "title": "Quantum-Mechanical calculations",
+        "topics": "Revisiting basics of Quantum Mechanics, Revisiting Hartree-Fock Theory and its solution for single molecule, Revisiting Tight binding model and simple band structure calculations, Introduction to Density functional theory (DFT). Basics of Molecular dynamics (MD): Force field – different interactions and respective potentials, MD in different ensembles, MD algorithm"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Introductory Monte Carlo techniques used in material science"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Basic introduction to Genetic Algorithm used in material science"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Materials Science",
+        "score": 0.43,
+        "nptel_ids": [
+          "112108150",
+          "122102008"
+        ],
+        "professors": [
+          "Prof. S.K. Gupta",
+          "Prof. Satish V Kailas"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Computational Approach to Materials Science and Engineering",
+        "score": 0.388,
+        "nptel_ids": [
+          "113101002"
+        ],
+        "professors": [
+          "Dr. Prita Pant, Dr. M.P. Gururajan"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Computational Science in Engineering",
+        "score": 0.359,
+        "nptel_ids": [
+          "101104086"
+        ],
+        "professors": [
+          "Prof. Ashoke De"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.2,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "115104095",
+        "title": "Computational Science and Engineering Using Python",
+        "professor": "Prof. Mahendra Verma",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "115104095",
+            "nptel_title": "Computational Science and Engineering Using Python",
+            "professor": "Prof. Mahendra Verma",
+            "week": 4,
+            "topics": "Numerical integration and differentiation",
+            "score": 0.223
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Group theory",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Quantum-Mechanical calculations",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

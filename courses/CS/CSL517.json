@@ -1,0 +1,94 @@
+{
+  "id": 385,
+  "course_code": "CSL517",
+  "cross_listed_codes": [],
+  "course_name": "Software Defined Networking",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS517",
+      "percentage": 90
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Overview of traditional networks, Introduction to SDN, SDN origin and evolution, Network Architecture. Control and Data Plane: programmable control and data planes, network abstraction, northbound/southbound interfaces, centralized and distributed SDN, Open vSwitch, Routing. Openflow protocol: Introduction to Openflow protocol, different Openflow protocol versions. Network Function Virtualization: Introduction to network function virtualization, NFV Architecture, service function chaining, and network slicing. SDN and NFV in Wireless Networks: Introduction to wireless SDN, 5G with SDN and NFV. Hands-on using Mininet and RYU/ONOS controller: Introduction to network emulator tools like Mininet and OpenFlow protocol-supported controllers like RYU and ONOS.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Overview of traditional networks, Introduction to SDN, SDN origin and evolution, Network Architecture. Control and Data Plane: programmable control and data planes, network abstraction, northbound/southbound interfaces, centralized and distributed SDN, Open vSwitch, Routing. Openflow protocol: Introduction to Openflow protocol, different Openflow protocol versions. Network Function Virtualization: Introduction to network function virtualization, NFV Architecture, service function chaining, and network slicing. SDN and NFV in Wireless Networks: Introduction to wireless SDN, 5G with SDN and NFV. Hands-on using Mininet and RYU/ONOS controller: Introduction to network emulator tools like Mininet and OpenFlow protocol-supported controllers like RYU and ONOS"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

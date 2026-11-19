@@ -1,0 +1,219 @@
+{
+  "id": 48,
+  "course_code": "ECL301",
+  "cross_listed_codes": [],
+  "course_name": "Digital Communication",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E/L-103",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-103"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Bitan Banerjee"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL202, MAL403, ECL213",
+    "expression": {
+      "text": "ECL202, MAL403, ECL213",
+      "course_codes": [
+        "ECL202",
+        "MAL403",
+        "ECL213"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "ECL101"
+    }
+  ],
+  "syllabus": {
+    "raw": "Review of basic concepts: Orthogonal Signals, Signals and their spectra, Signal space representation, Probability and random processes. Concepts of information Theory: Entropy, Source coding, Quantization of signals. Bandlimited Channels: Nyquist sampling theorem, Inter-symbol interference Waveform coding techniques: PCM, DPCM, ADPCM, DM, ADM; Digital modulation schemes: ASK, PSK, FSK, DPSK, QPSK, Pi/4 QPSK, MSK, QAM Demodulation: Noise modelling, Detection theory, Hypothesis testing, Demodulation Schemes, BER analysis of digital modulation systems, equalization and ISI cancellation; Error Control and Coding: Discrete Memoryless channels, Linear block codes, Convolutional codes, Shannon’s capacity theorem and spectral efficiency of digital modulation schemes. Advanced/Applied Topics: Waveforms of temporal importance, for example, OFDM signals, generation of OTFS signals. Reference signals for channel estimation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Review of basic concepts",
+        "topics": "Orthogonal Signals, Signals and their spectra, Signal space representation, Probability and random processes. Concepts of information Theory: Entropy, Source coding, Quantization of signals. Bandlimited Channels: Nyquist sampling theorem, Inter-symbol interference Waveform coding techniques: PCM, DPCM, ADPCM, DM, ADM"
+      },
+      {
+        "index": 2,
+        "title": "Digital modulation schemes",
+        "topics": "ASK, PSK, FSK, DPSK, QPSK, Pi/4 QPSK, MSK, QAM Demodulation: Noise modelling, Detection theory, Hypothesis testing, Demodulation Schemes, BER analysis of digital modulation systems, equalization and ISI cancellation"
+      },
+      {
+        "index": 3,
+        "title": "Error Control and Coding",
+        "topics": "Discrete Memoryless channels, Linear block codes, Convolutional codes, Shannon’s capacity theorem and spectral efficiency of digital modulation schemes. Advanced/Applied Topics: Waveforms of temporal importance, for example, OFDM signals, generation of OTFS signals. Reference signals for channel estimation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital Communication",
+        "score": 0.616,
+        "nptel_ids": [
+          "117101051",
+          "117105077"
+        ],
+        "professors": [
+          "Prof. Bikash Kumar Dey",
+          "Prof. R.V. Rajakumar, Prof. Saswat Chakrabarti"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "DIGITAL COMMUNICATION",
+        "score": 0.616,
+        "nptel_ids": [
+          "108102096"
+        ],
+        "professors": [
+          "Prof. Surendra Prasad"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.67,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108101373",
+        "title": "Digital Communication using GNU Radio",
+        "professor": "Prof. Kumar Appaiah",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "117105144",
+        "title": "Modern digital communication techniques",
+        "professor": "Prof. Suvra Sekhar Das",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Review of basic concepts",
+        "matches": [
+          {
+            "nptel_id": "108101373",
+            "nptel_title": "Digital Communication using GNU Radio",
+            "professor": "Prof. Kumar Appaiah",
+            "week": 10,
+            "topics": "Channels with inter-symbol interference and OFDM",
+            "score": 0.224
+          },
+          {
+            "nptel_id": "117105144",
+            "nptel_title": "Modern digital communication techniques",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 4,
+            "topics": "Signal space Representation",
+            "score": 0.221
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Digital modulation schemes",
+        "matches": [
+          {
+            "nptel_id": "108101373",
+            "nptel_title": "Digital Communication using GNU Radio",
+            "professor": "Prof. Kumar Appaiah",
+            "week": 4,
+            "topics": "Digital modulation, detection and noise",
+            "score": 0.237
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Error Control and Coding",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

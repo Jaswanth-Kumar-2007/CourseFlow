@@ -1,0 +1,175 @@
+{
+  "id": 78,
+  "course_code": "EEL521",
+  "cross_listed_codes": [],
+  "course_name": "Renewable and Distributed Energy Systems",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EE - PSPE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "J/ED-1 203/204",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 203/204"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Krishna Murari",
+        "Dr. Shashank Kurm"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL303",
+    "expression": {
+      "course_code": "EEL303"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to Energy Resources: Introduction to Energy sector and Energy economics, Energy for sustainable development, Review of Renewable and Non-renewable Energy sources. Wind Energy Conversion System: Modeling of wind resource, aerodynamic characteristics, wind energy generators steady-state and dynamic modeling, electrical and pitch controller design, effect of induction generators on grid operation. Solar Energy Conversion System: Solar Photovoltaic systems steady state and dynamic modeling, MPPT operation, power electronic systems for solar PV Distributed Generation, power converter topologies for grid interconnection, inverter modelling, control of grid interactive power converters, synchronization and phase locking techniques, current control, and recent trends in DG interconnection. Microgrid – Introduction. Introduction to Fuel Cell and Hydro energy Systems: electric equivalent circuits of fuel cells, mini and micro hydro, small hydro systems, Different types of hydro turbines, generators & their controls.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Energy Resources",
+        "topics": "Introduction to Energy sector and Energy economics, Energy for sustainable development, Review of Renewable and Non-renewable Energy sources. Wind Energy Conversion System: Modeling of wind resource, aerodynamic characteristics, wind energy generators steady-state and dynamic modeling, electrical and pitch controller design, effect of induction generators on grid operation. Solar Energy Conversion System: Solar Photovoltaic systems steady state and dynamic modeling, MPPT operation, power electronic systems for solar PV Distributed Generation, power converter topologies for grid interconnection, inverter modelling, control of grid interactive power converters, synchronization and phase locking techniques, current control, and recent trends in DG interconnection. Microgrid – Introduction. Introduction to Fuel Cell and Hydro energy Systems: electric equivalent circuits of fuel cells, mini and micro hydro, small hydro systems, Different types of hydro turbines, generators & their controls"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Physics of Renewable Energy Systems",
+        "score": 0.475,
+        "nptel_ids": [
+          "115105127"
+        ],
+        "professors": [
+          "Prof. Amreesh Chandra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Renewable Energy Engineering: Solar, Wind and Biomass Energy Systems",
+        "score": 0.42,
+        "nptel_ids": [
+          "103103206"
+        ],
+        "professors": [
+          "Prof. Vaibhav Vasant Goud, Prof. R. Anandalakshmi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Distributed Systems",
+        "score": 0.392,
+        "nptel_ids": [
+          "106106168"
+        ],
+        "professors": [
+          "Dr. Rajiv Misra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Energy Resources",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "manual",
+    "matches": [
+      {
+        "title": "OEY-002: Renewable Energy Technology and Their Uses",
+        "score": null,
+        "swayam_id": "nou26_ge80",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Prof. Sanjay Agarwal",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_ge80/preview"
+      }
+    ]
+  }
+}

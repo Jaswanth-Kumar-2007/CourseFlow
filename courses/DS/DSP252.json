@@ -1,0 +1,231 @@
+{
+  "id": 195,
+  "course_code": "DSP252",
+  "cross_listed_codes": [],
+  "course_name": "Data Analytics and Visualization Lab",
+  "level": 2,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-2",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "S23",
+        "slots": [
+          {
+            "id": "S",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "DSL201",
+    "expression": {
+      "course_code": "DSL201"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Data handling - Numpy, Pandas; Data Scraping & Preprocessing – Crawling using API, Scraping Html/CSS, Beautiful Soup, Legality; Visualization and Dimensionality - Histograms, Plots (matplotlib, seaborn, and plotly), Dimensionality Reduction and T-SNE; Time Series - Time series Modelling (ARMA, ARIMA) & Visualization; Basic ML - SKLearn - Training, Testing, Validation, SVM, DT, RF, LR; Basic NLP - Spelling Correction, POS Tagging, Sentiment Analysis, Word Vectors, Application; Basic Image Processing - Image loading, Transformations, Denoising, Edge Detection, Application; Graph Analysis - NetworkX, Gephi and Neo4J; Data Storage and Search: SQL, MongoDB, Elastic Search.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Data handling - Numpy, Pandas"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Data Scraping & Preprocessing – Crawling using API, Scraping Html/CSS, Beautiful Soup, Legality"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Visualization and Dimensionality - Histograms, Plots (matplotlib, seaborn, and plotly), Dimensionality Reduction and T-SNE"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Time Series - Time series Modelling (ARMA, ARIMA) & Visualization"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Basic ML - SKLearn - Training, Testing, Validation, SVM, DT, RF, LR"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Basic NLP - Spelling Correction, POS Tagging, Sentiment Analysis, Word Vectors, Application"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Basic Image Processing - Image loading, Transformations, Denoising, Edge Detection, Application"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Graph Analysis - NetworkX, Gephi and Neo4J"
+      },
+      {
+        "index": 9,
+        "title": "Data Storage and Search",
+        "topics": "SQL, MongoDB, Elastic Search"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.11,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "110104513",
+        "title": "Advanced R Programming for Data Analytics in Business",
+        "professor": "Prof. Abhinava Tripathi",
+        "modules_covered": [
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110104513",
+            "nptel_title": "Advanced R Programming for Data Analytics in Business",
+            "professor": "Prof. Abhinava Tripathi",
+            "week": 10,
+            "topics": "Introduction to Time-series Modelling and Panel Data Methods Time-series modelling, issues with time-series data, basic time-series properties, Introduction to pandel data, Reading & Writing Panel Data, Panel Data Manipulation, Outlier Treatment, Panel Data Visualization, Descriptive Statistics Pool",
+            "score": 0.254
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": "Data Storage and Search",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Data Analytics",
+        "score": 0.42,
+        "swayam_id": "ntr26_ed134",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. Chandan Chakraborty & Dr. Samir Roy",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed134/preview"
+      }
+    ]
+  }
+}

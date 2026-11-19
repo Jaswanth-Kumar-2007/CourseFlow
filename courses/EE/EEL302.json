@@ -1,0 +1,213 @@
+{
+  "id": 81,
+  "course_code": "EEL302",
+  "cross_listed_codes": [
+    {
+      "code": "MT301",
+      "credits": {
+        "min": 4,
+        "max": 4
+      },
+      "for_program": "BTech"
+    }
+  ],
+  "course_name": "Digital Control",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE",
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A/L-102",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-102"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "X/L-102",
+        "slots": [
+          {
+            "id": "X",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-102"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Avishek Adhikari"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL205",
+    "expression": {
+      "course_code": "EEL205"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEL601",
+      "percentage": 30
+    }
+  ],
+  "syllabus": {
+    "raw": "Discrete System: Discrete Time System and Signal – Difference Equation – Z-Transform – Inverse Z Transfer – Discrete Transfer Function – FIR and IIR Filters (Butterworth, Chebyshev); Discretization: Sampling – Reconstruction – Nyquist Frequency – Aliasing – Frequency Response (DFT) – Sample and Hold Operation – Ideal Sampler – Step and Impulse Invariance – Rectilinear Method – Bilinear Method – Warping; Discrete System Stability: System Modelling – Solution of Difference Equation – Convolution Sum – Stability – Location of Poles – Jury’s Criteria – Stability Analysis through bilinear transform – MATLAB Simulation ; State Model: Minimal Realization – State Transition Matrix – Controllability and Observability – State Feed Back Controller – State Observer – MIMO system; Digital Controller: Dead time modelling – Tunable PID Control – Digital temperature Control – Stepper Motor Control – PLC – Dead beat control by SFC and deadbeat observers; Fuzzy Control – Fuzzy quantification of knowledge – fuzzy inference – fuzzy controller – GA.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Discrete System",
+        "topics": "Discrete Time System and Signal – Difference Equation – Z-Transform – Inverse Z Transfer – Discrete Transfer Function – FIR and IIR Filters (Butterworth, Chebyshev)"
+      },
+      {
+        "index": 2,
+        "title": "Discretization",
+        "topics": "Sampling – Reconstruction – Nyquist Frequency – Aliasing – Frequency Response (DFT) – Sample and Hold Operation – Ideal Sampler – Step and Impulse Invariance – Rectilinear Method – Bilinear Method – Warping"
+      },
+      {
+        "index": 3,
+        "title": "Discrete System Stability",
+        "topics": "System Modelling – Solution of Difference Equation – Convolution Sum – Stability – Location of Poles – Jury’s Criteria – Stability Analysis through bilinear transform – MATLAB Simulation"
+      },
+      {
+        "index": 4,
+        "title": "State Model",
+        "topics": "Minimal Realization – State Transition Matrix – Controllability and Observability – State Feed Back Controller – State Observer – MIMO system"
+      },
+      {
+        "index": 5,
+        "title": "Digital Controller",
+        "topics": "Dead time modelling – Tunable PID Control – Digital temperature Control – Stepper Motor Control – PLC – Dead beat control by SFC and deadbeat observers"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Fuzzy Control – Fuzzy quantification of knowledge – fuzzy inference – fuzzy controller – GA"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital Control System",
+        "score": 0.55,
+        "nptel_ids": [
+          "108103008"
+        ],
+        "professors": [
+          "Dr. Indrani Kar, Prof. S. Majhi"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Discrete System",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Discretization",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Discrete System Stability",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "State Model",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Digital Controller",
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

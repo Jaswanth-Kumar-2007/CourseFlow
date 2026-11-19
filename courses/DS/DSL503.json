@@ -1,0 +1,195 @@
+{
+  "id": 398,
+  "course_code": "DSL503",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Data Analytics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "raw": "Network Science (15%)",
+      "percentage_raw": "15%"
+    },
+    {
+      "course_code": "DS503",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Near Neighbor Search in High Dimensional Data, Locality Sensitive Hashing (LSH), Dimensionality reduction, Clustering of High Dimensional Data, Cluster Visualization. Network Analysis, influence maximization; disease outbreak detection, social network analysis. Representation learning and Graph Neural Networks; Label Propagation, Heterogenous Graphs, Scaling up GNNs on large graphs; Reasoning over Knowledge Graphs. Advanced techniques for Time Series analysis: Motifs, Anomaly detection, Matrix Profile Technique, Visualization of Large Time Series Data. Streaming Algorithms: Stream Data Model, Stream Queries, Sampling, Bloom Filters, Moment Estimation, Count-Distinct, Counting Ones in a Window, Decaying Windows.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Near Neighbor Search in High Dimensional Data, Locality Sensitive Hashing (LSH), Dimensionality reduction, Clustering of High Dimensional Data, Cluster Visualization. Network Analysis, influence maximization"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "disease outbreak detection, social network analysis. Representation learning and Graph Neural Networks"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Label Propagation, Heterogenous Graphs, Scaling up GNNs on large graphs"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Reasoning over Knowledge Graphs. Advanced techniques for Time Series analysis: Motifs, Anomaly detection, Matrix Profile Technique, Visualization of Large Time Series Data. Streaming Algorithms: Stream Data Model, Stream Queries, Sampling, Bloom Filters, Moment Estimation, Count-Distinct, Counting Ones in a Window, Decaying Windows"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Data analytics",
+        "score": 0.411,
+        "nptel_ids": [
+          "110106072"
+        ],
+        "professors": [
+          "Prof. Nandan Sudarsanam, Dr. Balaraman Ravindran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Advanced R Programming for Data Analytics in Business",
+        "score": 0.393,
+        "nptel_ids": [
+          "110104513"
+        ],
+        "professors": [
+          "Prof. Abhinava Tripathi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.25,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "110105142",
+        "title": "Marketing Analytics",
+        "professor": "Prof. Swagato Chatterjee",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110105142",
+            "nptel_title": "Marketing Analytics",
+            "professor": "Prof. Swagato Chatterjee",
+            "week": 12,
+            "topics": "Social Network Analysis for Marketing",
+            "score": 0.333
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Data Analytics",
+        "score": 0.519,
+        "swayam_id": "ntr26_ed134",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. Chandan Chakraborty & Dr. Samir Roy",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed134/preview"
+      }
+    ]
+  }
+}

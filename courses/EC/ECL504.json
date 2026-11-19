@@ -1,0 +1,319 @@
+{
+  "id": 61,
+  "course_code": "ECL504",
+  "cross_listed_codes": [],
+  "course_name": "Semiconductor Devices",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ECE (Old)"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I/L-103",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-103"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nitanshu Chauhan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Physics of Semiconductor Devices: Introduction of fundamentals, evolution and uniqueness of Semiconductor Technology; Column IV, III-V and II-VI, semiconductor materials and compounds. Basic fabrication steps; Device at thermal and electrical equilibrium, concept of electrons and holes, intrinsic/ extrinsic Semiconductors, carrier concentration, effective mass Fermi level, energy band models and direct/indirect semiconductors; Concept of the Excess carriers, generation and recombination, Injection level, doping, lifetime, scattering, mobility, conductivity, scattering and temperature dependency. Analysis of Semiconductor Devices: Analysis of the semiconductor devices; Drift/diffusion and thermal current; Device modeling using basic transport/ continuity equations and various approximations. PN Junction Diodes and Hetero junction devices: Device at equilibrium, Diode I-V characteristics, forward and reverse bias of the device and mathematical modelling of full operation of the PN junction; Avalanche/ zener breakdown, capacitance modeling, Small-signal equivalent circuit and switching characteristics; Schottky/ ohmic contacts and other type of the diodes like varactor, LED, zener, and Schottky diode. Bipolar Junction Transistor (BJT): History, Device structures and fabrication, Transistor action and amplification, Common base and common emitter DC characteristics; breakdown operation, base width modulation, Small-signal Equivalent circuit vs Ebers Moll model, SPICE model and circuit level applications of the transistors; MOSFET: Metal Oxide Field Effect Transistor History, Device structures and fabrication, MOS Junction, Mos capacitance, equivalent resistance, C-V characteristics, threshold voltage calculation; I-V characteristics of the MOSFET and second order effects like body effect, channel length modulation, velocity saturation. IDBL, GIDL, and mobility degradation; Common source DC characteristics Small-signal equivalent circuit SPICE level-1 model Differences between a MOSFET and a BJT, Junction FET and MESFET 2. State-of-the-Art Technology and summary of the course: Introduction of FINFETs, LDMOS, Polysilicon emitter transistors, Heterojunctions, 2D electron gas, band alignment, SiGe HBTs, SOI MOSFETs, Floating body effect, Source/drain engineering, Brief introduction to HEMTs, MESFETs and MODFETs; Nanowire Electronics, challenges and future trends and Conclusion.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Physics of Semiconductor Devices",
+        "topics": "Introduction of fundamentals, evolution and uniqueness of Semiconductor Technology"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Column IV, III-V and II-VI, semiconductor materials and compounds. Basic fabrication steps"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Device at thermal and electrical equilibrium, concept of electrons and holes, intrinsic/ extrinsic Semiconductors, carrier concentration, effective mass Fermi level, energy band models and direct/indirect semiconductors"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Concept of the Excess carriers, generation and recombination, Injection level, doping, lifetime, scattering, mobility, conductivity, scattering and temperature dependency. Analysis of Semiconductor Devices: Analysis of the semiconductor devices"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Drift/diffusion and thermal current"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Device modeling using basic transport/ continuity equations and various approximations. PN Junction Diodes and Hetero junction devices: Device at equilibrium, Diode I-V characteristics, forward and reverse bias of the device and mathematical modelling of full operation of the PN junction"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Avalanche/ zener breakdown, capacitance modeling, Small-signal equivalent circuit and switching characteristics"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Schottky/ ohmic contacts and other type of the diodes like varactor, LED, zener, and Schottky diode. Bipolar Junction Transistor (BJT): History, Device structures and fabrication, Transistor action and amplification, Common base and common emitter DC characteristics"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "breakdown operation, base width modulation, Small-signal Equivalent circuit vs Ebers Moll model, SPICE model and circuit level applications of the transistors"
+      },
+      {
+        "index": 10,
+        "title": "MOSFET",
+        "topics": "Metal Oxide Field Effect Transistor History, Device structures and fabrication, MOS Junction, Mos capacitance, equivalent resistance, C-V characteristics, threshold voltage calculation"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "I-V characteristics of the MOSFET and second order effects like body effect, channel length modulation, velocity saturation. IDBL, GIDL, and mobility degradation"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "Common source DC characteristics Small-signal equivalent circuit SPICE level-1 model Differences between a MOSFET and a BJT, Junction FET and MESFET 2. State-of-the-Art Technology and summary of the course: Introduction of FINFETs, LDMOS, Polysilicon emitter transistors, Heterojunctions, 2D electron gas, band alignment, SiGe HBTs, SOI MOSFETs, Floating body effect, Source/drain engineering, Brief introduction to HEMTs, MESFETs and MODFETs"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "Nanowire Electronics, challenges and future trends and Conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Semiconductor Devices",
+        "score": 0.655,
+        "nptel_ids": [
+          "117102061"
+        ],
+        "professors": [
+          "Dr. G.S. Visweswaran"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Introduction to Semiconductor Devices",
+        "score": 0.566,
+        "nptel_ids": [
+          "108106181"
+        ],
+        "professors": [
+          "Prof. Naresh Kumar Emani"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Fundamentals of semiconductor devices",
+        "score": 0.535,
+        "nptel_ids": [
+          "108108122"
+        ],
+        "professors": [
+          "Prof. Digbijoy N. Nath"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.15,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108105188",
+        "title": "Semiconductor device modeling and Simulation",
+        "professor": "Prof. Vivek Dixit",
+        "modules_covered": [
+          5
+        ]
+      },
+      {
+        "nptel_id": "108108112",
+        "title": "Semiconductor Devices and Circuits",
+        "professor": "Prof. Sanjiv Sambandan",
+        "modules_covered": [
+          10
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Physics of Semiconductor Devices",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108105188",
+            "nptel_title": "Semiconductor device modeling and Simulation",
+            "professor": "Prof. Vivek Dixit",
+            "week": 9,
+            "topics": "Drift-Diffusion (DD) model-2 -: Generation and Recombination models, Derivation of SRH model, Boundary conditions, Gummel's Iteration Method and Newton's Method, Drift-Diffusion Application example",
+            "score": 0.273
+          },
+          {
+            "nptel_id": "108105188",
+            "nptel_title": "Semiconductor device modeling and Simulation",
+            "professor": "Prof. Vivek Dixit",
+            "week": 8,
+            "topics": "Drift-Diffusion (DD) model-1 -: Drift-Diffusion Model Derivation and dielectric relaxation time, Taylor series expansion and Finite Difference method, Normalization, Scaling and Linearization of Poisson's Equation and Scharfetter-Gummel Discretization of the Continuity Equation",
+            "score": 0.241
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": "MOSFET",
+        "matches": [
+          {
+            "nptel_id": "108108112",
+            "nptel_title": "Semiconductor Devices and Circuits",
+            "professor": "Prof. Sanjiv Sambandan",
+            "week": 9,
+            "topics": "Metal Oxide Semiconductor Field Effect Transistors (MOSFET)",
+            "score": 0.236
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

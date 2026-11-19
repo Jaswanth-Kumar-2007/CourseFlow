@@ -1,0 +1,157 @@
+{
+  "id": 53,
+  "course_code": "ECL570",
+  "cross_listed_codes": [],
+  "course_name": "Matrix Theory",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ECE - CSP"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G/ED-1 207/208",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 207/208"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Hathiram Nenavath"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DSL201",
+      "percentage": 5
+    },
+    {
+      "course_code": "MAL401",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Matrices, Matrix-Vector Product, Inverse of a Matrix, Matrix Multiplication, Fundamental Subspaces of Matrix, System of Linear Equations, Rank-Nullity Theorem, Gaussian Elimination, LU decomposition, Overdetermined System of Linear Equations, Linear Regression, Trace of a matrix, Determinant of a matrix, Eigen Values and Eigen Vectors, Spectral Theorem, Rayleigh quotient, Quadratic Forms, Positive Definite matrices, Positive semidefinite matrices, Cholesky decomposition, QR decomposition, Singular value decomposition (SVD), Matrix Norms and Principal component Analysis.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Matrices, Matrix-Vector Product, Inverse of a Matrix, Matrix Multiplication, Fundamental Subspaces of Matrix, System of Linear Equations, Rank-Nullity Theorem, Gaussian Elimination, LU decomposition, Overdetermined System of Linear Equations, Linear Regression, Trace of a matrix, Determinant of a matrix, Eigen Values and Eigen Vectors, Spectral Theorem, Rayleigh quotient, Quadratic Forms, Positive Definite matrices, Positive semidefinite matrices, Cholesky decomposition, QR decomposition, Singular value decomposition (SVD), Matrix Norms and Principal component Analysis"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Matrix Theory",
+        "score": 0.645,
+        "nptel_ids": [
+          "111108157"
+        ],
+        "professors": [
+          "Prof. Chandra Murthy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111107112",
+        "title": "Matrix Analysis with Applications",
+        "professor": "Dr. Sanjeev Kumar, Prof. S. K. Gupta",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111107112",
+            "nptel_title": "Matrix Analysis with Applications",
+            "professor": "Dr. Sanjeev Kumar, Prof. S. K. Gupta",
+            "week": 5,
+            "topics": "Normal and Positive Definite matrices, Quadratic forms with applications",
+            "score": 0.222
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

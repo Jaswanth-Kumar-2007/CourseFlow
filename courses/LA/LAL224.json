@@ -1,0 +1,138 @@
+{
+  "id": 430,
+  "course_code": "LAL224",
+  "cross_listed_codes": [],
+  "course_name": "Introduction to Postcolonial Literature",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Background: the history of colonialism. Defining the key terms: colonialism, imperialism, and postcolonialism. Commonwealth Literature: national vs. postcolonial literature [Rushdie’s “Commonwealth Literature does not Exist”]. Eurocentrism: The Orient and the Occident – otherisation [Edward Said’s Orientalism – Eduardo Galeano’s Mirrors – Atwood’s “Post-colonial”]. Politics of language: English vs. regional languages – language as cultural capital – class and aspiration [Macaulay’s Minute on Indian Education – Ezekiel’s “Goodbye Party for Ms. Pushpa TS” – Fanon on language in Black Skins, White Masks – Aime Cesaire’s A Tempest]. Diaspora: identity and belonging [Vikram Seth’s “Diwali” – Mira Nair’s The Namesake – excerpts from Lahiri’s The Namesake].",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Background",
+        "topics": "the history of colonialism. Defining the key terms: colonialism, imperialism, and postcolonialism. Commonwealth Literature: national vs. postcolonial literature [Rushdie’s “Commonwealth Literature does not Exist”]. Eurocentrism: The Orient and the Occident – otherisation [Edward Said’s Orientalism – Eduardo Galeano’s Mirrors – Atwood’s “Post-colonial”]. Politics of language: English vs. regional languages – language as cultural capital – class and aspiration [Macaulay’s Minute on Indian Education – Ezekiel’s “Goodbye Party for Ms. Pushpa TS” – Fanon on language in Black Skins, White Masks – Aime Cesaire’s A Tempest]. Diaspora: identity and belonging [Vikram Seth’s “Diwali” – Mira Nair’s The Namesake – excerpts from Lahiri’s The Namesake]"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Postcolonial Literature",
+        "score": 0.591,
+        "nptel_ids": [
+          "109104116"
+        ],
+        "professors": [
+          "Prof. Sayan Chattopadhyay"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Background",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Postcolonial Literatures",
+        "score": 0.465,
+        "swayam_id": "cec26_lg21",
+        "national_coordinator": "CEC",
+        "host_institute": "Indian Institute of Technology, Roorkee",
+        "instructors": "Dr. Sarbani Banerjee",
+        "credits": 5,
+        "weeks": 15,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_lg21/preview"
+      },
+      {
+        "title": "Introduction to Indian Literature in English: Colonialism to Postcolonialism",
+        "score": 0.445,
+        "swayam_id": "cec26_lg19",
+        "national_coordinator": "CEC",
+        "host_institute": "The English and Foreign Languages University, Hyderabad",
+        "instructors": "Dr. Jai Singh",
+        "credits": 5,
+        "weeks": 12,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-06",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_lg19/preview"
+      }
+    ]
+  }
+}

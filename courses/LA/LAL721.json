@@ -1,0 +1,142 @@
+{
+  "id": 266,
+  "course_code": "LAL721",
+  "cross_listed_codes": [],
+  "course_name": "Development Economics-Theory and Policies",
+  "level": "NA",
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "PhD"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "L",
+        "slots": [
+          {
+            "id": "L",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rekha Ravindran"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "LA328 or equivalent course",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "LA328"
+        },
+        {
+          "text": "equivalent course"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "LA706",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Economic growth and development-measurement -Human capital­ Education, Health, Human Development Indices- Capability Approach­ Demographics- Sustainable development- Happiness and development. Theories of economic growth and development: Classical theories-Rostow- Neo­ classical models- Harrod-Domar model- Solow model. Structural change Models- Neo-classical dependence Model-Endogenous growth models, Balanced and unbalanced growth theories. Poverty and Inequality: Measurement -Multidimensional Poverty Index-Kuznets hypothesis- Inequality- Poverty- Gender- Policy interventions. Human Capital: Education- Health- Nutrition and Food Security-Social and private cost of human capital- Child labour-Gender Gap-Policies in health, education, gender. Agricultural transformation and rural development: Rural-Urban divide, Structure of agrarian system- Rural Development-Microfinance-Digital interventions-Role of women. Population, Migration and Urbanization: Demographic structure and transition­ Migration; structure, theories and policies- Urban migration and employment­ Urbanisation-causes, consequences, informal sector. Institutions, Policies and Strategies: Role of government- Foreign aid- Social protection policies- Political economy and corruption-Property rights and land redistribution- Development planning and policy reforms- International agencies and institutes.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Economic growth and development-measurement -Human capital­ Education, Health, Human Development Indices- Capability Approach­ Demographics- Sustainable development- Happiness and development. Theories of economic growth and development: Classical theories-Rostow- Neo­ classical models- Harrod-Domar model- Solow model. Structural change Models- Neo-classical dependence Model-Endogenous growth models, Balanced and unbalanced growth theories. Poverty and Inequality: Measurement -Multidimensional Poverty Index-Kuznets hypothesis- Inequality- Poverty- Gender- Policy interventions. Human Capital: Education- Health- Nutrition and Food Security-Social and private cost of human capital- Child labour-Gender Gap-Policies in health, education, gender. Agricultural transformation and rural development: Rural-Urban divide, Structure of agrarian system- Rural Development-Microfinance-Digital interventions-Role of women. Population, Migration and Urbanization: Demographic structure and transition­ Migration"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "structure, theories and policies- Urban migration and employment­ Urbanisation-causes, consequences, informal sector. Institutions, Policies and Strategies: Role of government- Foreign aid- Social protection policies- Political economy and corruption-Property rights and land redistribution- Development planning and policy reforms- International agencies and institutes"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Economic Growth and Development",
+        "score": 0.403,
+        "nptel_ids": [
+          "110103093"
+        ],
+        "professors": [
+          "Prof. Rajshree Bedamatta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

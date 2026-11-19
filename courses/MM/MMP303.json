@@ -1,0 +1,140 @@
+{
+  "id": 128,
+  "course_code": "MMP303",
+  "cross_listed_codes": [],
+  "course_name": "Metallurgical/Metallography Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "R/DEPT",
+        "slots": [
+          {
+            "id": "R",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Nithin B",
+        "Dr. Yagnesh Shadangi"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MMP501",
+      "percentage": 50
+    }
+  ],
+  "syllabus": {
+    "raw": "Sample preparation for optical microscopy – Ferrous alloy, Aluminium alloy, Copper alloy, Nickel alloy; Energy dispersive spectroscopy studies to understand the material composition; Etching and microstructure observation using various etchants.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Sample preparation for optical microscopy – Ferrous alloy, Aluminium alloy, Copper alloy, Nickel alloy"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Energy dispersive spectroscopy studies to understand the material composition"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Etching and microstructure observation using various etchants"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

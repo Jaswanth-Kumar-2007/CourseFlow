@@ -1,0 +1,124 @@
+{
+  "id": 463,
+  "course_code": "MEL416",
+  "cross_listed_codes": [],
+  "course_name": "Power Plant Engineering",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-1-0",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "Thermodynamics (MEL211)",
+    "expression": {
+      "text": "Thermodynamics (MEL211)",
+      "course_codes": [
+        "MEL211"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MEL214",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Economics of Power Generation: Introduction, Power plant economics, Types of power plants. Steam Power Plants: Introduction, Economics of Power Generation, Reheating and regeneration, Feedwater heaters, Supercritical pressure cycle, Deaerator, Binary vapour cycle, Combined cycle plants, Coal, Coal analysis, Combustion reactions, Energy balance of steam generator. Steam Generators, Steam Turbines, Condenser: Introduction, Basic types of steam generators, Fire tube and water tube boilers, Ash handling system, Feedwater treatment, Steam turbines, Condenser, Cooling towers. Diesel Engine and Gas Turbine Power Plants: Introduction, Combustion in a Cl engine, Performance characteristics, Supercharging, Layout of a diesel engine power plant, Gas turbine power plant, Components of gas turbine plant, gas turbine fuels, Gas turbine Materials. Nuclear and Hydroelectric Power Plants: Nuclear fusion and fission, Chain reaction, Nuclear fuels, Components of nuclear reactor, Classification of reactors, Nuclear waste and its disposal, Advantages and disadvantages of Hydroelectric power plant, Classification of hydroelectric power plants, Pelton, Francis turbines and Kaplan turbines. Non-conventional and Renewable Power Generation: Introduction, Renewable energy sources potential, Solar power plants, Thermal energy, Wind energy, Wind power plant, Waste to power generation, Geothermal energy.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Economics of Power Generation",
+        "topics": "Introduction, Power plant economics, Types of power plants. Steam Power Plants: Introduction, Economics of Power Generation, Reheating and regeneration, Feedwater heaters, Supercritical pressure cycle, Deaerator, Binary vapour cycle, Combined cycle plants, Coal, Coal analysis, Combustion reactions, Energy balance of steam generator. Steam Generators, Steam Turbines, Condenser: Introduction, Basic types of steam generators, Fire tube and water tube boilers, Ash handling system, Feedwater treatment, Steam turbines, Condenser, Cooling towers. Diesel Engine and Gas Turbine Power Plants: Introduction, Combustion in a Cl engine, Performance characteristics, Supercharging, Layout of a diesel engine power plant, Gas turbine power plant, Components of gas turbine plant, gas turbine fuels, Gas turbine Materials. Nuclear and Hydroelectric Power Plants: Nuclear fusion and fission, Chain reaction, Nuclear fuels, Components of nuclear reactor, Classification of reactors, Nuclear waste and its disposal, Advantages and disadvantages of Hydroelectric power plant, Classification of hydroelectric power plants, Pelton, Francis turbines and Kaplan turbines. Non-conventional and Renewable Power Generation: Introduction, Renewable energy sources potential, Solar power plants, Thermal energy, Wind energy, Wind power plant, Waste to power generation, Geothermal energy"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Power Plant Engineering",
+        "score": 0.644,
+        "nptel_ids": [
+          "112107291"
+        ],
+        "professors": [
+          "Prof. Ravi Kumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Power Plant System Engineering",
+        "score": 0.594,
+        "nptel_ids": [
+          "112103421"
+        ],
+        "professors": [
+          "Prof. Niranjan Sahoo"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Economics of Power Generation",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

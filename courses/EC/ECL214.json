@@ -1,0 +1,138 @@
+{
+  "id": 205,
+  "course_code": "ECL214",
+  "cross_listed_codes": [],
+  "course_name": "Solid State Devices",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Nitanshu Chauhan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL203",
+    "expression": {
+      "course_code": "ECL203"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Semiconductor fundamentals, crystal structure, Fermi level, energy-band diagram. Intrinsic and extrinsic semiconductor, carrier concentration, scattering and drift of electrons and holes, drift current, diffusion mechanism, generation and recombination and injection of carriers, transient response, basic governing equations in semiconductor. Physical description of p-n junction, transport equations, current voltage characteristics and temperature dependence, tunneling current, small signal ac analysis. BJT equivalent circuits and modeling frequency response of transistors. MOS structure, flat-band threshold voltages, MOS static characteristics, small signal parameters and equivalent circuit, charge sheet model, strong, moderate and weak inversion, MOSFET, short channel effects, scaling laws of MOS transistors, LDD MOSFET. NMOS and CMOS IC technology, CMOS latch phenomenon, ideal Schottky barrier, current voltage characteristics, MIS diode heterojunctions devices. Optical absorption in a semiconductor, photovoltaic effect, solar cell, photoconductors, PIN photodiode, avalanche photodiode, LED, semiconductor lasers; negative conductance in semiconductors, transit time devices, IMPATT, Gunn device, BiCMOS devices.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Semiconductor fundamentals, crystal structure, Fermi level, energy-band diagram. Intrinsic and extrinsic semiconductor, carrier concentration, scattering and drift of electrons and holes, drift current, diffusion mechanism, generation and recombination and injection of carriers, transient response, basic governing equations in semiconductor. Physical description of p-n junction, transport equations, current voltage characteristics and temperature dependence, tunneling current, small signal ac analysis. BJT equivalent circuits and modeling frequency response of transistors. MOS structure, flat-band threshold voltages, MOS static characteristics, small signal parameters and equivalent circuit, charge sheet model, strong, moderate and weak inversion, MOSFET, short channel effects, scaling laws of MOS transistors, LDD MOSFET. NMOS and CMOS IC technology, CMOS latch phenomenon, ideal Schottky barrier, current voltage characteristics, MIS diode heterojunctions devices. Optical absorption in a semiconductor, photovoltaic effect, solar cell, photoconductors, PIN photodiode, avalanche photodiode, LED, semiconductor lasers"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "negative conductance in semiconductors, transit time devices, IMPATT, Gunn device, BiCMOS devices"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Solid State Devices",
+        "score": 0.664,
+        "nptel_ids": [
+          "117106091"
+        ],
+        "professors": [
+          "Prof. S. Karmalkar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

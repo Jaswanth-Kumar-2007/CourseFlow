@@ -1,0 +1,251 @@
+{
+  "id": 372,
+  "course_code": "CYL601",
+  "cross_listed_codes": [],
+  "course_name": "Organometallic Chemistry: Principles and Applications",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CYL503",
+    "expression": {
+      "course_code": "CYL503"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CYL100",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Definition, the first few organometallic complexes, thermodynamics and kinetics of organometallic compounds, the 18-electron rule; Different types organometallic bonding: Metal- alkyls, aryls, hydrides, organometallic bonding with multiple bonds, complexes of pi-bound ligands such as carbonyls, phosphine complexes, carbenes, MO theory of organometallic complexes, isolobal analogy; Fundamental reaction process: oxidative addition and reductive elimination; insertion and elimination; ligand substitution processes, transmetallation, nucleophilic and electrophilic addition and abstraction; Preparative and characterization methods: general methods for the preparation of organometallic compounds and spectroscopic and analytical techniques for the elucidation of structure, properties and reactivates; Synthetic Applications: Coupling reactions, cyclization reactions, addition reactions, carbonylation, olefin oxidation, carbenes and activation reactions, hydrogenation, hydroformylation, isomerization, metathesis and polymerization reactions. CO2 activation, C-H activation, C-C activation, click catalysis, oxidation reaction.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Definition, the first few organometallic complexes, thermodynamics and kinetics of organometallic compounds, the 18-electron rule"
+      },
+      {
+        "index": 2,
+        "title": "Different types organometallic bonding",
+        "topics": "Metal- alkyls, aryls, hydrides, organometallic bonding with multiple bonds, complexes of pi-bound ligands such as carbonyls, phosphine complexes, carbenes, MO theory of organometallic complexes, isolobal analogy"
+      },
+      {
+        "index": 3,
+        "title": "Fundamental reaction process",
+        "topics": "oxidative addition and reductive elimination"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "insertion and elimination"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "ligand substitution processes, transmetallation, nucleophilic and electrophilic addition and abstraction"
+      },
+      {
+        "index": 6,
+        "title": "Preparative and characterization methods",
+        "topics": "general methods for the preparation of organometallic compounds and spectroscopic and analytical techniques for the elucidation of structure, properties and reactivates"
+      },
+      {
+        "index": 7,
+        "title": "Synthetic Applications",
+        "topics": "Coupling reactions, cyclization reactions, addition reactions, carbonylation, olefin oxidation, carbenes and activation reactions, hydrogenation, hydroformylation, isomerization, metathesis and polymerization reactions. CO2 activation, C-H activation, C-C activation, click catalysis, oxidation reaction"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Transition Metal Organometallic Chemistry: Principles to applications",
+        "score": 0.59,
+        "nptel_ids": [
+          "104101091"
+        ],
+        "professors": [
+          "Prof. P. Ghosh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Organometallic Chemistry",
+        "score": 0.507,
+        "nptel_ids": [
+          "104101079"
+        ],
+        "professors": [
+          "Prof.Debabrata Maiti"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Introduction to Organometallic Chemistry",
+        "score": 0.474,
+        "nptel_ids": [
+          "104101006",
+          "104108062"
+        ],
+        "professors": [
+          "Prof. A.G. Samuelson",
+          "Prof. M. S. Balakrishna, Prof. Prasenjit Ghosh"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.43,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104101079",
+        "title": "Organometallic Chemistry",
+        "professor": "Prof.Debabrata Maiti",
+        "modules_covered": [
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Different types organometallic bonding",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Fundamental reaction process",
+        "matches": [
+          {
+            "nptel_id": "104101079",
+            "nptel_title": "Organometallic Chemistry",
+            "professor": "Prof.Debabrata Maiti",
+            "week": 7,
+            "topics": "Reductive Elimination",
+            "score": 0.514
+          },
+          {
+            "nptel_id": "104101079",
+            "nptel_title": "Organometallic Chemistry",
+            "professor": "Prof.Debabrata Maiti",
+            "week": 6,
+            "topics": "Oxidative Addition[3.Radical Mechanism]",
+            "score": 0.312
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101079",
+            "nptel_title": "Organometallic Chemistry",
+            "professor": "Prof.Debabrata Maiti",
+            "week": 8,
+            "topics": "Migratory Insertion & Elimination Reactions",
+            "score": 0.652
+          },
+          {
+            "nptel_id": "104101079",
+            "nptel_title": "Organometallic Chemistry",
+            "professor": "Prof.Debabrata Maiti",
+            "week": 10,
+            "topics": "Alpha-Migratory Insertion & Alpha-Elimination Reactions",
+            "score": 0.271
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101079",
+            "nptel_title": "Organometallic Chemistry",
+            "professor": "Prof.Debabrata Maiti",
+            "week": 2,
+            "topics": "Ligand Substitution Reactions",
+            "score": 0.334
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Preparative and characterization methods",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Synthetic Applications",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": 262,
+  "course_code": "LAL711",
+  "cross_listed_codes": [],
+  "course_name": "Modern Indian Literature: Currents and Countercurrents",
+  "level": "NA",
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "PhD"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "K",
+        "slots": [
+          {
+            "id": "K",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ritika Verma"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Modernity: bhashas - indigeneity - forms - canonisation – translation. Nation: decolonisation - Partition - Progressive writing- restorying- trauma. Caste: ritualism - Dal its - aesthetics - gender – feminisms. Cities: unexpected and everyday - risk - empowerment - crime and social order – love.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Modernity",
+        "topics": "bhashas - indigeneity - forms - canonisation – translation. Nation: decolonisation - Partition - Progressive writing- restorying- trauma. Caste: ritualism - Dal its - aesthetics - gender – feminisms. Cities: unexpected and everyday - risk - empowerment - crime and social order – love"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Modernity",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "id": 417,
+  "course_code": "ECL502",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Digital Communication",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Digital modulation, Baseband signaling and pulse shaping, Passband Pulse- and Quadrature- Amplitude Modulation, Multi-carrier modulation, Maximum-likelihood detection, Whitened matched filter, Viterbi algorithm, Probability of error, Linear equalization, Decision-feedback equalization, Informations theory- source coding, channel coding, channel capacity; Introduction to Digital Communication, Sampling, Quantization, PCM, and Delta Modulation; Probability and Random Process; Channels and Their Models; Information Theory; Bandpass Signal Representation; Digital Modulation Techniques: Pulse Amplitude Modulation, Demodulation Techniques for PAM Signals; PSK (Phase Shift Keying), PSK and QAM (Quadrature Amplitude Modulation); Some Basic Linear Algebra for Digital Modulation; Frequency Shift Keying (FSK), Pulse Position Modulation (PPM); Biorthogonal Signals, Demodulation; Demodulation: PAM, PSK, QAM, FSK, PPM, etc.; Digital Modulation Techniques: Eye Diagram, Mapper; Calculation of Probability of Error for PAM and Binary PAM; Calculation of Probability of Error for QAM, FSK, and PPM; Calculation of Probability of Error for Biorthogonal Signal Sets, Upper Bound on Probability of Error; Equalizers; Source Coding: Introduction, Huffman Code; Source Coding: Kraft Inequality, Optimal Codes; Source Coding: Block- wise Source Coding, Shannon-Fano-Elias Code; Source Coding: Arithmetic Coding, Lempel-Ziv Code; Channel Coding; Fundamentals of OFDM; Conclusion.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Digital modulation, Baseband signaling and pulse shaping, Passband Pulse- and Quadrature- Amplitude Modulation, Multi-carrier modulation, Maximum-likelihood detection, Whitened matched filter, Viterbi algorithm, Probability of error, Linear equalization, Decision-feedback equalization, Informations theory- source coding, channel coding, channel capacity"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Introduction to Digital Communication, Sampling, Quantization, PCM, and Delta Modulation"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Probability and Random Process"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Channels and Their Models"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Information Theory"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Bandpass Signal Representation"
+      },
+      {
+        "index": 7,
+        "title": "Digital Modulation Techniques",
+        "topics": "Pulse Amplitude Modulation, Demodulation Techniques for PAM Signals"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "PSK (Phase Shift Keying), PSK and QAM (Quadrature Amplitude Modulation)"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Some Basic Linear Algebra for Digital Modulation"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Frequency Shift Keying (FSK), Pulse Position Modulation (PPM)"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Biorthogonal Signals, Demodulation"
+      },
+      {
+        "index": 12,
+        "title": "Demodulation",
+        "topics": "PAM, PSK, QAM, FSK, PPM, etc"
+      },
+      {
+        "index": 13,
+        "title": "Digital Modulation Techniques",
+        "topics": "Eye Diagram, Mapper"
+      },
+      {
+        "index": 14,
+        "title": null,
+        "topics": "Calculation of Probability of Error for PAM and Binary PAM"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "Calculation of Probability of Error for QAM, FSK, and PPM"
+      },
+      {
+        "index": 16,
+        "title": null,
+        "topics": "Calculation of Probability of Error for Biorthogonal Signal Sets, Upper Bound on Probability of Error"
+      },
+      {
+        "index": 17,
+        "title": null,
+        "topics": "Equalizers"
+      },
+      {
+        "index": 18,
+        "title": "Source Coding",
+        "topics": "Introduction, Huffman Code"
+      },
+      {
+        "index": 19,
+        "title": "Source Coding",
+        "topics": "Kraft Inequality, Optimal Codes"
+      },
+      {
+        "index": 20,
+        "title": "Source Coding",
+        "topics": "Block- wise Source Coding, Shannon-Fano-Elias Code"
+      },
+      {
+        "index": 21,
+        "title": "Source Coding",
+        "topics": "Arithmetic Coding, Lempel-Ziv Code"
+      },
+      {
+        "index": 22,
+        "title": null,
+        "topics": "Channel Coding"
+      },
+      {
+        "index": 23,
+        "title": null,
+        "topics": "Fundamentals of OFDM"
+      },
+      {
+        "index": 24,
+        "title": null,
+        "topics": "Conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Digital Communication",
+        "score": 0.561,
+        "nptel_ids": [
+          "117101051",
+          "117105077"
+        ],
+        "professors": [
+          "Prof. Bikash Kumar Dey",
+          "Prof. R.V. Rajakumar, Prof. Saswat Chakrabarti"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "DIGITAL COMMUNICATION",
+        "score": 0.561,
+        "nptel_ids": [
+          "108102096"
+        ],
+        "professors": [
+          "Prof. Surendra Prasad"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.54,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117105144",
+        "title": "Modern digital communication techniques",
+        "professor": "Prof. Suvra Sekhar Das",
+        "modules_covered": [
+          2,
+          6,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "nptel_id": "108101373",
+        "title": "Digital Communication using GNU Radio",
+        "professor": "Prof. Kumar Appaiah",
+        "modules_covered": [
+          7,
+          9,
+          13
+        ]
+      },
+      {
+        "nptel_id": "117105143",
+        "title": "Analog communication",
+        "professor": "Prof. Goutam Das",
+        "modules_covered": [
+          3,
+          7
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105144",
+            "nptel_title": "Modern digital communication techniques",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 1,
+            "topics": "Introduction to digital communication systems",
+            "score": 0.398
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105143",
+            "nptel_title": "Analog communication",
+            "professor": "Prof. Goutam Das",
+            "week": 9,
+            "topics": "Introduction to Random Process",
+            "score": 0.595
+          },
+          {
+            "nptel_id": "117105143",
+            "nptel_title": "Analog communication",
+            "professor": "Prof. Goutam Das",
+            "week": 10,
+            "topics": "Spectral Analysis of Random Process Characteristics of Band-pass",
+            "score": 0.311
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105144",
+            "nptel_title": "Modern digital communication techniques",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 4,
+            "topics": "Signal space Representation",
+            "score": 0.236
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Digital Modulation Techniques",
+        "matches": [
+          {
+            "nptel_id": "117105143",
+            "nptel_title": "Analog communication",
+            "professor": "Prof. Goutam Das",
+            "week": 4,
+            "topics": "Amplitude Modulation - AM and DSB-SC",
+            "score": 0.261
+          },
+          {
+            "nptel_id": "108101373",
+            "nptel_title": "Digital Communication using GNU Radio",
+            "professor": "Prof. Kumar Appaiah",
+            "week": 4,
+            "topics": "Digital modulation, detection and noise",
+            "score": 0.247
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108101373",
+            "nptel_title": "Digital Communication using GNU Radio",
+            "professor": "Prof. Kumar Appaiah",
+            "week": 4,
+            "topics": "Digital modulation, detection and noise",
+            "score": 0.33
+          },
+          {
+            "nptel_id": "108101373",
+            "nptel_title": "Digital Communication using GNU Radio",
+            "professor": "Prof. Kumar Appaiah",
+            "week": 5,
+            "topics": "Digital modulation, detection and noise (contd.)",
+            "score": 0.288
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": "Demodulation",
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": "Digital Modulation Techniques",
+        "matches": [
+          {
+            "nptel_id": "108101373",
+            "nptel_title": "Digital Communication using GNU Radio",
+            "professor": "Prof. Kumar Appaiah",
+            "week": 4,
+            "topics": "Digital modulation, detection and noise",
+            "score": 0.279
+          },
+          {
+            "nptel_id": "108101373",
+            "nptel_title": "Digital Communication using GNU Radio",
+            "professor": "Prof. Kumar Appaiah",
+            "week": 5,
+            "topics": "Digital modulation, detection and noise (contd.)",
+            "score": 0.243
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105144",
+            "nptel_title": "Modern digital communication techniques",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 9,
+            "topics": "Probability of error of different modulation schemes",
+            "score": 0.225
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105144",
+            "nptel_title": "Modern digital communication techniques",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 9,
+            "topics": "Probability of error of different modulation schemes",
+            "score": 0.282
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 18,
+        "title": "Source Coding",
+        "matches": [
+          {
+            "nptel_id": "117105144",
+            "nptel_title": "Modern digital communication techniques",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 2,
+            "topics": "Source Coding",
+            "score": 0.51
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "title": "Source Coding",
+        "matches": [
+          {
+            "nptel_id": "117105144",
+            "nptel_title": "Modern digital communication techniques",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 2,
+            "topics": "Source Coding",
+            "score": 0.465
+          }
+        ]
+      },
+      {
+        "index": 20,
+        "title": "Source Coding",
+        "matches": [
+          {
+            "nptel_id": "117105144",
+            "nptel_title": "Modern digital communication techniques",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 2,
+            "topics": "Source Coding",
+            "score": 0.549
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "title": "Source Coding",
+        "matches": [
+          {
+            "nptel_id": "117105144",
+            "nptel_title": "Modern digital communication techniques",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 2,
+            "topics": "Source Coding",
+            "score": 0.493
+          }
+        ]
+      },
+      {
+        "index": 22,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117105144",
+            "nptel_title": "Modern digital communication techniques",
+            "professor": "Prof. Suvra Sekhar Das",
+            "week": 2,
+            "topics": "Source Coding",
+            "score": 0.276
+          }
+        ]
+      },
+      {
+        "index": 23,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 24,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

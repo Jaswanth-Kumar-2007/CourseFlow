@@ -1,0 +1,158 @@
+{
+  "id": 482,
+  "course_code": "PHL501",
+  "cross_listed_codes": [],
+  "course_name": "Classical Mechanics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Review of Newtonian mechanics, Lagrangian mechanics, generalized coordinates, constraints, principle of virtual work. Lagrange’s equation, calculus of variations, central forces, collisions, scattering small oscillations, anharmonic oscillators. perturbation theory, forced oscillators. Hamilton’s equations, phase space & phase trajectories, canonical transformations, Poisson brackets. Hamilton- Jacobi theory, rigid body dynamics, nonlinear dynamics; Special Theory of Relativity: Relativistic Kinematics, Mass Energy equivalence, Continuous System.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Review of Newtonian mechanics, Lagrangian mechanics, generalized coordinates, constraints, principle of virtual work. Lagrange’s equation, calculus of variations, central forces, collisions, scattering small oscillations, anharmonic oscillators. perturbation theory, forced oscillators. Hamilton’s equations, phase space & phase trajectories, canonical transformations, Poisson brackets. Hamilton- Jacobi theory, rigid body dynamics, nonlinear dynamics"
+      },
+      {
+        "index": 2,
+        "title": "Special Theory of Relativity",
+        "topics": "Relativistic Kinematics, Mass Energy equivalence, Continuous System"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Classical Mechanics",
+        "score": 0.526,
+        "nptel_ids": [
+          "115106123"
+        ],
+        "professors": [
+          "Prof. Anurag Tripathi"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Special/Select Topics in Classical Mechanics",
+        "score": 0.407,
+        "nptel_ids": [
+          "115106068"
+        ],
+        "professors": [
+          "Prof. P.C. Deshmukh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Classical Physics",
+        "score": 0.379,
+        "nptel_ids": [
+          "122106027"
+        ],
+        "professors": [
+          "Prof. V. Balakrishnan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Special Theory of Relativity",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Classical Mechanics-I",
+        "score": 0.643,
+        "swayam_id": "ini26_ph03",
+        "national_coordinator": "INI",
+        "host_institute": "Banaras Hindu University, Banaras",
+        "instructors": "Prof. Bhabani Prasad Mandal",
+        "credits": 4,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-27",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_ph03/preview"
+      }
+    ]
+  }
+}

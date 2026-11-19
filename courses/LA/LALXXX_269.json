@@ -1,0 +1,154 @@
+{
+  "id": 269,
+  "course_code": "LALXXX",
+  "cross_listed_codes": [],
+  "course_name": "Financial Econometrics",
+  "level": "NA",
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "L",
+        "slots": [
+          {
+            "id": "L",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sreelakshmi R"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to Econometrics",
+        "score": 0.444,
+        "nptel_ids": [
+          "130106001"
+        ],
+        "professors": [
+          "Prof. Sabuj Kumar Mandal"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Engineering Econometrics",
+        "score": 0.44,
+        "nptel_ids": [
+          "110105093"
+        ],
+        "professors": [
+          "Dr. Rudra P. Pradhan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Applied Econometrics",
+        "score": 0.431,
+        "nptel_ids": [
+          "110105153",
+          "110106165"
+        ],
+        "professors": [
+          "Prof. Sabuj Kumar Mandal",
+          "Prof. Tutan Ahmed"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Introduction to Financial Econometrics",
+        "score": 0.789,
+        "swayam_id": "imb26_mg278",
+        "national_coordinator": "IIMB",
+        "host_institute": "Cochin University of Science and Technology",
+        "instructors": "Prof. Santhosh Kumar P K",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg278/preview"
+      }
+    ]
+  }
+}

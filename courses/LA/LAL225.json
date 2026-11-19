@@ -1,0 +1,116 @@
+{
+  "id": 82,
+  "course_code": "LAL225",
+  "cross_listed_codes": [
+    {
+      "code": "LA360",
+      "credits": {
+        "min": 2,
+        "max": 2
+      },
+      "for_program": "BTech"
+    }
+  ],
+  "course_name": "Self and Society in Modern India",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "L12/L-209(LH300)",
+        "slots": [
+          {
+            "id": "L",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "L-209(LH300)"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ritika Verma"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Life writing: historical context - autobiography- memoir – biography. Selfhood: self-fashioning- aspiration - privilege - limits of representation. Nation: modernity - decolonisation - nationalism – globalisation. Gender: womanhood - transgendering- sexuality- social taboo.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Life writing",
+        "topics": "historical context - autobiography- memoir – biography. Selfhood: self-fashioning- aspiration - privilege - limits of representation. Nation: modernity - decolonisation - nationalism – globalisation. Gender: womanhood - transgendering- sexuality- social taboo"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Life writing",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

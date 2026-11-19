@@ -1,0 +1,199 @@
+{
+  "id": 335,
+  "course_code": "MTP302",
+  "cross_listed_codes": [],
+  "course_name": "Mechatronics Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MT"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "W",
+        "slots": [
+          {
+            "id": "W",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Kedarisetty Siddardha"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEP307",
+      "percentage": 25
+    }
+  ],
+  "syllabus": {
+    "raw": "Rigid link mechanism: Analysis, synthesis and fabrication; Path planning for mechanism labs; Fabrication of robotic linkage; Evaluation material properties: Hardness, tensile strength, coefficient of friction etc; Actuation of mechanisms; Measurement of torque and forces in mechanism.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Rigid link mechanism",
+        "topics": "Analysis, synthesis and fabrication"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Path planning for mechanism labs"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Fabrication of robotic linkage"
+      },
+      {
+        "index": 4,
+        "title": "Evaluation material properties",
+        "topics": "Hardness, tensile strength, coefficient of friction etc"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Actuation of mechanisms"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Measurement of torque and forces in mechanism"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Mechatronics",
+        "score": 0.544,
+        "nptel_ids": [
+          "112107298"
+        ],
+        "professors": [
+          "Prof. Pushparaj Mani Pathak"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.17,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "112107298",
+        "title": "Mechatronics",
+        "professor": "Prof. Pushparaj Mani Pathak",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Rigid link mechanism",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Evaluation material properties",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "112107298",
+            "nptel_title": "Mechatronics",
+            "professor": "Prof. Pushparaj Mani Pathak",
+            "week": 3,
+            "topics": "Actuators and mechanisms : Mechanical Actuation System, Hydraulic & Pneumatic Actuation System, Electrical Actuation System-I, Electrical Actuation System-II, Data Presentation system",
+            "score": 0.302
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

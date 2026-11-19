@@ -1,0 +1,115 @@
+{
+  "id": 461,
+  "course_code": "MAL602",
+  "cross_listed_codes": [],
+  "course_name": "Operation Theory II",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL502 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL502"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MAL601",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Overview of Gelfand theory-C*- algebras the GNS construction-Spectral theorem for normal operator- Schatten-p-class operators. Basic Von-Neumann Algebras- Trace class operator-Hilbert Schmidt Operator-Dual of trace class operators-Commutant. Operator spaces-Contractive and complete contractive homomorphism-Function Algebra-Dilation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Overview of Gelfand theory-C*- algebras the GNS construction-Spectral theorem for normal operator- Schatten-p-class operators. Basic Von-Neumann Algebras- Trace class operator-Hilbert Schmidt Operator-Dual of trace class operators-Commutant. Operator spaces-Contractive and complete contractive homomorphism-Function Algebra-Dilation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Operator Theory",
+        "score": 0.407,
+        "nptel_ids": [
+          "111106160"
+        ],
+        "professors": [
+          "Prof. G. Ramesh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

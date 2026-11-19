@@ -1,0 +1,113 @@
+{
+  "id": 378,
+  "course_code": "CSP402",
+  "cross_listed_codes": [],
+  "course_name": "Nand to Tetris",
+  "level": 4,
+  "nature": "P",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "0-0-4",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 4
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "IC100, IC150, CS204, CS250, CS251",
+    "expression": {
+      "text": "IC100, IC150, CS204, CS250, CS251",
+      "course_codes": [
+        "IC100",
+        "IC150",
+        "CS204",
+        "CS250",
+        "CS251"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "IC150",
+      "percentage": 10
+    },
+    {
+      "course_code": "CS204",
+      "percentage": 10
+    },
+    {
+      "raw": "CS250 910%)",
+      "percentage_raw": "910%"
+    },
+    {
+      "course_code": "CS251",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Scope of the course and overview, the roles of abstraction and implementation in systems design, the road ahead. Boolean function and gate logic: Boolean Logic, Boolean Functions Synthesis, Logic Gates, Hardware Description Language, Hardware Simulation, Multi-Bit Buses. Project 1. Boolean Arithmetic and the ALU: Binary Numbers, Binary Addition, Negative Numbers, Arithmetic Logic Unit, Project 2. Memory: Sequential Logic, Flip Flops, Memory Units, Counters. Project 3. Machine Language: Machine Languages: Overview and Elements, The Hack Computer and Machine Language, Hack Language Specification, Input / Output, Hack Programming. Project 4. Computer Architecture: Von Neumann Architecture, The Fetch-Execute Cycle, Central Processing Unit, The Hack Computer. Project 5. Assembler: Assembly Languages and Assemblers, The Hack Assembly Language, The Assembly Process - Handling Instructions, The Assembly Process - Handling Symbols, Developing a Hack Assembler. Project 6. Virtual Machine: Program Compilation Preview, VM Abstraction: The Stack & Memory Segments, VM Implementation: the Stack & Memory Segments, The VM Emulator, VM Implementation on the Hack Platform, VM Translator: Proposed Implementation. Project 7. Program Control, Branching, Functions: Abstraction, Function Call and Return: Implementation Preview & Run-time Simulation & Implementation, VM Implementation on the Hack Platform, VM Translator. Project 8. High Level Language: The Jack Language in a nutshell, Object-Based Programming, List Processing, Jack Language Specification: Syntax, Data Types, Classes, Methods, Developing Apps using the Jack language and OS, A Sample Jack App: Square Dance, Graphics Optimization. Project 9. Compiler: Syntax Analysis, Lexical Analysis, Grammars, Parse Trees, Parser Logic, The Jack Grammar, The Jack Analyzer. Project 10. Code Generation, Handling Variables, Handling Expressions, Handling Flow of Control, Handling Objects: Low-Level Aspects, Construction, Manipulation, Handling Arrays, Standard Mapping Over the Virtual Machine, Completing the Compiler. Project 11. Operating System: Operating System, Mathematical Operations, Memory Access, Heap Management, Graphics, Line Drawing, Handling Textual Output, Input, String Processing, Array Processing, The Sys Class. Project 12.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Scope of the course and overview, the roles of abstraction and implementation in systems design, the road ahead. Boolean function and gate logic: Boolean Logic, Boolean Functions Synthesis, Logic Gates, Hardware Description Language, Hardware Simulation, Multi-Bit Buses. Project 1. Boolean Arithmetic and the ALU: Binary Numbers, Binary Addition, Negative Numbers, Arithmetic Logic Unit, Project 2. Memory: Sequential Logic, Flip Flops, Memory Units, Counters. Project 3. Machine Language: Machine Languages: Overview and Elements, The Hack Computer and Machine Language, Hack Language Specification, Input / Output, Hack Programming. Project 4. Computer Architecture: Von Neumann Architecture, The Fetch-Execute Cycle, Central Processing Unit, The Hack Computer. Project 5. Assembler: Assembly Languages and Assemblers, The Hack Assembly Language, The Assembly Process - Handling Instructions, The Assembly Process - Handling Symbols, Developing a Hack Assembler. Project 6. Virtual Machine: Program Compilation Preview, VM Abstraction: The Stack & Memory Segments, VM Implementation: the Stack & Memory Segments, The VM Emulator, VM Implementation on the Hack Platform, VM Translator: Proposed Implementation. Project 7. Program Control, Branching, Functions: Abstraction, Function Call and Return: Implementation Preview & Run-time Simulation & Implementation, VM Implementation on the Hack Platform, VM Translator. Project 8. High Level Language: The Jack Language in a nutshell, Object-Based Programming, List Processing, Jack Language Specification: Syntax, Data Types, Classes, Methods, Developing Apps using the Jack language and OS, A Sample Jack App: Square Dance, Graphics Optimization. Project 9. Compiler: Syntax Analysis, Lexical Analysis, Grammars, Parse Trees, Parser Logic, The Jack Grammar, The Jack Analyzer. Project 10. Code Generation, Handling Variables, Handling Expressions, Handling Flow of Control, Handling Objects: Low-Level Aspects, Construction, Manipulation, Handling Arrays, Standard Mapping Over the Virtual Machine, Completing the Compiler. Project 11. Operating System: Operating System, Mathematical Operations, Memory Access, Heap Management, Graphics, Line Drawing, Handling Textual Output, Input, String Processing, Array Processing, The Sys Class. Project 12"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": true,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

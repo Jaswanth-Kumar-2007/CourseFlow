@@ -1,0 +1,138 @@
+{
+  "id": 395,
+  "course_code": "CSL613",
+  "cross_listed_codes": [],
+  "course_name": "Social Network Analysis",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL601",
+      "percentage": 15
+    },
+    {
+      "course_code": "CS613",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction. Handling Real-world Network Datasets. Strength of Weak Ties, Strong and Weak Relationships, and Homophily, positive and negative Relationships. Link Analysis. Community Detection. Cascade Behavior and Network Effect. Contagion and Complex Contagion. Power Laws and Rich-Get-Richer Phenomena. Small World Phenomenon. Pseudo-core. Anomaly Detection.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction. Handling Real-world Network Datasets. Strength of Weak Ties, Strong and Weak Relationships, and Homophily, positive and negative Relationships. Link Analysis. Community Detection. Cascade Behavior and Network Effect. Contagion and Complex Contagion. Power Laws and Rich-Get-Richer Phenomena. Small World Phenomenon. Pseudo-core. Anomaly Detection"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Social Network Analysis",
+        "score": 0.671,
+        "nptel_ids": [
+          "106106239"
+        ],
+        "professors": [
+          "Prof. Tanmoy Chakraborty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106106169",
+        "title": "Social Networks",
+        "professor": "Prof. Yayati Gupta, Prof. Sudarshan Iyengar",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106169",
+            "nptel_title": "Social Networks",
+            "professor": "Prof. Yayati Gupta, Prof. Sudarshan Iyengar",
+            "week": 2,
+            "topics": "Handling Real-world Network Datasets",
+            "score": 0.341
+          },
+          {
+            "nptel_id": "106106169",
+            "nptel_title": "Social Networks",
+            "professor": "Prof. Yayati Gupta, Prof. Sudarshan Iyengar",
+            "week": 9,
+            "topics": "Power Laws and Rich-Get-Richer Phenomena",
+            "score": 0.334
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

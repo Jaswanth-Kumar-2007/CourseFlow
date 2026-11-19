@@ -1,0 +1,226 @@
+{
+  "id": 364,
+  "course_code": "CYL401",
+  "cross_listed_codes": [],
+  "course_name": "Coordination Chemistry",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to coordination chemistry: The central atom and the ligand, bonding, coordinate (dative) bond, historical background, coordination compounds in chemistry and beyond, basic nomenclature. Ligand types: Classification of ligands, denticity and hapticity, representative ligand families; Transition Metal Chemistry: Properties of transition metal ligand complexes - geometry, coordination number, isomerism, thermodynamic stability, chelate and macrocyclic effect, metal-metal bonds, clusters; Bonding in coordination compounds: Lewis acidity and basicity (donors and acceptors), Crystal Field Theory, Ligand Field Theory, Sigma and Pi Orbitals, limitations of bonding theories, d-orbital splitting, low spin and high spin complexes,Term Symbols, microstates, R-S coupling, Orgel and Tanabe Sugano Diagrams, CFSE for d0 to d10 systems, pairing energy, Applications of CFT and Spinels, Magnetic properties of complexes, J-T distortion, Spin Crossover; Selection rules of electronic transition: Laporte Forbidden Rule, Spin Selection Rule Charge Transfer Spectra (CT), different CT transitions, molecular orbital (MO) theory of small molecules; Reactivity of complexes: Substitution in Oh and Square Planner complexes, Thermodynamics and kinetics, stability and lability of complexes, trans-effect and trans-influence, conjugate base mechanism, racemization, oxidative addition and reductive elimination, steric and electronic factors, redox reactions; Electron transfer reaction: inner sphere and outer sphere mechanism, mechanism of redox reactions, Marcus theory; Photosubstitution and photo redox reactions of Cr, Co, and Ru compounds.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to coordination chemistry",
+        "topics": "The central atom and the ligand, bonding, coordinate (dative) bond, historical background, coordination compounds in chemistry and beyond, basic nomenclature. Ligand types: Classification of ligands, denticity and hapticity, representative ligand families"
+      },
+      {
+        "index": 2,
+        "title": "Transition Metal Chemistry",
+        "topics": "Properties of transition metal ligand complexes - geometry, coordination number, isomerism, thermodynamic stability, chelate and macrocyclic effect, metal-metal bonds, clusters"
+      },
+      {
+        "index": 3,
+        "title": "Bonding in coordination compounds",
+        "topics": "Lewis acidity and basicity (donors and acceptors), Crystal Field Theory, Ligand Field Theory, Sigma and Pi Orbitals, limitations of bonding theories, d-orbital splitting, low spin and high spin complexes,Term Symbols, microstates, R-S coupling, Orgel and Tanabe Sugano Diagrams, CFSE for d0 to d10 systems, pairing energy, Applications of CFT and Spinels, Magnetic properties of complexes, J-T distortion, Spin Crossover"
+      },
+      {
+        "index": 4,
+        "title": "Selection rules of electronic transition",
+        "topics": "Laporte Forbidden Rule, Spin Selection Rule Charge Transfer Spectra (CT), different CT transitions, molecular orbital (MO) theory of small molecules"
+      },
+      {
+        "index": 5,
+        "title": "Reactivity of complexes",
+        "topics": "Substitution in Oh and Square Planner complexes, Thermodynamics and kinetics, stability and lability of complexes, trans-effect and trans-influence, conjugate base mechanism, racemization, oxidative addition and reductive elimination, steric and electronic factors, redox reactions"
+      },
+      {
+        "index": 6,
+        "title": "Electron transfer reaction",
+        "topics": "inner sphere and outer sphere mechanism, mechanism of redox reactions, Marcus theory"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Photosubstitution and photo redox reactions of Cr, Co, and Ru compounds"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.43,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104101136",
+        "title": "Advanced Transition Metal Chemistry",
+        "professor": "Prof. M S Balakrishna",
+        "modules_covered": [
+          1,
+          5
+        ]
+      },
+      {
+        "nptel_id": "104105033",
+        "title": "Co-ordination chemistry (chemistry of transition elements)",
+        "professor": "Prof. D. Ray",
+        "modules_covered": [
+          3
+        ]
+      },
+      {
+        "nptel_id": "104105085",
+        "title": "Co-ordination chemistry (chemistry of transition elements)",
+        "professor": "",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to coordination chemistry",
+        "matches": [
+          {
+            "nptel_id": "104101136",
+            "nptel_title": "Advanced Transition Metal Chemistry",
+            "professor": "Prof. M S Balakrishna",
+            "week": 2,
+            "topics": "Coordination chemistry",
+            "score": 0.287
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Transition Metal Chemistry",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Bonding in coordination compounds",
+        "matches": [
+          {
+            "nptel_id": "104105033",
+            "nptel_title": "Co-ordination chemistry (chemistry of transition elements)",
+            "professor": "Prof. D. Ray",
+            "week": 11,
+            "topics": "Ligand Field Theory - Sigma and Pi Orbitals",
+            "score": 0.336
+          },
+          {
+            "nptel_id": "104105085",
+            "nptel_title": "Co-ordination chemistry (chemistry of transition elements)",
+            "professor": "",
+            "week": 11,
+            "topics": "Ligand Field Theory - Sigma and Pi Orbitals",
+            "score": 0.336
+          },
+          {
+            "nptel_id": "104105085",
+            "nptel_title": "Co-ordination chemistry (chemistry of transition elements)",
+            "professor": "",
+            "week": 8,
+            "topics": "Orgel and Tanabe Sugano Diagrams",
+            "score": 0.269
+          },
+          {
+            "nptel_id": "104105033",
+            "nptel_title": "Co-ordination chemistry (chemistry of transition elements)",
+            "professor": "Prof. D. Ray",
+            "week": 8,
+            "topics": "Orgel and Tanabe Sugano Diagrams",
+            "score": 0.269
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Selection rules of electronic transition",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Reactivity of complexes",
+        "matches": [
+          {
+            "nptel_id": "104101136",
+            "nptel_title": "Advanced Transition Metal Chemistry",
+            "professor": "Prof. M S Balakrishna",
+            "week": 10,
+            "topics": "Oxidative addition and reductive elimination reactions",
+            "score": 0.321
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Electron transfer reaction",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

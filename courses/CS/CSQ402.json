@@ -1,0 +1,83 @@
+{
+  "id": 379,
+  "course_code": "CSQ402",
+  "cross_listed_codes": [],
+  "course_name": "BTech Project-II",
+  "level": 4,
+  "nature": "NA",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "0-0-6",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 6
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "The students are expected to work towards the goals set in CSQ401. At the end of the project students are expected to demonstre a solution and possible future work on the same problem. Students need to submit a report outlining the details of the problem, including a literature survey and various results obtained along with their solutions.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "The students are expected to work towards the goals set in CSQ401. At the end of the project students are expected to demonstre a solution and possible future work on the same problem. Students need to submit a report outlining the details of the problem, including a literature survey and various results obtained along with their solutions"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "not_applicable",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "not_applicable",
+    "matches": []
+  }
+}

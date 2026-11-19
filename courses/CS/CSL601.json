@@ -1,0 +1,129 @@
+{
+  "id": 161,
+  "course_code": "CSL601",
+  "cross_listed_codes": [],
+  "course_name": "Network Science",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1-0",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "K12",
+        "slots": [
+          {
+            "id": "K",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "K3",
+        "slots": [
+          {
+            "id": "K",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rishi Ranjan Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS552",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Background, Graph theory related concepts. Network analysis metrics, Properties of many real networks. Network models and characteristics: Random Networks, Scale-free Networks, Small-world Networks. Degree Correlations. Community detection. Speeding Phenomena.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Background, Graph theory related concepts. Network analysis metrics, Properties of many real networks. Network models and characteristics: Random Networks, Scale-free Networks, Small-world Networks. Degree Correlations. Community detection. Speeding Phenomena"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Network Analysis",
+        "score": 0.406,
+        "nptel_ids": [
+          "108105159"
+        ],
+        "professors": [
+          "Prof. T.K. Bhattacharya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": 359,
+  "course_code": "BML614",
+  "cross_listed_codes": [],
+  "course_name": "BioMEMS and Biosensors",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "BML611",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "MEMS Technology and BioMEMS Introduction BioMEMS: Device structures, analysis of structures to design and test of these devices and systems. Semiconductor sensors for physical measurements and Physico-chemical sensors integrable on silicon. Microfabrication processes: Fabrication and process integration of silicon based devices for biosensing applications. Cantilever Biosensors, their functioning and fabrication. Scaling laws. Piezoresistive cantilever fabrication. Introduction to Sensor, their classification and sensing principles, Introduction to biosensors, optical biosensors, electrochemical biosensors, semiconductor biosensors, examples of sensing of DNA, proteins and single-cell organisms, Surface Plasmon biosensors, etc. Microfluidic control with electrostatic and electromagnetic techniques, Micro-fluidics involving statics and dynamics of fluids in tubes and channels of micrometer size dimensions, Micro total analysis systems, Micromixing, etc. Lab-on-a-chip devices, Glucose sensors, Biosensor arrays and implantable devices, Electronic interface for biosensors, Rare cell detection, Microsurgical tools, microneedles and drug delivery Product development challenges/opportunities prevalent in the current Bio-sensors area.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "MEMS Technology and BioMEMS Introduction BioMEMS",
+        "topics": "Device structures, analysis of structures to design and test of these devices and systems. Semiconductor sensors for physical measurements and Physico-chemical sensors integrable on silicon. Microfabrication processes: Fabrication and process integration of silicon based devices for biosensing applications. Cantilever Biosensors, their functioning and fabrication. Scaling laws. Piezoresistive cantilever fabrication. Introduction to Sensor, their classification and sensing principles, Introduction to biosensors, optical biosensors, electrochemical biosensors, semiconductor biosensors, examples of sensing of DNA, proteins and single-cell organisms, Surface Plasmon biosensors, etc. Microfluidic control with electrostatic and electromagnetic techniques, Micro-fluidics involving statics and dynamics of fluids in tubes and channels of micrometer size dimensions, Micro total analysis systems, Micromixing, etc. Lab-on-a-chip devices, Glucose sensors, Biosensor arrays and implantable devices, Electronic interface for biosensors, Rare cell detection, Microsurgical tools, microneedles and drug delivery Product development challenges/opportunities prevalent in the current Bio-sensors area"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "MEMS Technology and BioMEMS Introduction BioMEMS",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

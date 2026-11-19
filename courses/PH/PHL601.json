@@ -1,0 +1,118 @@
+{
+  "id": 344,
+  "course_code": "PHL601",
+  "cross_listed_codes": [],
+  "course_name": "Computational Physics",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "PH"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ravi Kashikar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "C Programming language: Algorithms, flow charts, constants, expressions, conditional statements, loops, arrays, logical expressions, control statements, functions, structures, pointers, bit operation, files in C. Solving problems using C programming. Numerical Analysis: Interpolation by Lagrange method, Numerical solution of simple algebraic equation by Newton- Raphson method, Least Square fit using rational functions. Numerical integration: Trapezoidal method, Simpson's method, Romberg integration, Gauss quadrature method, Eigenvalues and eigenvectors of a matrix, Solution of linear homogeneous equations, Trace of a matrix, Matrix inversion, Solution of ordinary differential equation by Runge-Kutta Method, Introductory Monte Carlo techniques.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "C Programming language",
+        "topics": "Algorithms, flow charts, constants, expressions, conditional statements, loops, arrays, logical expressions, control statements, functions, structures, pointers, bit operation, files in C. Solving problems using C programming. Numerical Analysis: Interpolation by Lagrange method, Numerical solution of simple algebraic equation by Newton- Raphson method, Least Square fit using rational functions. Numerical integration: Trapezoidal method, Simpson's method, Romberg integration, Gauss quadrature method, Eigenvalues and eigenvectors of a matrix, Solution of linear homogeneous equations, Trace of a matrix, Matrix inversion, Solution of ordinary differential equation by Runge-Kutta Method, Introductory Monte Carlo techniques"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Computational Physics",
+        "score": 0.605,
+        "nptel_ids": [
+          "115106118"
+        ],
+        "professors": [
+          "Prof. Apratim Chatterji, Prof. Prasenjit Ghosh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "C Programming language",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

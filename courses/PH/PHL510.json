@@ -1,0 +1,225 @@
+{
+  "id": 343,
+  "course_code": "PHL510",
+  "cross_listed_codes": [],
+  "course_name": "Atomic and Molecular Physics",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "PH"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "PH",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "J",
+        "slots": [
+          {
+            "id": "J",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Avijit Saha"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Review of one and two-electron atoms; Many electron atoms: central field approximation, Thomas- Fermi model, Hartree-Fock and self-consistent field methods, Hund's rule, L-S and j-j coupling, Equivalent and nonequivalent electrons, Spectroscopic terms, Lande interval rule. Interaction with Electromagnetic fields: Zeeman, Paschen Back and Stark effects; Hyperfine structure and isotope shift, selection rules; Lamb shift; Molecular spectra: rotational, vibrational, electronic, Raman and Infra-red spectra of diatomic molecules; Hund's rule, Frank–Condon principle. Molecular structure: molecular potential, Born-Oppenheimer approximation, diatomic molecules, electronic angular momenta; Modern developments: optical cooling and trapping of atoms, Bose- Einstein condensation, Introduction of LASER physics.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Review of one and two-electron atoms"
+      },
+      {
+        "index": 2,
+        "title": "Many electron atoms",
+        "topics": "central field approximation, Thomas- Fermi model, Hartree-Fock and self-consistent field methods, Hund's rule, L-S and j-j coupling, Equivalent and nonequivalent electrons, Spectroscopic terms, Lande interval rule. Interaction with Electromagnetic fields: Zeeman, Paschen Back and Stark effects"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Hyperfine structure and isotope shift, selection rules"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Lamb shift"
+      },
+      {
+        "index": 5,
+        "title": "Molecular spectra",
+        "topics": "rotational, vibrational, electronic, Raman and Infra-red spectra of diatomic molecules"
+      },
+      {
+        "index": 6,
+        "title": "Hund's rule, Frank–Condon principle. Molecular structure",
+        "topics": "molecular potential, Born-Oppenheimer approximation, diatomic molecules, electronic angular momenta"
+      },
+      {
+        "index": 7,
+        "title": "Modern developments",
+        "topics": "optical cooling and trapping of atoms, Bose- Einstein condensation, Introduction of LASER physics"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Atomic and Molecular Physics",
+        "score": 0.666,
+        "nptel_ids": [
+          "115101003",
+          "115105100"
+        ],
+        "professors": [
+          "Prof. Amal Kumar Das",
+          "Prof. T. Kundu"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.14,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104101126",
+        "title": "Quantum Mechanics and Molecular Spectroscopy",
+        "professor": "Prof. Naresh Patwari",
+        "modules_covered": [
+          5
+        ]
+      },
+      {
+        "nptel_id": "104101099",
+        "title": "Molecular Spectroscopy: A Physical Chemist's perspective",
+        "professor": "Prof. Anindya Datta",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Many electron atoms",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Molecular spectra",
+        "matches": [
+          {
+            "nptel_id": "104101126",
+            "nptel_title": "Quantum Mechanics and Molecular Spectroscopy",
+            "professor": "Prof. Naresh Patwari",
+            "week": 8,
+            "topics": "Selection Rules for Rotational, Vibrational and Electronic Transitions",
+            "score": 0.314
+          },
+          {
+            "nptel_id": "104101099",
+            "nptel_title": "Molecular Spectroscopy: A Physical Chemist's perspective",
+            "professor": "Prof. Anindya Datta",
+            "week": 9,
+            "topics": "Hyperfine interactions,Electronic spectra of diatomic molecules,Fortrat diagram",
+            "score": 0.3
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Hund's rule, Frank–Condon principle. Molecular structure",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "Modern developments",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "id": 33,
+  "course_code": "CSL100",
+  "cross_listed_codes": [
+    {
+      "code": "MAL400",
+      "credits": {
+        "min": 4.5,
+        "max": 4.5
+      },
+      "for_program": "MSc"
+    }
+  ],
+  "course_name": "Introduction to programming",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1-3",
+    "lecture": 2,
+    "tutorial": 1,
+    "practical": 3
+  },
+  "credits": {
+    "min": 4.5,
+    "max": 4.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech",
+      "MSc"
+    ],
+    "disciplines": [
+      "CSE",
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A12/L-201 Batch -1,L-202 Batch -2,l-\n205 Batch -3",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "A3/Batch-1 L-201,Batch-2 L-202,Batch -3\nL-205,Batch -4 L-206,Batch -5 L-207,\nBatch-6 L-208",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "OWQSU/DEPT",
+        "slots": [
+          {
+            "id": "U",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Vishwesh Jatala",
+        "Dr. Gagan Raj Gupta",
+        "Dr. Shivam Gupta"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Basics of programming using C; Basic UNIX commands, Primitives and Datatypes, Arithmetic operations, Input and output functions; Conditional statement; Loops, Introduction to Functions, Macros, Recursion, Arrays, Strings, Dynamic Memory Allocation, Pointers, Complex Data Types, File Handling, Introduction to Linked List, sorting, Searching, Bitwise Operator.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Basics of programming using C"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Basic UNIX commands, Primitives and Datatypes, Arithmetic operations, Input and output functions"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Conditional statement"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Loops, Introduction to Functions, Macros, Recursion, Arrays, Strings, Dynamic Memory Allocation, Pointers, Complex Data Types, File Handling, Introduction to Linked List, sorting, Searching, Bitwise Operator"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Introduction to programming in C",
+        "score": 0.62,
+        "nptel_ids": [
+          "106104128"
+        ],
+        "professors": [
+          "Prof.Satyadev Nandakumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "An Introduction To Programming Through C++",
+        "score": 0.517,
+        "nptel_ids": [
+          "106101208"
+        ],
+        "professors": [
+          "Prof. Abhiram G Ranade"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Introduction to C Programming",
+        "score": 0.647,
+        "swayam_id": "imb26_mg261",
+        "national_coordinator": "IIMB",
+        "host_institute": "Manipal University Jaipur",
+        "instructors": "Prof. Priyanka Mathur",
+        "credits": 4,
+        "weeks": 10,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg261/preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": 90,
+  "course_code": "LAN102",
+  "cross_listed_codes": [],
+  "course_name": "Speaking and Writing Skills",
+  "level": 1,
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 0,
+    "max": 0
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H1/L-209(LH300)",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": [
+          "L-209(LH300)"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ritika Verma"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Recognising competencies: language phobia – everyday language – dismantling preconceptions; Learning words: commonly used words – word associations – idioms; Developing speaking skills: conversing – extempore; Language through literature: reading short stories – reading essays – reading op-eds; Writing skills: sentence formation – paragraphing – composition; Learning through performance: group discussion – skits.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Recognising competencies",
+        "topics": "language phobia – everyday language – dismantling preconceptions"
+      },
+      {
+        "index": 2,
+        "title": "Learning words",
+        "topics": "commonly used words – word associations – idioms"
+      },
+      {
+        "index": 3,
+        "title": "Developing speaking skills",
+        "topics": "conversing – extempore"
+      },
+      {
+        "index": 4,
+        "title": "Language through literature",
+        "topics": "reading short stories – reading essays – reading op-eds"
+      },
+      {
+        "index": 5,
+        "title": "Writing skills",
+        "topics": "sentence formation – paragraphing – composition"
+      },
+      {
+        "index": 6,
+        "title": "Learning through performance",
+        "topics": "group discussion – skits"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.17,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "109107121",
+        "title": "Soft skills",
+        "professor": "Prof. Binod Mishra",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Recognising competencies",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Learning words",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Developing speaking skills",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Language through literature",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": "Writing skills",
+        "matches": [
+          {
+            "nptel_id": "109107121",
+            "nptel_title": "Soft skills",
+            "professor": "Prof. Binod Mishra",
+            "week": 5,
+            "topics": "Communication Breakdown, Advanced Writing Skills, Principles of Business Writing.",
+            "score": 0.238
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": "Learning through performance",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "manual",
+    "matches": [
+      {
+        "title": "Ability Enhancement Course - Writing Skills",
+        "score": null,
+        "swayam_id": "ini26_hs46",
+        "national_coordinator": "INI",
+        "host_institute": "Banaras Hindu University, Banaras",
+        "instructors": "Vipin K Kadavath Neeraj Sharma",
+        "credits": 2,
+        "weeks": 8,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-08-24",
+        "end_date": "2026-10-12",
+        "url": "https://onlinecourses.swayam2.ac.in/ini26_hs46/preview"
+      }
+    ]
+  }
+}

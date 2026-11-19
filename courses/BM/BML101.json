@@ -1,0 +1,428 @@
+{
+  "id": 145,
+  "course_code": "BML101",
+  "cross_listed_codes": [],
+  "course_name": "Biology for Engineers",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "BSBM"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Neetika Ahlawat"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Origin of life and Evolution; Water; Biological molecules: Proteins, DNA, RNA, Genes, Carbohydrates; Lipids; Enzymes and Introduction to metabolism, Nutrients; Introduction to Cells in Biology, Cellular processes, cell organelles and cell structure, Cell cycle, Culture growth; The Central Dogma, Chromatin, DNA structure, replication, transcription and translation; Respiration and photosynthesis; Homeostasis; Basics of human physiology.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Origin of life and Evolution"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Water"
+      },
+      {
+        "index": 3,
+        "title": "Biological molecules",
+        "topics": "Proteins, DNA, RNA, Genes, Carbohydrates"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Lipids"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Enzymes and Introduction to metabolism, Nutrients"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Introduction to Cells in Biology, Cellular processes, cell organelles and cell structure, Cell cycle, Culture growth"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "The Central Dogma, Chromatin, DNA structure, replication, transcription and translation"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "Respiration and photosynthesis"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Homeostasis"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Basics of human physiology"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Biology for engineers and other non-biologists",
+        "score": 0.423,
+        "nptel_ids": [
+          "121106008"
+        ],
+        "professors": [
+          "Dr.  Madhulika Dixit, Prof. G.K. Suraishkumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.8,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "121106008",
+        "title": "Biology for engineers and other non-biologists",
+        "professor": "Dr.  Madhulika Dixit, Prof. G.K. Suraishkumar",
+        "modules_covered": [
+          1,
+          2,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "102103091",
+        "title": "Basics of Biology",
+        "professor": "Prof. Vishal Trivedi",
+        "modules_covered": [
+          1,
+          6,
+          9,
+          10
+        ]
+      },
+      {
+        "nptel_id": "102106343",
+        "title": "I Think Biology",
+        "professor": "Prof. Kaustubh Rau, Prof. Sravanti Uppaluri, Prof. Divya Uma, Prof. Jayanti Ray Mukherjee, Prof. Prachi Gupta",
+        "modules_covered": [
+          6
+        ]
+      },
+      {
+        "nptel_id": "102106096",
+        "title": "Introduction to Cell Biology",
+        "professor": "Prof. Nagaraj Balasubramanian, Prof. Girish Ratnaparkhi",
+        "modules_covered": [
+          7
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102103091",
+            "nptel_title": "Basics of Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 2,
+            "topics": "Origin of Life and Evolution",
+            "score": 1.0
+          },
+          {
+            "nptel_id": "121106008",
+            "nptel_title": "Biology for engineers and other non-biologists",
+            "professor": "Dr.  Madhulika Dixit, Prof. G.K. Suraishkumar",
+            "week": 2,
+            "topics": "Origin of life and Evolution (Madhulika Dixit)",
+            "score": 0.668
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "121106008",
+            "nptel_title": "Biology for engineers and other non-biologists",
+            "professor": "Dr.  Madhulika Dixit, Prof. G.K. Suraishkumar",
+            "week": 3,
+            "topics": "Water, Biomolecules, Enzymes, Introduction to metabolism (G. K. Suraishkumar)",
+            "score": 0.223
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Biological molecules",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "121106008",
+            "nptel_title": "Biology for engineers and other non-biologists",
+            "professor": "Dr.  Madhulika Dixit, Prof. G.K. Suraishkumar",
+            "week": 3,
+            "topics": "Water, Biomolecules, Enzymes, Introduction to metabolism (G. K. Suraishkumar)",
+            "score": 0.486
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102103091",
+            "nptel_title": "Basics of Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 3,
+            "topics": "Cells in biology",
+            "score": 0.329
+          },
+          {
+            "nptel_id": "102106343",
+            "nptel_title": "I Think Biology",
+            "professor": "Prof. Kaustubh Rau, Prof. Sravanti Uppaluri, Prof. Divya Uma, Prof. Jayanti Ray Mukherjee, Prof. Prachi Gupta",
+            "week": 4,
+            "topics": "Cell Biology Introduction to cells Our favourite cells Cell Cycle and control Cancer Biology",
+            "score": 0.311
+          },
+          {
+            "nptel_id": "121106008",
+            "nptel_title": "Biology for engineers and other non-biologists",
+            "professor": "Dr.  Madhulika Dixit, Prof. G.K. Suraishkumar",
+            "week": 4,
+            "topics": "Cell structure, Cell cycle (Madhulika Dixit), Culture growth (G. K. Suraishkumar); Mendelian genetics (G. K. Suraishkumar) Chromatin, DNA structure, replication, transcription and translation (Madhulika Dixit) 358",
+            "score": 0.26
+          },
+          {
+            "nptel_id": "102103091",
+            "nptel_title": "Basics of Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 6,
+            "topics": "Basics of Cellular Processes (Part 1)",
+            "score": 0.24
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102106096",
+            "nptel_title": "Introduction to Cell Biology",
+            "professor": "Prof. Nagaraj Balasubramanian, Prof. Girish Ratnaparkhi",
+            "week": 2,
+            "topics": "The Central Dogma: Transcription & Translation",
+            "score": 0.539
+          },
+          {
+            "nptel_id": "121106008",
+            "nptel_title": "Biology for engineers and other non-biologists",
+            "professor": "Dr.  Madhulika Dixit, Prof. G.K. Suraishkumar",
+            "week": 4,
+            "topics": "Cell structure, Cell cycle (Madhulika Dixit), Culture growth (G. K. Suraishkumar); Mendelian genetics (G. K. Suraishkumar) Chromatin, DNA structure, replication, transcription and translation (Madhulika Dixit) 358",
+            "score": 0.414
+          },
+          {
+            "nptel_id": "102106096",
+            "nptel_title": "Introduction to Cell Biology",
+            "professor": "Prof. Nagaraj Balasubramanian, Prof. Girish Ratnaparkhi",
+            "week": 1,
+            "topics": "Overview of the Central Dogma of Molecular Biology. Storage and information flow within the cell. The Central Dogma: DNA replication",
+            "score": 0.307
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104101116",
+            "nptel_title": "Metals In Biology",
+            "professor": "Prof.Debabrata Maiti",
+            "week": 31,
+            "topics": ",32: Photosynthesis",
+            "score": 0.3
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102103091",
+            "nptel_title": "Basics of Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 11,
+            "topics": "Cellular Homeostasis",
+            "score": 0.587
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102103091",
+            "nptel_title": "Basics of Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 9,
+            "topics": "Human Physiology (Part 2)",
+            "score": 0.766
+          },
+          {
+            "nptel_id": "102103091",
+            "nptel_title": "Basics of Biology",
+            "professor": "Prof. Vishal Trivedi",
+            "week": 10,
+            "topics": "Human Physiology (Part 3)",
+            "score": 0.766
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

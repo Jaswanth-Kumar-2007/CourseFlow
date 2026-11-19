@@ -1,0 +1,175 @@
+{
+  "id": 52,
+  "course_code": "ECL573",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Communication Systems",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-2",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "ECE - CSP"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 1,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "I/ED-1 207/208",
+        "slots": [
+          {
+            "id": "I",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 207/208"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "T12/DEPT",
+        "slots": [
+          {
+            "id": "T",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "DEPT"
+        ]
+      },
+      "instructors": [
+        "Dr. Arzad Alam Kherani"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "Basics of Signals & Probability.",
+    "expression": {
+      "text": "Basics of Signals & Probability."
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DSL201",
+      "percentage": 5
+    },
+    {
+      "course_code": "MAL401",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Module 1: Advanced Baseband Signal Processing: Review of signals and probability, modulation process, Complex baseband representation, I/Q modelling of communication systems, Matched filtering & optimal detection, Pulse shaping (Nyquist, Raised Cosine).Module 2: Digital Modulation & Multicarrier Systems: QAM, PSK constellations, Performance of Digital Modulation in AWGN channels, OFDM fundamentals, IFFT/FFT implementation, Cyclic Prefix, PAPR issues, Channel estimation techniques, Case studies: LTE, 5G NR. Module 2: Understanding RF Aspects: Review wave theory and of RF propagation, scattering parameters, transmission lines. RF signal chain overview: LNA, Mixers, PLL & frequency synthesis, Power amplifiers, Noise figure analysis, Linearity & IP3, RF impairments: Phase noise, I/Q imbalance, DC offset, Link budget analysis. Module 3: Wireless Networking Fundamentals: OSI model review, PHY - MAC interaction, Multiple access techniques: TDM, FDMA, CDMA, OFDMA, ARQ & HARQ, Scheduling algorithms, QoS and traffic engineering, Wireless standards: IEEE 802.11 (Wi-Fi), 3GPP cellular architecture.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "topics": "Advanced Baseband Signal Processing: Review of signals and probability, modulation process, Complex baseband representation, I/Q modelling of communication systems, Matched filtering & optimal detection, Pulse shaping (Nyquist, Raised Cosine).Module 2: Digital Modulation & Multicarrier Systems: QAM, PSK constellations, Performance of Digital Modulation in AWGN channels, OFDM fundamentals, IFFT/FFT implementation, Cyclic Prefix, PAPR issues, Channel estimation techniques, Case studies: LTE, 5G NR. Module 2: Understanding RF Aspects: Review wave theory and of RF propagation, scattering parameters, transmission lines. RF signal chain overview: LNA, Mixers, PLL & frequency synthesis, Power amplifiers, Noise figure analysis, Linearity & IP3, RF impairments: Phase noise, I/Q imbalance, DC offset, Link budget analysis. Module 3: Wireless Networking Fundamentals: OSI model review, PHY - MAC interaction, Multiple access techniques: TDM, FDMA, CDMA, OFDMA, ARQ & HARQ, Scheduling algorithms, QoS and traffic engineering, Wireless standards: IEEE 802.11 (Wi-Fi), 3GPP cellular architecture"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Advanced Optical Communication",
+        "score": 0.41,
+        "nptel_ids": [
+          "117101002"
+        ],
+        "professors": [
+          "Prof. R.K. Shevgaonkar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Principles of Communication Systems - I",
+        "score": 0.393,
+        "nptel_ids": [
+          "108104091"
+        ],
+        "professors": [
+          "Prof. Aditya K. Jagannatham"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Principles of Communication Systems: Part - II",
+        "score": 0.355,
+        "nptel_ids": [
+          "108104098"
+        ],
+        "professors": [
+          "Prof. Aditya K. Jagannatham"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

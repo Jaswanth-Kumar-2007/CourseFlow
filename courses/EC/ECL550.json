@@ -1,0 +1,130 @@
+{
+  "id": 210,
+  "course_code": "ECL550",
+  "cross_listed_codes": [],
+  "course_name": "Organic Electronic Devices",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "ECE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "M",
+        "slots": [
+          {
+            "id": "M",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Manish Pandey"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "ECL101 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "ECL101"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "IC151",
+      "percentage": 5
+    },
+    {
+      "course_code": "MML351",
+      "percentage": 5
+    },
+    {
+      "course_code": "EE501",
+      "percentage": 5
+    },
+    {
+      "course_code": "ECL504",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Fundamentals of electronic materials and devices",
+        "score": 0.388,
+        "nptel_ids": [
+          "113106065"
+        ],
+        "professors": [
+          "Prof. Parasuraman Swaminathan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

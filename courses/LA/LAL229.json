@@ -1,0 +1,153 @@
+{
+  "id": 257,
+  "course_code": "LAL229",
+  "cross_listed_codes": [],
+  "course_name": "Indian Literature in Translation",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "L12",
+        "slots": [
+          {
+            "id": "L",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Ritika Verma"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Short Fiction in Indian Literature",
+        "score": 0.454,
+        "nptel_ids": [
+          "109106138"
+        ],
+        "professors": [
+          "Prof. Divya.A"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Modern Indian Writing in Translation",
+        "score": 0.418,
+        "nptel_ids": [
+          "109106173"
+        ],
+        "professors": [
+          "Prof. Divya.A"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "MEG-07: Indian English Literature",
+        "score": 0.387,
+        "swayam_id": "nou26_lg64",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Anamika Shukla",
+        "credits": 8,
+        "weeks": 16,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_lg64/preview"
+      },
+      {
+        "title": "Modern Indian Writing In Englsih Translation",
+        "score": 0.357,
+        "swayam_id": "cec26_lg30",
+        "national_coordinator": "CEC",
+        "host_institute": "ST. XAVIER'S UNIVERSITY, KOLKATA",
+        "instructors": "NA",
+        "credits": 5,
+        "weeks": 15,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "NA",
+        "start_date": "NA",
+        "end_date": "NA",
+        "url": "https://onlinecourses.swayam2.ac.in/cec26_lg30/preview"
+      }
+    ]
+  }
+}

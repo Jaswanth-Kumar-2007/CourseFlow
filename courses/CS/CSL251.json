@@ -1,0 +1,322 @@
+{
+  "id": 167,
+  "course_code": "CSL251",
+  "cross_listed_codes": [],
+  "course_name": "Computer Organization & Architecture",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE",
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "O23",
+        "slots": [
+          {
+            "id": "O",
+            "occurrences": [
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sk Subidh Ali"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL100 and ECL101.",
+    "expression": {
+      "all_of": [
+        {
+          "course_code": "CSL100"
+        },
+        {
+          "course_code": "ECL101"
+        },
+        {
+          "text": "."
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Overview of basic digital building blocks – truth tables – basic structure of a digital computer – number representation; achine Instructions and Program: Assembly language programming for some processors; Arithmetic Unit: Basic building blocks for the ALU – adder – subtractor – Shifter – Multiplication and division circuits – Control path microprogramming (only the idea), hardwired; Memory organization; Technology-ROM, RAM, EPROM, Flash etc. – cache memories – cache coherence protocol for uniprocessor (simple) – virtual Memory – secondary storage. Input/Output Organization: I/O Subblock – I/O techniques – interrupts – polling – DMA; Pipelining: Instructions pipeline, hazards.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Overview of basic digital building blocks – truth tables – basic structure of a digital computer – number representation"
+      },
+      {
+        "index": 2,
+        "title": "achine Instructions and Program",
+        "topics": "Assembly language programming for some processors"
+      },
+      {
+        "index": 3,
+        "title": "Arithmetic Unit",
+        "topics": "Basic building blocks for the ALU – adder – subtractor – Shifter – Multiplication and division circuits – Control path microprogramming (only the idea), hardwired"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Memory organization"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Technology-ROM, RAM, EPROM, Flash etc. – cache memories – cache coherence protocol for uniprocessor (simple) – virtual Memory – secondary storage. Input/Output Organization: I/O Subblock – I/O techniques – interrupts – polling – DMA"
+      },
+      {
+        "index": 6,
+        "title": "Pipelining",
+        "topics": "Instructions pipeline, hazards"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Computer Organization and Architecture",
+        "score": 0.669,
+        "nptel_ids": [
+          "106103068",
+          "106106166"
+        ],
+        "professors": [
+          "Prof. Jatindra Kumar Deka",
+          "Prof. V. Kamakoti"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Computer architecture and organization",
+        "score": 0.57,
+        "nptel_ids": [
+          "106105163"
+        ],
+        "professors": [
+          "Prof. Indranil Sengupta, Prof. Kamalika Datta"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106102157",
+        "title": "Computer Architecture",
+        "professor": "Prof. Smruti R.Sarangi",
+        "modules_covered": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "nptel_id": "106105163",
+        "title": "Computer architecture and organization",
+        "professor": "Prof. Indranil Sengupta, Prof. Kamalika Datta",
+        "modules_covered": [
+          4
+        ]
+      },
+      {
+        "nptel_id": "106103184",
+        "title": "Multi-Core Computer Architecture",
+        "professor": "Prof.  John Jose",
+        "modules_covered": [
+          6
+        ]
+      },
+      {
+        "nptel_id": "106103206",
+        "title": "Advanced Computer Architecture",
+        "professor": "Prof.  John Jose",
+        "modules_covered": [
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "achine Instructions and Program",
+        "matches": [
+          {
+            "nptel_id": "106102157",
+            "nptel_title": "Computer Architecture",
+            "professor": "Prof. Smruti R.Sarangi",
+            "week": 4,
+            "topics": "Assembly Language -I",
+            "score": 0.418
+          },
+          {
+            "nptel_id": "106102157",
+            "nptel_title": "Computer Architecture",
+            "professor": "Prof. Smruti R.Sarangi",
+            "week": 5,
+            "topics": "Assembly Language - II",
+            "score": 0.318
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Arithmetic Unit",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105163",
+            "nptel_title": "Computer architecture and organization",
+            "professor": "Prof. Indranil Sengupta, Prof. Kamalika Datta",
+            "week": 5,
+            "topics": "Memory System Design",
+            "score": 0.236
+          },
+          {
+            "nptel_id": "106102157",
+            "nptel_title": "Computer Architecture",
+            "professor": "Prof. Smruti R.Sarangi",
+            "week": 12,
+            "topics": "Virtual Memory",
+            "score": 0.223
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Pipelining",
+        "matches": [
+          {
+            "nptel_id": "106102157",
+            "nptel_title": "Computer Architecture",
+            "professor": "Prof. Smruti R.Sarangi",
+            "week": 9,
+            "topics": "Pipelining - I",
+            "score": 0.381
+          },
+          {
+            "nptel_id": "106103184",
+            "nptel_title": "Multi-Core Computer Architecture",
+            "professor": "Prof.  John Jose",
+            "week": 3,
+            "topics": "Pipeline Hazards and Branch Prediction Techniques: Pipeline Hazards Management Techniques,Branch Prediction, MIPS Pipeline for Multi-Cycle Operations.",
+            "score": 0.344
+          },
+          {
+            "nptel_id": "106103206",
+            "nptel_title": "Advanced Computer Architecture",
+            "professor": "Prof.  John Jose",
+            "week": 2,
+            "topics": "Pipeline Hazards and Analysis, Branch Prediction, MIPS Pipeline for Multi-Cycle Operations.",
+            "score": 0.312
+          },
+          {
+            "nptel_id": "106103184",
+            "nptel_title": "Multi-Core Computer Architecture",
+            "professor": "Prof.  John Jose",
+            "week": 2,
+            "topics": "Instruction Pipeline Principles: Performance Evaluation Methods, Introduction to RISC Instruction Pipeline, Instruction Pipeline and Performance.Pipeline Hazards and Analysis",
+            "score": 0.277
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "id": 239,
+  "course_code": "EEP522",
+  "cross_listed_codes": [],
+  "course_name": "Power Electronics Lab",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "MTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "N",
+        "slots": [
+          {
+            "id": "N",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Shashank Kurm"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL621",
+    "expression": {
+      "course_code": "EEL621"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Simulate the power electronic circuits in Matlab/pscad/ltspice; Generate gate pulses using TL494/SG3525; Selection and identification of HW components; Design magnetics; Open loop hardware; Closed loop control; Realization in PCB (Eagle/Kicad/Diptrace).",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Simulate the power electronic circuits in Matlab/pscad/ltspice"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Generate gate pulses using TL494/SG3525"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Selection and identification of HW components"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Design magnetics"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Open loop hardware"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Closed loop control"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Realization in PCB (Eagle/Kicad/Diptrace)"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Power Electronics",
+        "score": 0.612,
+        "nptel_ids": [
+          "108101038",
+          "108102145",
+          "108105066"
+        ],
+        "professors": [
+          "Prof. B.G. Fernandes, Prof. Kishore Chatterjee",
+          "Prof. D.Prasad, Prof. N.K. De, Dr. D.Kastha, Prof. Sabyasachi Sengupta",
+          "Prof. G.Bhuvaneshwari"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Basic Electronics and Lab",
+        "score": 0.469,
+        "nptel_ids": [
+          "122106025",
+          "122106026"
+        ],
+        "professors": [
+          "Prof. T.S. Natarajan"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.43,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "117103148",
+        "title": "Design of Power Electronic Converters",
+        "professor": "Prof. Shabari Nath",
+        "modules_covered": [
+          1,
+          4
+        ]
+      },
+      {
+        "nptel_id": "108101126",
+        "title": "Fundamental of Power Electronics",
+        "professor": "Prof. Vivek Agarwal, Prof. L.Umanand",
+        "modules_covered": [
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117103148",
+            "nptel_title": "Design of Power Electronic Converters",
+            "professor": "Prof. Shabari Nath",
+            "week": 1,
+            "topics": "Analysis of power electronic converters",
+            "score": 0.222
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "117103148",
+            "nptel_title": "Design of Power Electronic Converters",
+            "professor": "Prof. Shabari Nath",
+            "week": 6,
+            "topics": "Magnetics Design",
+            "score": 0.51
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108101126",
+            "nptel_title": "Fundamental of Power Electronics",
+            "professor": "Prof. Vivek Agarwal, Prof. L.Umanand",
+            "week": 12,
+            "topics": "Close loop control, current control, slope compensation for current control, single phase inverter with sinusoidal PWM, simulation example",
+            "score": 0.228
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Application in Power Electronics Engineering",
+        "score": 0.428,
+        "swayam_id": "ntr26_ed160",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. G.A. Rathy",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed160/preview"
+      }
+    ]
+  }
+}

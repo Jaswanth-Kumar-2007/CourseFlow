@@ -1,0 +1,123 @@
+{
+  "id": 477,
+  "course_code": "MTL561",
+  "cross_listed_codes": [],
+  "course_name": "Unmanned Aerial Vehicles - I",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-2",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 2
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL205 or Equivalent Course.",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "EEL205"
+        },
+        {
+          "text": "Equivalent Course"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MT551",
+      "percentage": 5
+    },
+    {
+      "course_code": "EE202",
+      "percentage": 5
+    },
+    {
+      "course_code": "MT554",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Preliminaries: Introduction: History – Applications – Scope of the course. UAV Classification: Mode of flight (vertical flight/ forward flight/ hybrid) – Weight class (Nano/ Micro/ Mini/ Medium/ Large) – Actuation mechanism (DC/ BLDC/ IC engine/ Jet engine) – Autonomy (Manual/ Semi/ Full). Rigid Body Modelling: Coordinate frames – Kinematics (rotation matrices) – Dynamics (Newton-Euler governing equations). Quadrotor UAVs: Nomenclature and working principle. Actuation mechanism: Brushless DC motor – Electronic speed controller – Propeller – Thrust and counter-torque characteristics (steady-state and transient). Forces and moments: Gravity – propulsion force – aerodynamic drag – gyroscopic moment – aerodynamic moment. Control allocation. Sensors and their working: Accelerometer – gyroscope – barometer – magnetometer. Attitude and altitude estimation via complementary filter. Low-level autopilot design: Concepts of controllers and stability – P, I, D, PD, PID, and P-PID controllers – 2nd order system characteristics – Roll, pitch, yaw, and altitude controller design. Fixed-wing UAVs: Airfoil and its characteristics: Leading and trailing edges – chord – camber – thickness – angle of attack – center of pressure – aerodynamic center. Airfoil classification: Classification – nomenclature – lift and drag coefficient relation. Basics of aerodynamics: Streamlines – airfoil pressure distribution – lift – drag. Fixed-wing UAV description: Nose – Fuselage – wings – tail – control surfaces – landing gear. Typical flight mission and steady-flight modes: Taxi – take-off – climb – cruise – loiter – descent – landing. Static and dynamic stability. Forces and moments: Gravity – propulsion force – aerodynamic drag – gyroscopic moment – aerodynamic moment. Low-level autopilots: Lateral autopilots – longitudinal autopilots. Introduction to Advanced Topics: Multirotor UAVs: Hexrotors – octarotors – coaxial multirotors – tiltrotors. Hybrid UAVs: Tilt-rotor fixed-wing UAVs – tilt-wing UAVs. Guidance and trajectory tracking algorithms: Way-point guidance and virtual target tracking. Practical: Thrust generation: Propeller-BLDC motor speed control. Inertial measurement unit working. Attitude and position estimation. Assembly + Semi-automated Flight: 1-DoF roll/ pitch control and full attitude control on test stands, Assembly of quadrotor, Flight controller PID gain tuning and flight training. Various control surfaces and their operation. Assembly of fixed-wing UAV. Manual flight.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Preliminaries",
+        "topics": "Introduction: History – Applications – Scope of the course. UAV Classification: Mode of flight (vertical flight/ forward flight/ hybrid) – Weight class (Nano/ Micro/ Mini/ Medium/ Large) – Actuation mechanism (DC/ BLDC/ IC engine/ Jet engine) – Autonomy (Manual/ Semi/ Full). Rigid Body Modelling: Coordinate frames – Kinematics (rotation matrices) – Dynamics (Newton-Euler governing equations). Quadrotor UAVs: Nomenclature and working principle. Actuation mechanism: Brushless DC motor – Electronic speed controller – Propeller – Thrust and counter-torque characteristics (steady-state and transient). Forces and moments: Gravity – propulsion force – aerodynamic drag – gyroscopic moment – aerodynamic moment. Control allocation. Sensors and their working: Accelerometer – gyroscope – barometer – magnetometer. Attitude and altitude estimation via complementary filter. Low-level autopilot design: Concepts of controllers and stability – P, I, D, PD, PID, and P-PID controllers – 2nd order system characteristics – Roll, pitch, yaw, and altitude controller design. Fixed-wing UAVs: Airfoil and its characteristics: Leading and trailing edges – chord – camber – thickness – angle of attack – center of pressure – aerodynamic center. Airfoil classification: Classification – nomenclature – lift and drag coefficient relation. Basics of aerodynamics: Streamlines – airfoil pressure distribution – lift – drag. Fixed-wing UAV description: Nose – Fuselage – wings – tail – control surfaces – landing gear. Typical flight mission and steady-flight modes: Taxi – take-off – climb – cruise – loiter – descent – landing. Static and dynamic stability. Forces and moments: Gravity – propulsion force – aerodynamic drag – gyroscopic moment – aerodynamic moment. Low-level autopilots: Lateral autopilots – longitudinal autopilots. Introduction to Advanced Topics: Multirotor UAVs: Hexrotors – octarotors – coaxial multirotors – tiltrotors. Hybrid UAVs: Tilt-rotor fixed-wing UAVs – tilt-wing UAVs. Guidance and trajectory tracking algorithms: Way-point guidance and virtual target tracking. Practical: Thrust generation: Propeller-BLDC motor speed control. Inertial measurement unit working. Attitude and position estimation. Assembly + Semi-automated Flight: 1-DoF roll/ pitch control and full attitude control on test stands, Assembly of quadrotor, Flight controller PID gain tuning and flight training. Various control surfaces and their operation. Assembly of fixed-wing UAV. Manual flight"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Design of fixed wing Unmanned Aerial Vehicles",
+        "score": 0.528,
+        "nptel_ids": [
+          "101104073"
+        ],
+        "professors": [
+          "Prof. Saderla Subrahmanyam"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Preliminaries",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

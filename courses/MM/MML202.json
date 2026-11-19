@@ -1,0 +1,394 @@
+{
+  "id": 120,
+  "course_code": "MML202",
+  "cross_listed_codes": [],
+  "course_name": "Structure of Materials",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "D/L-207",
+        "slots": [
+          {
+            "id": "D",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "L-207"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Arvind Singh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML552",
+      "percentage": 15
+    },
+    {
+      "course_code": "MML254",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Structure of non-crystalline, crystalline, and liquid-crystalline states across length scales, including short- and long-range ordering; Bonding: van der Waal’s, ionic, covalent, and metallic bonding; classical versus a quantum mechanical picture of bonding; particle-wave duality, Schrodinger’s equation; particle-in-a-box, metallic solid; hydrogen atom, covalent solid; band theory of solids; Defects: point, line and surface defects/imperfections. importance of defects on properties; dislocations and stacking faults; Structures: Crystal structure of the elements. Closed-packed metals- cubic and hexagonal packed structure. Crystal structure of some simple inorganic compounds. Crystals with general formula AXm, ABxCy; Crystal structures; points, directions and planes; unit cell; Bravais lattice; basis; symmetry- translation, rotation, inversion; 32 Crystallographic Point Groups; 230 Space Groups; real and reciprocal Lattices; Brillouin zones; application of reciprocal lattices to diffraction- scattering from electrons, atoms, crystals; structure factor; Diffraction and structure determination.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Structure of non-crystalline, crystalline, and liquid-crystalline states across length scales, including short- and long-range ordering"
+      },
+      {
+        "index": 2,
+        "title": "Bonding",
+        "topics": "van der Waal’s, ionic, covalent, and metallic bonding"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "classical versus a quantum mechanical picture of bonding"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "particle-wave duality, Schrodinger’s equation"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "particle-in-a-box, metallic solid"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "hydrogen atom, covalent solid"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "band theory of solids"
+      },
+      {
+        "index": 8,
+        "title": "Defects",
+        "topics": "point, line and surface defects/imperfections. importance of defects on properties"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "dislocations and stacking faults"
+      },
+      {
+        "index": 10,
+        "title": "Structures",
+        "topics": "Crystal structure of the elements. Closed-packed metals- cubic and hexagonal packed structure. Crystal structure of some simple inorganic compounds. Crystals with general formula AXm, ABxCy"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "Crystal structures"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "points, directions and planes"
+      },
+      {
+        "index": 13,
+        "title": null,
+        "topics": "unit cell"
+      },
+      {
+        "index": 14,
+        "title": null,
+        "topics": "Bravais lattice"
+      },
+      {
+        "index": 15,
+        "title": null,
+        "topics": "basis"
+      },
+      {
+        "index": 16,
+        "title": null,
+        "topics": "symmetry- translation, rotation, inversion"
+      },
+      {
+        "index": 17,
+        "title": null,
+        "topics": "32 Crystallographic Point Groups"
+      },
+      {
+        "index": 18,
+        "title": null,
+        "topics": "230 Space Groups"
+      },
+      {
+        "index": 19,
+        "title": null,
+        "topics": "real and reciprocal Lattices"
+      },
+      {
+        "index": 20,
+        "title": null,
+        "topics": "Brillouin zones"
+      },
+      {
+        "index": 21,
+        "title": null,
+        "topics": "application of reciprocal lattices to diffraction- scattering from electrons, atoms, crystals"
+      },
+      {
+        "index": 22,
+        "title": null,
+        "topics": "structure factor"
+      },
+      {
+        "index": 23,
+        "title": null,
+        "topics": "Diffraction and structure determination"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Structure of Materials",
+        "score": 0.625,
+        "nptel_ids": [
+          "113104014"
+        ],
+        "professors": [
+          "Dr. Anandh Subramaniam"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.09,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "113107081",
+        "title": "Structural Analysis of Nanomaterials",
+        "professor": "Prof. Kaushik Pal",
+        "modules_covered": [
+          11
+        ]
+      },
+      {
+        "nptel_id": "113106039",
+        "title": "Physics of Materials",
+        "professor": "Dr. Prathap Haridoss",
+        "modules_covered": [
+          20
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Bonding",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": "Defects",
+        "matches": []
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": "Structures",
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113107081",
+            "nptel_title": "Structural Analysis of Nanomaterials",
+            "professor": "Prof. Kaushik Pal",
+            "week": 3,
+            "topics": "Introduction to X-Ray Spectroscopy, Diffraction direction and methods of XRD, Determination of crystal structures by XRD Pattern, Precise parameter measurements, Orientation of single crystals.",
+            "score": 0.24
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 13,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 14,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 15,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 16,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 17,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 18,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 19,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 20,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "113106039",
+            "nptel_title": "Physics of Materials",
+            "professor": "Dr. Prathap Haridoss",
+            "week": 6,
+            "topics": "Fermi Energy, Fermi Surface, Fermi Temperature; Reciprocal space ; Wigner seitz cells Brillouin zones;",
+            "score": 0.327
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 22,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 23,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

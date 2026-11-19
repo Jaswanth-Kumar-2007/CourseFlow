@@ -1,0 +1,149 @@
+{
+  "id": 421,
+  "course_code": "ECL603",
+  "cross_listed_codes": [],
+  "course_name": "Error Control Coding",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "EE301 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "EE301"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Mathematical Preliminaries Groups, rings, fields, vector spaces, linear algebra review Finite fields: construction, structure of fields, polynomials over finite fields, minimal polynomials, factorization of polynomials. Linear block codes Generator and parity check matrices, dual code, distance of a code. Decoding linear codes: MAP decoder, ML decoder, standard array and syndrome decoding, bounded distance decoder. Bounds on codes: Singleton, Hamming, Plotkin, Gilbert-Varshamov bounds and asymptotic bounds Weight enumerators, MacWilliams relation for binary block codes Code constructions: puncturing, extending, shortening, direct sum, product construction, interleaving, concatenation Performance of block codes. Important algebraic block codes Cyclic codes, BCH codes, Reed-Solomon codes, Reed-Muller codes and Hamming codes Berlekamp-Massey algorithm for decoding BCH and Reed - Solomon codes. Convolution al codes Various formulations of convolutional codes using shift registers, generator sequences, polynomials, and matrices, recursive and non- recursive encoders Code parameters: constraint length, memory, free distance Structural properties of convolutional codes: state diagram, trellis diagram, non-catastrophic encoders, weight enumerators Decoding convolutional codes: Viterbi and BCJR algorithms, hard decision and soft decision decoding Performance of convolutional codes. Capacity achieving codes LDPC codes: Tanner graphs, Low density parity check (LDPC) codes, iterative decoding, bit flipping and sum product algorithms. Introduction to turbo codes. Applications in wireless and cellular standards.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Mathematical Preliminaries Groups, rings, fields, vector spaces, linear algebra review Finite fields: construction, structure of fields, polynomials over finite fields, minimal polynomials, factorization of polynomials. Linear block codes Generator and parity check matrices, dual code, distance of a code. Decoding linear codes: MAP decoder, ML decoder, standard array and syndrome decoding, bounded distance decoder. Bounds on codes: Singleton, Hamming, Plotkin, Gilbert-Varshamov bounds and asymptotic bounds Weight enumerators, MacWilliams relation for binary block codes Code constructions: puncturing, extending, shortening, direct sum, product construction, interleaving, concatenation Performance of block codes. Important algebraic block codes Cyclic codes, BCH codes, Reed-Solomon codes, Reed-Muller codes and Hamming codes Berlekamp-Massey algorithm for decoding BCH and Reed - Solomon codes. Convolution al codes Various formulations of convolutional codes using shift registers, generator sequences, polynomials, and matrices, recursive and non- recursive encoders Code parameters: constraint length, memory, free distance Structural properties of convolutional codes: state diagram, trellis diagram, non-catastrophic encoders, weight enumerators Decoding convolutional codes: Viterbi and BCJR algorithms, hard decision and soft decision decoding Performance of convolutional codes. Capacity achieving codes LDPC codes: Tanner graphs, Low density parity check (LDPC) codes, iterative decoding, bit flipping and sum product algorithms. Introduction to turbo codes. Applications in wireless and cellular standards"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Error control coding: An introduction to linear block code",
+        "score": 0.485,
+        "nptel_ids": [
+          "117104121"
+        ],
+        "professors": [
+          "Dr. Adrish Banerjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Error Control Coding: An Introduction to Convolutional Codes",
+        "score": 0.452,
+        "nptel_ids": [
+          "117104120"
+        ],
+        "professors": [
+          "Dr. Adrish Banerjee"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "108104092",
+        "title": "An Introduction to Coding Theory",
+        "professor": "Dr. Adrish Banerjee",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "108104092",
+            "nptel_title": "An Introduction to Coding Theory",
+            "professor": "Dr. Adrish Banerjee",
+            "week": 6,
+            "topics": "Some simple linear block codes: Repetition codes, Single parity check codes, Hamming codes, Reed Muller codes",
+            "score": 0.269
+          },
+          {
+            "nptel_id": "108104092",
+            "nptel_title": "An Introduction to Coding Theory",
+            "professor": "Dr. Adrish Banerjee",
+            "week": 4,
+            "topics": "Decoding of linear block codes",
+            "score": 0.243
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

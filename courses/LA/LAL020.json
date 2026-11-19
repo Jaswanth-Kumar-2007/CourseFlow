@@ -1,0 +1,190 @@
+{
+  "id": 252,
+  "course_code": "LAL020",
+  "cross_listed_codes": [],
+  "course_name": "English-II",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "2-1_0",
+    "lecture": "NA",
+    "tutorial": "NA",
+    "practical": "NA"
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "Preparatory"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "C12",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              1,
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "C3",
+        "slots": [
+          {
+            "id": "C",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anubhav Pradhan Dr. Sruthi Vinayan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "NA",
+    "expression": "NA"
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "NA",
+    "modules": "NA"
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Technical English",
+        "score": 0.478,
+        "nptel_ids": [
+          "109106066"
+        ],
+        "professors": [
+          "Dr. G.P. Ragini"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      },
+      {
+        "title": "Indian Fiction in English",
+        "score": 0.383,
+        "nptel_ids": [
+          "109106135"
+        ],
+        "professors": [
+          "Prof. Merin Simi Raj"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Learning English in Hindi",
+        "score": 0.382,
+        "nptel_ids": [
+          "109106201"
+        ],
+        "professors": [
+          "Prof. Rajesh"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": []
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "MEG-10: English Studies in India",
+        "score": 0.384,
+        "swayam_id": "nou26_lg67",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Pema Eden Samdup",
+        "credits": 8,
+        "weeks": 16,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_lg67/preview"
+      },
+      {
+        "title": "MEG-07: Indian English Literature",
+        "score": 0.377,
+        "swayam_id": "nou26_lg64",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Anamika Shukla",
+        "credits": 8,
+        "weeks": 16,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_lg64/preview"
+      },
+      {
+        "title": "BEGLA-135:English in Daily Life",
+        "score": 0.357,
+        "swayam_id": "nou26_lg70",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Vibhuti Gaur",
+        "credits": 6,
+        "weeks": 15,
+        "level": [
+          "UG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_lg70/preview"
+      }
+    ]
+  }
+}

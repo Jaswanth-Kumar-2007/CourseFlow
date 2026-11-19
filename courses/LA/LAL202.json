@@ -1,0 +1,341 @@
+{
+  "id": 426,
+  "course_code": "LAL202",
+  "cross_listed_codes": [],
+  "course_name": "International Trade",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "2-0-0",
+    "lecture": 2,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: International Economics-Gains from trade-pattern of trade - International capital market- Trade protectionism - reasons and strategies; India's international trade-World trade overview. Theories of trade: Classical Theories-Mercantilism, comparative advantage theory; offer curves and Terms of Trade; New theories of trade- Factor Endowments, Heckscher-Ohlin Theory, Empirical evidence on H-0 model- Stolper-Samuelson Theorem, Gravity model; Economies of scale, Economic growth and International trade. International trade policy: Trade restrictions-tariffs, non-tariff barriers, new protectionism policies; Economic Integration-Customs Unions, inter-regional trade, trade blocks and Free trade Areas; International resource movement; World Trade Organisation (WTO). Balance of Payments and Foreign exchange market: Capital and current accounts­ BoP-Foreign exchange rates-exchange rate determination. International Monetary System: Price adjustment mechanism with flexible and fixed exchange rates; Income adjustment mechanism-automatic adjustments; Open economy adjustment policies; IMF; International monetary system and policy coordination.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "International Economics-Gains from trade-pattern of trade - International capital market- Trade protectionism - reasons and strategies"
+      },
+      {
+        "index": 2,
+        "title": "India's international trade-World trade overview. Theories of trade",
+        "topics": "Classical Theories-Mercantilism, comparative advantage theory"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "offer curves and Terms of Trade"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "New theories of trade- Factor Endowments, Heckscher-Ohlin Theory, Empirical evidence on H-0 model- Stolper-Samuelson Theorem, Gravity model"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Economies of scale, Economic growth and International trade. International trade policy: Trade restrictions-tariffs, non-tariff barriers, new protectionism policies"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Economic Integration-Customs Unions, inter-regional trade, trade blocks and Free trade Areas"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "International resource movement"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "World Trade Organisation (WTO). Balance of Payments and Foreign exchange market: Capital and current accounts­ BoP-Foreign exchange rates-exchange rate determination. International Monetary System: Price adjustment mechanism with flexible and fixed exchange rates"
+      },
+      {
+        "index": 9,
+        "title": null,
+        "topics": "Income adjustment mechanism-automatic adjustments"
+      },
+      {
+        "index": 10,
+        "title": null,
+        "topics": "Open economy adjustment policies"
+      },
+      {
+        "index": 11,
+        "title": null,
+        "topics": "IMF"
+      },
+      {
+        "index": 12,
+        "title": null,
+        "topics": "International monetary system and policy coordination"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "International Trade Law",
+        "score": 0.597,
+        "nptel_ids": [
+          "129105409"
+        ],
+        "professors": [
+          "Prof. Raju KD"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "International Trade - Theory and Empirics",
+        "score": 0.476,
+        "nptel_ids": [
+          "109107173"
+        ],
+        "professors": [
+          "Prof. Pratap C. Mohanty"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.42,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "109107173",
+        "title": "International Trade - Theory and Empirics",
+        "professor": "Prof. Pratap C. Mohanty",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          5,
+          8
+        ]
+      },
+      {
+        "nptel_id": "110107145",
+        "title": "International Business",
+        "professor": "Dr. Jogendra Kumar Nayak",
+        "modules_covered": [
+          2,
+          5
+        ]
+      },
+      {
+        "nptel_id": "110105157",
+        "title": "International Marketing",
+        "professor": "Prof. Biswarup Ghosh",
+        "modules_covered": [
+          8
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "109107173",
+            "nptel_title": "International Trade - Theory and Empirics",
+            "professor": "Prof. Pratap C. Mohanty",
+            "week": 1,
+            "topics": "Introduction to International Trade and Protectionism Introduction to Trade protectionism Why Protectionism and Strategies India's International Trade: Latest Facts and Figures Facts on Trade Facilitation Introduction to Trade Theories: what, why and for whom trade?",
+            "score": 0.318
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "India's international trade-World trade overview. Theories of trade",
+        "matches": [
+          {
+            "nptel_id": "109107173",
+            "nptel_title": "International Trade - Theory and Empirics",
+            "professor": "Prof. Pratap C. Mohanty",
+            "week": 2,
+            "topics": "Classical Theories of Trade - Basis for Trade Merchantalism From Mercantalism to Adam Smith Relative cost advantage theory static to dynamic comparative advange theory Empirical testing of classical theory",
+            "score": 0.297
+          },
+          {
+            "nptel_id": "109107173",
+            "nptel_title": "International Trade - Theory and Empirics",
+            "professor": "Prof. Pratap C. Mohanty",
+            "week": 1,
+            "topics": "Introduction to International Trade and Protectionism Introduction to Trade protectionism Why Protectionism and Strategies India's International Trade: Latest Facts and Figures Facts on Trade Facilitation Introduction to Trade Theories: what, why and for whom trade?",
+            "score": 0.288
+          },
+          {
+            "nptel_id": "110107145",
+            "nptel_title": "International Business",
+            "professor": "Dr. Jogendra Kumar Nayak",
+            "week": 2,
+            "topics": "Theoretical Foundations of International Trade",
+            "score": 0.239
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "109107173",
+            "nptel_title": "International Trade - Theory and Empirics",
+            "professor": "Prof. Pratap C. Mohanty",
+            "week": 5,
+            "topics": "Complete Versus Incomplete Specialization in Trade Partial equilibrium analysis of Trade offer curve offer curves with cases measurement of terms of trade terms of trade: determinants and impacts",
+            "score": 0.483
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110107145",
+            "nptel_title": "International Business",
+            "professor": "Dr. Jogendra Kumar Nayak",
+            "week": 2,
+            "topics": "Theoretical Foundations of International Trade",
+            "score": 0.272
+          },
+          {
+            "nptel_id": "109107173",
+            "nptel_title": "International Trade - Theory and Empirics",
+            "professor": "Prof. Pratap C. Mohanty",
+            "week": 1,
+            "topics": "Introduction to International Trade and Protectionism Introduction to Trade protectionism Why Protectionism and Strategies India's International Trade: Latest Facts and Figures Facts on Trade Facilitation Introduction to Trade Theories: what, why and for whom trade?",
+            "score": 0.249
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "109107173",
+            "nptel_title": "International Trade - Theory and Empirics",
+            "professor": "Prof. Pratap C. Mohanty",
+            "week": 9,
+            "topics": "BoP and Foreign Exchange Market Trade and Balance of Payment Trends of India's BoP Functions of Foreign Exchange Market Types of Foreign Exchange Rates Exchange Rate Determination",
+            "score": 0.485
+          },
+          {
+            "nptel_id": "109107173",
+            "nptel_title": "International Trade - Theory and Empirics",
+            "professor": "Prof. Pratap C. Mohanty",
+            "week": 10,
+            "topics": "Trade and Foreign Exchange Market Monetary Approach to the Balance of Payments and Exchange Rates Exchange Rate Dynamics Exchange Rate in the Long run Exchange Rate in the Short run Capital Mobility and the Trilemma of the Exchange Rate Regime",
+            "score": 0.381
+          },
+          {
+            "nptel_id": "110105157",
+            "nptel_title": "International Marketing",
+            "professor": "Prof. Biswarup Ghosh",
+            "week": 1,
+            "topics": "Introduction to International Business, EPRG Framework, Driving forces of International Marketing, Restraining forces of International Marketing, Challenges, Factors encouraging standardization, Adaption, Relevant macroeconomic terms (GDP, GNP, BoP, BoT, etc.), Foreign exchange rates, exchange rate ",
+            "score": 0.256
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 10,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 11,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 12,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

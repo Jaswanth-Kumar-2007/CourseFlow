@@ -1,0 +1,149 @@
+{
+  "id": 358,
+  "course_code": "BML613",
+  "cross_listed_codes": [],
+  "course_name": "Bionanotechnology",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to nanomaterials and bionanomaterials, nucleic acid nanotechnology and applications; synthesis and biofunctionalization of nanoparticles; RNA interference for gene-knockdown; CRISPR- Cas9 for genomic engineering; protein nanotechnology and design methods; amyloids, antibodies and their applications; nanopore technology, artificial organelles, and cells.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to nanomaterials and bionanomaterials, nucleic acid nanotechnology and applications"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "synthesis and biofunctionalization of nanoparticles"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "RNA interference for gene-knockdown"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "CRISPR- Cas9 for genomic engineering"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "protein nanotechnology and design methods"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "amyloids, antibodies and their applications"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "nanopore technology, artificial organelles, and cells"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

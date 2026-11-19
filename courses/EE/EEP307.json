@@ -1,0 +1,193 @@
+{
+  "id": 236,
+  "course_code": "EEP307",
+  "cross_listed_codes": [],
+  "course_name": "Instrumentation Lab",
+  "level": 3,
+  "nature": "P",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "0-0-3",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 3
+  },
+  "credits": {
+    "min": 1.5,
+    "max": 1.5
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "EE"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 6,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "S",
+        "slots": [
+          {
+            "id": "S",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Avishek Adhikari"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL208",
+    "expression": {
+      "course_code": "EEL208"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EEP502",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Design of Autocar: Line following – Obstacle Avoidance – Motion Change; Point of Care Health Monitor: Artificial Body Fluids – Disposable Sensor Fabrication – Experimentation – Data Analysis – App Development; Environment Monitoring: Soil Moisture Sensor – NKT Sensors – Parameter Adjustment – Remote Sensing; Computer vision: Face, Facial Expression Recognition – Image Fusion – Gesture Recognition.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Design of Autocar",
+        "topics": "Line following – Obstacle Avoidance – Motion Change"
+      },
+      {
+        "index": 2,
+        "title": "Point of Care Health Monitor",
+        "topics": "Artificial Body Fluids – Disposable Sensor Fabrication – Experimentation – Data Analysis – App Development"
+      },
+      {
+        "index": 3,
+        "title": "Environment Monitoring",
+        "topics": "Soil Moisture Sensor – NKT Sensors – Parameter Adjustment – Remote Sensing"
+      },
+      {
+        "index": 4,
+        "title": "Computer vision",
+        "topics": "Face, Facial Expression Recognition – Image Fusion – Gesture Recognition"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Industrial Instrumentation",
+        "score": 0.402,
+        "nptel_ids": [
+          "108105064",
+          "108106074"
+        ],
+        "professors": [
+          "Prof. Alok Barua",
+          "Prof. V. Jayashankar"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Process Control and Instrumentation",
+        "score": 0.396,
+        "nptel_ids": [
+          "103103037",
+          "103105064"
+        ],
+        "professors": [
+          "Dr. A.K. Jana, Dr. D. Sarkar",
+          "Dr. P.K. Saha"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Chemical Process Instrumentation",
+        "score": 0.39,
+        "nptel_ids": [
+          "103105130"
+        ],
+        "professors": [
+          "Prof. Debasis Sarkar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Design of Autocar",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Point of Care Health Monitor",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Environment Monitoring",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Computer vision",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "id": 451,
+  "course_code": "MML558",
+  "cross_listed_codes": [],
+  "course_name": "AI and ML for Materials Engineering",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MML253 or MML251 or CSL100 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MML253"
+        },
+        {
+          "course_code": "MML251"
+        },
+        {
+          "course_code": "CSL100"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DSL501",
+      "percentage": 30
+    },
+    {
+      "course_code": "DSL201",
+      "percentage": 32
+    },
+    {
+      "course_code": "DSP505",
+      "percentage": 10
+    },
+    {
+      "course_code": "DSP252",
+      "percentage": 12
+    }
+  ],
+  "syllabus": {
+    "raw": "Module 1: Foundations of AI/ML in Materials Engineering – 1.1 Process-Structure-Property Relationships and Materials informatics. 1.2 Role of Data-driven methods, Materials Datasets: Composition, Structure, Simulation, Experimental; Data Quality, Uncertainty and Noise. 1.3 Materials Databases: ICSD, Materials Project, AFLOW, OQMD; Architecture; API Access and Scope. Module 2: Tools for Materials Data Analysis - 2.1 Python Essentials for Materials Data: NumPy, pandas, matplotlib. Data Handling and Preprocessing. 2.2 Feature and Data Extraction using pymatgen arid matminer. Module 3: Materials Representation and feature Engineering - 3.1 Compositional Descriptors: Elemental Property Features, Magpie Descriptor. Structural Fingerprints. 3.2 SOAP, Coulomb Matrix, Crystal Graph Representations, Dimensionality of Descriptors, Feature Selection. Module 4: Regression and Classification for Property Prediction - 4.1 Linear Models for Materials: Ridge and LASSO Regression for Formation Energies; Physical interpretability of Coefficients. 4.2 Decision Trees and Ensemble Methods: Random Forests and· Gradient Boosting for Bandgap, Adsorption Energy, Elastic Module. 4.3 Model Validation: Cross-Validation, Overfitting, Regularisation. 4.4 Applications: Bandgap, Adsorption Energy, Formation Energy Prediction. Module 5: Clustering and· Dimensionality Reduction - 5.1 Clustering of Materials Datasets: K-means, Hierarchical Clustering, DBSCAN. 5.2 Dimensionality Reduction: PCA, t-SNE, UMAP for Materials Design Space Visualization. Module 6: Neural Networks and Graph-Based Models - 6.1 ANNs, MLPs and Training Basics; RNNs and Transformers and Attention for Materials: MatBERT. 6.2 Graph Neural Networks: CGCNN and MEGNet for Crystal and Molecular Systems. Module 7: Advanced ML Methods and Emerging Frontiers - 7.1 ML Interatomic potentials, and ML Force Fields for Atomistic simulations. 7.2 Physics-informed Neural Networks and Bayesian optimization. 7.3 Inverse Design, Generative Models, Crystal Diffusion Models, and LLMs in Materials science; GPT-Based Property Extraction, ChemData Extractor, GNoME. Module 8: Case Studies- 8.1 Prediction of Mechanical, Electronic, Thermoelectric Properties using Materials Databases. 8.2 Accelerated Discovery of Structural, Electronic; and Energy Materials from Recent Literature.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "topics": "Foundations of AI/ML in Materials Engineering – 1.1 Process-Structure-Property Relationships and Materials informatics. 1.2 Role of Data-driven methods, Materials Datasets: Composition, Structure, Simulation, Experimental"
+      },
+      {
+        "index": 2,
+        "title": "Data Quality, Uncertainty and Noise. 1.3 Materials Databases",
+        "topics": "ICSD, Materials Project, AFLOW, OQMD"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Architecture"
+      },
+      {
+        "index": 4,
+        "title": "API Access and Scope. Module 2",
+        "topics": "Tools for Materials Data Analysis - 2.1 Python Essentials for Materials Data: NumPy, pandas, matplotlib. Data Handling and Preprocessing. 2.2 Feature and Data Extraction using pymatgen arid matminer. Module 3: Materials Representation and feature Engineering - 3.1 Compositional Descriptors: Elemental Property Features, Magpie Descriptor. Structural Fingerprints. 3.2 SOAP, Coulomb Matrix, Crystal Graph Representations, Dimensionality of Descriptors, Feature Selection. Module 4: Regression and Classification for Property Prediction - 4.1 Linear Models for Materials: Ridge and LASSO Regression for Formation Energies"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Physical interpretability of Coefficients. 4.2 Decision Trees and Ensemble Methods: Random Forests and· Gradient Boosting for Bandgap, Adsorption Energy, Elastic Module. 4.3 Model Validation: Cross-Validation, Overfitting, Regularisation. 4.4 Applications: Bandgap, Adsorption Energy, Formation Energy Prediction. Module 5: Clustering and· Dimensionality Reduction - 5.1 Clustering of Materials Datasets: K-means, Hierarchical Clustering, DBSCAN. 5.2 Dimensionality Reduction: PCA, t-SNE, UMAP for Materials Design Space Visualization. Module 6: Neural Networks and Graph-Based Models - 6.1 ANNs, MLPs and Training Basics"
+      },
+      {
+        "index": 6,
+        "title": "RNNs and Transformers and Attention for Materials",
+        "topics": "MatBERT. 6.2 Graph Neural Networks: CGCNN and MEGNet for Crystal and Molecular Systems. Module 7: Advanced ML Methods and Emerging Frontiers - 7.1 ML Interatomic potentials, and ML Force Fields for Atomistic simulations. 7.2 Physics-informed Neural Networks and Bayesian optimization. 7.3 Inverse Design, Generative Models, Crystal Diffusion Models, and LLMs in Materials science"
+      },
+      {
+        "index": 7,
+        "title": "GPT-Based Property Extraction, ChemData Extractor, GNoME. Module 8",
+        "topics": "Case Studies- 8.1 Prediction of Mechanical, Electronic, Thermoelectric Properties using Materials Databases. 8.2 Accelerated Discovery of Structural, Electronic"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "and Energy Materials from Recent Literature"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Basics of Materials Engineering",
+        "score": 0.412,
+        "nptel_ids": [
+          "112106293"
+        ],
+        "professors": [
+          "Prof. Ratna Kumar Annabattula"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Data Quality, Uncertainty and Noise. 1.3 Materials Databases",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "API Access and Scope. Module 2",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "RNNs and Transformers and Attention for Materials",
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": "GPT-Based Property Extraction, ChemData Extractor, GNoME. Module 8",
+        "matches": []
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

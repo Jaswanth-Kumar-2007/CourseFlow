@@ -1,0 +1,101 @@
+{
+  "id": 478,
+  "course_code": "MTL562",
+  "cross_listed_codes": [],
+  "course_name": "Medical Technology and Devices",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "EEL208 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "EEL208"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "BML551",
+      "percentage": 40
+    }
+  ],
+  "syllabus": {
+    "raw": "Measuring, recording, and monitoring devices: Fundamentals of Medical Instrumentation, Physiological systems of the Body, Biomedical Recorders: ECG, Bioelectric Signals and Electrodes, Physiological Transducers, classification, Displacement, Position, Motion, EEG, EMG, Goniometer, Patient Monitoring Systems, Patient Safety, Intelligent Medical Instrumentation system. Modern imaging system/Radiological devices: X-ray Machines and Digital Radiography, X-Ray Computed Tomography, Magnetic Resonance Imaging system, Basic NMR components, Ultrasound imaging, A- Scan, Thermal Imaging system, Medical Thermography. Therapeutic devices: Physiotherapy, Ventilators, Radiotherapy. Electrotherapy devices, High frequency Heat Therapy, Short wave Diathermy. Cardiac Pacemakers & Defibrillators, Implantable Defibrillators. Laser Applications in Medical dev ices, Laser safety. Surgical Robotics, Exoskeletons.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Measuring, recording, and monitoring devices",
+        "topics": "Fundamentals of Medical Instrumentation, Physiological systems of the Body, Biomedical Recorders: ECG, Bioelectric Signals and Electrodes, Physiological Transducers, classification, Displacement, Position, Motion, EEG, EMG, Goniometer, Patient Monitoring Systems, Patient Safety, Intelligent Medical Instrumentation system. Modern imaging system/Radiological devices: X-ray Machines and Digital Radiography, X-Ray Computed Tomography, Magnetic Resonance Imaging system, Basic NMR components, Ultrasound imaging, A- Scan, Thermal Imaging system, Medical Thermography. Therapeutic devices: Physiotherapy, Ventilators, Radiotherapy. Electrotherapy devices, High frequency Heat Therapy, Short wave Diathermy. Cardiac Pacemakers & Defibrillators, Implantable Defibrillators. Laser Applications in Medical dev ices, Laser safety. Surgical Robotics, Exoskeletons"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Measuring, recording, and monitoring devices",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

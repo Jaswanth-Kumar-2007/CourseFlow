@@ -1,0 +1,104 @@
+{
+  "id": 393,
+  "course_code": "CSL610",
+  "cross_listed_codes": [],
+  "course_name": "Lower Bounds and Impossibilities",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL252",
+    "expression": {
+      "course_code": "CSL252"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS610",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to lower bounds; Different techniques: counting, reduction, decision tree, indistinguishability, adversaries, valency, covering, graph theory and linear algebra. Lower bounds results in data structures, Computational complexity theory, Communication complexity theory, distributed computing, and parallel computing.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to lower bounds"
+      },
+      {
+        "index": 2,
+        "title": "Different techniques",
+        "topics": "counting, reduction, decision tree, indistinguishability, adversaries, valency, covering, graph theory and linear algebra. Lower bounds results in data structures, Computational complexity theory, Communication complexity theory, distributed computing, and parallel computing"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Different techniques",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

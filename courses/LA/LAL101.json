@@ -1,0 +1,319 @@
+{
+  "id": 253,
+  "course_code": "LAL101",
+  "cross_listed_codes": [],
+  "course_name": "Introduction to Finance",
+  "level": 1,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "H3",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rekha Ravindran"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Risk and Return; Time Value of Money and Net Present Value; Asset Pricing Models: CAPM and APT; Modern Portfolio Theory and Diversification; Bonds and Interest Rates; Derivatives: Futures and Options.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Risk and Return"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Time Value of Money and Net Present Value"
+      },
+      {
+        "index": 3,
+        "title": "Asset Pricing Models",
+        "topics": "CAPM and APT"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Modern Portfolio Theory and Diversification"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Bonds and Interest Rates"
+      },
+      {
+        "index": 6,
+        "title": "Derivatives",
+        "topics": "Futures and Options"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.83,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111103126",
+        "title": "Mathematical Finance",
+        "professor": "Dr. N. Selvaraju, Prof. Siddhartha Pratim Chakrabarty",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "nptel_id": "110106368",
+        "title": "Foundations of Accounting & Finance",
+        "professor": "Prof. Arun Kumar Gopalaswamy",
+        "modules_covered": [
+          1,
+          2
+        ]
+      },
+      {
+        "nptel_id": "110105156",
+        "title": "Corporate Finance",
+        "professor": "Prof. Abhijeet Chandra",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "110106368",
+            "nptel_title": "Foundations of Accounting & Finance",
+            "professor": "Prof. Arun Kumar Gopalaswamy",
+            "week": 51,
+            "topics": "Risk and Return - Part I Risk and return: insights from the stock market Rupee return and percentage return Dividend and capital gain yield Total return of the investment",
+            "score": 0.477
+          },
+          {
+            "nptel_id": "110106368",
+            "nptel_title": "Foundations of Accounting & Finance",
+            "professor": "Prof. Arun Kumar Gopalaswamy",
+            "week": 11,
+            "topics": "Stock Valuation, Making Capital Investment Decisions and Risk and Return",
+            "score": 0.397
+          },
+          {
+            "nptel_id": "111103126",
+            "nptel_title": "Mathematical Finance",
+            "professor": "Dr. N. Selvaraju, Prof. Siddhartha Pratim Chakrabarty",
+            "week": 3,
+            "topics": "Markowitz portfolio theory, risk and return, two and multi asset portfolio theory, efficient frontier.",
+            "score": 0.318
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111103126",
+            "nptel_title": "Mathematical Finance",
+            "professor": "Dr. N. Selvaraju, Prof. Siddhartha Pratim Chakrabarty",
+            "week": 2,
+            "topics": "Time value of money, simple and compound interest rate, net present value, internal rate of return and annuities.",
+            "score": 0.535
+          },
+          {
+            "nptel_id": "110106368",
+            "nptel_title": "Foundations of Accounting & Finance",
+            "professor": "Prof. Arun Kumar Gopalaswamy",
+            "week": 43,
+            "topics": "Time Value of Money: Present Value and Future Value in Single and Multiperiod case Present value, future value, and net present value: single and multi-period case Present value and discounting Future value and compounding Time value of money Simplification of cash flows Perpetuity, growing perpetui",
+            "score": 0.464
+          },
+          {
+            "nptel_id": "110105156",
+            "nptel_title": "Corporate Finance",
+            "professor": "Prof. Abhijeet Chandra",
+            "week": 2,
+            "topics": "Time value of money and long-term investment decisions",
+            "score": 0.375
+          },
+          {
+            "nptel_id": "110106368",
+            "nptel_title": "Foundations of Accounting & Finance",
+            "professor": "Prof. Arun Kumar Gopalaswamy",
+            "week": 10,
+            "topics": "Foundations of Corporate Finance, Time Value of Money and Bond Valuation",
+            "score": 0.339
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Asset Pricing Models",
+        "matches": [
+          {
+            "nptel_id": "111103126",
+            "nptel_title": "Mathematical Finance",
+            "professor": "Dr. N. Selvaraju, Prof. Siddhartha Pratim Chakrabarty",
+            "week": 4,
+            "topics": "Capital Asset Pricing Model and portfolio performance analysis.",
+            "score": 0.279
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111103126",
+            "nptel_title": "Mathematical Finance",
+            "professor": "Dr. N. Selvaraju, Prof. Siddhartha Pratim Chakrabarty",
+            "week": 3,
+            "topics": "Markowitz portfolio theory, risk and return, two and multi asset portfolio theory, efficient frontier.",
+            "score": 0.282
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Derivatives",
+        "matches": [
+          {
+            "nptel_id": "111103126",
+            "nptel_title": "Mathematical Finance",
+            "professor": "Dr. N. Selvaraju, Prof. Siddhartha Pratim Chakrabarty",
+            "week": 5,
+            "topics": "No arbitrage principle, pricing of forwards and futures, properties of options.",
+            "score": 0.252
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

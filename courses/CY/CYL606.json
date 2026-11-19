@@ -1,0 +1,171 @@
+{
+  "id": 180,
+  "course_code": "CYL606",
+  "cross_listed_codes": [],
+  "course_name": "Time-Dependent Quantum Chemistry",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CY"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "M",
+        "slots": [
+          {
+            "id": "M",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Torsha Moitra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CYL500 or PHL502 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "CYL500"
+        },
+        {
+          "course_code": "PHL502"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CYL500",
+      "percentage": 10
+    },
+    {
+      "course_code": "PHL502",
+      "percentage": 5
+    }
+  ],
+  "syllabus": {
+    "raw": "Recap of quantum mechanics, Time-dependent Schrödinger equation, Representations in quantum mechanics (Schrodinger, Heisenberg and interaction picture) , Time-dependent perturbation theory, Fermi´s Golden rule, semi-classical light-matter interactions, Born-Oppenheimer approximation and potential energy surfaces, Density matrix formalism, Attosecond dynamics (electronic wavepackets), Femtosecond dynamics (coupled electron-nuclear wavepackets), Case studies and applications.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Recap of quantum mechanics, Time-dependent Schrödinger equation, Representations in quantum mechanics (Schrodinger, Heisenberg and interaction picture) , Time-dependent perturbation theory, Fermi´s Golden rule, semi-classical light-matter interactions, Born-Oppenheimer approximation and potential energy surfaces, Density matrix formalism, Attosecond dynamics (electronic wavepackets), Femtosecond dynamics (coupled electron-nuclear wavepackets), Case studies and applications"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Time dependent Quantum chemistry",
+        "score": 0.711,
+        "nptel_ids": [
+          "104108132"
+        ],
+        "professors": [
+          "Prof. Atanu Bhattacharya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104105128",
+        "title": "Approximate Methods in Quantum Chemistry",
+        "professor": "Prof. Sabyashachi Mishra",
+        "modules_covered": [
+          1
+        ]
+      },
+      {
+        "nptel_id": "104108132",
+        "title": "Time dependent Quantum chemistry",
+        "professor": "Prof. Atanu Bhattacharya",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104105128",
+            "nptel_title": "Approximate Methods in Quantum Chemistry",
+            "professor": "Prof. Sabyashachi Mishra",
+            "week": 8,
+            "topics": "Time-dependent perturbation theory",
+            "score": 0.276
+          },
+          {
+            "nptel_id": "104108132",
+            "nptel_title": "Time dependent Quantum chemistry",
+            "professor": "Prof. Atanu Bhattacharya",
+            "week": 9,
+            "topics": "Time-Dependent Perturbation Theory: Light-Matter Interaction with Scalar and Vector Potential",
+            "score": 0.24
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

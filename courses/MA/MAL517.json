@@ -1,0 +1,101 @@
+{
+  "id": 457,
+  "course_code": "MAL517",
+  "cross_listed_codes": [],
+  "course_name": "Set-Valued and Variational Analysis",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL400 or equivalent.",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL400"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MA612",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Set-Valued Analysis: Definition of set-valued maps, examples, domain, range, graph of set-valued map (3 Lectures) - Upper semi-continuity, lower semi-continuity, closed graph of SVM - Composition of two SVM, inverse image-results related continuity and closeness of SVM - Closed graph theorem for SVM and inverse mapping theorem - Compactness and convexity properties of SVM and examples - Topological vector spaces, examples, properties. Set-Valued Map on Metric Spaces: Hausdorff metric definition, examples and geometrical interpretation - Properties of Hausdorff metric - Nadler's theorem and applications. Variational Analysis: Variational inequalities, examples, finite dimensional existence results for variational inequalities - Relation of variational inequality with optimization problem, algorithm for variational inequalities - Set-valued variational inequalities and existence results. Applications to Game Theory: Nash equilibrium problem (NEP), prisoner's dilemma, existence results on Nash game - Relation of variational inequality with Nash equilibrium problem - Generalized Nash equilibrium problem (GNEP), existence results on GNEP, electricity market model and existence of equilibrium for the same.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Set-Valued Analysis",
+        "topics": "Definition of set-valued maps, examples, domain, range, graph of set-valued map (3 Lectures) - Upper semi-continuity, lower semi-continuity, closed graph of SVM - Composition of two SVM, inverse image-results related continuity and closeness of SVM - Closed graph theorem for SVM and inverse mapping theorem - Compactness and convexity properties of SVM and examples - Topological vector spaces, examples, properties. Set-Valued Map on Metric Spaces: Hausdorff metric definition, examples and geometrical interpretation - Properties of Hausdorff metric - Nadler's theorem and applications. Variational Analysis: Variational inequalities, examples, finite dimensional existence results for variational inequalities - Relation of variational inequality with optimization problem, algorithm for variational inequalities - Set-valued variational inequalities and existence results. Applications to Game Theory: Nash equilibrium problem (NEP), prisoner's dilemma, existence results on Nash game - Relation of variational inequality with Nash equilibrium problem - Generalized Nash equilibrium problem (GNEP), existence results on GNEP, electricity market model and existence of equilibrium for the same"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": null,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Set-Valued Analysis",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

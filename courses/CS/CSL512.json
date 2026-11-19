@@ -1,0 +1,129 @@
+{
+  "id": 383,
+  "course_code": "CSL512",
+  "cross_listed_codes": [],
+  "course_name": "Parallel Algorithms",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL252",
+    "expression": {
+      "course_code": "CSL252"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS512",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Differentiation models of parallel computation, PRAM model and variations, interconnection networks, synchronous and asynchronous models, Performance Analysis. Basic techniques: Matrix multiplications, Sorting, Searching and Selection, Balanced Trees, divide and conquer, partitioning, Pipelining, Tree contraction, Euler tour technique. Graph Algorithms: Connected Components, Graph, colouring, MST and shortest path algorithms. Algorithms on Asynchronous model, Limit of Parallelizability, NC-reductions, P-completeness. Implementation: Introduction to Parallel Programming. Basic introduction to MPI and OpenCL.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Differentiation models of parallel computation, PRAM model and variations, interconnection networks, synchronous and asynchronous models, Performance Analysis. Basic techniques: Matrix multiplications, Sorting, Searching and Selection, Balanced Trees, divide and conquer, partitioning, Pipelining, Tree contraction, Euler tour technique. Graph Algorithms: Connected Components, Graph, colouring, MST and shortest path algorithms. Algorithms on Asynchronous model, Limit of Parallelizability, NC-reductions, P-completeness. Implementation: Introduction to Parallel Programming. Basic introduction to MPI and OpenCL"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Parallel Algorithms",
+        "score": 0.655,
+        "nptel_ids": [
+          "106103188",
+          "106106112"
+        ],
+        "professors": [
+          "Dr. N. Sairam, Prof. R. Seethalakshmi",
+          "Prof. Sajith Gopalan"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106103188",
+        "title": "Parallel Algorithms",
+        "professor": "Prof. Sajith Gopalan",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": [
+          {
+            "nptel_id": "106103188",
+            "nptel_title": "Parallel Algorithms",
+            "professor": "Prof. Sajith Gopalan",
+            "week": 1,
+            "topics": "Theoretical models of parallel computation: PRAM, interconnection networks",
+            "score": 0.256
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

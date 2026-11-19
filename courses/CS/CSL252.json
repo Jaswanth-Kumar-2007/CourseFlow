@@ -1,0 +1,374 @@
+{
+  "id": 168,
+  "course_code": "CSL252",
+  "cross_listed_codes": [],
+  "course_name": "Design and Analysis of Algorithms",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE",
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 4,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "H2",
+        "slots": [
+          {
+            "id": "H",
+            "occurrences": [
+              2
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Barun Gorain"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL100, CSL201, CSL202",
+    "expression": {
+      "text": "CSL100, CSL201, CSL202",
+      "course_codes": [
+        "CSL100",
+        "CSL201",
+        "CSL202"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Algorithm analysis; worst and average case; Recurrences and asymptotes; Algorithms for sorting and selection; Randomized techniques, Divide and Conquer; Dynamic programming and greedy algorithms; Graph algorithms: breadth-first search, depth-first search and applications, MSTs, shortest paths; NP-Complete problems and Approximation Algorithms.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Algorithm analysis"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "worst and average case"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Recurrences and asymptotes"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Algorithms for sorting and selection"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Randomized techniques, Divide and Conquer"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Dynamic programming and greedy algorithms"
+      },
+      {
+        "index": 7,
+        "title": "Graph algorithms",
+        "topics": "breadth-first search, depth-first search and applications, MSTs, shortest paths"
+      },
+      {
+        "index": 8,
+        "title": null,
+        "topics": "NP-Complete problems and Approximation Algorithms"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Design and Analysis of Algorithms",
+        "score": 0.705,
+        "nptel_ids": [
+          "106101059",
+          "106101060",
+          "106106131"
+        ],
+        "professors": [
+          "Prof. Abhiram G Ranade, Prof. Ajit A Diwan, Prof. Sundar Viswanathan",
+          "Prof. Madhavan Mukund"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Fundamental Algorithms:Design and Analysis",
+        "score": 0.567,
+        "nptel_ids": [
+          "106105157"
+        ],
+        "professors": [
+          "Prof.Sourav Mukhopadhyay"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.5,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106106131",
+        "title": "Design and Analysis of Algorithms",
+        "professor": "Prof. Madhavan Mukund",
+        "modules_covered": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "nptel_id": "106105164",
+        "title": "Introduction to algorithms and analysis",
+        "professor": "Prof. Sourav Mukhopadhyay",
+        "modules_covered": [
+          5,
+          6
+        ]
+      },
+      {
+        "nptel_id": "106105157",
+        "title": "Fundamental Algorithms:Design and Analysis",
+        "professor": "Prof.Sourav Mukhopadhyay",
+        "modules_covered": [
+          5
+        ]
+      },
+      {
+        "nptel_id": "106103187",
+        "title": "Randomized Algorithms",
+        "professor": "Prof. Benny George K",
+        "modules_covered": [
+          7
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 3,
+            "topics": "Sorting: selection sort",
+            "score": 0.551
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106105164",
+            "nptel_title": "Introduction to algorithms and analysis",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 2,
+            "topics": "Solving recurrence, Divide-and-Conquer.",
+            "score": 0.43
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 1,
+            "topics": "Divide and conquer: counting inversions",
+            "score": 0.417
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 2,
+            "topics": "Divide and conquer: nearest pair of points",
+            "score": 0.367
+          },
+          {
+            "nptel_id": "106105157",
+            "nptel_title": "Fundamental Algorithms:Design and Analysis",
+            "professor": "Prof.Sourav Mukhopadhyay",
+            "week": 1,
+            "topics": "Insertion Sort, Asymptotic Notation, Merge Sort, QuickSort, Divide and Conquer",
+            "score": 0.265
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 1,
+            "topics": "Dynamic Programming: memoization",
+            "score": 0.339
+          },
+          {
+            "nptel_id": "106105164",
+            "nptel_title": "Introduction to algorithms and analysis",
+            "professor": "Prof. Sourav Mukhopadhyay",
+            "week": 8,
+            "topics": "Dynamic Programming, Graphs, Prim's Algorithms.",
+            "score": 0.319
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 4,
+            "topics": "Dynamic Programming: matrix multiplication",
+            "score": 0.311
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": "Graph algorithms",
+        "matches": [
+          {
+            "nptel_id": "106103187",
+            "nptel_title": "Randomized Algorithms",
+            "professor": "Prof. Benny George K",
+            "week": 8,
+            "topics": "Graph Algorithms",
+            "score": 0.342
+          },
+          {
+            "nptel_id": "106106131",
+            "nptel_title": "Design and Analysis of Algorithms",
+            "professor": "Prof. Madhavan Mukund",
+            "week": 1,
+            "topics": "Shortest paths: unweighted and weighted",
+            "score": 0.231
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "MCS-211 : Design and Analysis of Algorithms",
+        "score": 0.719,
+        "swayam_id": "nou26_cs25",
+        "national_coordinator": "IGNOU",
+        "host_institute": "Indira Gandhi Natioal Open University, New Delhi",
+        "instructors": "Dr. Akshay Kumar",
+        "credits": 4,
+        "weeks": 5,
+        "level": [
+          "PG"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-01",
+        "end_date": "2026-11-15",
+        "url": "https://onlinecourses.swayam2.ac.in/nou26_cs25/preview"
+      }
+    ]
+  }
+}

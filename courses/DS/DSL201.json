@@ -1,0 +1,181 @@
+{
+  "id": 21,
+  "course_code": "DSL201",
+  "cross_listed_codes": [],
+  "course_name": "Mathematical Foundations for Data Science",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-1-0",
+    "lecture": 3,
+    "tutorial": 1,
+    "practical": 0
+  },
+  "credits": {
+    "min": 4,
+    "max": 4
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "CSE - DSAI"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "PC",
+      "recommended_semester": 3,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "E/ED-1 203/204",
+        "slots": [
+          {
+            "id": "E",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 203/204"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "B2/ED-1 203/204",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              2
+            ]
+          }
+        ],
+        "venues": [
+          "ED-1 203/204"
+        ]
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Prof. Anil K Sao"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MAL100",
+      "percentage": 10
+    },
+    {
+      "course_code": "MAL201",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Probability review: Bayes Rule and its connection to inference, various sampling methods, Modern PAC analysis; Linear Algebra Review and Distance metrics: Geometry of high-dimensional space, distance metrics used for numerical and text data. Locality sensitive hashing (LSH). Matrix approximation techniques: Eigenvalues and Eigenvectors, Eigen decomposition and Diagonalization, Principal Component Analysis, SVD and dimensionality reduction, Multidimensional Scaling. Unitary transform: Fourier transform and its application. Regression and Continuous Optimization: Linear regression gradient descent, Fitting a Model to Data. Density Estimation: Parametric, parameter learning using maximum likelihood, Nonparametric approach, Parzen window.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Probability review",
+        "topics": "Bayes Rule and its connection to inference, various sampling methods, Modern PAC analysis"
+      },
+      {
+        "index": 2,
+        "title": "Linear Algebra Review and Distance metrics",
+        "topics": "Geometry of high-dimensional space, distance metrics used for numerical and text data. Locality sensitive hashing (LSH). Matrix approximation techniques: Eigenvalues and Eigenvectors, Eigen decomposition and Diagonalization, Principal Component Analysis, SVD and dimensionality reduction, Multidimensional Scaling. Unitary transform: Fourier transform and its application. Regression and Continuous Optimization: Linear regression gradient descent, Fitting a Model to Data. Density Estimation: Parametric, parameter learning using maximum likelihood, Nonparametric approach, Parzen window"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Linear Algebra",
+        "score": null,
+        "nptel_ids": [
+          "111102011",
+          "111104137",
+          "111106051",
+          "111106135",
+          "111108098"
+        ],
+        "professors": [
+          "Dr. K.C. Sivakumar",
+          "Dr. R. K. Sharma, Dr. Wagish Shukla",
+          "Prof. A.K. Lal",
+          "Prof. Dilip P. Patil",
+          "Prof. Pranav Haridas"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      },
+      {
+        "title": "Probability and Statistics",
+        "score": null,
+        "nptel_ids": [
+          "111105041",
+          "111105090"
+        ],
+        "professors": [
+          "Prof. Somesh Kumar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Probability review",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Linear Algebra Review and Distance metrics",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "id": 270,
+  "course_code": "LAN103",
+  "cross_listed_codes": [],
+  "course_name": "Professional Ethics",
+  "level": 1,
+  "nature": "NA",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "X-X-X",
+    "lecture": "NA",
+    "tutorial": "NA",
+    "practical": "NA"
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "CSE",
+      "category": "LA",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "DSAI",
+      "category": "LA",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "EE",
+      "category": "LA",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ECE",
+      "category": "LA",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "LA",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "ME",
+      "category": "LA",
+      "recommended_semester": 2,
+      "mandatory": true
+    },
+    {
+      "program": "BTech",
+      "discipline": "MT",
+      "category": "LA",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G2, F1",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              2
+            ]
+          },
+          {
+            "id": "F",
+            "occurrences": [
+              1
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anindita Ghosh"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Understanding Ethics: definitions and theories; Code of Conduct: honesty – integrity – rights and duties; Work ethics: teamwork –ethical decision-making – conflicts of interest; Research ethics: accountability – confidentiality – consent; Social responsibility: civic responsibilities – environmental accountability – technology and its impact.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Understanding Ethics",
+        "topics": "definitions and theories"
+      },
+      {
+        "index": 2,
+        "title": "Code of Conduct",
+        "topics": "honesty – integrity – rights and duties"
+      },
+      {
+        "index": 3,
+        "title": "Work ethics",
+        "topics": "teamwork –ethical decision-making – conflicts of interest"
+      },
+      {
+        "index": 4,
+        "title": "Research ethics",
+        "topics": "accountability – confidentiality – consent"
+      },
+      {
+        "index": 5,
+        "title": "Social responsibility",
+        "topics": "civic responsibilities – environmental accountability – technology and its impact"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Ethics",
+        "score": 0.427,
+        "nptel_ids": [
+          "109104032",
+          "109106117"
+        ],
+        "professors": [
+          "Dr. Sreekumar Nellickappilly",
+          "Dr. Vineet Sahu"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.6,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "110105079",
+        "title": "Business Ethics",
+        "professor": "Dr. Susmita Mukhopadhyay",
+        "modules_covered": [
+          1,
+          3,
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Understanding Ethics",
+        "matches": [
+          {
+            "nptel_id": "110105079",
+            "nptel_title": "Business Ethics",
+            "professor": "Dr. Susmita Mukhopadhyay",
+            "week": 12,
+            "topics": "IT and Ethics",
+            "score": 0.349
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Code of Conduct",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": "Work ethics",
+        "matches": [
+          {
+            "nptel_id": "110105079",
+            "nptel_title": "Business Ethics",
+            "professor": "Dr. Susmita Mukhopadhyay",
+            "week": 12,
+            "topics": "IT and Ethics",
+            "score": 0.234
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Research ethics",
+        "matches": [
+          {
+            "nptel_id": "110105079",
+            "nptel_title": "Business Ethics",
+            "professor": "Dr. Susmita Mukhopadhyay",
+            "week": 12,
+            "topics": "IT and Ethics",
+            "score": 0.263
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Social responsibility",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "strong",
+    "matches": [
+      {
+        "title": "Human values and Professional Ethics",
+        "score": 0.516,
+        "swayam_id": "imb26_mg296",
+        "national_coordinator": "IIMB",
+        "host_institute": "University of Kashmir",
+        "instructors": "Prof. Kounsar Jan",
+        "credits": 3,
+        "weeks": 12,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE"
+        ],
+        "instruction_language": "English",
+        "start_date": "2026-07-10",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/imb26_mg296/preview"
+      }
+    ]
+  }
+}

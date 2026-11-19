@@ -1,0 +1,115 @@
+{
+  "id": 386,
+  "course_code": "CSL518",
+  "cross_listed_codes": [],
+  "course_name": "Fundamentals of Distributed Algorithms",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "CSL252 or any equivalent course on Design and Analysis of Algorithms",
+    "expression": {
+      "text": "CSL252 or any equivalent course on Design and Analysis of Algorithms",
+      "course_codes": [
+        "CSL252"
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CS525",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Distributed Computing: Introduction, Models, and Challenges. Broadcast, Converge-cast, BFS Tree Construction, Time in Distributed System. BFS Tree Construction, Time in Distributed System. Leader Election: Algorithms and Lower Bounds. Distributed Graph Algorithms: Coloring, Maximal independent set, Shortest Path, MST. Distributed Consensus: Consensus with link failure, Consensus with crash failure, Consensus with Byzantine failure. Distributed Algorithms for mobile robots: Exploration, Gathering, Dispersion.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Distributed Computing",
+        "topics": "Introduction, Models, and Challenges. Broadcast, Converge-cast, BFS Tree Construction, Time in Distributed System. BFS Tree Construction, Time in Distributed System. Leader Election: Algorithms and Lower Bounds. Distributed Graph Algorithms: Coloring, Maximal independent set, Shortest Path, MST. Distributed Consensus: Consensus with link failure, Consensus with crash failure, Consensus with Byzantine failure. Distributed Algorithms for mobile robots: Exploration, Gathering, Dispersion"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 1.0,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "106102237",
+        "title": "Advanced Distributed systems",
+        "professor": "Prof. Smruti R. Sarangi",
+        "modules_covered": [
+          1
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Distributed Computing",
+        "matches": [
+          {
+            "nptel_id": "106102237",
+            "nptel_title": "Advanced Distributed systems",
+            "professor": "Prof. Smruti R. Sarangi",
+            "week": 5,
+            "topics": "Distributed Leader Election",
+            "score": 0.256
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

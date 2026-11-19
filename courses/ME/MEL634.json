@@ -1,0 +1,111 @@
+{
+  "id": 471,
+  "course_code": "MEL634",
+  "cross_listed_codes": [],
+  "course_name": "Nonlinear Vibrations",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "ME232/MEL231 (or equivalent)",
+    "expression": {
+      "text": "ME232/MEL231 (or equivalent)",
+      "course_codes": [
+        "ME232",
+        "MEL231"
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to Nonlinear Vibrations: linear vs. nonlinear systems, types of nonlinearities, phase space and phase plane analysis, and practical applications. Fundamental Nonlinear Oscillations: free and forced vibration in single-degree-of-freedom systems, damped nonlinear oscillations, resonance phenomena, and limit cycles. Perturbation Techniques and Solution Methods: methods of Multiple Scales, Averaging, and Harmonic Balance, with practical examples and applications for solving nonlinear systems. Stability, Bifurcation, and Advanced Nonlinear Dynamics: stability analysis using Lyapunov's method, types of bifurcations, parametric excitations and chaos in nonlinear systems. Numerical Methods and Applications in Engineering: numerical techniques such as Runge-Kutta and Shooting methods, time-frequency analysis, and practical applications in mechanical, aerospace, and structural systems.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Nonlinear Vibrations",
+        "topics": "linear vs. nonlinear systems, types of nonlinearities, phase space and phase plane analysis, and practical applications. Fundamental Nonlinear Oscillations: free and forced vibration in single-degree-of-freedom systems, damped nonlinear oscillations, resonance phenomena, and limit cycles. Perturbation Techniques and Solution Methods: methods of Multiple Scales, Averaging, and Harmonic Balance, with practical examples and applications for solving nonlinear systems. Stability, Bifurcation, and Advanced Nonlinear Dynamics: stability analysis using Lyapunov's method, types of bifurcations, parametric excitations and chaos in nonlinear systems. Numerical Methods and Applications in Engineering: numerical techniques such as Runge-Kutta and Shooting methods, time-frequency analysis, and practical applications in mechanical, aerospace, and structural systems"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Nonlinear Vibration",
+        "score": 0.556,
+        "nptel_ids": [
+          "112103022",
+          "112103023",
+          "112103300"
+        ],
+        "professors": [
+          "Prof. S. K. Dwivedy",
+          "Prof. S.K. Dwivedy"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Nonlinear Vibrations",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

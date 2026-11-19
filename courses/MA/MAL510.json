@@ -1,0 +1,221 @@
+{
+  "id": 283,
+  "course_code": "MAL510",
+  "cross_listed_codes": [],
+  "course_name": "Elementary Number Theory",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "L",
+        "slots": [
+          {
+            "id": "L",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Raj Kumar Mistri"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CSL201",
+      "percentage": 10
+    },
+    {
+      "course_code": "MA519",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Preliminaries: Well-Ordering Principle - Mathematical induction - Binomial theorem. Divisibility theory: Division algorithm - The greatest common divisor and the least common multiple - Euclidean Algorithm - Prime numbers- Prime number theorem (statement only), Fundamental theorem of arithmetic. The linear Diophantine equation in two unknowns. The theory of congruences: Fermat's theorem, Pseudoprimes, Wilson's Theorem, Euler's generalization of Fermat's theorem; Number Theoretic functions. Primitive roots. The quadratic reciprocity law; Brief introduction to public key cryptography. Number of special forms: Perfect numbers - Mersenne primes - Fermat numbers - Fibonacci numbers. Some nonlinear Diophantine equations: The Pythagorean equations, A special case of Fermat's last theorem; Representation of integers as sums of squares; Continued fractions, Pell's equation.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Preliminaries",
+        "topics": "Well-Ordering Principle - Mathematical induction - Binomial theorem. Divisibility theory: Division algorithm - The greatest common divisor and the least common multiple - Euclidean Algorithm - Prime numbers- Prime number theorem (statement only), Fundamental theorem of arithmetic. The linear Diophantine equation in two unknowns. The theory of congruences: Fermat's theorem, Pseudoprimes, Wilson's Theorem, Euler's generalization of Fermat's theorem"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Number Theoretic functions. Primitive roots. The quadratic reciprocity law"
+      },
+      {
+        "index": 3,
+        "title": "Brief introduction to public key cryptography. Number of special forms",
+        "topics": "Perfect numbers - Mersenne primes - Fermat numbers - Fibonacci numbers. Some nonlinear Diophantine equations: The Pythagorean equations, A special case of Fermat's last theorem"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Representation of integers as sums of squares"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Continued fractions, Pell's equation"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Number Theory",
+        "score": 0.507,
+        "nptel_ids": [
+          "111103020"
+        ],
+        "professors": [
+          "Dr. Anupam Saikia"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.6,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111101137",
+        "title": "A basic course in number theory",
+        "professor": "Prof. Shripad Garge",
+        "modules_covered": [
+          2,
+          4,
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Preliminaries",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111101137",
+            "nptel_title": "A basic course in number theory",
+            "professor": "Prof. Shripad Garge",
+            "week": 6,
+            "topics": "Quadratic reciprocity law, applications",
+            "score": 0.487
+          },
+          {
+            "nptel_id": "111101137",
+            "nptel_title": "A basic course in number theory",
+            "professor": "Prof. Shripad Garge",
+            "week": 5,
+            "topics": "Congruences, Chinese remainder theorem, primitive roots,",
+            "score": 0.237
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Brief introduction to public key cryptography. Number of special forms",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111101137",
+            "nptel_title": "A basic course in number theory",
+            "professor": "Prof. Shripad Garge",
+            "week": 8,
+            "topics": "Sums of two squares, sums of four squares",
+            "score": 0.593
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "111101137",
+            "nptel_title": "A basic course in number theory",
+            "professor": "Prof. Shripad Garge",
+            "week": 10,
+            "topics": "Continued fractions, quadratic irrationals",
+            "score": 0.375
+          },
+          {
+            "nptel_id": "111101137",
+            "nptel_title": "A basic course in number theory",
+            "professor": "Prof. Shripad Garge",
+            "week": 12,
+            "topics": "Diophantine equations with special reference to Brahmagupta-Pell equation",
+            "score": 0.295
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

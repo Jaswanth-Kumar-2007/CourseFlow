@@ -1,0 +1,104 @@
+{
+  "id": 256,
+  "course_code": "LAL228",
+  "cross_listed_codes": [],
+  "course_name": "Travel in the pre-modern world",
+  "level": 2,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "1-0-0",
+    "lecture": 1,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 1,
+    "max": 1
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "LA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "G3",
+        "slots": [
+          {
+            "id": "G",
+            "occurrences": [
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anubhav Pradhan"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Modes and means of travel – pre-modern cartographies – cultural ethnographies – narrative and the archontic power. Trade and Travel: mobility and pluralistic selfhoods – Baghdad, Bulgars, and the Khazars – Company pioneers and charlatans – Rus customs and the Seventh Clime. Diplomacy and Travel: accidental Occidentalism – nascent Orientalism – Statecraft at Samarkand – Agra in European eyes.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Modes and means of travel – pre-modern cartographies – cultural ethnographies – narrative and the archontic power. Trade and Travel: mobility and pluralistic selfhoods – Baghdad, Bulgars, and the Khazars – Company pioneers and charlatans – Rus customs and the Seventh Clime. Diplomacy and Travel: accidental Occidentalism – nascent Orientalism – Statecraft at Samarkand – Agra in European eyes"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "none",
+    "is_lab": false,
+    "course_matches": [],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

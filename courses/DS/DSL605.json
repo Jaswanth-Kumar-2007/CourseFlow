@@ -1,0 +1,140 @@
+{
+  "id": 193,
+  "course_code": "DSL605",
+  "cross_listed_codes": [],
+  "course_name": "Deep Learning for Low Resource NLP",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "DSAI"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "B",
+        "slots": [
+          {
+            "id": "B",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Rajesh Kumar Mundotiya"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "DSL504",
+    "expression": {
+      "course_code": "DSL504"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "DS504",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to Natural Language Processing: Language and Types of Language, Phonetics, Phonology, Morphology, Syntax, Semantics, Pragmatics, Discourse Analysis, WordNet, Tokens, Types, BPE, tf-idf, CBOW, Gram-based model, Similarities, Conditional Generation, Document Level Analysis. Introduction to Deep Learning: Discriminative and Generative models, Models with Latent Random Variables, Teacher forcing, Encoder-decoder models, Attention Mechanisms-Local, Global, Soft, Chunk, Self and Multi-head, ELMo, BERT, BART, GPT, Advanced Search, Adversarial Methods. Handling Low Resource: Data Augmentations, Fine-tuning, Transfer Learning, Meta Learning, Zero- Shot Learning, Multi-task, Multi-domain and Multi-lingual Learning, Prompting, Bias and Fairness. Applications of NLP: Opinion Mining, Sequence Labelling, Machine Translation- Inter-lingua, Statistical and Neural, Speech Recognition and Synthesis, Knowledge Base and Reasoning.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction to Natural Language Processing",
+        "topics": "Language and Types of Language, Phonetics, Phonology, Morphology, Syntax, Semantics, Pragmatics, Discourse Analysis, WordNet, Tokens, Types, BPE, tf-idf, CBOW, Gram-based model, Similarities, Conditional Generation, Document Level Analysis. Introduction to Deep Learning: Discriminative and Generative models, Models with Latent Random Variables, Teacher forcing, Encoder-decoder models, Attention Mechanisms-Local, Global, Soft, Chunk, Self and Multi-head, ELMo, BERT, BART, GPT, Advanced Search, Adversarial Methods. Handling Low Resource: Data Augmentations, Fine-tuning, Transfer Learning, Meta Learning, Zero- Shot Learning, Multi-task, Multi-domain and Multi-lingual Learning, Prompting, Bias and Fairness. Applications of NLP: Opinion Mining, Sequence Labelling, Machine Translation- Inter-lingua, Statistical and Neural, Speech Recognition and Synthesis, Knowledge Base and Reasoning"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "manual",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Natural Language Processing",
+        "score": null,
+        "nptel_ids": [
+          "106101007",
+          "106105158"
+        ],
+        "professors": [
+          "Prof. Pawan Goyal",
+          "Prof. Pushpak Bhattacharyya"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Deep Learning",
+        "score": null,
+        "nptel_ids": [
+          "106105215",
+          "106106184"
+        ],
+        "professors": [
+          "Prof. P.K. Biswas",
+          "Prof. Sudarshan Iyengar,Dr. Padmavati"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction to Natural Language Processing",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

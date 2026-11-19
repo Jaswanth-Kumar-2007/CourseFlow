@@ -1,0 +1,248 @@
+{
+  "id": 446,
+  "course_code": "MMP501",
+  "cross_listed_codes": [],
+  "course_name": "Material Characterization Laboratory",
+  "level": 5,
+  "nature": "P",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "0-0-4",
+    "lecture": 0,
+    "tutorial": 0,
+    "practical": 4
+  },
+  "credits": {
+    "min": 2,
+    "max": 2
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MMP303",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Optical Microscopy: Metallographic sample preparation through sampling, mounting, grinding, polishing and etching. One Ferrous Sample and one non-ferrous sample. quantitative metallography - volume fraction, grain size determination; X-ray Diffraction: Obtaining and Analysis of diffraction patterns for unknown material. Indexing the patterns, finding out the system and determination of lattice parameters. Determination of strain and crystallite size; Mechanical testing: Micro-indentation hardness, tensile and compressions tests. Analysing the results – obtaining YS, UTS, Ductility, etc. Obtaining true-stress strain data; Scanning Electron Microscopy: SEM observation of (i) Etched sample, (ii) Chemical Analysis by EDX, (iii) Fracture surface of the samples; operating conditions for various sample conditions to be noted and studied; Transmission Electron Microscopy: TEM sample preparation, TEM observation of thin foil of metallic samples - BF,DF, and selected area diffraction (SAED) pattern; Indexing of the SAED pattern and the determination of zone axis. The operating conditions (voltage, current, magnification, camera length etc.) to be noted and studied.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Optical Microscopy",
+        "topics": "Metallographic sample preparation through sampling, mounting, grinding, polishing and etching. One Ferrous Sample and one non-ferrous sample. quantitative metallography - volume fraction, grain size determination"
+      },
+      {
+        "index": 2,
+        "title": "X-ray Diffraction",
+        "topics": "Obtaining and Analysis of diffraction patterns for unknown material. Indexing the patterns, finding out the system and determination of lattice parameters. Determination of strain and crystallite size"
+      },
+      {
+        "index": 3,
+        "title": "Mechanical testing",
+        "topics": "Micro-indentation hardness, tensile and compressions tests. Analysing the results – obtaining YS, UTS, Ductility, etc. Obtaining true-stress strain data"
+      },
+      {
+        "index": 4,
+        "title": "Scanning Electron Microscopy",
+        "topics": "SEM observation of (i) Etched sample, (ii) Chemical Analysis by EDX, (iii) Fracture surface of the samples"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "operating conditions for various sample conditions to be noted and studied"
+      },
+      {
+        "index": 6,
+        "title": "Transmission Electron Microscopy",
+        "topics": "TEM sample preparation, TEM observation of thin foil of metallic samples - BF,DF, and selected area diffraction (SAED) pattern"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Indexing of the SAED pattern and the determination of zone axis. The operating conditions (voltage, current, magnification, camera length etc.) to be noted and studied"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": true,
+    "course_matches": [
+      {
+        "title": "Material Characterization",
+        "score": 0.503,
+        "nptel_ids": [
+          "113106034"
+        ],
+        "professors": [
+          "Dr. S. Sankaran"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Techniques of Material Characterization",
+        "score": 0.414,
+        "nptel_ids": [
+          "113105101"
+        ],
+        "professors": [
+          "Prof. Shibayan Roy"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Characterization of Materials",
+        "score": 0.406,
+        "nptel_ids": [
+          "115103030"
+        ],
+        "professors": [
+          "Dr. A. Perumal"
+        ],
+        "content_types": [
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.43,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "105106200",
+        "title": "Characterization of Construction Materials",
+        "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+        "modules_covered": [
+          2,
+          4
+        ]
+      },
+      {
+        "nptel_id": "113106034",
+        "title": "Material Characterization",
+        "professor": "Dr. S. Sankaran",
+        "modules_covered": [
+          4,
+          6
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Optical Microscopy",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "X-ray Diffraction",
+        "matches": [
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 3,
+            "topics": "X-ray diffraction",
+            "score": 0.298
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Mechanical testing",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Scanning Electron Microscopy",
+        "matches": [
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 4,
+            "topics": "6. Introduction to Scanning electron microscopy (SEM)",
+            "score": 0.406
+          },
+          {
+            "nptel_id": "105106200",
+            "nptel_title": "Characterization of Construction Materials",
+            "professor": "Prof. Piyush Chaunsali, Prof. Manu Santhanam",
+            "week": 8,
+            "topics": "Scanning electron microscopy",
+            "score": 0.37
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 6,
+        "title": "Transmission Electron Microscopy",
+        "matches": [
+          {
+            "nptel_id": "113106034",
+            "nptel_title": "Material Characterization",
+            "professor": "Dr. S. Sankaran",
+            "week": 10,
+            "topics": "16. Introduction to transmission electron microscopy (TEM)",
+            "score": 0.337
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

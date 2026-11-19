@@ -1,0 +1,269 @@
+{
+  "id": 281,
+  "course_code": "MAL501",
+  "cross_listed_codes": [],
+  "course_name": "Complex Analysis",
+  "level": 5,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "MSc"
+    ],
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "MSc",
+      "discipline": "MA",
+      "category": "PC",
+      "recommended_semester": 2,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "A",
+        "slots": [
+          {
+            "id": "A",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Bharat Talwar"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL402 or Equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL402"
+        },
+        {
+          "text": "Equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Complex numbers: Basic properties of complex numbers - complex planes - topology of the complex plane; Functions of a complex variable: Limits, continuity and complex differentiability - holomorphic functions - Cauchy Riemann equations - harmonic functions - elementary functions - some application of harmonic functions; Integration in complex plane: Contour integrals- antiderivatives - path independence - Cauchy-Goursat theorem - Cauchy's integral formula - consequences of Cauchy’s integral formulas- Liouville's theorem and the fundamental theorem of algebra - Morera’s theorem - open mapping theorem - maximum modulus principle; Sequences and series: Power series -Taylor and Laurent series - isolated singularities - zeros and poles - residues - residue theorems - the argument principle - Rouche’s theorem - evaluation of real integrals via contour integration; Conformal mappings: Mobius transformations - Schwarz lemma - automorphisms of the disc and upper half plane - Riemann mapping theorem.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Complex numbers",
+        "topics": "Basic properties of complex numbers - complex planes - topology of the complex plane"
+      },
+      {
+        "index": 2,
+        "title": "Functions of a complex variable",
+        "topics": "Limits, continuity and complex differentiability - holomorphic functions - Cauchy Riemann equations - harmonic functions - elementary functions - some application of harmonic functions"
+      },
+      {
+        "index": 3,
+        "title": "Integration in complex plane",
+        "topics": "Contour integrals- antiderivatives - path independence - Cauchy-Goursat theorem - Cauchy's integral formula - consequences of Cauchy’s integral formulas- Liouville's theorem and the fundamental theorem of algebra - Morera’s theorem - open mapping theorem - maximum modulus principle"
+      },
+      {
+        "index": 4,
+        "title": "Sequences and series",
+        "topics": "Power series -Taylor and Laurent series - isolated singularities - zeros and poles - residues - residue theorems - the argument principle - Rouche’s theorem - evaluation of real integrals via contour integration"
+      },
+      {
+        "index": 5,
+        "title": "Conformal mappings",
+        "topics": "Mobius transformations - Schwarz lemma - automorphisms of the disc and upper half plane - Riemann mapping theorem"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Complex Analysis",
+        "score": 0.645,
+        "nptel_ids": [
+          "111103070",
+          "111106141",
+          "111107056"
+        ],
+        "professors": [
+          "Dr. A. Swaminathan, Dr. V. K. Katiyar",
+          "Prof. P. A. S. Sree Krishna",
+          "Prof. Pranav Haridas"
+        ],
+        "content_types": [
+          "Video",
+          "Web"
+        ]
+      }
+    ],
+    "module_coverage": 0.8,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "111106141",
+        "title": "Complex Analysis",
+        "professor": "Prof. Pranav Haridas",
+        "modules_covered": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "nptel_id": "111106142",
+        "title": "Real Analysis I",
+        "professor": "Prof. Jaikrishnan J",
+        "modules_covered": [
+          2,
+          4
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Complex numbers",
+        "matches": [
+          {
+            "nptel_id": "111106141",
+            "nptel_title": "Complex Analysis",
+            "professor": "Prof. Pranav Haridas",
+            "week": 1,
+            "topics": "Algebra and Topology of the complex plane",
+            "score": 0.447
+          },
+          {
+            "nptel_id": "111106141",
+            "nptel_title": "Complex Analysis",
+            "professor": "Prof. Pranav Haridas",
+            "week": 2,
+            "topics": "Geometry of the complex plane, Complex differentiation",
+            "score": 0.295
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Functions of a complex variable",
+        "matches": [
+          {
+            "nptel_id": "111106142",
+            "nptel_title": "Real Analysis I",
+            "professor": "Prof. Jaikrishnan J",
+            "week": 11,
+            "topics": "The Elementary Functions",
+            "score": 0.31
+          },
+          {
+            "nptel_id": "111106141",
+            "nptel_title": "Complex Analysis",
+            "professor": "Prof. Pranav Haridas",
+            "week": 4,
+            "topics": "Harmonic functions, Mbius transformations",
+            "score": 0.253
+          },
+          {
+            "nptel_id": "111106141",
+            "nptel_title": "Complex Analysis",
+            "professor": "Prof. Pranav Haridas",
+            "week": 3,
+            "topics": "Power series and its convergence, Cauchy-Riemann equations",
+            "score": 0.234
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Integration in complex plane",
+        "matches": [
+          {
+            "nptel_id": "111106141",
+            "nptel_title": "Complex Analysis",
+            "professor": "Prof. Pranav Haridas",
+            "week": 7,
+            "topics": "Cauchy integral formula, Cauchy's inequalities and other consequences",
+            "score": 0.297
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": "Sequences and series",
+        "matches": [
+          {
+            "nptel_id": "111106141",
+            "nptel_title": "Complex Analysis",
+            "professor": "Prof. Pranav Haridas",
+            "week": 10,
+            "topics": "The residue theorem, Argument principle, Rouche's theorem",
+            "score": 0.368
+          },
+          {
+            "nptel_id": "111106142",
+            "nptel_title": "Real Analysis I",
+            "professor": "Prof. Jaikrishnan J",
+            "week": 3,
+            "topics": "Sequences and Series",
+            "score": 0.272
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title": "Conformal mappings",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

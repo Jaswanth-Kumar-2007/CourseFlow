@@ -1,0 +1,207 @@
+{
+  "id": 356,
+  "course_code": "BML611",
+  "cross_listed_codes": [],
+  "course_name": "Biomicrofluidics and Lab-on-Chip",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction to Biomicrofluidics, Engineers’ guide to the cell, Fluidics in living systems and mechanobiology, Pressure driven flows, Surface tension driven flows, Modulating surface tension, Lab on a CD, Introduction to Electro-kinetics. Fabrication of microfluidic devices; Flow control using pumps and valves; Droplet generation and manipulation; Microfluidic cell culture, On-chip cellular assay techniques, Microfluidics for understanding biology, Organ-on-a-chip, Lab-on-a-chip for genetic analysis, Microfluidic technology for monoclonal antibody production, Microelectronic-fabrication processes, paper-based microfluidics and its applications in diagnostics. Microfluidics for health care.",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to Biomicrofluidics, Engineers’ guide to the cell, Fluidics in living systems and mechanobiology, Pressure driven flows, Surface tension driven flows, Modulating surface tension, Lab on a CD, Introduction to Electro-kinetics. Fabrication of microfluidic devices"
+      },
+      {
+        "index": 2,
+        "title": null,
+        "topics": "Flow control using pumps and valves"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Droplet generation and manipulation"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Microfluidic cell culture, On-chip cellular assay techniques, Microfluidics for understanding biology, Organ-on-a-chip, Lab-on-a-chip for genetic analysis, Microfluidic technology for monoclonal antibody production, Microelectronic-fabrication processes, paper-based microfluidics and its applications in diagnostics. Microfluidics for health care"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Biomicrofluidics",
+        "score": 0.489,
+        "nptel_ids": [
+          "102105068"
+        ],
+        "professors": [
+          "Prof. Suman Chakraborty, Prof. Tapas Kumar Maiti"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Microfluidics",
+        "score": 0.388,
+        "nptel_ids": [
+          "112106169"
+        ],
+        "professors": [
+          "Dr. Ashis Kumar Sen"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.75,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "102105068",
+        "title": "Biomicrofluidics",
+        "professor": "Prof. Suman Chakraborty, Prof. Tapas Kumar Maiti",
+        "modules_covered": [
+          1,
+          4
+        ]
+      },
+      {
+        "nptel_id": "103103134",
+        "title": "Multiphase Microfluidics",
+        "professor": "Dr. Raghvendra Gupta",
+        "modules_covered": [
+          3
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102105068",
+            "nptel_title": "Biomicrofluidics",
+            "professor": "Prof. Suman Chakraborty, Prof. Tapas Kumar Maiti",
+            "week": 1,
+            "topics": "Introduction to Biomicrofluidics Engineers' guide to the cell Fluidics in living systems and mechanobiology Pressure driven flows",
+            "score": 0.697
+          },
+          {
+            "nptel_id": "102105068",
+            "nptel_title": "Biomicrofluidics",
+            "professor": "Prof. Suman Chakraborty, Prof. Tapas Kumar Maiti",
+            "week": 2,
+            "topics": "Surface tension driven flows Modulating surface tension Lab on a CD Introduction to Electrokinetics",
+            "score": 0.595
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "103103134",
+            "nptel_title": "Multiphase Microfluidics",
+            "professor": "Dr. Raghvendra Gupta",
+            "week": 5,
+            "topics": "Bubble and droplet generation; annular and slug-annular flow regimes",
+            "score": 0.288
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "102105068",
+            "nptel_title": "Biomicrofluidics",
+            "professor": "Prof. Suman Chakraborty, Prof. Tapas Kumar Maiti",
+            "week": 4,
+            "topics": "Organ-on-a-chip Lab-on-a-chip for genetic analysis Microfluidic technology for monoclonal antibody production",
+            "score": 0.6
+          },
+          {
+            "nptel_id": "102105068",
+            "nptel_title": "Biomicrofluidics",
+            "professor": "Prof. Suman Chakraborty, Prof. Tapas Kumar Maiti",
+            "week": 3,
+            "topics": "Microfluidic cell culture On-chip cellular assay techniques Microfluidics for understanding biology",
+            "score": 0.597
+          }
+        ]
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

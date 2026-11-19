@@ -1,0 +1,123 @@
+{
+  "id": 497,
+  "course_code": "PHL613",
+  "cross_listed_codes": [],
+  "course_name": "Quantum Materials and Devices: Fundamentals and Applications",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "PHL508 or equivalent",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "PHL508"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "PHL508",
+      "percentage": 20
+    },
+    {
+      "course_code": "MML556",
+      "percentage": 15
+    },
+    {
+      "course_code": "MML351",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Module 1: Basics of band theory - Band theory: Metals - Semiconductors – Insulators, Band structure and its influence on electronic and optical properties, Basics of magnetism in solids. Module 2: Correlated systems - Breakdown of the band theory picture, introduction to electron – electron interactions, Brief overview of the Hubbard model, Mott insulators and key experimental signatures. Module 3: Quantum Transport Phenomena - Energy and length scales in transport, Diffusive vs. ballistic transport, Conductance quantization, Overview of quantum materials and their significance. Module 4: Two-Dimensional Systems - Graphene: structure and properties (single and few layers), Transition Metal Dichalcogenides (TMDs): electronic and optical properties, 2D heterostructures and Twistronics (Moiré physics and flat bands), Experimental probes: STM, ARPES, Raman. Module 5: Quantum Dots - Coulomb blockade and single quantum dots, Zeeman splitting and spin filtering, Kondo effect and quantum coherence. Module 6: Superconductivity and Quantum Devices - Outlines of BCS and Ginzburg-Landau theory, AC and DC Josephson effects, Survey of superconducting devices for quantum technologies. Module 7: Materials to Devices - Material growth techniques: Molecular Beam Epitaxy (MBE), Chemical Vapor Deposition (CVD), Pulsed Laser Deposition (PLD). Device fabrication fundamentals: lithography, etching, bonding, and packaging.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "topics": "Basics of band theory - Band theory: Metals - Semiconductors – Insulators, Band structure and its influence on electronic and optical properties, Basics of magnetism in solids. Module 2: Correlated systems - Breakdown of the band theory picture, introduction to electron – electron interactions, Brief overview of the Hubbard model, Mott insulators and key experimental signatures. Module 3: Quantum Transport Phenomena - Energy and length scales in transport, Diffusive vs. ballistic transport, Conductance quantization, Overview of quantum materials and their significance. Module 4: Two-Dimensional Systems - Graphene: structure and properties (single and few layers), Transition Metal Dichalcogenides (TMDs): electronic and optical properties, 2D heterostructures and Twistronics (Moiré physics and flat bands), Experimental probes: STM, ARPES, Raman. Module 5: Quantum Dots - Coulomb blockade and single quantum dots, Zeeman splitting and spin filtering, Kondo effect and quantum coherence. Module 6: Superconductivity and Quantum Devices - Outlines of BCS and Ginzburg-Landau theory, AC and DC Josephson effects, Survey of superconducting devices for quantum technologies. Module 7: Materials to Devices - Material growth techniques: Molecular Beam Epitaxy (MBE), Chemical Vapor Deposition (CVD), Pulsed Laser Deposition (PLD). Device fabrication fundamentals: lithography, etching, bonding, and packaging"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Fundamentals of electronic materials and devices",
+        "score": 0.424,
+        "nptel_ids": [
+          "113106065"
+        ],
+        "professors": [
+          "Prof. Parasuraman Swaminathan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Module 1",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

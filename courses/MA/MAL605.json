@@ -1,0 +1,146 @@
+{
+  "id": 284,
+  "course_code": "MAL605",
+  "cross_listed_codes": [],
+  "course_name": "Topics in nonlinear analysis",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "MA"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Pawan Kumar Mishra"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "MAL402 or equivalent, MAL502 or equivalent.",
+    "expression": {
+      "any_of": [
+        {
+          "course_code": "MAL402"
+        },
+        {
+          "text": "equivalent, MAL502"
+        },
+        {
+          "text": "equivalent"
+        }
+      ]
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MA511",
+      "percentage": 100
+    }
+  ],
+  "syllabus": {
+    "raw": "Distribution Theory: Test functions and distributions - differentiation, multiplication, convolution, Fourier transform of distributions - Schwartz spaces-tempered distributions. Sobolev Spaces: Review of Lebesgue spaces - definition of Sobolev Spaces - approximation by smooth functions - extension - embedding and compactness theorems - dual spaces and trace theory. Weak Solutions of boundary value problems: Calculus in normed linear space - Abstract variational problems - Stampacchia and Lax-Milgram theorems - and its applications in elliptic boundary value problems. Courses offered in the Discipline of Mechanical Engineering",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Distribution Theory",
+        "topics": "Test functions and distributions - differentiation, multiplication, convolution, Fourier transform of distributions - Schwartz spaces-tempered distributions. Sobolev Spaces: Review of Lebesgue spaces - definition of Sobolev Spaces - approximation by smooth functions - extension - embedding and compactness theorems - dual spaces and trace theory. Weak Solutions of boundary value problems: Calculus in normed linear space - Abstract variational problems - Stampacchia and Lax-Milgram theorems - and its applications in elliptic boundary value problems. Courses offered in the Discipline of Mechanical Engineering"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Topics in Nonlinear Dynamics",
+        "score": 0.498,
+        "nptel_ids": [
+          "115106059"
+        ],
+        "professors": [
+          "Prof. V. Balakrishnan"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      },
+      {
+        "title": "Nonlinear System Analysis",
+        "score": 0.471,
+        "nptel_ids": [
+          "108106162"
+        ],
+        "professors": [
+          "Prof. Ramkrishna Pasumarthy, Dr. Arun D. Mahindrakar"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Distribution Theory",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

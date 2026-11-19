@@ -1,0 +1,186 @@
+{
+  "id": 363,
+  "course_code": "CYL400",
+  "cross_listed_codes": [],
+  "course_name": "Chemical Kinetics and Surface Science",
+  "level": 4,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "CYL100",
+      "percentage": 10
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction to chemical Kinetics, Chain reactions (free radical reaction, polymerization), Enzyme reaction, Inhibition kinetics; Temperature dependence of reaction rate: Linear and non-linear Arrhenius equation, Interpretation of Arrhenius parameters Various theories of unimolecular reactions, Potential energy surfaces for bimolecular reactions; Collision theory. Transition state theory, Activation/thermodynamic parameters, Erying equation; Kinetics in the excited state: Jablonski diagram, Kinetics of Unimolecular and bimolecular photophysical and photochemical processes, Quantum yield calculation, Excited state lifetime-quenching constant, Resonance energy transfer rates (RET), Rate and efficiency of RET; Dynamics of electron transfer, Solvent reorganization energy, Marcus theory of electron transfer; Importance of interfaces (solid-solid, solid-gas), adsorption isotherms, surface charge and zeta potentials, surface tension; Surface of nanostructured materials, Organic solid state materials, fullerenes, carbon nanotubes and graphene, Surface reactions, Introduction to surface characterization techniques (SEM, XPS, UPS, LEED).",
+    "modules": [
+      {
+        "index": 1,
+        "title": null,
+        "topics": "Introduction to chemical Kinetics, Chain reactions (free radical reaction, polymerization), Enzyme reaction, Inhibition kinetics"
+      },
+      {
+        "index": 2,
+        "title": "Temperature dependence of reaction rate",
+        "topics": "Linear and non-linear Arrhenius equation, Interpretation of Arrhenius parameters Various theories of unimolecular reactions, Potential energy surfaces for bimolecular reactions"
+      },
+      {
+        "index": 3,
+        "title": null,
+        "topics": "Collision theory. Transition state theory, Activation/thermodynamic parameters, Erying equation"
+      },
+      {
+        "index": 4,
+        "title": "Kinetics in the excited state",
+        "topics": "Jablonski diagram, Kinetics of Unimolecular and bimolecular photophysical and photochemical processes, Quantum yield calculation, Excited state lifetime-quenching constant, Resonance energy transfer rates (RET), Rate and efficiency of RET"
+      },
+      {
+        "index": 5,
+        "title": null,
+        "topics": "Dynamics of electron transfer, Solvent reorganization energy, Marcus theory of electron transfer"
+      },
+      {
+        "index": 6,
+        "title": null,
+        "topics": "Importance of interfaces (solid-solid, solid-gas), adsorption isotherms, surface charge and zeta potentials, surface tension"
+      },
+      {
+        "index": 7,
+        "title": null,
+        "topics": "Surface of nanostructured materials, Organic solid state materials, fullerenes, carbon nanotubes and graphene, Surface reactions, Introduction to surface characterization techniques (SEM, XPS, UPS, LEED)"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Chemical kinetics and transition state theory",
+        "score": 0.383,
+        "nptel_ids": [
+          "104101128"
+        ],
+        "professors": [
+          "Prof. Amber Jain"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.14,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104106094",
+        "title": "Advanced Chemical Thermodynamics and Kinetics",
+        "professor": "Prof.Arijit Kumar De",
+        "modules_covered": [
+          5
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Temperature dependence of reaction rate",
+        "matches": []
+      },
+      {
+        "index": 3,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": "Kinetics in the excited state",
+        "matches": []
+      },
+      {
+        "index": 5,
+        "title": null,
+        "matches": [
+          {
+            "nptel_id": "104106094",
+            "nptel_title": "Advanced Chemical Thermodynamics and Kinetics",
+            "professor": "Prof.Arijit Kumar De",
+            "week": 9,
+            "topics": "Introduction to solution phase reaction dynamics: Cage effect, Diffusion controlled reactions, Polar solvation, Marcus theory of electron transfer.",
+            "score": 0.314
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title": null,
+        "matches": []
+      },
+      {
+        "index": 7,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

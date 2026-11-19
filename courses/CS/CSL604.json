@@ -1,0 +1,149 @@
+{
+  "id": 162,
+  "course_code": "CSL604",
+  "cross_listed_codes": [],
+  "course_name": "Mobile and Wireless Networks",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": [
+      "CSE"
+    ]
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "Winter"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "M",
+        "slots": [
+          {
+            "id": "M",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Anand M. Baswade"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "EE529",
+      "percentage": 15
+    },
+    {
+      "course_code": "EE577",
+      "percentage": 20
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Overview of the electromagnetic spectrum, Standardization bodies (3GPP and non-3GPP like IEEE), and their technologies. Wireless LANs: Brief overview on Evolution of IEEE 802.11 a/b/g/n/ac/ad/ax, MAC protocol (CSMA/CA), QoS enhancements: 802.11e (EDCA), Wi-Fi security, Rate adaption algorithms, Power saving, Dynamic Frequency selection, Hidden/expose terminal problem (use of RTS/CTS), Frame aggregation, Transmission Opportunity (TXOP), Wi-Hi Security (WPA, WPA2, WPA3). Cellular Networks: Brief overview on the evolution of cellular networks, 3GPP Standardization process, 4G/5G protocol stack, Frame structure, Scheduling, handover management, Heterogenous Networks, Cloud-Radio Access Networks (C-RAN), Integrated Access and Backhaul (IAB), 4G/5GSecurity. Coexistence of cellular and Wi-Fi networks: 4G/5Gin Unlicensed Spectrum (LTE-U/NR-U), 3GPP standardization activities in unlicensed spectrum, Licensed Assisted Access (LAA), LTE-Wi-Fi Interworking (LWA), and Coexistence, Multi-Numerology in NR-U and its effect on fairness. Advanced Topics: Non-terrestrial Networks, Satellite Communication Architecture, Integrated Terrestrial and Non-terrestrial Networks, and beyond 5G networks and systems. Tool-set: NS-3, NR- U Simulator, Wireshark, Open Wi-Fi, and Open Air lnterface (OAI).",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Overview of the electromagnetic spectrum, Standardization bodies (3GPP and non-3GPP like IEEE), and their technologies. Wireless LANs: Brief overview on Evolution of IEEE 802.11 a/b/g/n/ac/ad/ax, MAC protocol (CSMA/CA), QoS enhancements: 802.11e (EDCA), Wi-Fi security, Rate adaption algorithms, Power saving, Dynamic Frequency selection, Hidden/expose terminal problem (use of RTS/CTS), Frame aggregation, Transmission Opportunity (TXOP), Wi-Hi Security (WPA, WPA2, WPA3). Cellular Networks: Brief overview on the evolution of cellular networks, 3GPP Standardization process, 4G/5G protocol stack, Frame structure, Scheduling, handover management, Heterogenous Networks, Cloud-Radio Access Networks (C-RAN), Integrated Access and Backhaul (IAB), 4G/5GSecurity. Coexistence of cellular and Wi-Fi networks: 4G/5Gin Unlicensed Spectrum (LTE-U/NR-U), 3GPP standardization activities in unlicensed spectrum, Licensed Assisted Access (LAA), LTE-Wi-Fi Interworking (LWA), and Coexistence, Multi-Numerology in NR-U and its effect on fairness. Advanced Topics: Non-terrestrial Networks, Satellite Communication Architecture, Integrated Terrestrial and Non-terrestrial Networks, and beyond 5G networks and systems. Tool-set: NS-3, NR- U Simulator, Wireshark, Open Wi-Fi, and Open Air lnterface (OAI)"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List of courses V.1.pdf",
+      "Course_of_Study.pdf",
+      "Common Time Table.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Wireless Ad Hoc and Sensor Networks",
+        "score": 0.353,
+        "nptel_ids": [
+          "106105160"
+        ],
+        "professors": [
+          "Prof. Sudip Misra"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "partial",
+    "matches": [
+      {
+        "title": "Mobile and Wireless Communication (In Hindi)",
+        "score": 0.398,
+        "swayam_id": "ntr26_ed151",
+        "national_coordinator": "NITTTR",
+        "host_institute": "NATIONAL INSTITUTE OF TECHNICAL TEACHERS TRAINING AND RESEARCH, CHENNAI",
+        "instructors": "Dr. Garima Saini",
+        "credits": 3,
+        "weeks": 8,
+        "level": [
+          "UG",
+          "PG",
+          "CERTIFICATE",
+          "DIPLOMA",
+          "SCHOOL"
+        ],
+        "instruction_language": "Hindi",
+        "start_date": "2026-07-20",
+        "end_date": "2026-10-31",
+        "url": "https://onlinecourses.swayam2.ac.in/ntr26_ed151/preview"
+      }
+    ]
+  }
+}

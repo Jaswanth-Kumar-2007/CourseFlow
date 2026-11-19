@@ -1,0 +1,110 @@
+{
+  "id": 476,
+  "course_code": "MEL659",
+  "cross_listed_codes": [],
+  "course_name": "Advanced Materials and Processing",
+  "level": 6,
+  "nature": "L",
+  "delivery_mode": "NA",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": "NA",
+    "disciplines": "NA"
+  },
+  "curriculum_placements": "NA",
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "unoffered",
+      "lecture_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": "NA"
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": [
+    {
+      "course_code": "MML204",
+      "percentage": 15
+    }
+  ],
+  "syllabus": {
+    "raw": "Introduction: Crystal structure – defects – dislocations – plastic deformation. Equilibrium Phase diagram Fe-Fe3C phase diagram – TTT diagrams. Heat treatment: Types – effect on materials microstructure and performance. Reference of Ferrous and non-ferrous alloys. Metallography: Sample preparation methods – Microscopy – Diffraction – Spectroscopy. Strengthening Mechanisms: Dislocation-based – Grain boundary based – solid-solution – based – precipitation-based. Softening Mechanisms: Recovery – Recrystallization – Grain-growth. Physical metallurgy of advanced materials: Ferrous alloys – light -weight alloys – Super-alloys. Advanced Processing techniques: Severe plastic deformation – Advanced coating – Additive Manufacturing. Case studies on advancement in development and application of advanced materials shall be discussed by students.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Crystal structure – defects – dislocations – plastic deformation. Equilibrium Phase diagram Fe-Fe3C phase diagram – TTT diagrams. Heat treatment: Types – effect on materials microstructure and performance. Reference of Ferrous and non-ferrous alloys. Metallography: Sample preparation methods – Microscopy – Diffraction – Spectroscopy. Strengthening Mechanisms: Dislocation-based – Grain boundary based – solid-solution – based – precipitation-based. Softening Mechanisms: Recovery – Recrystallization – Grain-growth. Physical metallurgy of advanced materials: Ferrous alloys – light -weight alloys – Super-alloys. Advanced Processing techniques: Severe plastic deformation – Advanced coating – Additive Manufacturing. Case studies on advancement in development and application of advanced materials shall be discussed by students"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "strong",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Advanced Materials and Processes",
+        "score": 0.506,
+        "nptel_ids": [
+          "113105057",
+          "113105081"
+        ],
+        "professors": [
+          "Prof. B.S. Murty",
+          "Prof. Jayanta Das"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.0,
+    "best_nptel_courses": [],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}

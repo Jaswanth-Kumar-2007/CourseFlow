@@ -1,0 +1,202 @@
+{
+  "id": 125,
+  "course_code": "MML303",
+  "cross_listed_codes": [],
+  "course_name": "Polymeric Materials and Engineering",
+  "level": 3,
+  "nature": "L",
+  "delivery_mode": "offline",
+  "ltp": {
+    "raw": "3-0-0",
+    "lecture": 3,
+    "tutorial": 0,
+    "practical": 0
+  },
+  "credits": {
+    "min": 3,
+    "max": 3
+  },
+  "eligibility": {
+    "programs": [
+      "BTech"
+    ],
+    "disciplines": [
+      "MSME"
+    ]
+  },
+  "curriculum_placements": [
+    {
+      "program": "BTech",
+      "discipline": "MSME",
+      "category": "PC",
+      "recommended_semester": 5,
+      "mandatory": true
+    }
+  ],
+  "offerings": [
+    {
+      "term": {
+        "academic_year": "NA",
+        "semester_type": "NA"
+      },
+      "status": "offered",
+      "lecture_slot": {
+        "raw": "F/SD-1 212/213",
+        "slots": [
+          {
+            "id": "F",
+            "occurrences": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "venues": [
+          "SD-1 212/213"
+        ]
+      },
+      "tutorial_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "lab_slot": {
+        "raw": "NA",
+        "slots": "NA",
+        "venues": "NA"
+      },
+      "instructors": [
+        "Dr. Sanjib Banerjee"
+      ]
+    }
+  ],
+  "prerequisites": {
+    "raw": "None",
+    "expression": {
+      "text": "None"
+    }
+  },
+  "overlaps": "NA",
+  "syllabus": {
+    "raw": "Introduction: Introduction to “soft” materials. Brief chemical structure/bonding/organic chemistry review. What is a polymer, Fundamental overarching concepts of polymer chemistry and material properties, nomenclature; Polymer Synthesis: Addition polymerization, Step-growth polymerization, condensation reactions, radical polymerization, ionic polymerization, polymerization mechanisms and statistics; Polymer properties: Structure, properties and applications of different polymers; Conducting polymers, stimuli responsive polymers and biopolymers.",
+    "modules": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "topics": "Introduction to “soft” materials. Brief chemical structure/bonding/organic chemistry review. What is a polymer, Fundamental overarching concepts of polymer chemistry and material properties, nomenclature"
+      },
+      {
+        "index": 2,
+        "title": "Polymer Synthesis",
+        "topics": "Addition polymerization, Step-growth polymerization, condensation reactions, radical polymerization, ionic polymerization, polymerization mechanisms and statistics"
+      },
+      {
+        "index": 3,
+        "title": "Polymer properties",
+        "topics": "Structure, properties and applications of different polymers"
+      },
+      {
+        "index": 4,
+        "title": null,
+        "topics": "Conducting polymers, stimuli responsive polymers and biopolymers"
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      "List_of_courses_V4.pdf",
+      "Common Time Table.pdf",
+      "Course_of_Study.pdf"
+    ]
+  },
+  "nptel": {
+    "confidence": "partial",
+    "is_lab": false,
+    "course_matches": [
+      {
+        "title": "Polymer Process Engineering",
+        "score": 0.355,
+        "nptel_ids": [
+          "103107221"
+        ],
+        "professors": [
+          "Prof. Shishir Sinha"
+        ],
+        "content_types": [
+          "Video"
+        ]
+      }
+    ],
+    "module_coverage": 0.25,
+    "best_nptel_courses": [
+      {
+        "nptel_id": "104105124",
+        "title": "Introduction to Polymer Science",
+        "professor": "Dr. D. Dhara",
+        "modules_covered": [
+          2
+        ]
+      },
+      {
+        "nptel_id": "103107221",
+        "title": "Polymer Process Engineering",
+        "professor": "Prof. Shishir Sinha",
+        "modules_covered": [
+          2
+        ]
+      }
+    ],
+    "module_matches": [
+      {
+        "index": 1,
+        "title": "Introduction",
+        "matches": []
+      },
+      {
+        "index": 2,
+        "title": "Polymer Synthesis",
+        "matches": [
+          {
+            "nptel_id": "104105124",
+            "nptel_title": "Introduction to Polymer Science",
+            "professor": "Dr. D. Dhara",
+            "week": 2,
+            "topics": "Synthesis of Polymers: Step-Growth Polymerization, Radical Chain Polymerization",
+            "score": 0.391
+          },
+          {
+            "nptel_id": "104105124",
+            "nptel_title": "Introduction to Polymer Science",
+            "professor": "Dr. D. Dhara",
+            "week": 3,
+            "topics": "Synthesis of Polymers: Radical Chain Polymerization (cont.), Controlled Radical Polymerization, Emulsion Polymerization.",
+            "score": 0.274
+          },
+          {
+            "nptel_id": "103107221",
+            "nptel_title": "Polymer Process Engineering",
+            "professor": "Prof. Shishir Sinha",
+            "week": 6,
+            "topics": "chemical reaction engineering in polymers (condensation polymerization, addition polymerization, copolymerization)",
+            "score": 0.266
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Polymer properties",
+        "matches": []
+      },
+      {
+        "index": 4,
+        "title": null,
+        "matches": []
+      }
+    ]
+  },
+  "swayam": {
+    "confidence": "none",
+    "matches": []
+  }
+}
