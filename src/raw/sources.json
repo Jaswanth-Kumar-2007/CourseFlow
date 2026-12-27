@@ -1,0 +1,19 @@
+{
+  "_help": "Optional. Tell the pipeline what a PDF is and which semester a course list belongs to when the file name does not say. Preferred: put it in the file name, e.g. 'List of courses Winter 2026-27.pdf'. semester_type is Monsoon or Winter (any capitalisation), academic_year looks like 2026-27.",
+  "files": {
+    "List_of_courses_V4.pdf": {
+      "kind": "list",
+      "term": {
+        "semester_type": "NA",
+        "academic_year": "NA"
+      }
+    },
+    "List of courses V.1.pdf": {
+      "kind": "list",
+      "term": {
+        "semester_type": "Winter",
+        "academic_year": "NA"
+      }
+    }
+  }
+}

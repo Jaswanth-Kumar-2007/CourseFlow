@@ -1,0 +1,40 @@
+name: Test AI connection
+
+# Actions > Test AI connection > Run workflow.
+# Sends one tiny request to each AI provider whose key is stored as a repository secret and reports
+# SUCCESS or FAILED with the error. The job turns red when something failed. Keys are never printed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      provider:
+        description: "Which provider to test (all = every provider that has a key)"
+        type: choice
+        default: all
+        options: [all, nvidia, openrouter, gemini, xai, anthropic]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test the AI keys
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NVIDIA_MODEL: ${{ vars.NVIDIA_MODEL }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          XAI_MODEL: ${{ vars.XAI_MODEL }}
+          AI_TEST_PROVIDER: ${{ inputs.provider == 'all' && '' || inputs.provider }}
+        run: node scripts/data/ai-test.mjs

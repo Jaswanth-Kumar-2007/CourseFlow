@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="t d" font-family="'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif">
+<title id="t">CourseFlow: from the college's semester PDF to a live timetable site</title>
+<desc id="d">Upload the semester course list PDF, extract text, parse with rules, let a free AI model fix hard rows, validate, review a pull request, and the website shows the new semester.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#1b1f4b"/></linearGradient>
+ <linearGradient id="ti" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <style>.flow{animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-18}}@media (prefers-reduced-motion:reduce){.flow{animation:none}}</style>
+</defs>
+<rect width="1280" height="460" rx="26" fill="url(#bg)"/>
+<circle cx="1180" cy="40" r="150" fill="#38bdf8" opacity=".06"/><circle cx="90" cy="430" r="170" fill="#a78bfa" opacity=".07"/>
+<text x="35" y="92" font-size="54" font-weight="800" fill="url(#ti)" letter-spacing="-1">CourseFlow</text>
+<text x="37" y="132" font-size="21" fill="#cbd5e1">Drop the semester's course-list PDF → get an updated timetable planner.</text>
+<text x="37" y="162" font-size="15" fill="#94a3b8">No hand-written JSON. Works with free AI APIs. Every change arrives as a pull request you can check.</text>
+<text x="37" y="197" font-size="12.5" font-weight="700" letter-spacing="2" fill="#64748b">WHAT HAPPENS AFTER YOU PUSH</text>
+<g>
+  <rect x="31" y="215" width="150" height="150" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/>
+  <circle cx="57" cy="243" r="14" fill="#38bdf8"/>
+  <text x="57" y="248" text-anchor="middle" font-size="14" font-weight="700" fill="#0b1220">1</text>
+  <text x="106" y="293" text-anchor="middle" font-size="19" font-weight="700" fill="#f1f5f9">Upload</text>
+  <text x="106" y="319" text-anchor="middle" font-size="12.5" fill="#94a3b8">PDF into</text>
+  <text x="106" y="337" text-anchor="middle" font-size="12.5" fill="#94a3b8">src/raw/</text>
+ </g><line class="flow" x1="184" y1="290" x2="200" y2="290" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 4"/><path d="M198 284 L206 290 L198 296" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g>
+  <rect x="209" y="215" width="150" height="150" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity=".55"/>
+  <circle cx="235" cy="243" r="14" fill="#38bdf8"/>
+  <text x="235" y="248" text-anchor="middle" font-size="14" font-weight="700" fill="#0b1220">2</text>
+  <text x="284" y="293" text-anchor="middle" font-size="19" font-weight="700" fill="#f1f5f9">Extract</text>
+  <text x="284" y="319" text-anchor="middle" font-size="12.5" fill="#94a3b8">text + tables</text>
+  <text x="284" y="337" text-anchor="middle" font-size="12.5" fill="#94a3b8">OCR if scanned</text>
+ </g><line class="flow" x1="362" y1="290" x2="378" y2="290" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 4"/><path d="M376 284 L384 290 L376 296" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g>
+  <rect x="387" y="215" width="150" height="150" rx="16" fill="#111c33" stroke="#34d399" stroke-opacity=".55"/>
+  <circle cx="413" cy="243" r="14" fill="#34d399"/>
+  <text x="413" y="248" text-anchor="middle" font-size="14" font-weight="700" fill="#0b1220">3</text>
+  <text x="462" y="293" text-anchor="middle" font-size="19" font-weight="700" fill="#f1f5f9">Rules</text>
+  <text x="462" y="319" text-anchor="middle" font-size="12.5" fill="#94a3b8">slots, credits,</text>
+  <text x="462" y="337" text-anchor="middle" font-size="12.5" fill="#94a3b8">instructors</text>
+ </g><line class="flow" x1="540" y1="290" x2="556" y2="290" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 4"/><path d="M554 284 L562 290 L554 296" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g>
+  <rect x="565" y="215" width="150" height="150" rx="16" fill="#111c33" stroke="#f59e0b" stroke-opacity=".55"/>
+  <circle cx="591" cy="243" r="14" fill="#f59e0b"/>
+  <text x="591" y="248" text-anchor="middle" font-size="14" font-weight="700" fill="#0b1220">4</text>
+  <text x="640" y="293" text-anchor="middle" font-size="19" font-weight="700" fill="#f1f5f9">AI assist</text>
+  <text x="640" y="319" text-anchor="middle" font-size="12.5" fill="#94a3b8">Gemini · OpenRouter</text>
+  <text x="640" y="337" text-anchor="middle" font-size="12.5" fill="#94a3b8">Grok · Nemotron</text>
+ </g><line class="flow" x1="718" y1="290" x2="734" y2="290" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 4"/><path d="M732 284 L740 290 L732 296" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g>
+  <rect x="743" y="215" width="150" height="150" rx="16" fill="#111c33" stroke="#34d399" stroke-opacity=".55"/>
+  <circle cx="769" cy="243" r="14" fill="#34d399"/>
+  <text x="769" y="248" text-anchor="middle" font-size="14" font-weight="700" fill="#0b1220">5</text>
+  <text x="818" y="293" text-anchor="middle" font-size="19" font-weight="700" fill="#f1f5f9">Validate</text>
+  <text x="818" y="319" text-anchor="middle" font-size="12.5" fill="#94a3b8">strict checks,</text>
+  <text x="818" y="337" text-anchor="middle" font-size="12.5" fill="#94a3b8">nothing bad saved</text>
+ </g><line class="flow" x1="896" y1="290" x2="912" y2="290" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 4"/><path d="M910 284 L918 290 L910 296" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g>
+  <rect x="921" y="215" width="150" height="150" rx="16" fill="#111c33" stroke="#a78bfa" stroke-opacity=".55"/>
+  <circle cx="947" cy="243" r="14" fill="#a78bfa"/>
+  <text x="947" y="248" text-anchor="middle" font-size="14" font-weight="700" fill="#0b1220">6</text>
+  <text x="996" y="293" text-anchor="middle" font-size="19" font-weight="700" fill="#f1f5f9">Pull request</text>
+  <text x="996" y="319" text-anchor="middle" font-size="12.5" fill="#94a3b8">you review &amp;</text>
+  <text x="996" y="337" text-anchor="middle" font-size="12.5" fill="#94a3b8">merge</text>
+ </g><line class="flow" x1="1074" y1="290" x2="1090" y2="290" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 4"/><path d="M1088 284 L1096 290 L1088 296" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g>
+  <rect x="1099" y="215" width="150" height="150" rx="16" fill="#111c33" stroke="#f472b6" stroke-opacity=".55"/>
+  <circle cx="1125" cy="243" r="14" fill="#f472b6"/>
+  <text x="1125" y="248" text-anchor="middle" font-size="14" font-weight="700" fill="#0b1220">7</text>
+  <text x="1174" y="293" text-anchor="middle" font-size="19" font-weight="700" fill="#f1f5f9">Website</text>
+  <text x="1174" y="319" text-anchor="middle" font-size="12.5" fill="#94a3b8">current term</text>
+  <text x="1174" y="337" text-anchor="middle" font-size="12.5" fill="#94a3b8">shown to students</text>
+ </g>
+<rect x="31" y="399" width="1218" height="46" rx="12" fill="#111c33" stroke="#334155"/>
+<text x="640" y="428" text-anchor="middle" font-size="15" fill="#cbd5e1">One list per semester:  <tspan font-weight="700" fill="#f1f5f9">src/raw/List of courses Winter 2026-27.pdf</tspan>   →   old terms are kept, the website switches to the newest term.</text>
+</svg>

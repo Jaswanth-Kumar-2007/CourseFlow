@@ -1,0 +1,4 @@
+{
+  "current_term": { "academic_year": "NA", "semester_type": "Winter" },
+  "note": "Updated by the data pipeline (npm run data:update). The app shows the offering that matches this term."
+}

@@ -17,6 +17,7 @@ h1,h2,h3,h4 { color: #1e293b; margin-top: 0; }
 .page-header { margin-bottom: 8px; }
 .page-header h1 { margin: 0; color: #1e293b; }
 .page-header p { margin: 4px 0 0; }
+.term-badge { display: inline-block; margin-top: 8px; padding: 3px 10px; border-radius: 999px; background: #e0e7ff; color: #3730a3; font-size: 12px; font-weight: 600; }
 .panel { background: #fff; border-radius: 10px; padding: 16px; margin: 14px 0; box-shadow: 0 2px 8px #00000012; }
 .status-panel { padding: 10px 14px; }
 .filters { display: flex; gap: 12px; flex-wrap: wrap; margin: 8px 0 12px; }
@@ -89,7 +90,7 @@ button.small { padding: 5px 10px; font-size: 13px; }
 }
 @media print {
   body { background:#fff; }
-  .sidebar, .sidebar-backdrop, .mobile-only, .controls-panel .controls-row, .controls-panel .nav-row, .actions, .page-header p, .status-panel { display:none !important; }
+  .sidebar, .sidebar-backdrop, .mobile-only, .controls-panel .controls-row, .controls-panel .nav-row, .actions, .page-header p, .term-badge, .status-panel { display:none !important; }
   .app-layout { display:block; }
   .main-content { padding:0; }
   .panel { box-shadow:none; padding:0; margin:8px 0; }

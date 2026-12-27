@@ -7,9 +7,15 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "data:update": "node --env-file-if-exists=.env scripts/data/update.mjs",
+    "data:seed": "node scripts/data/update.mjs --seed",
+    "data:validate": "node scripts/data/validate-cli.mjs",
+    "data:test": "node --test \"scripts/data/test/*.test.mjs\"",
+    "ai:test": "node --env-file-if-exists=.env scripts/data/ai-test.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

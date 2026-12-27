@@ -1,0 +1,28 @@
+{
+  "files": {
+    "Common Time Table.pdf": {
+      "sha256": "f79bcf12a193f68a423e7db97775d600a03339019fdb25e8fa09ba43bb0200dd",
+      "kind": "timetable"
+    },
+    "Course_of_Study.pdf": {
+      "sha256": "a2e622db6ad7ec54067c29577934641901b21f6c916e9b11603ba97c16501f9d",
+      "kind": "cos"
+    },
+    "List of courses V.1.pdf": {
+      "sha256": "46c227b2c9dee370145e8ae44f2875afc30c804b32b8cbe5d70beb2c8428b08c",
+      "kind": "list",
+      "term": {
+        "semester_type": "Winter",
+        "academic_year": "NA"
+      }
+    },
+    "List_of_courses_V4.pdf": {
+      "sha256": "6cb010d6f4ab0ebbf540d42c42ef0536b5e5a545f23791f7eac0700fb1dbbe5b",
+      "kind": "list",
+      "term": {
+        "semester_type": "NA",
+        "academic_year": "NA"
+      }
+    }
+  }
+}

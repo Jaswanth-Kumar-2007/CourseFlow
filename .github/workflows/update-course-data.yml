@@ -1,0 +1,118 @@
+name: Update course data
+
+# Drop new PDFs into src/raw/ (semester course list, Common Time Table, Course of Study) and push.
+# This workflow converts them into src/data/*.json and opens a pull request for you to review.
+# Manual run: Actions > Update course data > Run workflow. Use it after fixing an API key - files whose AI step
+# failed earlier are retried automatically.
+# Nothing is merged automatically.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/raw/**"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-process every PDF in src/raw, not just new or changed ones (a plain run already retries the AI step if it failed earlier)"
+        type: boolean
+        default: false
+      use_ai:
+        description: "Use the configured AI provider for curriculum placements and unreadable rows"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-course-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          npm ci
+          python -m pip install --upgrade pip
+          python -m pip install pdfplumber pytesseract
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends tesseract-ocr
+
+      - name: Pipeline tests
+        run: npm run data:test
+
+      - name: Convert PDFs to JSON
+        id: update
+        env:
+          # Set whichever free API keys you have as repository secrets; unset ones are skipped.
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Optional repository variables (Settings > Variables): provider order and model.
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          NVIDIA_MODEL: ${{ vars.NVIDIA_MODEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          XAI_MODEL: ${{ vars.XAI_MODEL }}
+        run: |
+          args=""
+          if [ "${{ inputs.force }}" = "true" ]; then args="$args --force"; fi
+          if [ "${{ inputs.use_ai }}" = "false" ]; then args="$args --no-ai"; fi
+          npm run data:update -- $args | tee "$RUNNER_TEMP/update.log"
+
+      - name: Validate and build
+        run: |
+          npm run data:validate
+          npm run build
+
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain -- src/data data)" ]; then
+            echo "Data is already up to date - no pull request needed."
+            exit 0
+          fi
+          branch="course-data/update-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add src/data data/sources.lock.json data/UPDATE_REPORT.md data/UPDATE_LOG.md
+          git commit -m "Update course data from src/raw PDFs"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Update course data from new PDFs" \
+            --body-file data/UPDATE_REPORT.md
+
+      # If anything above failed, write a line in the log book on main (only data/UPDATE_LOG.md changes,
+      # so this cannot re-trigger the workflow). If main is protected this step is allowed to fail.
+      - name: Record failure in the log book
+        if: failure()
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git checkout -f -B main origin/main
+          node scripts/data/log.mjs failed "workflow step failed - open the run for details, fix the PDF/key/settings and use Run workflow"
+          git add data/UPDATE_LOG.md
+          git commit -m "Log failed course-data run"
+          git push origin HEAD:main

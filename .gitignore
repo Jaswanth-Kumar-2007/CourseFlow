@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# course-data pipeline scratch space
+.data-work/
+
+# local secrets - never commit (copy .env.example to .env)
+.env
+.env.*
+!.env.example

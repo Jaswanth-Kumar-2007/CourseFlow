@@ -1,7 +1,7 @@
 import type { Course } from "../types/course";
 import { getCourseInstructors } from "../utils/slotParser";
 import { getSharedDisciplineBadges, isSharedCourse } from "../utils/discipline";
-import { getOfferingStatusInfo, getTimetableEligibility } from "../utils/offering";
+import { getOfferingStatusInfo, getTimetableEligibility, pickOffering } from "../utils/offering";
 
 type Props = {
   course: Course;
@@ -12,9 +12,7 @@ type Props = {
 };
 
 function slotText(course: Course, key: "lecture_slot" | "tutorial_slot" | "lab_slot") {
-  const off = course.offerings;
-  if (off === "NA" || !off?.[0]) return "NA";
-  const s = off[0][key];
+  const s = pickOffering(course)?.[key];
   if (!s || s === "NA") return "NA";
   return s.raw || "NA";
 }

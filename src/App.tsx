@@ -9,7 +9,7 @@ import ConflictWarning from "./components/ConflictWarning";
 import TimetableControls from "./components/TimetableControls";
 import { addCourse, removeCourse } from "./utils/scheduler";
 import { generateCombinations, totalsForCourses } from "./utils/timetableGenerator";
-import { getTimetableEligibility } from "./utils/offering";
+import { currentTermLabel, getTimetableEligibility } from "./utils/offering";
 import {
   buildDisciplineOptions,
   courseHasAnySemesterPlacement,
@@ -190,6 +190,7 @@ export default function App() {
           <div>
             <h1>Course Timetable</h1>
             <p className="muted">Weekly timetable updates automatically as you select courses.</p>
+            {currentTermLabel() && <span className="term-badge" title="Semester whose course list is currently loaded">Showing {currentTermLabel()} course offerings</span>}
           </div>
         </header>
 

@@ -1,6 +1,7 @@
 import slotConfig from "../data/timetableSlots.json";
 import type { DayName, Placement, ResolvedMeeting, SlotKind } from "../types/timetable";
 import type { Course } from "../types/course";
+import { pickOffering } from "./offering";
 import { getCourseInstructors, parseSlotField, slotFieldToClassType, type SlotField } from "./slotParser";
 
 type ShortSlotMap = Record<string, Record<string, { day: DayName; time: string }>>;
@@ -104,12 +105,11 @@ export function resolveCourses(courses: Course[]): ResolvedMeeting[] {
 
 export function getCourseSlotIssues(course: Course): string[] {
   const issues: string[] = [];
-  const offerings = course.offerings;
-  if (offerings === "NA" || !Array.isArray(offerings) || offerings.length === 0) {
+  const o = pickOffering(course);
+  if (!o) {
     issues.push("No offering/timetable information available");
     return issues;
   }
-  const o = offerings[0];
   const check = (label: string, field: SlotField) => {
     const slot = o[field];
     if (!slot || slot === "NA") return;

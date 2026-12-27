@@ -1,5 +1,6 @@
 import type { Course } from "../types/course";
 import slotConfig from "../data/timetableSlots.json";
+import { pickOffering } from "./offering";
 
 export type SlotField = "lecture_slot" | "tutorial_slot" | "lab_slot";
 
@@ -44,17 +45,13 @@ const KNOWN_SLOT_IDS = new Set([
 ]);
 
 export function getCourseSlotField(course: Course, field: SlotField) {
-  const offerings = course.offerings;
-  if (offerings === "NA" || !Array.isArray(offerings) || offerings.length === 0) return null;
-  const slot = offerings[0]?.[field];
+  const slot = pickOffering(course)?.[field];
   if (!slot || slot === "NA") return null;
   return slot;
 }
 
 export function getCourseInstructors(course: Course): string {
-  const offerings = course.offerings;
-  if (offerings === "NA" || !Array.isArray(offerings) || offerings.length === 0) return "NA";
-  const ins = offerings[0]?.instructors;
+  const ins = pickOffering(course)?.instructors;
   if (!ins || ins === "NA" || !Array.isArray(ins) || ins.length === 0) return "NA";
   return ins.join(", ");
 }
