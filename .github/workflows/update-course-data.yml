@@ -72,10 +72,12 @@ jobs:
           NVIDIA_MODEL: ${{ vars.NVIDIA_MODEL }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           XAI_MODEL: ${{ vars.XAI_MODEL }}
+          FORCE: ${{ inputs.force }}
+          USE_AI: ${{ inputs.use_ai }}
         run: |
           args=""
-          if [ "${{ inputs.force }}" = "true" ]; then args="$args --force"; fi
-          if [ "${{ inputs.use_ai }}" = "false" ]; then args="$args --no-ai"; fi
+          if [ "$FORCE" = "true" ]; then args="$args --force"; fi
+          if [ "$USE_AI" = "false" ]; then args="$args --no-ai"; fi
           npm run data:update -- $args | tee "$RUNNER_TEMP/update.log"
 
       - name: Validate and build

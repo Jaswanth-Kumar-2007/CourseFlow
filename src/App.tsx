@@ -63,7 +63,9 @@ export default function App() {
   const disciplineOptions = useMemo(() => buildDisciplineOptions(courses, program), [program]);
 
   useEffect(() => {
+    // Keep the chosen discipline valid when the programme changes (state follows another state).
     if (discipline && !disciplineOptions.some((d) => d.value === discipline)) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- resets the choice when the programme changes
       setDiscipline("");
     }
   }, [discipline, disciplineOptions]);
@@ -100,6 +102,7 @@ export default function App() {
   }, [program, discipline, semester]);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- drops selected courses that no longer fit the filters
     setSelectedCourses((prev) => {
       const next = prev.filter((c) => {
         const e = getTimetableEligibility(c);
@@ -127,6 +130,7 @@ export default function App() {
   const current = combinations[comboIndex] ?? combinations[0] ?? null;
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- go back to the first timetable when the list gets shorter
     if (comboIndex >= combinations.length) setComboIndex(0);
   }, [comboIndex, combinations.length]);
 

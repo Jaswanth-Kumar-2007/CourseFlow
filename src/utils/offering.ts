@@ -1,4 +1,4 @@
-import type { Course, Offering, OfferingTerm } from "../types/course";
+import type { Course, Maybe, Offering, OfferingTerm, SlotInfo } from "../types/course";
 import meta from "../data/meta.json";
 
 export type OfferingDisplayStatus = "Offered" | "Not Offered" | "Offering information unavailable";
@@ -47,7 +47,7 @@ export function getOfferingStatusInfo(course: Course): { label: OfferingDisplayS
   return { label: "Offering information unavailable", hasExplicitUnoffered, hasOffered, hasUnknown: true };
 }
 
-function slotHasAnySchedule(slot: any): boolean {
+function slotHasAnySchedule(slot: Maybe<SlotInfo> | undefined): boolean {
   if (!slot || slot === "NA") return false;
   const raw = typeof slot.raw === "string" ? slot.raw.trim() : "";
   const hasSlots = Array.isArray(slot.slots) && slot.slots.length > 0;
