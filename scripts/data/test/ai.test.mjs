@@ -9,7 +9,7 @@ const noWait = async () => {};
 test("providers are picked from the keys that exist, in order, with model overrides", () => {
   assert.deepEqual(resolveProviders({}), []);
   const all = resolveProviders({ GEMINI_API_KEY: "g", OPENROUTER_API_KEY: "o", XAI_API_KEY: "x" });
-  assert.deepEqual(all.map((p) => p.name), ["gemini", "openrouter", "xai"]);
+  assert.deepEqual([...new Set(all.map((p) => p.name))], ["gemini", "openrouter", "xai"]);
   const one = resolveProviders({ AI_PROVIDER: "openrouter", OPENROUTER_API_KEY: "o", AI_MODEL: "nvidia/some-nemotron:free" });
   assert.equal(one[0].model, "nvidia/some-nemotron:free");
   assert.deepEqual(resolveProviders({ AI_PROVIDER: "xai", GEMINI_API_KEY: "g" }), []);     // chosen provider has no key
@@ -55,7 +55,7 @@ test("an NVIDIA key pasted into the wrong variable is still found and used as NV
   assert.equal(env.NVIDIA_API_KEY, FAKE); assert.equal(env.OPENROUTER_API_KEY, ""); assert.equal(env.AI_PROVIDER, "nvidia");
   assert.match(notes[0], /OPENROUTER_API_KEY holds an NVIDIA key/);
   const p = resolveProviders({ AI_PROVIDER: "openrouter", OPENROUTER_API_KEY: FAKE, OPENROUTER_MODEL: "x:free" });
-  assert.equal(p.length, 1); assert.equal(p[0].name, "nvidia"); assert.equal(p[0].model, "nvidia/nemotron-3.5-super-vl-120b-a12b");
+  assert.equal(p.length, 2); assert.ok(p.every((x) => x.name === "nvidia")); assert.equal(p[0].model, "nvidia/nemotron-3.5-super-vl-120b-a12b");
   const direct = resolveProviders({ AI_PROVIDER: "nvidia", NVIDIA_API_KEY: FAKE, NVIDIA_MODEL: "nvidia/llama-3.1-nemotron-ultra-253b-v1" });
   assert.equal(direct[0].model, "nvidia/llama-3.1-nemotron-ultra-253b-v1");
 });
@@ -89,4 +89,25 @@ test("connection test reports SUCCESS / FAILED with a reason and never prints th
   const notJson = []; const rj = await runAiTest({ env: { NVIDIA_API_KEY: FAKE }, fetchImpl: async () => reply("Sure! I am fine."), log: (l) => notJson.push(l) });
   assert.equal(rj.ok, false); assert.match(notJson.join("\n"), /not JSON/);
   assert.ok(!redact(`x ${FAKE} y`, {}).includes(FAKE));
+});
+
+test("transient provider errors (502) are retried; a model list falls back to the next model", async () => {
+  let n = 0;
+  const flaky = async () => (++n < 3 ? reply('{"title":"Bad Gateway"}', 502) : reply('{"ok": true}'));
+  const r = await testProvider({ name: "nvidia", apiKey: FAKE, model: "m" }, { fetchImpl: flaky, env: {}, wait: async () => {} });
+  assert.equal(r.ok, true); assert.equal(n, 3);
+
+  const down = []; const rr = await runAiTest({ env: { NVIDIA_API_KEY: FAKE }, fetchImpl: async () => reply("Bad Gateway", 502), log: (l) => down.push(l), opts: { wait: async () => {} } });
+  const text = down.join("\n");
+  assert.equal(rr.ok, false); assert.match(text, /HTTP 502/); assert.match(text, /temporary/); assert.match(text, /after 3 tries/);
+
+  const ps = resolveProviders({ NVIDIA_API_KEY: FAKE });
+  assert.deepEqual(ps.map((p) => p.model), ["nvidia/nemotron-3.5-super-vl-120b-a12b", "nvidia/nemotron-3.5-lightning-30b-a3b"]);
+  assert.deepEqual(resolveProviders({ NVIDIA_API_KEY: FAKE, NVIDIA_MODEL: "a/b, c/d" }).map((p) => p.model), ["a/b", "c/d"]);
+
+  // first model returns 502, the second answers: the pipeline's ask() succeeds through the fallback
+  const seen = [];
+  const ask = makeAsk({ env: { NVIDIA_API_KEY: FAKE }, delayMs: 0, retries: 1, wait: async () => {}, fetchImpl: async (u, init) => { const m = JSON.parse(init.body).model; seen.push(m); return m.includes("super-vl") ? reply("x", 502) : reply('{"rows": []}'); } });
+  assert.deepEqual(await ask({ system: "s", prompt: "p", schema }), { rows: [] });
+  assert.ok(seen.some((m) => m.includes("lightning")));
 });

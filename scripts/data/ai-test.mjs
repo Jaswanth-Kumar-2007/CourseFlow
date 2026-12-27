@@ -4,7 +4,7 @@ import { appendFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { normalizeEnv, resolveProviders, testProvider } from "./ai.mjs";
 
-export async function runAiTest({ env = process.env, fetchImpl, log = console.log, only = env.AI_TEST_PROVIDER } = {}) {
+export async function runAiTest({ env = process.env, fetchImpl, log = console.log, only = env.AI_TEST_PROVIDER, opts } = {}) {
   const { notes } = normalizeEnv(env);
   const lines = [];
   const say = (l) => { lines.push(l); log(l); };
@@ -16,12 +16,15 @@ export async function runAiTest({ env = process.env, fetchImpl, log = console.lo
     say(`❌ FAILED  no API key found${only ? ` for "${only}"` : ""}. Set NVIDIA_API_KEY, OPENROUTER_API_KEY, GEMINI_API_KEY, XAI_API_KEY or ANTHROPIC_API_KEY (.env locally, repository secrets on GitHub).`);
     return { ok: false, lines };
   }
-  let allOk = true;
+  const worked = new Set(), tried = new Set();
   for (const p of providers) {
-    const r = await testProvider(p, { fetchImpl, env });
-    if (r.ok) say(`✅ SUCCESS  ${r.provider} · ${r.model} · answered in ${r.ms} ms`);
-    else { allOk = false; say(`❌ FAILED   ${r.provider} · ${r.model} · ${r.error}`); if (r.hint) say(`           → ${r.hint}`); }
+    tried.add(p.name);
+    const r = await testProvider(p, { fetchImpl, env, ...(opts ?? {}) });
+    if (r.ok) { worked.add(p.name); say(`✅ SUCCESS  ${r.provider} · ${r.model} · answered in ${r.ms} ms`); }
+    else { say(`❌ FAILED   ${r.provider} · ${r.model} · ${r.error}`); if (r.hint) say(`           → ${r.hint}`); }
   }
+  // a provider counts as working when at least one of its models answered (the pipeline falls back to the next model)
+  const allOk = [...tried].every((n) => worked.has(n));
   say(allOk ? "\nResult: SUCCESS - the AI connection works." : "\nResult: FAILED - see the messages above.");
   return { ok: allOk, lines };
 }

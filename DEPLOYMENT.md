@@ -42,7 +42,7 @@ To see a new semester on the site: merge the data pull request → Vercel builds
    |---|---|
    | `AI_PROVIDER` | lower case: `nvidia`, `gemini`, `openrouter`, `xai` or `anthropic`; several in order: `openrouter,gemini` |
    | `NVIDIA_MODEL` | default `nvidia/nemotron-3-ultra-550b-a55b` |
-   | `GEMINI_MODEL` | e.g. `gemini-2.5-flash` (for Gemini: `AI_PROVIDER=gemini` + secret `GEMINI_API_KEY`) |
+   | `GEMINI_MODEL` | default `gemini-flash-latest,gemini-3.5-flash-lite` - comma list = tried in order (for Gemini: `AI_PROVIDER=gemini` + secret `GEMINI_API_KEY`) |
    | `OPENROUTER_MODEL` | e.g. `nvidia/nemotron-3-ultra-550b-a55b:free` |
    | `XAI_MODEL` | your Grok model id |
    | `AI_MODEL` | model for the first provider (shortcut) |
@@ -59,6 +59,7 @@ To see a new semester on the site: merge the data pull request → Vercel builds
 |---|---|
 | HTTP 401 | key wrong, incomplete or expired |
 | HTTP 404 / *Function not found for account* | the model is not enabled for your NVIDIA key (the test lists the models your key can see); set `NVIDIA_MODEL` to one of those |
+| HTTP 502 / 503 / 504 | the provider's servers had a temporary problem (not your key); the test already retries 3 times, and the pipeline falls back to the second NVIDIA model automatically. Just run it again in a few minutes |
 | HTTP 429 | free quota or rate limit reached; wait or add another provider |
 | reply was not JSON | the model ignores instructions; choose another model |
 | no API key found | the secret name is wrong or empty |

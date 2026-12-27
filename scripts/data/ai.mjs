@@ -10,8 +10,8 @@
 //   AI_DELAY_MS   pause between calls to stay inside free-tier rate limits (default 4000)
 
 export const PROVIDERS = {
-  nvidia: { kind: "openai", base: "https://integrate.api.nvidia.com/v1", keys: ["NVIDIA_API_KEY", "NGC_API_KEY"], model: "nvidia/nemotron-3.5-super-vl-120b-a12b" },
-  gemini: { kind: "openai", base: "https://generativelanguage.googleapis.com/v1beta/openai", keys: ["GEMINI_API_KEY", "GOOGLE_API_KEY"], model: "gemini-2.5-flash" },
+  nvidia: { kind: "openai", base: "https://integrate.api.nvidia.com/v1", keys: ["NVIDIA_API_KEY", "NGC_API_KEY"], model: "nvidia/nemotron-3.5-super-vl-120b-a12b,nvidia/nemotron-3.5-lightning-30b-a3b" },
+  gemini: { kind: "openai", base: "https://generativelanguage.googleapis.com/v1beta/openai", keys: ["GEMINI_API_KEY", "GOOGLE_API_KEY"], model: "gemini-flash-latest,gemini-3.5-flash-lite" },
   openrouter: { kind: "openai", base: "https://openrouter.ai/api/v1", keys: ["OPENROUTER_API_KEY"], model: "nvidia/nemotron-3-ultra-550b-a55b:free", headers: { "X-Title": "CourseFlow data pipeline" } },
   xai: { kind: "openai", base: "https://api.x.ai/v1", keys: ["XAI_API_KEY", "GROK_API_KEY"], model: "grok-4-fast" },
   anthropic: { kind: "anthropic", keys: ["ANTHROPIC_API_KEY"], model: "claude-opus-5-6" },
@@ -49,8 +49,8 @@ export function resolveProviders(rawEnv = process.env) {
     if (!PROVIDERS[name]) throw new Error(`Unknown AI_PROVIDER "${name}". Use: ${Object.keys(PROVIDERS).join(", ")}`);
     const apiKey = keyOf(env, name);
     if (!apiKey) continue;
-    const model = env[`${name.toUpperCase()}_MODEL`] || (i === 0 && env.AI_MODEL) || PROVIDERS[name].model;
-    out.push({ name, apiKey: apiKey.trim(), model });
+    const models = (env[`${name.toUpperCase()}_MODEL`] || (i === 0 && env.AI_MODEL) || PROVIDERS[name].model).split(",").map((m) => m.trim()).filter(Boolean);
+    for (const model of models) out.push({ name, apiKey: apiKey.trim(), model });      // a comma list = models tried in order
   }
   return out;
 }
@@ -66,8 +66,11 @@ const HINTS = {
   400: "the request was rejected - the model id may be wrong for this provider",
   401: "the API key was not accepted - check it is copied completely, not expired, and belongs to this provider",
   403: "the key is valid but not allowed to use this model/endpoint - enable API access for the key or use another model",
-  404: "the model was not found for this account (NVIDIA often answers 'Function not found for account' until the model is enabled for your key) - set NVIDIA_MODEL to a model your key can use (the test lists some when it can)",
+  404: "the model was not found for this account or is no longer offered to it (NVIDIA answers 'Function not found for account' until a model is enabled for your key; Google closes old models to new users) - set <PROVIDER>_MODEL (e.g. NVIDIA_MODEL, GEMINI_MODEL) to one your key can use; the test lists some when it can",
   410: "this model has been retired - choose another model id",
+  502: "the provider's servers failed for a moment (temporary on their side, not your key) - the test retries; if it keeps failing try again in a few minutes or use another model",
+  503: "the provider is overloaded right now (temporary) - try again in a few minutes",
+  504: "the provider timed out (temporary) - try again in a few minutes",
   429: "rate limit or free quota reached - wait and retry, or add another provider key",
 };
 
@@ -85,7 +88,19 @@ export async function listModels(p, { fetchImpl = globalThis.fetch, limit = 12 }
 }
 
 /** One tiny request to one provider (no retries). Never throws. -> { ok, provider, model, ms, error?, hint? } */
-export async function testProvider(p, { fetchImpl = globalThis.fetch, env = process.env } = {}) {
+export async function testProvider(p, { fetchImpl = globalThis.fetch, env = process.env, attempts = 3, wait = sleep, delayMs = 2500 } = {}) {
+  let last;
+  for (let i = 1; i <= attempts; i++) {
+    last = await testProviderOnce(p, { fetchImpl, env });
+    if (last.ok || !last.transient || i === attempts) break;
+    await wait(delayMs * i);
+  }
+  if (!last.ok && last.attempts !== undefined) last.error += ` (after ${attempts} tries)`;
+  delete last.transient; delete last.attempts;
+  return last;
+}
+
+async function testProviderOnce(p, { fetchImpl, env }) {
   const started = Date.now();
   const schema = { type: "object", required: ["ok"], properties: { ok: { type: "boolean" } } };
   try {
@@ -102,7 +117,8 @@ export async function testProvider(p, { fetchImpl = globalThis.fetch, env = proc
       const models = await listModels(p, { fetchImpl });
       if (models.length) hint += `. Models visible to your key: ${models.join(", ")}`;
     }
-    return { ok: false, provider: p.name, model: p.model, ms: Date.now() - started, error: redact(e.message, env), hint };
+    const transient = !e.status || e.status === 429 || e.status >= 500;
+    return { ok: false, provider: p.name, model: p.model, ms: Date.now() - started, error: redact(e.message, env), hint, transient, attempts: transient ? 1 : undefined };
   }
 }
 
