@@ -36,5 +36,5 @@ jobs:
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           XAI_MODEL: ${{ vars.XAI_MODEL }}
-          AI_TEST_PROVIDER: ${{ inputs.provider == 'all' && '' || inputs.provider }}
+          AI_TEST_PROVIDER: ${{ inputs.provider }}
         run: node scripts/data/ai-test.mjs

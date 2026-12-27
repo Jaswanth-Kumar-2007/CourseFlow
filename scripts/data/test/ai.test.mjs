@@ -111,3 +111,17 @@ test("transient provider errors (502) are retried; a model list falls back to th
   assert.deepEqual(await ask({ system: "s", prompt: "p", schema }), { rows: [] });
   assert.ok(seen.some((m) => m.includes("lightning")));
 });
+
+test('the workflow input "all" (or empty) tests every provider that has a key', async () => {
+  const fetchImpl = async () => reply('{"ok": true}');
+  for (const only of ["all", "ALL", "", undefined]) {
+    const out = [];
+    const r = await runAiTest({ env: { NVIDIA_API_KEY: FAKE, GEMINI_API_KEY: "g".repeat(30) }, fetchImpl, log: (l) => out.push(l), only });
+    assert.equal(r.ok, true, String(only));
+    assert.match(out.join("\n"), /SUCCESS .*nvidia/); assert.match(out.join("\n"), /SUCCESS .*gemini/);
+  }
+  const one = []; await runAiTest({ env: { NVIDIA_API_KEY: FAKE, GEMINI_API_KEY: "g".repeat(30) }, fetchImpl, log: (l) => one.push(l), only: "gemini" });
+  assert.ok(!one.join("\n").includes("nvidia ·"));
+  const none = []; await runAiTest({ env: { NVIDIA_API_KEY: FAKE }, fetchImpl, log: (l) => none.push(l), only: "xai" });
+  assert.match(none.join("\n"), /no API key found for "xai"/);
+});

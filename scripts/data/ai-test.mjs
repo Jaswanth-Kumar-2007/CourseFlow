@@ -11,9 +11,11 @@ export async function runAiTest({ env = process.env, fetchImpl, log = console.lo
   for (const n of notes) say(`ℹ️  ${n}`);
   let providers;
   try { providers = resolveProviders(env); } catch (e) { say(`❌ FAILED  ${e.message}`); return { ok: false, lines }; }
-  if (only) providers = providers.filter((p) => p.name === only.toLowerCase());
+  const wanted = String(only ?? "").trim().toLowerCase();
+  const filtered = wanted !== "" && wanted !== "all";       // "" / "all" = every provider that has a key
+  if (filtered) providers = providers.filter((p) => p.name === wanted);
   if (!providers.length) {
-    say(`❌ FAILED  no API key found${only ? ` for "${only}"` : ""}. Set NVIDIA_API_KEY, OPENROUTER_API_KEY, GEMINI_API_KEY, XAI_API_KEY or ANTHROPIC_API_KEY (.env locally, repository secrets on GitHub).`);
+    say(`❌ FAILED  no API key found${filtered ? ` for "${wanted}"` : ""}. Set NVIDIA_API_KEY, OPENROUTER_API_KEY, GEMINI_API_KEY, XAI_API_KEY or ANTHROPIC_API_KEY (.env locally, repository secrets on GitHub).`);
     return { ok: false, lines };
   }
   const worked = new Set(), tried = new Set();
